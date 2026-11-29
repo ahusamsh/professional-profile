@@ -1,2 +1,2 @@
-# professional-profile
-Bilingual intelligent professional profile
+# Professional Impact Profile
+Private staging. Bilingual static site. Review all public claims and evidence before publication. AI backend pending. Never commit API keys or confidential institutional records.

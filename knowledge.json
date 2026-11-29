@@ -1,0 +1,66 @@
+{
+  "ar": {
+    "name": "عبدالرحمن حسام الدين الشيخ",
+    "title": "التخطيط والتطوير المؤسسي والتحول الرقمي",
+    "intro": "من الاحتياج المؤسسي إلى الحل التشغيلي.",
+    "projects": [
+      [
+        "حلقات المسجد النبوي",
+        "تصميم وبناء منظومة متكاملة من الأنظمة والتطبيقات الإلكترونية لإدارة أعمال الشؤون التعليمية باستخدام بيئة Google Workspace، وتحليل المتطلبات وتطوير الإجراءات والتدريب."
+      ],
+      [
+        "جمعية مزن",
+        "تأسيس قسم الإجازات وقسم الاختبارات، وتطوير نظام الإجازات، وتنسيق ثلاث دورات لإعداد المختبرين."
+      ],
+      [
+        "قارئ المدينة",
+        "بناء نظام إلكتروني لجميع عمليات المسابقة القرآنية على مستوى المدينة المنورة، والمساهمة في التخطيط والتنفيذ."
+      ],
+      [
+        "HalaqatAI",
+        "مشروع ذكاء اصطناعي مؤسسي قيد التطوير."
+      ]
+    ],
+    "education": "ماجستير إدارة الأعمال – قيد الدراسة، مع اهتمام بالتحول الرقمي والذكاء الاصطناعي. بكالوريوس كلية الحديث، الجامعة الإسلامية، 2019.",
+    "labels": [
+      "المشاريع والأثر",
+      "المؤهلات",
+      "المساعد المهني",
+      "اسأل عن الخبرات",
+      "إرسال",
+      "المساعد الذكي قيد الربط؛ يمكنك تصفح الخبرات أعلاه."
+    ]
+  },
+  "en": {
+    "name": "Abdulrahman Husamuddin",
+    "title": "Strategy · Institutional Development · Digital Transformation",
+    "intro": "From institutional needs to operational solutions.",
+    "projects": [
+      [
+        "Prophet’s Mosque Quran Circles",
+        "Designed an integrated ecosystem of systems and applications for educational affairs using Google Workspace; requirements analysis, process improvement and training."
+      ],
+      [
+        "Muzn Association",
+        "Established Ijazah and examination departments, developed the Ijazah system and coordinated three examiner training courses."
+      ],
+      [
+        "Qari Al Madinah",
+        "Built an electronic system for all operations of the citywide Quran competition and contributed to planning and execution."
+      ],
+      [
+        "HalaqatAI",
+        "Institutional AI project under development."
+      ]
+    ],
+    "education": "MBA in progress, with a focus of interest in digital transformation and AI. Bachelor’s degree, Faculty of Hadith, Islamic University, 2019.",
+    "labels": [
+      "Projects & impact",
+      "Education",
+      "Professional assistant",
+      "Ask about experience",
+      "Send",
+      "AI integration pending; browse the experience above."
+    ]
+  }
+}
