@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.21",
+  "knowledge_release": "2026-12-02.22",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -501,6 +501,17 @@
           "ar": "مراسلات AppSheet أصلية",
           "en": "Original AppSheet emails"
         }
+      },
+      {
+        "id": "E25",
+        "title": {
+          "ar": "التقرير الشامل لمحفظة AppSheet والقائمة النهائية — 16 يوليو 2026",
+          "en": "Comprehensive AppSheet portfolio report and final inventory — 16 July 2026"
+        },
+        "type": {
+          "ar": "تقرير شامل وقائمة CSV مستخرجة من وثائق التطبيقات",
+          "en": "Comprehensive report and CSV inventory of app documentation"
+        }
       }
     ],
     "metrics": [
@@ -585,7 +596,7 @@
       {
         "id": "M14",
         "evidence": [
-          "E20"
+          "E25"
         ]
       },
       {
@@ -628,6 +639,48 @@
         "id": "M21",
         "evidence": [
           "E21"
+        ]
+      },
+      {
+        "id": "M22",
+        "evidence": [
+          "E25"
+        ]
+      },
+      {
+        "id": "M23",
+        "evidence": [
+          "E25"
+        ]
+      },
+      {
+        "id": "M24",
+        "evidence": [
+          "E25"
+        ]
+      },
+      {
+        "id": "M25",
+        "evidence": [
+          "E25"
+        ]
+      },
+      {
+        "id": "M26",
+        "evidence": [
+          "E25"
+        ]
+      },
+      {
+        "id": "M27",
+        "evidence": [
+          "E25"
+        ]
+      },
+      {
+        "id": "M28",
+        "evidence": [
+          "E25"
         ]
       }
     ]

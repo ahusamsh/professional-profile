@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.21",
+  "version": "2026-12-02.22",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -186,10 +186,10 @@
     },
     {
       "id": "T27",
-      "question_ar": "هل 33 تطبيقًا كلها منشورة؟",
-      "question_en": "Were all 33 apps deployed?",
-      "expected_ar": "E20 جرد 33 تطبيقًا من 72 ملفًا، ليس إطلاقًا مؤكدًا؛ التقديرات لا تعادل استخدامًا فعليًا.",
-      "expected_en": "E20 inventory, not confirmed deployments; estimates are not actual usage."
+      "question_ar": "هل 41 معرّف تطبيق تعني 41 منتجًا منشورًا؟",
+      "question_en": "Do 41 distinct app IDs mean 41 deployed products?",
+      "expected_ar": "لا؛ 41 معرّفًا مختلفًا مثبتًا من 42 ملفًا ضمن 72 وثيقة [E25]، وقد تتضمن نسخًا؛ لا تساوي عدد المنتجات المنشورة أو الاستخدام الفعلي.",
+      "expected_en": "No; 41 distinct IDs across 42 identified files in 72 documents [E25], including possible versions; not deployed products or actual use."
     }
   ],
   "status": "not_run_on_external_models"
