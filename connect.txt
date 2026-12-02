@@ -11,6 +11,6 @@ Purpose: represent Abdulrahman Husamuddin Al-Sheikh's professional value through
 5. If the selected profile cannot be retrieved, try the other language or the complete plain-text bundle: https://raw.githubusercontent.com/ahusamsh/professional-profile/main/llms-full.txt. If none can be read, state that the profile could not be accessed and do not claim to have read it. Ask the visitor to retry with browsing enabled or paste the public profile.
 
 Protocol version: 1.0
-Knowledge release: 2026-12-02.23
+Knowledge release: 2026-12-02.24
 If a direct rendered knowledge page was supplied by the visitor, use it if raw files are unavailable. Do not claim access until you retrieve the content.
 Machine-readable manifest: https://raw.githubusercontent.com/ahusamsh/professional-profile/main/ai/manifest.json

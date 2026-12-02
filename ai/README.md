@@ -10,6 +10,6 @@ The static profile uses a central public session initializer. Visitors launch a 
 - `manifest.json` describes the knowledge graph. `architecture.html` offers optional discovery and consistency checks. A base64url pointer in the page source is a discovery clue, not encryption.
 - Update the source data and briefs together; regenerate `llms-full.txt` and the graph when knowledge changes. Retain the stable `connect.txt` URL.
 
-Current release: 2026-12-02.23. External-model end-to-end testing is not complete.
+Current release: 2026-12-02.24. External-model end-to-end testing is not complete.
 
 Release 20: ChatGPT keeps the initializer and an explicit rendered-reference fallback. Claude, Perplexity and Grok use the direct rendered GitHub reference. Gemini copies the same short reference message. The help section offers the full brief for cases where web access is unavailable. External model response success is not guaranteed; see manifest transport_verification.

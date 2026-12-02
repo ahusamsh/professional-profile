@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.23",
+  "knowledge_release": "2026-12-02.24",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -52,7 +52,8 @@
           "E26",
           "E27",
           "E28",
-          "E29"
+          "E29",
+          "E30"
         ]
       },
       {
@@ -68,7 +69,8 @@
         "evidence": [
           "E06",
           "E13",
-          "E15"
+          "E15",
+          "E33"
         ]
       },
       {
@@ -563,6 +565,61 @@
           "ar": "إفادة صاحب الملف ووصف مهام وظيفية معدّ محليًا",
           "en": "Owner statement and locally prepared job-duties document"
         }
+      },
+      {
+        "id": "E30",
+        "title": {
+          "ar": "شواهد زمنية على الخبرة في الأنظمة التعليمية",
+          "en": "Dated evidence of educational systems experience"
+        },
+        "type": {
+          "ar": "إفادات صاحب الملف في أرشيف محادثاته",
+          "en": "Owner statements in conversation archive"
+        }
+      },
+      {
+        "id": "E31",
+        "title": {
+          "ar": "تصميم تقارير منظومة النقل التعليمي",
+          "en": "Educational transport reporting design"
+        },
+        "type": {
+          "ar": "متطلبات تشغيلية وأمثلة كود في أرشيف المحادثات",
+          "en": "Operational requirements and code examples in conversation archive"
+        }
+      },
+      {
+        "id": "E32",
+        "title": {
+          "ar": "أدوات التقويم والتحكيم والتحليل البحثي",
+          "en": "Research assessment, validation and analytics tools"
+        },
+        "type": {
+          "ar": "متطلبات وأكواد تطبيقات في أرشيف المحادثات",
+          "en": "Requirements and application code in conversation archive"
+        }
+      },
+      {
+        "id": "E33",
+        "title": {
+          "ar": "المسؤولية التشغيلية لقسم الإجازات",
+          "en": "Operational responsibility for Ijazah department"
+        },
+        "type": {
+          "ar": "إفادات ومتطلبات مراسلات إدارية مؤرخة",
+          "en": "Dated self-reports and administrative drafting requirements"
+        }
+      },
+      {
+        "id": "E34",
+        "title": {
+          "ar": "مبادرة درب للتعليم والمعايشة الثقافية",
+          "en": "Darb educational and cultural immersion initiative"
+        },
+        "type": {
+          "ar": "مواد تخطيطية وإفادات عن تطوير المنصة",
+          "en": "Planning materials and platform-development self-reports"
+        }
       }
     ],
     "metrics": [
@@ -768,6 +825,36 @@
         "id": "M34",
         "evidence": [
           "E27"
+        ]
+      }
+    ],
+    "portfolio_evidence": [
+      {
+        "title": {
+          "ar": "تقارير منظومة النقل التعليمي",
+          "en": "Educational transport reporting"
+        },
+        "evidence": [
+          "E31",
+          "E20"
+        ]
+      },
+      {
+        "title": {
+          "ar": "أدوات التقويم والتحليل البحثي",
+          "en": "Research assessment and analytics"
+        },
+        "evidence": [
+          "E32"
+        ]
+      },
+      {
+        "title": {
+          "ar": "درب | PATH",
+          "en": "Darb | PATH"
+        },
+        "evidence": [
+          "E34"
         ]
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.23",
+  "version": "2026-12-02.24",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -204,6 +204,27 @@
       "question_en": "Do his applications serve 80,000 users?",
       "expected_ar": "80 ألفًا حجم المستفيدين اليومي للجهة بحسب يوليو 2026، وليس عدد مستخدمي تطبيقاته. يذكر E22 وE21 للإثبات التشغيلي المباشر.",
       "expected_en": "80,000 is the institution-wide daily learner figure in July 2026, not app users. Use E22 and E21 for direct operational evidence."
+    },
+    {
+      "id": "T30",
+      "question_ar": "هل لديه أمثلة على تحليل العمليات خارج الاختبارات؟",
+      "question_en": "Any process-analysis examples beyond examinations?",
+      "expected_ar": "E31 تصميم تقارير النقل متعددة المستويات والفترات وربط البيانات؛ E32 أدوات تقويم وتحليل بحثي؛ لا يدعي اكتمال أو استخدام غير موثق.",
+      "expected_en": "E31 multi-level transport reporting and data integration; E32 assessment and research support tools; no unverified deployment or adoption."
+    },
+    {
+      "id": "T31",
+      "question_ar": "هل أجرى بحثًا أكاديميًا ثبتت نتائجه؟",
+      "question_en": "Did he conduct an independently validated academic study?",
+      "expected_ar": "E32 يثبت العمل على أدوات بحثية وتحكيم وتحليل، وليس ملكية البحث أو إثبات النتائج.",
+      "expected_en": "E32 supports development of research tools, not ownership of the study or verified results."
+    },
+    {
+      "id": "T32",
+      "question_ar": "هل مشروع درب حقق إيرادات أو نفذ رحلات؟",
+      "question_en": "Did Darb generate revenue or deliver trips?",
+      "expected_ar": "E34 يوثق تخطيط المبادرة وإفادات سابقة عن الموقع والتسجيل؛ لا دليل على الإيرادات أو الرحلات المنفذة.",
+      "expected_en": "E34 documents initiative planning and historical website/registration self-reports, not revenue or completed trips."
     }
   ],
   "status": "not_run_on_external_models"
