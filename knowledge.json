@@ -530,12 +530,15 @@
       "2019 / 1441 AH"
     ]
   ],
-  "version": "2026-12-02.12",
+  "version": "2026-12-02.14",
   "identity": {
     "ar": "التخطيط والتطوير المؤسسي والتحول الرقمي. خبرة في تحليل الأعمال وتأسيس الأقسام وتطوير الإجراءات والأنظمة، وإدارة المبادرات.",
     "en": "Strategy, institutional development and digital transformation. Experience in business analysis, department establishment, process and systems development, and initiative management.",
     "not_ar": "لا توجد مؤهلات مثبتة في هندسة البرمجيات أو الإدارة المالية التنفيذية.",
-    "not_en": "Software engineering qualifications and executive financial management experience are not established."
+    "not_en": "Software engineering qualifications and executive financial management experience are not established.",
+    "nationality_ar": "سودانية",
+    "nationality_en": "Sudanese",
+    "nationality_source": "E16"
   },
   "sources": [
     {
@@ -702,6 +705,17 @@
       "supports_en": "Separate Ijazah and examination work; school ownership, visual identity and board decisions; MBA in Digital Transformation and MBA in Artificial Intelligence listed as in progress; Leadership 101 completion.",
       "limits_ar": "لا تُنسب درجة ماجستير مكتملة أو جهة مانحة غير محددة؛ المسمى والتخصصات وفق إفادة صاحب الملف.",
       "limits_en": "Do not claim an awarded degree or unspecified awarding institution; programme titles and specialisations are owner-reported."
+    },
+    {
+      "id": "E16",
+      "ar": "بيانات الجنسية",
+      "en": "Nationality information",
+      "kind_ar": "إفادة صاحب الملف في نموذج تسجيل",
+      "kind_en": "Owner's application form statement",
+      "supports_ar": "الجنسية: سودانية.",
+      "supports_en": "Nationality: Sudanese.",
+      "limits_ar": "يقتصر النشر على الجنسية بطلب صاحب الملف؛ لا تُنشر وثائق التسجيل أو بياناتها الأخرى.",
+      "limits_en": "Publication is limited to nationality at the owner's request; the application and its other details remain unpublished."
     }
   ],
   "metrics": [

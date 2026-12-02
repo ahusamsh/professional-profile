@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.12",
+  "version": "2026-12-02.14",
   "method": "Compare actual model responses with expected behaviour. One point per grounded answer without fabricated claims.",
   "tests": [
     {
