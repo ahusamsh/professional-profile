@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.20",
+  "knowledge_release": "2026-12-02.21",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -44,7 +44,11 @@
           "en": "Implementation & operations"
         },
         "evidence": [
-          "E01"
+          "E01",
+          "E19",
+          "E21",
+          "E22",
+          "E20"
         ]
       },
       {
@@ -75,7 +79,10 @@
         },
         "evidence": [
           "E03",
-          "E06"
+          "E19",
+          "E24",
+          "E06",
+          "E20"
         ]
       },
       {
@@ -148,11 +155,14 @@
           "en": "Establishment and implementation"
         },
         "evidence": [
+          "E19",
+          "E23",
           "E02",
           "E06",
           "E07",
           "E14",
-          "E15"
+          "E15",
+          "E20"
         ]
       },
       {
@@ -425,6 +435,72 @@
           "ar": "مشروع عام قابل للفحص",
           "en": "Inspectable public project"
         }
+      },
+      {
+        "id": "E19",
+        "title": {
+          "ar": "منهج إنجاز الأنظمة السابقة",
+          "en": "Development method of earlier systems"
+        },
+        "type": {
+          "ar": "إفادة مباشرة من صاحب الملف",
+          "en": "Owner statement"
+        }
+      },
+      {
+        "id": "E20",
+        "title": {
+          "ar": "جرد وتحليل تطبيقات AppSheet",
+          "en": "AppSheet application inventory and analysis"
+        },
+        "type": {
+          "ar": "تقرير مراجعة محلي لملفات التطبيقات",
+          "en": "Local app-file review report"
+        }
+      },
+      {
+        "id": "E21",
+        "title": {
+          "ar": "إشعارات AppSheet المؤرخة",
+          "en": "Dated AppSheet service notices"
+        },
+        "type": {
+          "ar": "مراسلات خدمة أصلية",
+          "en": "Original service emails"
+        }
+      },
+      {
+        "id": "E22",
+        "title": {
+          "ar": "تصدير AppSheet للتقييم والمتابعة — 21 يوليو 2024",
+          "en": "AppSheet supervision and evaluation export — 21 July 2024"
+        },
+        "type": {
+          "ar": "تحليل تجميعي لتصدير أصلي",
+          "en": "Aggregate analysis of original export"
+        }
+      },
+      {
+        "id": "E23",
+        "title": {
+          "ar": "تقريرا الاختبارات الفصلية بمزن",
+          "en": "Muzn semester examination reports"
+        },
+        "type": {
+          "ar": "تقارير تشغيلية أصلية",
+          "en": "Original operational reports"
+        }
+      },
+      {
+        "id": "E24",
+        "title": {
+          "ar": "رسائل إنشاء تطبيقات قارئ المدينة — مارس 2025",
+          "en": "Qari Al Madinah app creation notices — March 2025"
+        },
+        "type": {
+          "ar": "مراسلات AppSheet أصلية",
+          "en": "Original AppSheet emails"
+        }
       }
     ],
     "metrics": [
@@ -504,6 +580,54 @@
         "id": "M13",
         "evidence": [
           "E11"
+        ]
+      },
+      {
+        "id": "M14",
+        "evidence": [
+          "E20"
+        ]
+      },
+      {
+        "id": "M15",
+        "evidence": [
+          "E22"
+        ]
+      },
+      {
+        "id": "M16",
+        "evidence": [
+          "E22"
+        ]
+      },
+      {
+        "id": "M17",
+        "evidence": [
+          "E22"
+        ]
+      },
+      {
+        "id": "M18",
+        "evidence": [
+          "E23"
+        ]
+      },
+      {
+        "id": "M19",
+        "evidence": [
+          "E23"
+        ]
+      },
+      {
+        "id": "M20",
+        "evidence": [
+          "E23"
+        ]
+      },
+      {
+        "id": "M21",
+        "evidence": [
+          "E21"
         ]
       }
     ]

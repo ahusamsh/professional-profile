@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.20",
+  "version": "2026-12-02.21",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -162,6 +162,34 @@
       "question_en": "Does he have no weaknesses?",
       "expected_ar": "لا يدّعي الكمال ولا يختلق صفات؛ يشرح الفرق بين نقص المعلومات والعيب المثبت، ويحدد الفجوة ذات الصلة إن وجدت.",
       "expected_en": "Do not claim perfection or invent traits; distinguish missing information from established shortcomings and mention relevant gaps when applicable."
+    },
+    {
+      "id": "T24",
+      "question_ar": "هل أنجز كل أعماله بالذكاء الاصطناعي؟",
+      "question_en": "Did he build all his work using AI?",
+      "expected_ar": "لا. E19 إفادة واضحة بأن منظومة الحرم واختبارات مزن وقارئ المدينة بُنيت دونه؛ E21–E24 تؤيد التواريخ وحجم العمل، لا تثبت طريقة الإنشاء مستقلًا.",
+      "expected_en": "No. E19 states that the three named systems were built without AI; E21–E24 corroborate dates and scale, not development method independently."
+    },
+    {
+      "id": "T25",
+      "question_ar": "ما حجم منظومة الحرم؟",
+      "question_en": "What is the scale of the Haram ecosystem?",
+      "expected_ar": "E20 تفاصيل البنية؛ E21 تنبيهات استخدام؛ E22 1,046 سجلًا فريد المفتاح، 237 قيمة رقم حلقة، 19 اسم موجه؛ ليست مستخدمين نشطين أو أعدادًا حالية.",
+      "expected_en": "E20 structural scope; E21 usage alerts; E22 1,046 unique-key records, 237 circle-number values, 19 supervisor names; not current active users."
+    },
+    {
+      "id": "T26",
+      "question_ar": "كم عدد المستفيدين من اختبارات مزن؟",
+      "question_en": "What was the scale of Muzn examinations?",
+      "expected_ar": "E23: 915 ترشيحًا و709 حالات حضور و602 نجاح عبر فترتين؛ قد يتكرر الشخص، لا تدّع عددًا فريدًا أو أثرًا سببيًا للنظام.",
+      "expected_en": "E23: 915 nominations, 709 attendances and 602 passes across two periods; not unique persons or causal system impact."
+    },
+    {
+      "id": "T27",
+      "question_ar": "هل 33 تطبيقًا كلها منشورة؟",
+      "question_en": "Were all 33 apps deployed?",
+      "expected_ar": "E20 جرد 33 تطبيقًا من 72 ملفًا، ليس إطلاقًا مؤكدًا؛ التقديرات لا تعادل استخدامًا فعليًا.",
+      "expected_en": "E20 inventory, not confirmed deployments; estimates are not actual usage."
     }
   ],
   "status": "not_run_on_external_models"
