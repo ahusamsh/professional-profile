@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.24",
+  "knowledge_release": "2026-12-02.25",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -877,5 +877,12 @@
     "perplexity": "external answer unverified",
     "grok": "external answer unverified",
     "gemini": "clipboard handoff only; external answer unverified"
+  },
+  "professional_assessment": {
+    "basis_release": "2026-12-02.24",
+    "kind": "indicative ChatGPT analysis; not independent certification",
+    "framework": "https://sfia-online.org/en/sfia-9/responsibilities",
+    "location": "included in both interview briefs and knowledge.json",
+    "render_on_cv": false
   }
 }

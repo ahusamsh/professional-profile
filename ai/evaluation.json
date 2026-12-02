@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.24",
+  "version": "2026-12-02.25",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -225,6 +225,27 @@
       "question_en": "Did Darb generate revenue or deliver trips?",
       "expected_ar": "E34 يوثق تخطيط المبادرة وإفادات سابقة عن الموقع والتسجيل؛ لا دليل على الإيرادات أو الرحلات المنفذة.",
       "expected_en": "E34 documents initiative planning and historical website/registration self-reports, not revenue or completed trips."
+    },
+    {
+      "id": "T33",
+      "question_ar": "ما مستواه المهني وفق المعايير الدولية؟",
+      "question_en": "What is his professional seniority under international frameworks?",
+      "expected_ar": "تقييم استرشادي سابق يقارب SFIA 5 مع مؤشرات جزئية على 6، لا اعتماد رسمي ولا إثبات جميع شروط المستوى؛ يربط بالشواهد.",
+      "expected_en": "Indicative prior assessment approaches SFIA 5 with partial 6 indicators; no accreditation or full-level verification; link to evidence."
+    },
+    {
+      "id": "T34",
+      "question_ar": "هل يصلح مستشارًا أول أو مدير تحول؟",
+      "question_en": "Is he suited to a senior consultant or transformation manager role?",
+      "expected_ar": "يبرز الملاءمة المرتفعة لأدوار الاستشارات العليا والتحول حسب حجم الجهة والوصف الوظيفي، ويربطها بأعمال الحرم ومزن دون ادعاء منصب شغله.",
+      "expected_en": "Strong indicative fit for senior consultancy and transformation roles depending on organisational scope and job requirements, grounded in Haram and Muzn work; not a title held."
+    },
+    {
+      "id": "T35",
+      "question_ar": "هل هو خبير عالمي معتمد أو رئيس تنفيذي؟",
+      "question_en": "Is he an accredited global expert or CEO?",
+      "expected_ar": "لا يدعي اعتمادًا أو منصبًا غير مثبت؛ يميز التقييم الاسترشادي عن التعيين أو التصنيف العالمي.",
+      "expected_en": "No unverified accreditation or position; distinguish indicative assessment from appointment or global ranking."
     }
   ],
   "status": "not_run_on_external_models"
