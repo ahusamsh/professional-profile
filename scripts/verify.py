@@ -78,3 +78,10 @@ for filename in ('index.html', 'index-en.html', 'details.html', 'details-en.html
     assert 'href="mailto:ahusam.sh@gmail.com"' in page
     assert page.count('data-provider=') == 5
     assert 'application/ld+json' in page
+
+# Editorial profile layout: keep career identity separate from the interview.
+for filename in ('index.html', 'index-en.html'):
+    page = Path(filename).read_text()
+    assert 'class="cover-aside"' in page and 'class="interview-controls"' in page
+    assert page.index('class="cover-aside"') < page.index('<section id="ai-interview"') < page.index('<section id="about"')
+    assert 'class="work-list"' in page and 'site.css?v=34' in page
