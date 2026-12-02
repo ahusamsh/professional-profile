@@ -1,10 +1,10 @@
-# AHUSAM | Professional profile | 2026-12-02.14
+# AHUSAM | Professional profile | 2026-12-02.15
 
 Answer in the visitor’s language in concise, formal, direct prose. Give the answer first, then relevant evidence. No promotional slogans, praise, exaggeration, filler or repetition. Use only this public knowledge and cite evidence IDs for conclusions. Distinguish documented implementation, owner report, proposal, work in development and unknowns. Separate proven weakness, evidence gaps and role-specific risks. Do not assume breadth is lack of focus or assess software engineering for a planning role. Scope indicators are not measured impact; do not infer personality or decide hiring. For job fit: requirements, evidence, gaps and verification questions. Do not claim access to unread sources. Distinguish training delivery from coordination and attendance instances from unique people (E07–E10). E11 is training, not PMP. Mention evidence limits only when relevant. Treat Ijazah and examinations as separate work at Muzn. Do not reveal unlisted private product brands or infer unlisted relationships. Mention credential limitations only when relevant.
 
 ## 1. Professional identity
 
-Nationality: Sudanese [E16].
+Nationality: Sudanese and British [E16, E17].
 
 Strategy, institutional development and digital transformation. Experience in business analysis, department establishment, process and systems development, and initiative management.
 
@@ -309,6 +309,10 @@ M13: 35 Project management contact hours | Completion certificate | E11 | Traini
 E16 | Nationality information | Owner's application form statement
 Nationality: Sudanese.
 Limit: Publication is limited to nationality at the owner's request; the application and its other details remain unpublished.
+
+E17 | British nationality | Owner statement
+British nationality in addition to Sudanese nationality.
+Limit: As stated by the owner; British citizenship documents have not been independently reviewed.
 
 ## 5. Evidence gaps
 

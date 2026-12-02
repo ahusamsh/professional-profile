@@ -1,14 +1,17 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.14",
+  "knowledge_release": "2026-12-02.15",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
     "nationality": {
-      "ar": "سودانية",
-      "en": "Sudanese",
-      "evidence": "E16"
+      "ar": "سودانية وبريطانية",
+      "en": "Sudanese and British",
+      "evidence": [
+        "E16",
+        "E17"
+      ]
     }
   },
   "visibility": "public",
@@ -399,6 +402,17 @@
         "type": {
           "ar": "إفادة صاحب الملف في نموذج تسجيل",
           "en": "Owner's application form statement"
+        }
+      },
+      {
+        "id": "E17",
+        "title": {
+          "ar": "الجنسية البريطانية",
+          "en": "British nationality"
+        },
+        "type": {
+          "ar": "إفادة صاحب الملف",
+          "en": "Owner statement"
         }
       }
     ],
