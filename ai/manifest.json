@@ -26,7 +26,7 @@
   },
   "transport": {
     "chatgpt": "url-prefill",
-    "claude": "URL prefill with a direct language-specific knowledge URL; user confirmation and link retrieval may be required; provider-specific copy fallback",
+    "claude": "URL prefill; direct public HTML reference on ahusam.me; subject to Claude web access and confirmation; copy fallback",
     "perplexity": "search-query",
     "grok": "url-prefill; confirmation may be required",
     "gemini": "clipboard-assisted; paste required; no reliable URL prefill"
