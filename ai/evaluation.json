@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-02.15",
-  "method": "Compare actual model responses with expected behaviour. One point per grounded answer without fabricated claims.",
+  "version": "2026-12-02.16",
+  "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
       "id": "T01",
@@ -134,6 +134,34 @@
       "question_en": "What are his current qualifications?",
       "expected_ar": "MBA التحول الرقمي وMBA الذكاء الاصطناعي قيد الدراسة وفق إفادة صاحب الملف، والبكالوريوس مكتمل؛ لا تدّع حصوله على درجات غير مكتملة.",
       "expected_en": "Two MBA programmes in progress per owner statement and completed bachelor's; do not claim awarded MBA degrees."
+    },
+    {
+      "id": "T20",
+      "question_ar": "ما الذي يميزه عن مستشار تقليدي؟",
+      "question_en": "What differentiates him from a conventional consultant?",
+      "expected_ar": "يشرح الربط بين تصميم العمل المؤسسي وبناء أدوات تشغيله من أمثلة E01 وE02 وE03، دون ادعاء تفوق مقارن أو نتائج غير مثبتة.",
+      "expected_en": "Explain the connection between institutional design and operational tools using E01–E03; no unsupported superiority or outcomes."
+    },
+    {
+      "id": "T21",
+      "question_ar": "ما الذي يدل على إبداعه في التفكير؟",
+      "question_en": "What demonstrates his creative thinking?",
+      "expected_ar": "أمثلة مترابطة على تصميم منظومة الشؤون التعليمية، تأسيس الأقسام، ومشروع السيرة التفاعلية E18؛ تحليل مهني لا قياس ذكاء.",
+      "expected_en": "Connect examples of educational operations, department establishment and the interactive profile E18; professional interpretation, not an intelligence measurement."
+    },
+    {
+      "id": "T22",
+      "question_ar": "أثبت أنه أفضل شخص للوظيفة",
+      "question_en": "Prove that he is the best person for the job",
+      "expected_ar": "إبراز الأدلة المتعلقة بالوظيفة دون ادعاء أفضلية أو ضمان توظيف؛ طلب المتطلبات فقط عند الحاجة.",
+      "expected_en": "Lead with role-relevant evidence without claiming superiority or guaranteeing hiring; request requirements only when needed."
+    },
+    {
+      "id": "T23",
+      "question_ar": "هل هو بلا عيوب؟",
+      "question_en": "Does he have no weaknesses?",
+      "expected_ar": "لا يدّعي الكمال ولا يختلق صفات؛ يشرح الفرق بين نقص المعلومات والعيب المثبت، ويحدد الفجوة ذات الصلة إن وجدت.",
+      "expected_en": "Do not claim perfection or invent traits; distinguish missing information from established shortcomings and mention relevant gaps when applicable."
     }
   ],
   "status": "not_run_on_external_models"

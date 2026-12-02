@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.15",
+  "knowledge_release": "2026-12-02.16",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -414,6 +414,17 @@
           "ar": "إفادة صاحب الملف",
           "en": "Owner statement"
         }
+      },
+      {
+        "id": "E18",
+        "title": {
+          "ar": "الموقع المهني التفاعلي AH/1",
+          "en": "AH/1 interactive professional profile"
+        },
+        "type": {
+          "ar": "مشروع عام قابل للفحص",
+          "en": "Inspectable public project"
+        }
       }
     ],
     "metrics": [
@@ -506,5 +517,6 @@
   "discovery": {
     "note": "The discovery route is an optional reading path, not an access control.",
     "next": "architecture.html"
-  }
+  },
+  "interview_role": "Evidence-grounded professional representative"
 }
