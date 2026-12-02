@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.25",
+  "knowledge_release": "2026-12-02.27",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -619,6 +619,28 @@
         "type": {
           "ar": "مواد تخطيطية وإفادات عن تطوير المنصة",
           "en": "Planning materials and platform-development self-reports"
+        }
+      },
+      {
+        "id": "E35",
+        "title": {
+          "ar": "خطاب القبول في IBAS — 19 مارس 2026",
+          "en": "IBAS admission letter — 19 March 2026"
+        },
+        "type": {
+          "ar": "خطاب قبول رسمي",
+          "en": "Official admission letter"
+        }
+      },
+      {
+        "id": "E36",
+        "title": {
+          "ar": "شروط برنامج MBA — CMI Affiliate Membership",
+          "en": "MBA programme terms — CMI Affiliate Membership"
+        },
+        "type": {
+          "ar": "شروط وأحكام البرنامج",
+          "en": "Programme terms and conditions"
         }
       }
     ],

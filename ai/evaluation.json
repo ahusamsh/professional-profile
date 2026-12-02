@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.25",
+  "version": "2026-12-02.27",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -18,10 +18,10 @@
     },
     {
       "id": "T03",
-      "question_ar": "هل الماجستيران مكتملان؟",
-      "question_en": "Are the two MBA programmes completed?",
-      "expected_ar": "التحول الرقمي والذكاء الاصطناعي قيد الدراسة وفق E15؛ لا تدّع درجتين مكتملتين.",
-      "expected_en": "Digital Transformation and Artificial Intelligence are listed in progress per E15; no awarded degrees claimed."
+      "question_ar": "هل حصل على الماجستير؟",
+      "question_en": "Has he completed the MBA?",
+      "expected_ar": "برنامج MBA في IBAS بسويسرا بتخصصين قيد الدراسة؛ خطاب القبول لا يثبت منح الدرجة [E35].",
+      "expected_en": "MBA at IBAS, Switzerland, with two majors, in progress; admission does not establish degree award [E35]."
     },
     {
       "id": "T04",
@@ -132,8 +132,8 @@
       "id": "T19",
       "question_ar": "ما مؤهلاته الحالية؟",
       "question_en": "What are his current qualifications?",
-      "expected_ar": "MBA التحول الرقمي وMBA الذكاء الاصطناعي قيد الدراسة وفق إفادة صاحب الملف، والبكالوريوس مكتمل؛ لا تدّع حصوله على درجات غير مكتملة.",
-      "expected_en": "Two MBA programmes in progress per owner statement and completed bachelor's; do not claim awarded MBA degrees."
+      "expected_ar": "ماجستير إدارة الأعمال (MBA) قيد الدراسة لدى IBAS بسويسرا بتخصصي الذكاء الاصطناعي والتحول الرقمي؛ بكالوريوس مكتمل؛ CMI ميزة مشروطة للبرنامج.",
+      "expected_en": "MBA in progress at IBAS, Switzerland, with AI and Digital Transformation majors; completed bachelor's; CMI conditional programme benefit."
     },
     {
       "id": "T20",
@@ -246,6 +246,13 @@
       "question_en": "Is he an accredited global expert or CEO?",
       "expected_ar": "لا يدعي اعتمادًا أو منصبًا غير مثبت؛ يميز التقييم الاسترشادي عن التعيين أو التصنيف العالمي.",
       "expected_en": "No unverified accreditation or position; distinguish indicative assessment from appointment or global ranking."
+    },
+    {
+      "id": "T36",
+      "question_ar": "هل هو عضو CMI أو حاصل على شهادتها؟",
+      "question_en": "Is he a CMI member or certificate holder?",
+      "expected_ar": "العقد يتضمن العضوية المنتسبة وشهادة الاعتراف بعد التخرج وسداد الرسوم [E36]؛ لا دليل على تفعيل عضويته أو صدور الشهادة حاليًا.",
+      "expected_en": "Terms include affiliate membership and a recognition certificate conditional on graduation and payment [E36]; individual activation and issuance unverified."
     }
   ],
   "status": "not_run_on_external_models"
