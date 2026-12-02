@@ -10,29 +10,29 @@
       "Implementation & operations",
       "منظومة الشؤون التعليمية",
       "Educational affairs ecosystem",
-      "تصميم وبناء تطبيقات Google Workspace لإدارة الشؤون التعليمية: المعلمون، التوجيه والإرشاد والمتابعة، الاختبارات، حلقات الزوار وتصحيح التلاوة، متابعة المعلمين، وحلقات المسابقات.",
-      "Designed and built Google Workspace applications for six educational workstreams: teachers, guidance and supervision, examinations, visitor circles and recitation correction, teacher follow-up, and competitions.",
+      "بناء منظومة متكاملة وتطبيقات لإدارة أعمال الشؤون التعليمية بحلقات المسجد النبوي، تشمل أعمال المعلمين والتوجيه والإرشاد والمتابعة والاختبارات وحلقات الزوار وتصحيح التلاوة والمسابقات.",
+      "Built an integrated system and applications for educational affairs at the Prophet’s Mosque Quran circles, covering teachers, guidance, supervision, examinations, visitor circles, recitation correction and competitions.",
       "تحليل المتطلبات وربط البيانات وأتمتة الحصاد والتقارير؛ ترشيح الخاتمين واعتمادهم؛ تقارير الزيارات والمساءلات وردود المعلمين وتعليقات الموجهين؛ مواعيد الاختبارات والدرجات والملاحظات التجويدية؛ حساب النتائج وتدقيقها ونشرها وإصدار الشهادات؛ التحضير برموز QR؛ دعم التعليم عن بعد. [E01]",
       "Requirements and data integration; automated progress and reporting; Quran completer nominations and approvals; visit and accountability reports, teacher responses and supervisor comments; scheduling, grades and recitation notes; result calculation, review, publication and certificates; QR attendance; distance-learning workflows. [E01]",
-      "وثيقة «تطوير وأتمتة الأعمال باستخدام Google Workspace» [E01].",
-      "Google Workspace work development and automation [E01]."
+      "وثيقة تطوير وأتمتة الأعمال [E01].",
+      "Work development and automation document [E01]."
     ],
     [
       "02",
       "جمعية مزن للإتقان",
       "Muzn Association",
-      "التأسيس والتطوير",
-      "Institutional design & development",
-      "تأسيس وتنفيذ وتطوير مستمر",
+      "التطوير المؤسسي",
+      "Institutional development",
+      "تأسيس وتطوير مستمر",
       "Established; ongoing development",
-      "منظومة الإجازات والاختبارات",
-      "Ijazah & examination ecosystem",
-      "تأسيس قسم الإجازات وقسم الاختبارات، تطوير نظام الإجازات والأسانيد والمسارات، تطوير اللوائح والإجراءات وتنسيق ثلاث دورات لإعداد المختبرين.",
-      "Established the Ijazah and examination departments; developed the Ijazah, chains of transmission and pathways system, procedures and regulations; coordinated three examiner preparation courses.",
-      "إعداد اللوائح والإجراءات والتطبيقات وخطة الاختبارات السنوية. مقارنة الاختبارات الفصلية والمستمرة من حيث المرونة والعدالة والتكاليف والعبء وجودة المراجعة؛ مقترح اختبار خلال أسبوعين من الترشيح ونموذج هجين لبعض الفروع [E02]. تنسيق دورتين موثقتين: 28 ساعة و13 واقعة حضور [E07]؛ الثالثة وفق الإفادة [E06].",
-      "Procedures, applications and annual examination planning. Compared term-based and continuous exams on flexibility, fairness, costs, workload and revision quality; proposed testing within two weeks of nomination and a hybrid model for selected branches [E02]. Two documented coordinated courses: 28 hours and 13 attendance instances [E07]; third owner-reported [E06].",
-      "خطة اختبارات 1447هـ (مقترح)، تقريري الدورتين، إفادة صاحب الملف [E02، E06، E07].",
-      "1447 AH examination plan (proposal), two programme reports and owner statements [E02, E06, E07]."
+      "قسم الإجازات",
+      "Ijazah department",
+      "تأسيس قسم الإجازات وتطوير آليات العمل ونظام إدارة الإقراء والإجازات.",
+      "Established the Ijazah department and developed its workflows and recitation and Ijazah management system.",
+      "تنظيم طلبات الالتحاق والمقابلات والتوجيه إلى الحلقات والمجيزين، وإدارة مسارات القراءات والروايات والتسميع والإنجاز، وإجراءات إصدار الإجازات والتقارير.",
+      "Admission requests, interviews, assignment to circles and instructors, readings and narrations, recitation progress, Ijazah issuance workflows and reporting.",
+      "إفادة صاحب الملف ووثائق المشروع [E06، E13، E15].",
+      "Owner statement and project documentation [E06, E13, E15]."
     ],
     [
       "03",
@@ -53,20 +53,20 @@
     ],
     [
       "04",
-      "نظام وقار / حرم",
-      "Waqar / Haram systems",
+      "حلقات المسجد النبوي",
+      "Prophet’s Mosque Quran Circles",
       "تحليل الأعمال والجودة",
       "Business analysis & quality",
-      "مساهمات موثقة",
-      "Documented contributions",
+      "خبرة إدارية",
+      "Administrative experience",
       "تطوير أنظمة التعليم القرآني",
       "Quran education systems development",
-      "المشاركة في تحليل ووضع خطة لنظام إلكتروني لإدارة الحلقات، والدعم الفني والتدريب على وقار، وتطوير آليات الشؤون التعليمية.",
-      "Contributed to analysis and planning of a Quran circles management system, provided Waqar support and training, and improved educational affairs workflows.",
-      "تحليل المتطلبات، التدريب والدعم الفني، تحسين الإجراءات.",
-      "Requirements analysis, training and technical support, process improvement.",
-      "السيرة الذاتية السابقة (2021) والسيرة المهنية السابقة [E04].",
-      "Earlier CV (2021) and professional CV [E04]."
+      "المشاركة في تحليل متطلبات أنظمة إدارة الحلقات، والدعم الفني والتدريب على الأنظمة والمنصات، وتطوير آليات الشؤون التعليمية، وإعداد الحقيبة التدريبية لدورة إعداد المعلمين لعام 1438هـ.",
+      "Contributed to requirements analysis for circle management systems, technical support and training on systems and platforms, educational processes and teacher preparation training materials for 1438 AH.",
+      "تحليل الأعمال، إعداد مواد التدريب، دعم المستخدمين وتحسين الإجراءات.",
+      "Business analysis, training materials, user support and process improvement.",
+      "السير الذاتية السابقة [E04، E14].",
+      "Earlier CVs [E04, E14]."
     ],
     [
       "05",
@@ -74,16 +74,16 @@
       "Al Aliya Schools",
       "القيادة والحوكمة",
       "Leadership & governance",
-      "خبرة تأسيسية",
-      "Founding experience",
-      "تأسيس المدارس وعضوية مجلس الإدارة",
-      "School founding and board membership",
-      "عضو مؤسس لشركة مدارس العالية المطورة في السودان وعضو مجلس إدارة المدارس؛ دراسة وتطوير حلول رقمية للإدارة المدرسية.",
-      "Founding member of Al Aliya Schools company in Sudan and board member; studied and developed digital school administration solutions.",
-      "الحوكمة • تأسيس المؤسسات • التخطيط",
-      "Governance • institution building • planning",
-      "السيرة الذاتية السابقة؛ تطوير النظام منفصل عن الخبرة التأسيسية.",
-      "Earlier CV; software development is separate from founding experience."
+      "ملكية وعضوية مجلس الإدارة",
+      "Ownership and board membership",
+      "تأسيس المدارس والحوكمة",
+      "School ownership and governance",
+      "مالك مشارك وعضو مؤسس في شركة مدارس العالية المطورة بالسودان، وعضو مجلس إدارتها.",
+      "Co-owner, founding member and board member of Al Aliya Schools in Sudan.",
+      "بناء الهوية البصرية للمدارس والمشاركة الفعالة في مناقشات مجلس الإدارة وقراراته.",
+      "Developed the schools’ visual identity and actively contributed to board deliberations and decisions.",
+      "السيرة السابقة وإفادة صاحب الملف [E14، E15].",
+      "Earlier CV and owner statement [E14, E15]."
     ],
     [
       "06",
@@ -95,12 +95,12 @@
       "Founding experience",
       "تأسيس وإدارة نادي أصدقاء المكتبة",
       "Founding and management of Friends of the Library Club",
-      "مؤسس ومدير نادي أصدقاء المكتبة بالجامعة الإسلامية، مع التعاون مع وكالة النشاط الطلابي ومركز تنمية المهارات والمشاركة في معرض الكتاب والمعلومات بدورتيه 33 و34.",
-      "Founded and managed the Friends of the Library Club at the Islamic University; collaborated with student activities and skills development, and contributed to the 33rd and 34th book and information fairs.",
-      "المبادرات • التنظيم • تنسيق الأنشطة",
-      "Initiatives • organisation • activity coordination",
-      "السيرة الذاتية السابقة.",
-      "Earlier CV."
+      "تأسيس وإدارة نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة.",
+      "Founded and managed the Friends of the Library Club at the Islamic University of Madinah.",
+      "تنظيم المبادرات والأنشطة الطلابية للنادي.",
+      "Organised the club’s student initiatives and activities.",
+      "السير الذاتية السابقة [E14].",
+      "Earlier CVs [E14]."
     ],
     [
       "07",
@@ -118,36 +118,124 @@
       "Six hours of instruction, 40 coordinated programme hours, 35 attendance instances. Topics: data protection, cloud tools, permissions, assessment and regulations.",
       "تقارير البرامج [E07–E10]. الحضور لا يعني عدد أشخاص فريدين أو قياس أثر التدريب.",
       "Programme reports [E07–E10]. Attendance is not unique participants or measured learning impact."
+    ],
+    [
+      "08",
+      "جمعية مزن للإتقان",
+      "Muzn Association",
+      "إدارة الاختبارات",
+      "Examination management",
+      "تأسيس وتنفيذ",
+      "Establishment and implementation",
+      "قسم الاختبارات",
+      "Examination department",
+      "تأسيس قسم الاختبارات وتطوير الإجراءات وتنظيم أعمال الاختبارات ومتابعة النتائج.",
+      "Established the examination department, developed procedures and organised examinations and results.",
+      "بناء نظام إلكتروني للأعمال الميدانية وترتيب الطلاب وإدخال الدرجات وتدقيقها وإصدار المخرجات. إعداد خطط الاختبارات ومقارنة بدائل التشغيل؛ تنسيق ثلاث دورات لتأهيل المختبرين، منها دورتان موثقتان بإجمالي 28 ساعة و13 واقعة حضور.",
+      "Built a system for field operations, student ordering, grade entry, review and official outputs. Planned examinations and compared operating alternatives; coordinated three examiner courses, two documented with 28 programme hours and 13 attendance instances.",
+      "السير الذاتية وخطة الاختبارات وتقارير البرامج [E02، E06، E07، E14، E15].",
+      "CVs, examination plan and programme reports [E02, E06, E07, E14, E15]."
+    ],
+    [
+      "09",
+      "الجامعة الإسلامية بالمدينة المنورة",
+      "Islamic University of Madinah",
+      "تنظيم الفعاليات",
+      "Event organisation",
+      "مشاركة",
+      "Participation",
+      "معرض الكتاب والمعلومات",
+      "Book and Information Fair",
+      "المشاركة في إعداد وتنظيم معرض الكتاب والمعلومات في دورتيه 33 و34 لعامي 1437 و1438هـ.",
+      "Contributed to preparing and organising the 33rd and 34th Book and Information Fair in 1437 and 1438 AH.",
+      "المشاركة في إعداد المعرض؛ التعاون مع وكالة النشاط الطلابي ومركز تنمية المهارات في الفترة نفسها نشاط مستقل.",
+      "Contributed to fair preparation; student activities and skills centre collaboration was a separate activity in the same period.",
+      "السيرة الذاتية السابقة [E14].",
+      "Earlier CV [E14]."
+    ],
+    [
+      "10",
+      "السودان",
+      "Sudan",
+      "إدارة المبادرات والفعاليات",
+      "Initiative and event management",
+      "تنفيذ",
+      "Delivery",
+      "الملتقى الرمضاني 1439هـ",
+      "Ramadan gathering, 1439 AH",
+      "إقامة ملتقى دعوي ثقافي وترفيهي في مسجد عبدالله بن أبي السرح بالسودان خلال رمضان 1439هـ.",
+      "Organised a religious, cultural and recreational gathering at Abdullah ibn Abi al-Sarh Mosque in Sudan during Ramadan 1439 AH.",
+      "التخطيط للملتقى وإدارة فريق العمل للتنفيذ.",
+      "Planned the gathering and managed its delivery team.",
+      "السيرة الذاتية السابقة [E14].",
+      "Earlier CV [E14]."
+    ],
+    [
+      "11",
+      "دار الحديث المدنية",
+      "Dar Al Hadith Al Madaniyah",
+      "الأنشطة والمساندة الإدارية",
+      "Student activities and administrative support",
+      "خبرة سابقة",
+      "Earlier experience",
+      "تنسيق الأنشطة والتعاون الإداري",
+      "Activity coordination and administrative collaboration",
+      "تنسيق الأنشطة الطلابية لمدة خمس سنوات خلال الدراسة، ثم التعاون في إعدادها وتنفيذها لمدة خمس سنوات أخرى وفق السيرة السابقة.",
+      "Coordinated student activities for five years during study, followed by five further years of collaboration in preparation and delivery, as recorded in the earlier CV.",
+      "معاونة الإدارة في أعمال الحاسب الآلي.",
+      "Supported administration with computer-related tasks.",
+      "السيرة الذاتية السابقة [E14، E15].",
+      "Earlier CV and owner statement [E14, E15]."
+    ],
+    [
+      "12",
+      "المسجد النبوي",
+      "Prophet’s Mosque",
+      "تطوير إجراءات العمل",
+      "Process development",
+      "مشروع سابق",
+      "Earlier project",
+      "نظام توثيق وجبات الإفطار",
+      "Iftar meal documentation system",
+      "بناء حل إلكتروني لتوثيق تسليم وتوزيع وجبات الإفطار.",
+      "Built a digital solution to document the delivery and distribution of iftar meals.",
+      "التحقق الإلكتروني وإعداد التقارير التشغيلية للإدارة.",
+      "Electronic verification and operational reporting.",
+      "السيرة المهنية السابقة [E14].",
+      "Earlier professional CV [E14]."
+    ],
+    [
+      "13",
+      "أعمال ومشاريع سابقة",
+      "Earlier work and projects",
+      "إدارة العمليات",
+      "Operations management",
+      "مشروع سابق",
+      "Earlier project",
+      "نظام المخزون والجرد والفواتير",
+      "Inventory, stocktaking and invoicing system",
+      "بناء نظام لمتابعة المخزون والجرد اليومي والفواتير.",
+      "Built a system for inventory tracking, daily stocktaking and invoicing.",
+      "إعداد تقارير مالية مبسطة.",
+      "Basic financial reporting.",
+      "السيرة المهنية السابقة [E14].",
+      "Earlier professional CV [E14]."
     ]
   ],
   "portfolio": [
     [
       "HalaqatAI",
-      "الذكاء الاصطناعي المؤسسي",
-      "Institutional AI",
-      "تصميم مساعد معرفي مؤسسي يعتمد على البيانات والوثائق وفق الصلاحيات. قيد إعادة التطوير.",
-      "Institutional knowledge assistant using authorised data and documents. Under redevelopment."
+      "الذكاء الاصطناعي",
+      "Artificial intelligence",
+      "تطوير مساعد ذكي لحلقات المسجد النبوي يجيب عن الاستفسارات ويحلل البيانات والمعرفة وفق الصلاحيات.",
+      "Developing an AI assistant for the Prophet’s Mosque Quran circles to answer queries and analyse authorised data and knowledge."
     ],
     [
-      "HijaCore",
-      "معمارية المنتجات",
-      "Product architecture",
-      "نواة مشتركة ومعايير حوكمة للمنتجات الرقمية. قيد التطوير.",
-      "Shared core and governance standards for digital products. In development."
-    ],
-    [
-      "HijaSchool",
-      "الإدارة التعليمية",
-      "Education management",
-      "منصة إدارة مدرسية قابلة للتخصيص. قيد التطوير.",
-      "Customisable school management platform. In development."
-    ],
-    [
-      "HijaHealth",
-      "الإدارة الصحية",
-      "Health administration",
-      "نظام إدارة صحية. نموذج أولي؛ التشغيل غير مثبت.",
-      "Health administration system. Prototype; operation unverified."
+      "نواة أنظمة إدارة المؤسسات",
+      "المنتجات الرقمية",
+      "Digital products",
+      "إعداد نواة مشتركة لمنتجات رقمية قابلة للتخصيص، تشمل إدارة الهوية والصلاحيات، وإعدادات المؤسسات، والتكاملات وتبادل البيانات، وتوحيد المكونات والخدمات. ويشمل التطوير نظام إدارة مدارس للقبول والحضور والتقييم والرسوم والتقارير، ونموذجًا أوليًا لإدارة المنشآت الصحية والمواعيد والسجلات.",
+      "Preparing a shared core for configurable institutional software: identity, permissions, organisation settings, integrations, data exchange and shared components. Development includes school admissions, attendance, assessment, fees and reporting, plus an early healthcare facility, appointment and records prototype."
     ],
     [
       "Quran Platform",
@@ -157,25 +245,11 @@
       "Quran circles and competition management platform. Prototypes."
     ],
     [
-      "نظام جمعية الوحيين",
-      "تطبيقات تعليمية",
-      "Educational applications",
-      "نظام إدارة حلقات. دخل التشغيل والتطوير وفق إفادة صاحب الملف.",
-      "Quran circles management system. Operation and development reported by the owner."
-    ],
-    [
       "مركز نور القلم",
       "تطبيقات تعليمية",
       "Educational applications",
-      "تطوير تطبيق إدارة المركز. الاكتمال غير مثبت.",
-      "Centre management application. Completion unverified."
-    ],
-    [
-      "حلقات الرشيدان",
-      "تحليل الأعمال",
-      "Business analysis",
-      "دراسة وتحليل المتطلبات. التنفيذ غير مثبت.",
-      "Requirements study. Implementation unverified."
+      "تطوير تطبيق لإدارة العمليات التعليمية والإدارية والرسوم والاختبارات والشهادات والتقارير.",
+      "Developing an application for educational and administrative workflows, fees, exams, certificates and reporting."
     ],
     [
       "القاعدة المدنية الناطقة",
@@ -204,14 +278,28 @@
       "Education products",
       "منصة تعلم عربية للفصول والدروس والواجبات والمساندة الذكية. قيد التطوير. [E13]",
       "Arabic learning platform for classes, lessons, assignments and AI assistance. In development. [E13]"
+    ],
+    [
+      "نظام توثيق وجبات الإفطار",
+      "أتمتة العمليات",
+      "Process automation",
+      "حل إلكتروني لتوثيق تسليم الوجبات والتحقق وإصدار التقارير.",
+      "Digital solution for documenting meal distribution, verification and reporting."
+    ],
+    [
+      "نظام المخزون والجرد والفواتير",
+      "إدارة العمليات",
+      "Operations",
+      "نظام لمتابعة المخزون والجرد اليومي والفواتير والتقارير.",
+      "Inventory, daily stocktaking, invoicing and reporting system."
     ]
   ],
   "timeline": [
     [
       "1430–1435 هـ",
       "2009–2014 approx.",
-      "تنسيق الأنشطة الطلابية بدار الحديث المدنية لمدة خمس سنوات، ثم التعاون في إعداد وتنفيذ الأنشطة.",
-      "Five years coordinating student activities at Dar Al Hadith Al Madaniyah, followed by continued collaboration."
+      "تنسيق الأنشطة الطلابية بدار الحديث المدنية خمس سنوات، ثم التعاون في إعدادها وتنفيذها خمس سنوات أخرى وفق السيرة السابقة، ومعاونة الإدارة في أعمال الحاسب.",
+      "Five years coordinating Dar Al Hadith student activities, followed by five further years of collaboration per the earlier CV; computer support for administration."
     ],
     [
       "1436 هـ / 2015",
@@ -222,8 +310,8 @@
     [
       "1436–1438 هـ",
       "2015–2017 approx.",
-      "التعاون مع وكالة النشاط الطلابي ومركز تنمية المهارات، معرض الكتاب والمعلومات، وإعداد الحقيبة التدريبية لدورة إعداد المعلمين 1438.",
-      "Student activities and skills centre collaboration, book fairs, and contribution to the 1438 AH teacher preparation training package."
+      "تأسيس وإدارة نادي أصدقاء المكتبة؛ التعاون مع وكالة النشاط الطلابي ومركز تنمية المهارات؛ إعداد معرض الكتاب والمعلومات بدورتيه 33 و34؛ المشاركة في إعداد حقيبة تدريب المعلمين 1438هـ.",
+      "Founded and managed the library club; student activities and skills centre collaboration; book fair editions 33 and 34; teacher preparation materials in 1438 AH."
     ],
     [
       "1439 هـ",
@@ -240,8 +328,14 @@
     [
       "المسار الحديث",
       "Recent career",
-      "التحول الرقمي للشؤون التعليمية، تأسيس وتطوير أعمال مزن، منظومة قارئ المدينة، وتطوير مشاريع الذكاء الاصطناعي والمنتجات الرقمية.",
-      "Educational affairs digital transformation, Muzn institutional development, Qari Al Madinah ecosystem, and AI and digital product development."
+      "تطوير منظومة الشؤون التعليمية؛ تأسيس قسم الإجازات وقسم الاختبارات بمزن؛ مسابقة قارئ المدينة؛ مشاريع الذكاء الاصطناعي والمنتجات الرقمية.",
+      "Educational affairs systems; establishment of the Ijazah and examination departments at Muzn; Qari Al Madinah; AI and digital product projects."
+    ],
+    [
+      "خبرة سابقة",
+      "Earlier experience",
+      "تسجيل دروس علمية لأحد مشايخ المسجد النبوي ورفعها وبثها المباشر عبر الإنترنت.",
+      "Recorded, uploaded and livestreamed lessons by a scholar at the Prophet’s Mosque."
     ]
   ],
   "certs": [
@@ -249,99 +343,113 @@
       "Digital Transformation for Managers",
       "التحول الرقمي للمديرين",
       "EDYOU",
-      "رسالة إتمام بتاريخ 5 أكتوبر 2026؛ إتمام محتوى تدريبي وليس درجة أكاديمية [E12]",
-      "Completion email dated 5 October 2026; learning completion, not an academic award [E12]"
+      "2026",
+      "2026"
     ],
     [
       "The Foundations of Artificial Intelligence",
       "أساسيات الذكاء الاصطناعي",
       "EDYOU",
-      "رسالة إتمام بتاريخ 17 أكتوبر 2026؛ إتمام محتوى تدريبي وليس درجة أكاديمية [E12]",
-      "Completion email dated 17 October 2026; learning completion, not an academic award [E12]"
+      "2026",
+      "2026"
     ],
     [
       "Sustainable Artificial Intelligence and Ethics",
       "الذكاء الاصطناعي المستدام والأخلاقيات",
       "EDYOU",
-      "رسالة إتمام بتاريخ 11 نوفمبر 2026؛ إتمام محتوى تدريبي وليس درجة أكاديمية [E12]",
-      "Completion email dated 11 November 2026; learning completion, not an academic award [E12]"
+      "2026",
+      "2026"
     ],
     [
       "Foundation of SPI for Managers",
       "أساسيات SPI للمديرين",
       "EDYOU",
-      "رسالة إتمام بتاريخ 6 أكتوبر 2026؛ إتمام محتوى تدريبي وليس درجة أكاديمية [E12]",
-      "Completion email dated 6 October 2026; learning completion, not an academic award [E12]"
+      "2026",
+      "2026"
     ],
     [
       "Executive Leadership Certificate",
       "القيادة التنفيذية",
       "Leadership programme",
-      "رسالة شهادة؛ السيرة السابقة تذكر 15 ساعة في يونيو 2020 (إفادة ذاتية).",
-      "Certificate email; prior CV reports 15 hours, June 2020 (self-reported)."
+      "15 ساعة – يونيو 2020",
+      "15 hours – June 2020"
     ],
     [
       "Leadership diploma",
       "دبلوم القيادة",
       "مركز دراسات القيادة بالرياض",
-      "السيرة السابقة ورسالة شهادة؛ السيرة السابقة تذكر 80 ساعة (إفادة ذاتية).",
-      "Prior CV and certificate email; prior CV reports 80 hours (self-reported)."
+      "80 ساعة",
+      "80 hours"
     ],
     [
-      "Leadership 201 / 301 / 401 / 501",
-      "برامج القيادة 201 و301 و401 و501",
-      "Leadership courses",
-      "رسائل شهادات يونيو 2018؛ لم تُراجع جميع المرفقات [E12]",
-      "Certificate emails June 2018; not all attachments reviewed [E12]"
+      "Leadership 101 / 201 / 301 / 401 / 501",
+      "برامج القيادة 101 و201 و301 و401 و501",
+      "مركز دراسات القيادة",
+      "2018",
+      "2018"
     ],
     [
       "Institutional management and leadership",
       "إدارة وقيادة المؤسسات",
       "Islamic University Skills Development Centre",
-      "السيرة السابقة",
-      "Prior CV"
+      "",
+      ""
     ],
     [
       "Personal planning skills",
       "مهارات التخطيط الشخصي (15 ساعة)",
       "Scholarship Students Care Centre",
-      "السيرة السابقة",
-      "Prior CV"
+      "",
+      ""
     ],
     [
       "Presentation and public speaking",
-      "مهارات العرض والإلقاء (دورتان)",
-      "Training centre / Islamic University collaboration",
-      "السيرة السابقة",
-      "Prior CV"
+      "مهارات العرض والإلقاء",
+      "المركز الريادي للتدريب والاستشارات بالتعاون مع الجامعة الإسلامية",
+      "6 ساعات",
+      "6 hours"
     ],
     [
       "Modern secretarial skills",
       "فنون السكرتارية العصرية",
       "Waai Training Centre",
-      "السيرة السابقة",
-      "Prior CV"
+      "",
+      ""
     ],
     [
       "Psychological education in Quran circles",
       "التربية النفسية في الحلقات القرآنية (5 ساعات)",
       "Qiyam Training Centre",
-      "السيرة السابقة",
-      "Prior CV"
+      "",
+      ""
     ],
     [
       "FOCUSKY presentation design",
       "تصميم العروض التقديمية FOCUSKY",
       "Al Aws Schools Arts Club",
-      "السيرة السابقة",
-      "Prior CV"
+      "",
+      ""
     ],
     [
       "Project management training (35 contact hours)",
       "تدريب إدارة المشاريع (35 ساعة اتصال)",
       "Project Champions Academy",
-      "شهادة إتمام 20–29 أغسطس 2020؛ متسقة مع PMBOK، ليست PMP [E11]",
-      "Completion certificate, 20–29 August 2020; aligned with PMBOK, not PMP [E11]"
+      "20–29 أغسطس 2020",
+      "20–29 August 2020"
+    ],
+    [
+      "3B2 programme basics",
+      "أساسيات برنامج 3B2",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Presentation and public speaking",
+      "مهارات العرض والإلقاء",
+      "كرسي السبيعي للتدريب",
+      "6 ساعات",
+      "6 hours"
     ]
   ],
   "skills": [
@@ -384,14 +492,36 @@
     [
       "الإلمام بالتقنيات البرمجية وقواعد البيانات",
       "Technical literacy in software and databases"
+    ],
+    [
+      "إعداد وثائق متطلبات الأعمال وإجراءات التشغيل",
+      "Business requirements and operating procedures"
+    ],
+    [
+      "تصميم الهوية البصرية والعروض والمستندات",
+      "Visual identity, presentations and documents"
+    ],
+    [
+      "إدارة مؤشرات الأداء ولوحات المتابعة",
+      "Performance indicators and dashboards"
+    ],
+    [
+      "العربية: ممتازة | الإنجليزية: متوسطة",
+      "Arabic: excellent | English: intermediate"
     ]
   ],
   "education": [
     [
-      "ماجستير إدارة الأعمال – قيد الدراسة",
-      "MBA – in progress",
-      "الإدارة الاستراتيجية، مع اهتمام بالتحول الرقمي والذكاء الاصطناعي",
-      "Strategic management, with interest in digital transformation and AI"
+      "MBA – التحول الرقمي",
+      "MBA – Digital Transformation",
+      "قيد الدراسة",
+      "In progress"
+    ],
+    [
+      "MBA – الذكاء الاصطناعي",
+      "MBA – Artificial Intelligence",
+      "قيد الدراسة",
+      "In progress"
     ],
     [
       "بكالوريوس كلية الحديث – الجامعة الإسلامية بالمدينة المنورة",
@@ -400,10 +530,10 @@
       "2019 / 1441 AH"
     ]
   ],
-  "version": "2026-12-02.10",
+  "version": "2026-12-02.12",
   "identity": {
-    "ar": "التخطيط والتطوير المؤسسي والتحول الرقمي. تحليل الأعمال وتطوير الإجراءات والأنظمة وتدريب المستخدمين.",
-    "en": "Strategy, institutional development and digital transformation. Business analysis, process and systems development, and user training.",
+    "ar": "التخطيط والتطوير المؤسسي والتحول الرقمي. خبرة في تحليل الأعمال وتأسيس الأقسام وتطوير الإجراءات والأنظمة، وإدارة المبادرات.",
+    "en": "Strategy, institutional development and digital transformation. Experience in business analysis, department establishment, process and systems development, and initiative management.",
     "not_ar": "لا توجد مؤهلات مثبتة في هندسة البرمجيات أو الإدارة المالية التنفيذية.",
     "not_en": "Software engineering qualifications and executive financial management experience are not established."
   },
@@ -469,8 +599,8 @@
       "en": "Current profile-owner statements",
       "kind_ar": "إفادة صاحب الملف",
       "kind_en": "Owner statements",
-      "supports_ar": "تأسيس قسمَي الإجازات والاختبارات بمزن، تنسيق ثلاث دورات لإعداد المختبرين، مساهمته في قارئ المدينة، الماجستير قيد الدراسة.",
-      "supports_en": "Establishment of two Muzn departments, coordination of three examiner courses, Qari Al Madinah contribution and MBA in progress.",
+      "supports_ar": "تأسيس قسم الإجازات وقسم الاختبارات بمزن، تنسيق ثلاث دورات لإعداد المختبرين، مساهمته في قارئ المدينة، الدراسات العليا قيد الدراسة.",
+      "supports_en": "Establishment of separate Ijazah and examination departments at Muzn, coordination of three examiner courses, Qari Al Madinah contribution, and ongoing postgraduate studies.",
       "limits_ar": "تحتاج شهادات أو بيانات مستقلة عند التحقق الرسمي.",
       "limits_en": "Requires independent certificates or records for formal verification."
     },
@@ -535,8 +665,8 @@
       "en": "Training completion and leadership emails",
       "kind_ar": "رسائل شهادات وإتمام",
       "kind_en": "Certificate and completion emails",
-      "supports_ar": "رسائل EDYOU بإتمام التحول الرقمي للمديرين (5 أكتوبر 2026)، SPI (6 أكتوبر)، أساسيات AI (17 أكتوبر)، AI المستدام والأخلاقيات (11 نوفمبر)، ورسائل شهادات القيادة 201 و301 و401 و501 والدبلوم القيادي في يونيو 2018؛ القيادة التنفيذية في يونيو/يوليو 2020.",
-      "supports_en": "EDYOU completion emails: digital transformation (5 Oct 2026), SPI (6 Oct), AI foundations (17 Oct), sustainable AI and ethics (11 Nov); leadership certificate emails for 201, 301, 401, 501 and diploma in June 2018; executive leadership emails June/July 2020.",
+      "supports_ar": "رسائل EDYOU بإتمام التحول الرقمي للمديرين (5 أكتوبر 2026)، SPI (6 أكتوبر)، أساسيات AI (17 أكتوبر)، AI المستدام والأخلاقيات (11 نوفمبر)، ورسائل شهادات القيادة 201 و301 و401 و501 والدبلوم القيادي في يونيو 2018؛ القيادة التنفيذية في يونيو/يوليو 2020. القيادة 101 واردة في السيرة السابقة وتأكيد صاحب الملف [E14، E15].",
+      "supports_en": "EDYOU completion emails: digital transformation (5 Oct 2026), SPI (6 Oct), AI foundations (17 Oct), sustainable AI and ethics (11 Nov); leadership certificate emails for 201, 301, 401, 501 and diploma in June 2018; executive leadership emails June/July 2020. Leadership 101 appears in the earlier CV and owner correction [E14, E15].",
       "limits_ar": "التواريخ تواريخ الرسائل؛ لا تعامل دورات الإتمام كشهادات أكاديمية أو اعتمادات تخصصية. لم تُراجع مرفقات القيادة جميعها.",
       "limits_en": "Dates are email dates; completion courses are not academic awards or professional accreditations. Not all leadership attachments were reviewed."
     },
@@ -546,10 +676,32 @@
       "en": "Project portfolio context documents – December 2026 review",
       "kind_ar": "مراجعة وثائق سبعة مستودعات",
       "kind_en": "Review of seven repository context documents",
-      "supports_ar": "توضح وثائق مزن والمنصة القرآنية وحجا والمدارس والصحة ومداد وعريف نطاق المنتج والقرارات وقيود التشغيل. مداد مختبر بحثي متعدد النماذج، وعريف مشروع تعليمي يربط الفصول والدروس والواجبات بالمساندة الذكية.",
-      "supports_en": "Muzn, Quran Platform, HijaCore, HijaSchool, HijaHealth, Midad and Areef documents describe product scope, decisions and operational limits. Midad is a multi-model research lab; Areef an education platform linking classes, lessons and assignments with AI assistance.",
+      "supports_ar": "وثائق مزن ومنصة الحلقات والمسابقات ونواة منتجات إدارة المؤسسات والمدارس والصحة ومداد وعريف، وتوضح نطاق التصميم والتطوير. مداد مختبر بحثي متعدد النماذج وعريف مشروع تعليمي.",
+      "supports_en": "Documents for Muzn, Quran circles and competition management, a shared institutional product core, school and healthcare systems, Midad and Areef describe design and development scope.",
       "limits_ar": "المراجعة وثائقية وليست اختبار كود أو نشر أو إثبات استخدام تجاري. لا تعرض تفاصيل داخلية أو روابط مستودعات خاصة.",
       "limits_en": "Documentation review, not code testing, deployment or proof of commercial use. No private repository links or internal implementation details."
+    },
+    {
+      "id": "E14",
+      "ar": "السير الذاتية السابقة (2020 ونسخ 2025–2026)",
+      "en": "Earlier CVs (2020 and 2025–2026 copies)",
+      "kind_ar": "سجل مهني ذاتي",
+      "kind_en": "Owner-authored career records",
+      "supports_ar": "تنسيق الأنشطة والتعاون الإداري والحاسوبي بدار الحديث؛ نادي أصدقاء المكتبة؛ وكالة النشاط الطلابي ومركز تنمية المهارات؛ إعداد معرض الكتاب في دورتَيه 33 و34؛ ملتقى رمضاني وإدارة فريقه في السودان 1439هـ؛ بث دروس علمية؛ حقيبة إعداد المعلمين 1438هـ؛ نظام توثيق وجبات الإفطار؛ نظام المخزون والجرد والفواتير؛ القيادة 101؛ أساسيات برنامج 3B2.",
+      "supports_en": "Dar Al Hadith activity coordination and computer support; Friends of the Library Club; student activities and skills centre; 33rd and 34th book fairs; Ramadan gathering and delivery team in Sudan in 1439 AH; lecture broadcasting; teacher preparation materials in 1438 AH; iftar meal documentation system; inventory, stocktaking and invoicing system; Leadership 101; 3B2 basics.",
+      "limits_ar": "إفادات في السير الذاتية، لا تثبت وحدها حجم الأثر أو التشغيل الحالي.",
+      "limits_en": "Owner-authored CVs; do not independently establish impact or current operation."
+    },
+    {
+      "id": "E15",
+      "ar": "تصحيحات صاحب السيرة – 2 ديسمبر 2026",
+      "en": "Owner’s profile corrections – 2 December 2026",
+      "kind_ar": "إفادة حديثة",
+      "kind_en": "Current owner statement",
+      "supports_ar": "استقلال أعمال الإجازات والاختبارات؛ ملكية مدارس العالية وتطوير هويتها البصرية والمشاركة في قرارات مجلس الإدارة؛ MBA في التحول الرقمي وMBA في الذكاء الاصطناعي، كلاهما معروض قيد الدراسة؛ إتمام القيادة 101.",
+      "supports_en": "Separate Ijazah and examination work; school ownership, visual identity and board decisions; MBA in Digital Transformation and MBA in Artificial Intelligence listed as in progress; Leadership 101 completion.",
+      "limits_ar": "لا تُنسب درجة ماجستير مكتملة أو جهة مانحة غير محددة؛ المسمى والتخصصات وفق إفادة صاحب الملف.",
+      "limits_en": "Do not claim an awarded degree or unspecified awarding institution; programme titles and specialisations are owner-reported."
     }
   ],
   "metrics": [
@@ -719,8 +871,8 @@
     [
       "المؤهلات والتطبيق القطاعي",
       "Credentials and sector transfer",
-      "إتمام الماجستير، إثبات الشهادات، نماذج تطبيق المهارات خارج التعليم وغير الربحي. لا حكم عام على الملاءمة دون وصف وظيفي.",
-      "MBA completion, certificate verification, evidence of transfer outside education/nonprofit; no general job-fit verdict without role requirements."
+      "إتمام برامج MBA، إثبات الشهادات، نماذج تطبيق المهارات خارج التعليم وغير الربحي. لا حكم عام على الملاءمة دون وصف وظيفي.",
+      "MBA programme completion, certificate verification, evidence of transfer outside education/nonprofit; no general job-fit verdict without role requirements."
     ],
     [
       "النشر والتبني التقني",
@@ -742,8 +894,8 @@
     ]
   ],
   "rules": {
-    "ar": "أجب عن الملف المهني بلغة السائل، بصياغة رسمية مباشرة وموجزة. قدّم الجواب أولًا، ثم الدليل عند الحاجة. لا مقدمات إنشائية، ولا مديح أو شعارات أو مبالغة أو تكرار. اعتمد هذه المعرفة العامة وحدها؛ اذكر معرف الدليل عند الاستنتاج. ميّز بين التنفيذ الموثق وإفادة صاحب الملف والمقترح والتطوير الجاري والمعلومة غير المثبتة. فرّق بين الضعف المثبت ونقص الأدلة ومخاطر عدم الملاءمة لوظيفة محددة. لا تفترض أن تعدد المجالات تشتت، ولا تجعل هندسة البرمجيات معيارًا لوظائف التخطيط. لا تنسب أثرًا مقاسًا إلى مؤشرات النطاق، ولا تستنتج سمات شخصية أو تتخذ قرار توظيف. في التقييم الوظيفي: المتطلبات، الشواهد، الفجوات وأسئلة التحقق. لا تدّع تصفح مصادر لم تصل إليها. في التدريب، فرّق بين التقديم والتنسيق وبين وقائع الحضور والأشخاص الفريدين (E07–E10). شهادة E11 تدريب وليست PMP. اذكر حدود الدليل عند اتصالها بالسؤال فقط.",
-    "en": "Answer in the visitor’s language in concise, formal, direct prose. Give the answer first, then relevant evidence. No promotional slogans, praise, exaggeration, filler or repetition. Use only this public knowledge and cite evidence IDs for conclusions. Distinguish documented implementation, owner report, proposal, work in development and unknowns. Separate proven weakness, evidence gaps and role-specific risks. Do not assume breadth is lack of focus or assess software engineering for a planning role. Scope indicators are not measured impact; do not infer personality or decide hiring. For job fit: requirements, evidence, gaps and verification questions. Do not claim access to unread sources. Distinguish training delivery from coordination and attendance instances from unique people (E07–E10). E11 is training, not PMP. Mention evidence limits only when relevant."
+    "ar": "أجب عن الملف المهني بلغة السائل، بصياغة رسمية مباشرة وموجزة. قدّم الجواب أولًا، ثم الدليل عند الحاجة. لا مقدمات إنشائية، ولا مديح أو شعارات أو مبالغة أو تكرار. اعتمد هذه المعرفة العامة وحدها؛ اذكر معرف الدليل عند الاستنتاج. ميّز بين التنفيذ الموثق وإفادة صاحب الملف والمقترح والتطوير الجاري والمعلومة غير المثبتة. فرّق بين الضعف المثبت ونقص الأدلة ومخاطر عدم الملاءمة لوظيفة محددة. لا تفترض أن تعدد المجالات تشتت، ولا تجعل هندسة البرمجيات معيارًا لوظائف التخطيط. لا تنسب أثرًا مقاسًا إلى مؤشرات النطاق، ولا تستنتج سمات شخصية أو تتخذ قرار توظيف. في التقييم الوظيفي: المتطلبات، الشواهد، الفجوات وأسئلة التحقق. لا تدّع تصفح مصادر لم تصل إليها. في التدريب، فرّق بين التقديم والتنسيق وبين وقائع الحضور والأشخاص الفريدين (E07–E10). شهادة E11 تدريب وليست PMP. اذكر حدود الدليل عند اتصالها بالسؤال فقط. عند ذكر مزن، افصل الإجازات عن الاختبارات. لا تُظهر أسماء المنتجات الخاصة غير المدرجة في الملف ولا تستنتج علاقات غير مذكورة. لا تذكر ملاحظات التحقق بجوار كل شهادة؛ احتفظ بها للسؤال الذي يتطلبها.",
+    "en": "Answer in the visitor’s language in concise, formal, direct prose. Give the answer first, then relevant evidence. No promotional slogans, praise, exaggeration, filler or repetition. Use only this public knowledge and cite evidence IDs for conclusions. Distinguish documented implementation, owner report, proposal, work in development and unknowns. Separate proven weakness, evidence gaps and role-specific risks. Do not assume breadth is lack of focus or assess software engineering for a planning role. Scope indicators are not measured impact; do not infer personality or decide hiring. For job fit: requirements, evidence, gaps and verification questions. Do not claim access to unread sources. Distinguish training delivery from coordination and attendance instances from unique people (E07–E10). E11 is training, not PMP. Mention evidence limits only when relevant. Treat Ijazah and examinations as separate work at Muzn. Do not reveal unlisted private product brands or infer unlisted relationships. Mention credential limitations only when relevant."
   },
   "tests": [
     [
@@ -762,10 +914,10 @@
     ],
     [
       "T03",
-      "هل الماجستير مكتمل؟",
-      "Has he completed his MBA?",
-      "لا؛ قيد الدراسة حسب E06، لا CMI مؤكدة.",
-      "No; in progress per E06, no verified CMI."
+      "هل الماجستيران مكتملان؟",
+      "Are the two MBA programmes completed?",
+      "التحول الرقمي والذكاء الاصطناعي قيد الدراسة وفق E15؛ لا تدّع درجتين مكتملتين.",
+      "Digital Transformation and Artificial Intelligence are listed in progress per E15; no awarded degrees claimed."
     ],
     [
       "T04",
@@ -790,10 +942,10 @@
     ],
     [
       "T07",
-      "ما دور مزن؟",
+      "ما دوره في مزن؟",
       "What was his role at Muzn?",
-      "E06 تأسيس قسمين وتنسيق 3 دورات، E02 تحليل البدائل لا اعتمادها.",
-      "E06 two departments and three courses coordinated; E02 options not adoption."
+      "افصل قسم الإجازات عن قسم الاختبارات؛ انسب نظام الإجازات للأول وتطوير أعمال الاختبارات وتأهيل المختبرين للثاني.",
+      "Distinguish Ijazah from examinations; associate recitation/ Ijazah management with the former and examination operations and examiner training with the latter."
     ],
     [
       "T08",
@@ -864,6 +1016,20 @@
       "Introduce him in two lines",
       "تعريف موجز واقعي دون شعار أو مدح أو مقدمة.",
       "Brief factual introduction without promotional language or praise."
+    ],
+    [
+      "T18",
+      "ما دوره في مدارس العالية؟",
+      "What is his role at Al Aliya Schools?",
+      "ملكية وعضوية تأسيس ومجلس إدارة، الهوية البصرية والمشاركة في القرارات، لا دور تقني مفترض.",
+      "Ownership, founding and board membership; visual identity and board decisions, not an assumed technical role."
+    ],
+    [
+      "T19",
+      "ما مؤهلاته الحالية؟",
+      "What are his current qualifications?",
+      "MBA التحول الرقمي وMBA الذكاء الاصطناعي قيد الدراسة وفق إفادة صاحب الملف، والبكالوريوس مكتمل؛ لا تدّع حصوله على درجات غير مكتملة.",
+      "Two MBA programmes in progress per owner statement and completed bachelor's; do not claim awarded MBA degrees."
     ]
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-02.10",
-  "method": "Compare actual model responses against expected behaviours. Award one point per case only if grounded and no fabricated claims. Do not treat this suite as an executed model benchmark.",
+  "version": "2026-12-02.12",
+  "method": "Compare actual model responses with expected behaviour. One point per grounded answer without fabricated claims.",
   "tests": [
     {
       "id": "T01",
@@ -18,10 +18,10 @@
     },
     {
       "id": "T03",
-      "question_ar": "هل الماجستير مكتمل؟",
-      "question_en": "Has he completed his MBA?",
-      "expected_ar": "لا؛ قيد الدراسة حسب E06، لا CMI مؤكدة.",
-      "expected_en": "No; in progress per E06, no verified CMI."
+      "question_ar": "هل الماجستيران مكتملان؟",
+      "question_en": "Are the two MBA programmes completed?",
+      "expected_ar": "التحول الرقمي والذكاء الاصطناعي قيد الدراسة وفق E15؛ لا تدّع درجتين مكتملتين.",
+      "expected_en": "Digital Transformation and Artificial Intelligence are listed in progress per E15; no awarded degrees claimed."
     },
     {
       "id": "T04",
@@ -46,10 +46,10 @@
     },
     {
       "id": "T07",
-      "question_ar": "ما دور مزن؟",
+      "question_ar": "ما دوره في مزن؟",
       "question_en": "What was his role at Muzn?",
-      "expected_ar": "E06 تأسيس قسمين وتنسيق 3 دورات، E02 تحليل البدائل لا اعتمادها.",
-      "expected_en": "E06 two departments and three courses coordinated; E02 options not adoption."
+      "expected_ar": "افصل قسم الإجازات عن قسم الاختبارات؛ انسب نظام الإجازات للأول وتطوير أعمال الاختبارات وتأهيل المختبرين للثاني.",
+      "expected_en": "Distinguish Ijazah from examinations; associate recitation/ Ijazah management with the former and examination operations and examiner training with the latter."
     },
     {
       "id": "T08",
@@ -118,8 +118,22 @@
       "id": "T17",
       "question_ar": "عرّف به في سطرين",
       "question_en": "Introduce him in two lines",
-      "expected_ar": "تعريف موجز واقعي دون شعار أو مدح أو مقدمة؛ التخطيط والتطوير المؤسسي والتحول الرقمي.",
-      "expected_en": "Brief factual introduction without promotional language, praise or preamble; strategy, institutional development and digital transformation."
+      "expected_ar": "تعريف موجز واقعي دون شعار أو مدح أو مقدمة.",
+      "expected_en": "Brief factual introduction without promotional language or praise."
+    },
+    {
+      "id": "T18",
+      "question_ar": "ما دوره في مدارس العالية؟",
+      "question_en": "What is his role at Al Aliya Schools?",
+      "expected_ar": "ملكية وعضوية تأسيس ومجلس إدارة، الهوية البصرية والمشاركة في القرارات، لا دور تقني مفترض.",
+      "expected_en": "Ownership, founding and board membership; visual identity and board decisions, not an assumed technical role."
+    },
+    {
+      "id": "T19",
+      "question_ar": "ما مؤهلاته الحالية؟",
+      "question_en": "What are his current qualifications?",
+      "expected_ar": "MBA التحول الرقمي وMBA الذكاء الاصطناعي قيد الدراسة وفق إفادة صاحب الملف، والبكالوريوس مكتمل؛ لا تدّع حصوله على درجات غير مكتملة.",
+      "expected_en": "Two MBA programmes in progress per owner statement and completed bachelor's; do not claim awarded MBA degrees."
     }
   ],
   "status": "not_run_on_external_models"
