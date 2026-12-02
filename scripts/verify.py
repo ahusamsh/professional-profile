@@ -70,3 +70,11 @@ for i, lang in enumerate(('ar', 'en')):
     assert interview.count('data-provider=') == 5
     assert 'id="custom-question"' in interview and 'download="SKILL.md"' in interview
     assert all('href="details'+suffix+'.html#'+key+'"' in page for key in ('assistant','journey','portfolio','training','evidence','capabilities'))
+
+# Keep professional contact and the interview discoverable in each language.
+for filename in ('index.html', 'index-en.html', 'details.html', 'details-en.html'):
+    page = Path(filename).read_text()
+    assert 'id="contact"' in page and 'href="#contact"' in page
+    assert 'href="mailto:ahusam.sh@gmail.com"' in page
+    assert page.count('data-provider=') == 5
+    assert 'application/ld+json' in page
