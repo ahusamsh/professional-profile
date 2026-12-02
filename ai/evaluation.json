@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.30",
+  "version": "2026-12-02.31",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -20,8 +20,8 @@
       "id": "T03",
       "question_ar": "هل حصل على الماجستير؟",
       "question_en": "Has he completed the MBA?",
-      "expected_ar": "برنامج MBA في IBAS بسويسرا بتخصصين قيد الدراسة؛ خطاب القبول لا يثبت منح الدرجة [E35].",
-      "expected_en": "MBA at IBAS, Switzerland, with two majors, in progress; admission does not establish degree award [E35]."
+      "expected_ar": "بحسب توضيح صاحب السيرة [E15]، يدرس في IBAS بسويسرا للحصول على شهادتي ماجستير منفصلتين في إدارة الأعمال: إحداهما في الذكاء الاصطناعي والأخرى في التحول الرقمي. كلتاهما قيد الدراسة. يوثّق خطاب القبول [E35] التسجيل.",
+      "expected_en": "The profile owner confirms two separate MBA qualifications in progress at IBAS, Switzerland: one in Artificial Intelligence and one in Digital Transformation [E15]. The admission letter documents enrolment [E35]."
     },
     {
       "id": "T04",
@@ -132,8 +132,8 @@
       "id": "T19",
       "question_ar": "ما مؤهلاته الحالية؟",
       "question_en": "What are his current qualifications?",
-      "expected_ar": "ماجستير إدارة الأعمال (MBA) قيد الدراسة لدى IBAS بسويسرا بتخصصي الذكاء الاصطناعي والتحول الرقمي؛ بكالوريوس مكتمل؛ CMI ميزة مشروطة للبرنامج.",
-      "expected_en": "MBA in progress at IBAS, Switzerland, with AI and Digital Transformation majors; completed bachelor's; CMI conditional programme benefit."
+      "expected_ar": "بحسب توضيح صاحب السيرة [E15]، يدرس في IBAS بسويسرا للحصول على شهادتي ماجستير منفصلتين في إدارة الأعمال: إحداهما في الذكاء الاصطناعي والأخرى في التحول الرقمي. كلتاهما قيد الدراسة. يوثّق خطاب القبول [E35] التسجيل. البكالوريوس مكتمل، ومزايا CMI مشروطة.",
+      "expected_en": "The profile owner confirms two separate MBA qualifications in progress at IBAS, Switzerland: one in Artificial Intelligence and one in Digital Transformation [E15]. The admission letter documents enrolment [E35]. The bachelor’s degree is complete. CMI benefits are conditional."
     },
     {
       "id": "T20",

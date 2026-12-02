@@ -49,3 +49,18 @@ for lang, filename in [('ar','details.html'),('en','details-en.html')]:
     assert ids <= pages[Path(filename).resolve()].ids
 assert all(q.get('question_ar') and q.get('question_en') for q in evaluation['tests'])
 print(f'{len(pages)} HTML pages, {sum(len(p.refs) for p in pages.values())} links and assets, {len(ids)} sources, {len(graph["claims"])} cases, {len(graph["metrics"])} indicators, {len(evaluation["tests"])} bilingual evaluation scenarios.')
+
+# Protect the distinction between the two qualifications on every public surface.
+from html import unescape
+from re import sub
+for i, lang in enumerate(('ar', 'en')):
+    suffix = '' if lang == 'ar' else '-en'
+    names = [entry[i] for entry in data['education'][:2]]
+    assert len(set(names)) == 2
+    for route in ['index'+suffix+'.html', 'details'+suffix+'.html', 'ai/profile-'+lang+'.html', 'ai/interview-'+lang+'.md']:
+        text = unescape(sub(r'<[^>]+>', ' ', Path(route).read_text()))
+        assert all(name in text for name in names), route
+    page = Path('index'+suffix+'.html').read_text()
+    anchors = ['about','work','credentials','memberships','portfolio','ai-interview']
+    offsets = [page.index('<section id="'+label+'"') for label in anchors]
+    assert offsets == sorted(offsets)
