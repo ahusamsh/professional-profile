@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.22",
+  "knowledge_release": "2026-12-02.23",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -48,7 +48,11 @@
           "E19",
           "E21",
           "E22",
-          "E20"
+          "E20",
+          "E26",
+          "E27",
+          "E28",
+          "E29"
         ]
       },
       {
@@ -512,6 +516,53 @@
           "ar": "تقرير شامل وقائمة CSV مستخرجة من وثائق التطبيقات",
           "en": "Comprehensive report and CSV inventory of app documentation"
         }
+      },
+      {
+        "id": "E26",
+        "title": {
+          "ar": "حجم حلقات المسجد النبوي — يوليو 2026",
+          "en": "Prophet’s Mosque circles scale — July 2026"
+        },
+        "type": {
+          "ar": "خبر منشور عن زيارة أمير المدينة",
+          "en": "Published coverage of the Madinah governor’s visit"
+        },
+        "url": "https://www.al-madina.com/article/999007/طيبة/أمير-منطقة-المدينة-المنورة-يزور-حلقات-تحفيظ-القرآن-الكريم-والمتون-العلمية-في-المسجد-النبوي"
+      },
+      {
+        "id": "E27",
+        "title": {
+          "ar": "إحصاءات حلقات المسجد النبوي لعام 2025",
+          "en": "Prophet’s Mosque circles statistics for 2025"
+        },
+        "type": {
+          "ar": "خبر وكالة الأنباء السعودية، منشور عبر اتحاد وكالات الأنباء العربية",
+          "en": "Saudi Press Agency report republished by FANA"
+        },
+        "url": "https://al-jazirah.com.sa/2026/20260109/ln8.htm"
+      },
+      {
+        "id": "E28",
+        "title": {
+          "ar": "حجم الحلقات في 2024",
+          "en": "Institutional scale in 2024"
+        },
+        "type": {
+          "ar": "وكالة الأنباء السعودية",
+          "en": "Saudi Press Agency"
+        },
+        "url": "https://www.spa.gov.sa/N2235429"
+      },
+      {
+        "id": "E29",
+        "title": {
+          "ar": "العمل الحالي في شعبة تقنية المعلومات",
+          "en": "Current Information Technology Section assignment"
+        },
+        "type": {
+          "ar": "إفادة صاحب الملف ووصف مهام وظيفية معدّ محليًا",
+          "en": "Owner statement and locally prepared job-duties document"
+        }
       }
     ],
     "metrics": [
@@ -681,6 +732,42 @@
         "id": "M28",
         "evidence": [
           "E25"
+        ]
+      },
+      {
+        "id": "M29",
+        "evidence": [
+          "E26"
+        ]
+      },
+      {
+        "id": "M30",
+        "evidence": [
+          "E26"
+        ]
+      },
+      {
+        "id": "M31",
+        "evidence": [
+          "E27"
+        ]
+      },
+      {
+        "id": "M32",
+        "evidence": [
+          "E27"
+        ]
+      },
+      {
+        "id": "M33",
+        "evidence": [
+          "E27"
+        ]
+      },
+      {
+        "id": "M34",
+        "evidence": [
+          "E27"
         ]
       }
     ]

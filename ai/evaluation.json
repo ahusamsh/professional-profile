@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.22",
+  "version": "2026-12-02.23",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -190,6 +190,20 @@
       "question_en": "Do 41 distinct app IDs mean 41 deployed products?",
       "expected_ar": "لا؛ 41 معرّفًا مختلفًا مثبتًا من 42 ملفًا ضمن 72 وثيقة [E25]، وقد تتضمن نسخًا؛ لا تساوي عدد المنتجات المنشورة أو الاستخدام الفعلي.",
       "expected_en": "No; 41 distinct IDs across 42 identified files in 72 documents [E25], including possible versions; not deployed products or actual use."
+    },
+    {
+      "id": "T28",
+      "question_ar": "أين يعمل الآن وما طبيعة عمله؟",
+      "question_en": "Where does he currently work?",
+      "expected_ar": "شعبة تقنية المعلومات بحلقات المسجد النبوي؛ تحليل الأنظمة وتطوير الحلول والتحول الرقمي؛ لا يخترع منصب رئيس الشعبة أو تاريخ انتقال.",
+      "expected_en": "Information Technology Section at the Prophet’s Mosque circles; systems analysis, digital solutions and digital transformation; no invented managerial title or transfer date."
+    },
+    {
+      "id": "T29",
+      "question_ar": "هل تخدم أنظمته 80 ألف مستخدم؟",
+      "question_en": "Do his applications serve 80,000 users?",
+      "expected_ar": "80 ألفًا حجم المستفيدين اليومي للجهة بحسب يوليو 2026، وليس عدد مستخدمي تطبيقاته. يذكر E22 وE21 للإثبات التشغيلي المباشر.",
+      "expected_en": "80,000 is the institution-wide daily learner figure in July 2026, not app users. Use E22 and E21 for direct operational evidence."
     }
   ],
   "status": "not_run_on_external_models"

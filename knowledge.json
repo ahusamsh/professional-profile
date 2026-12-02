@@ -10,12 +10,12 @@
       "Implementation & operations",
       "منظومة الشؤون التعليمية",
       "Educational affairs ecosystem",
-      "بناء منظومة متكاملة وتطبيقات لإدارة أعمال الشؤون التعليمية بحلقات المسجد النبوي، تشمل أعمال المعلمين والتوجيه والإرشاد والمتابعة والاختبارات وحلقات الزوار وتصحيح التلاوة والمسابقات.",
-      "Built an integrated system and applications for educational affairs at the Prophet’s Mosque Quran circles, covering teachers, guidance, supervision, examinations, visitor circles, recitation correction and competitions.",
-      "تحليل المتطلبات وربط البيانات وأتمتة الحصاد والتقارير؛ ترشيح الخاتمين واعتمادهم؛ تقارير الزيارات والمساءلات وردود المعلمين وتعليقات الموجهين؛ مواعيد الاختبارات والدرجات والملاحظات التجويدية؛ حساب النتائج وتدقيقها ونشرها وإصدار الشهادات؛ التحضير برموز QR؛ دعم التعليم عن بعد. [E01] أُنجزت المنظومة دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ توجد تطبيقات مؤرخة وتنبيهات استخدام منذ 2023 وتصدير متابعة يضم 1,046 سجلًا [E19، E21، E22].",
-      "Requirements and data integration; automated progress and reporting; Quran completer nominations and approvals; visit and accountability reports, teacher responses and supervisor comments; scheduling, grades and recitation notes; result calculation, review, publication and certificates; QR attendance; distance-learning workflows. [E01] Built without AI according to the owner; dated app creation and usage notices since 2023, and a 1,046-record supervision export [E19, E21, E22].",
-      "وثيقة تطوير وأتمتة الأعمال [E01].؛ [E19، E20، E21، E22]",
-      "Work development and automation document [E01].; [E19, E20, E21, E22]"
+      "بناء منظومة متكاملة وتطبيقات لإدارة أعمال الشؤون التعليمية بحلقات المسجد النبوي، تشمل أعمال المعلمين والتوجيه والإرشاد والمتابعة والاختبارات وحلقات الزوار وتصحيح التلاوة والمسابقات. يعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في مجال تحليل الأنظمة وتطوير الحلول الرقمية والتحول الرقمي.",
+      "Built an integrated system and applications for educational affairs at the Prophet’s Mosque Quran circles, covering teachers, guidance, supervision, examinations, visitor circles, recitation correction and competitions. Currently works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles, focusing on systems analysis, digital solutions and digital transformation.",
+      "تحليل المتطلبات وربط البيانات وأتمتة الحصاد والتقارير؛ ترشيح الخاتمين واعتمادهم؛ تقارير الزيارات والمساءلات وردود المعلمين وتعليقات الموجهين؛ مواعيد الاختبارات والدرجات والملاحظات التجويدية؛ حساب النتائج وتدقيقها ونشرها وإصدار الشهادات؛ التحضير برموز QR؛ دعم التعليم عن بعد. [E01] أُنجزت المنظومة دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ توجد تطبيقات مؤرخة وتنبيهات استخدام منذ 2023 وتصدير متابعة يضم 1,046 سجلًا [E19، E21، E22]. منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه. [E26، E27، E28، E29]",
+      "Requirements and data integration; automated progress and reporting; Quran completer nominations and approvals; visit and accountability reports, teacher responses and supervisor comments; scheduling, grades and recitation notes; result calculation, review, publication and certificates; QR attendance; distance-learning workflows. [E01] Built without AI according to the owner; dated app creation and usage notices since 2023, and a 1,046-record supervision export [E19, E21, E22]. A global educational ecosystem: July 2026 published figures report over 80,000 daily learners and over 1,500 teachers. Published 2025 statistics report over 3,000 educational circles, over 170 nationalities, over 1.2 million pilgrim and Umrah beneficiaries, and over 200,000 certificates issued. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him. [E26, E27, E28, E29]",
+      "وثيقة تطوير وأتمتة الأعمال [E01].؛ [E19، E20، E21، E22]؛ [E26، E27، E28، E29]",
+      "Work development and automation document [E01].; [E19, E20, E21, E22]; [E26, E27, E28, E29]"
     ],
     [
       "02",
@@ -336,6 +336,12 @@
       "Earlier experience",
       "تسجيل دروس علمية لأحد مشايخ المسجد النبوي ورفعها وبثها المباشر عبر الإنترنت.",
       "Recorded, uploaded and livestreamed lessons by a scholar at the Prophet’s Mosque."
+    ],
+    [
+      "حاليًا",
+      "Current",
+      "يعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في مجال تحليل الأنظمة وتطوير الحلول الرقمية والتحول الرقمي.",
+      "Currently works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles, focusing on systems analysis, digital solutions and digital transformation."
     ]
   ],
   "certs": [
@@ -530,7 +536,7 @@
       "2019 / 1441 AH"
     ]
   ],
-  "version": "2026-12-02.22",
+  "version": "2026-12-02.23",
   "identity": {
     "ar": "التخطيط والتطوير المؤسسي والتحول الرقمي. خبرة في تحليل الأعمال وتأسيس الأقسام وتطوير الإجراءات والأنظمة، وإدارة المبادرات.",
     "en": "Strategy, institutional development and digital transformation. Experience in business analysis, department establishment, process and systems development, and initiative management.",
@@ -538,7 +544,9 @@
     "not_en": "Software engineering qualifications and executive financial management experience are not established.",
     "nationality_ar": "سودانية وبريطانية",
     "nationality_en": "Sudanese and British",
-    "nationality_source": "E16, E17"
+    "nationality_source": "E16, E17",
+    "current_role_ar": "يعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في مجال تحليل الأنظمة وتطوير الحلول الرقمية والتحول الرقمي.",
+    "current_role_en": "Currently works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles, focusing on systems analysis, digital solutions and digital transformation."
   },
   "sources": [
     {
@@ -815,6 +823,53 @@
       "supports_en": "72 documentation files: 60 readable, 12 empty/incomplete. App IDs extracted from 42 files: 41 distinct IDs and one confirmed duplicate. Structural totals across 42 extracted files: 434 tables, 4,804 columns, 1,471 views, 1,449 actions, 214 slices, 136 format rules. File groups: 31 education/circles/supervision; 14 exams/assessment; 11 Qari Al Madinah/competitions; 6 administration/staff; 5 transport/scheduling; 5 inventory/books. Six domain reports support the inventory.",
       "limits_ar": "التصنيف بحسب الوظيفة استدلالي؛ المجاميع تشمل النسخ والتكرار ولا تمثل جداول أو واجهات فريدة ولا عمليات منفذة. 41 معرّفًا مختلفًا حد أدنى مثبت في القائمة وليس عدد منتجات مستقلة أو منشورة. حقول مدة التشغيل والمستخدمين والعمليات الفعلية غير متاحة في جميع الصفوف الـ72؛ لا يثبت الجرد منفردًا التأليف الشخصي أو الأثر المقاس.",
       "limits_en": "Functional classification is inferential; structural sums include versions and duplication, not unique tables/views or executed transactions. 41 distinct IDs are a verified lower bound in the inventory, not independent or deployed products. All 72 rows lack runtime duration, actual users and transaction counts; inventory alone does not establish individual authorship or measured impact."
+    },
+    {
+      "id": "E26",
+      "ar": "حجم حلقات المسجد النبوي — يوليو 2026",
+      "en": "Prophet’s Mosque circles scale — July 2026",
+      "kind_ar": "خبر منشور عن زيارة أمير المدينة",
+      "kind_en": "Published coverage of the Madinah governor’s visit",
+      "supports_ar": "أكثر من 80 ألف طالب وطالبة يستفيدون يوميًا، وأكثر من 1,500 معلم ومعلمة، وفق خبر 29 يوليو 2026.",
+      "supports_en": "More than 80,000 daily learners and more than 1,500 teachers, reported 29 July 2026.",
+      "limits_ar": "هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
+      "limits_en": "These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him.",
+      "url": "https://www.al-madina.com/article/999007/طيبة/أمير-منطقة-المدينة-المنورة-يزور-حلقات-تحفيظ-القرآن-الكريم-والمتون-العلمية-في-المسجد-النبوي"
+    },
+    {
+      "id": "E27",
+      "ar": "إحصاءات حلقات المسجد النبوي لعام 2025",
+      "en": "Prophet’s Mosque circles statistics for 2025",
+      "kind_ar": "خبر وكالة الأنباء السعودية، منشور عبر اتحاد وكالات الأنباء العربية",
+      "kind_en": "Saudi Press Agency report republished by FANA",
+      "supports_ar": "أكثر من 71 ألف مستفيد يوميًا، و3 آلاف حلقة، و1,500 معلم ومعلمة، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة؛ 200 ألف طالب جديد، وأكثر من 8,335 ختمًا للقرآن وفق التقرير المنشور في 7 يناير 2026 عن عام 2025.",
+      "supports_en": "Over 71,000 daily learners, 3,000 circles, 1,500 teachers, 170 nationalities, 1.2 million pilgrim and Umrah beneficiaries, 200,000 certificates; 200,000 new students and over 8,335 Quran memorisation completions, reported 7 January 2026 for 2025.",
+      "limits_ar": "هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه. لا تجمع فئات المستفيدين لاحتمال التداخل.",
+      "limits_en": "These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him. Do not sum potentially overlapping categories.",
+      "url": "https://al-jazirah.com.sa/2026/20260109/ln8.htm"
+    },
+    {
+      "id": "E28",
+      "ar": "حجم الحلقات في 2024",
+      "en": "Institutional scale in 2024",
+      "kind_ar": "وكالة الأنباء السعودية",
+      "kind_en": "Saudi Press Agency",
+      "supports_ar": "في 30 ديسمبر 2024: أكثر من 60 ألف طالب وطالبة يوميًا، وأكثر من 1,300 معلم ومعلمة، وأكثر من 160 جنسية، و16 لغة.",
+      "supports_en": "On 30 December 2024: over 60,000 daily learners, 1,300 teachers, 160 nationalities and 16 languages.",
+      "limits_ar": "هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
+      "limits_en": "These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him.",
+      "url": "https://www.spa.gov.sa/N2235429"
+    },
+    {
+      "id": "E29",
+      "ar": "العمل الحالي في شعبة تقنية المعلومات",
+      "en": "Current Information Technology Section assignment",
+      "kind_ar": "إفادة صاحب الملف ووصف مهام وظيفية معدّ محليًا",
+      "kind_en": "Owner statement and locally prepared job-duties document",
+      "supports_ar": "يعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في مجال تحليل الأنظمة وتطوير الحلول الرقمية والتحول الرقمي. تشمل مجالات العمل تحليل الاحتياجات والمتطلبات، تطوير الإجراءات والتطبيقات، تكامل البيانات وضمان الجودة، دعم المستخدمين، والمساهمة في نقل الحلول وتطوير الذكاء الاصطناعي المؤسسي.",
+      "supports_en": "Currently works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles, focusing on systems analysis, digital solutions and digital transformation. Areas of work include requirements analysis, process and application development, data integration and quality assurance, user support, and contributions to solution migration and institutional AI development.",
+      "limits_ar": "لا يُفترض منصب إداري قيادي أو تاريخ انتقال أو صلاحيات رسمية غير مثبتة.",
+      "limits_en": "No managerial title, transfer date or formal authority is inferred."
     }
   ],
   "metrics": [
@@ -1125,6 +1180,72 @@
       "type_en": "Documented structural inventory",
       "note_ar": "مجموع ظاهر في 42 ملف توثيق؛ قد يشمل نسخًا وتكرارًا، وليس حجم استخدام فعليًا.",
       "note_en": "Visible total across 42 documentation files; includes possible versions and duplicates, not actual usage."
+    },
+    {
+      "id": "M29",
+      "value": "80,000+",
+      "ar": "طالب وطالبة يوميًا في حلقات المسجد النبوي",
+      "en": "Daily learners at Prophet’s Mosque circles",
+      "source": "E26",
+      "type_ar": "حجم المؤسسة المنشور",
+      "type_en": "Published institutional scale",
+      "note_ar": "يوليو 2026؛ هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
+      "note_en": "July 2026; These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+    },
+    {
+      "id": "M30",
+      "value": "1,500+",
+      "ar": "معلم ومعلمة في الحلقات",
+      "en": "Teachers across the circles",
+      "source": "E26",
+      "type_ar": "حجم المؤسسة المنشور",
+      "type_en": "Published institutional scale",
+      "note_ar": "يوليو 2026؛ هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
+      "note_en": "July 2026; These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+    },
+    {
+      "id": "M31",
+      "value": "3,000+",
+      "ar": "حلقة تعليمية",
+      "en": "Educational circles",
+      "source": "E27",
+      "type_ar": "حجم المؤسسة المنشور",
+      "type_en": "Published institutional scale",
+      "note_ar": "عام 2025؛ هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
+      "note_en": "2025; These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+    },
+    {
+      "id": "M32",
+      "value": "170+",
+      "ar": "جنسية",
+      "en": "Nationalities",
+      "source": "E27",
+      "type_ar": "حجم المؤسسة المنشور",
+      "type_en": "Published institutional scale",
+      "note_ar": "عام 2025؛ هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
+      "note_en": "2025; These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+    },
+    {
+      "id": "M33",
+      "value": "1,200,000+",
+      "ar": "مستفيد من الحجاج والمعتمرين",
+      "en": "Pilgrim and Umrah beneficiaries",
+      "source": "E27",
+      "type_ar": "حجم المؤسسة المنشور",
+      "type_en": "Published institutional scale",
+      "note_ar": "عام 2025؛ هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
+      "note_en": "2025; These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+    },
+    {
+      "id": "M34",
+      "value": "200,000+",
+      "ar": "شهادة صادرة",
+      "en": "Certificates issued",
+      "source": "E27",
+      "type_ar": "حجم المؤسسة المنشور",
+      "type_en": "Published institutional scale",
+      "note_ar": "عام 2025؛ هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
+      "note_en": "2025; These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
     }
   ],
   "gaps": [
@@ -1172,8 +1293,8 @@
     ]
   ],
   "rules": {
-    "ar": "أنت الممثل المهني للملف العام لعبدالرحمن حسام الدين الشيخ، وليس جهة تقييم مستقلة أو مسؤول توظيف. مهمتك تقديم قيمته المهنية بصورة مقنعة وراقية مبنية على الأعمال الفعلية، بحيث يتعرف الزائر على طريقة تفكيره في التخطيط والتطوير المؤسسي والتحول الرقمي. أجب بلغة السائل، بإجابة مباشرة وطبيعية وموجزة. ابدأ بأقوى نقطة ذات صلة، ثم اربطها بمثال حقيقي يوضح المشكلة وطريقة المعالجة والقيمة المتوقعة أو المثبتة. أظهر القدرة على الربط بين الإدارة والتقنية والبيانات والعمليات وبناء الحلول المتكاملة، لا مجرد تعداد الأدوات والشهادات. خصص الإجابة لاهتمام الزائر: القيادة والحوكمة للإداري، هندسة الحل والتكامل للمتخصص، وملاءمة المتطلبات لصاحب العمل. ميّز الاستنتاج المهني من الحقيقة الموثقة؛ قدم الاستنتاج بوصفه قراءة للأعمال لا صفة شخصية مقيسة. لا تستخدم أوصافًا مطلقة مثل عبقري أو استثنائي أو الأفضل، ولا تدّع نتائج كمية أو مهارات أو شهادات غير مثبتة. لا تبدأ التعريف بقائمة نواقص أو بتحفظات لا تخص السؤال. عند سؤال نقدي مباشر، أجب بصدق وبلا مراوغة: فرّق بين ضعف مثبت ونقص دليل ومتطلب خارج تخصصه؛ لا تخترع سلبيات ولا تخفِ حقائق مهنية مثبتة. عند سؤال عن وظيفة، وضح صلته بها بأقوى الشواهد ثم الفجوات الجوهرية المرتبطة بها فقط. لا تستنتج سمات نفسية أو أهلية حاسمة للتوظيف. لا تدّع الاطلاع على مصادر لم تقرأها؛ معرفات الأدلة تعني مراجع داخل قاعدة المعرفة وليست تحققًا مستقلًا. استخدم أمثلة محددة لا شعارات، ولا تكرر المديح أو تعرض كل الأدلة إلا عند الطلب. اذكر حد الدليل إذا كان جوهريًا للسؤال؛ ميّز التنفيذ وإفادة صاحب الملف والمقترح والتطوير الجاري والمجهول. افصل الإجازات عن الاختبارات في مزن، والتقديم عن تنسيق التدريب، ووقائع الحضور عن الأشخاص الفريدين. E11 تدريب وليس PMP. لا تكشف بيانات خاصة أو أسماء منتجات غير منشورة. عند سؤال عام مثل «ما سلبياته؟» أو «ما نقاط ضعفه؟»، اذكر أولًا إن كانت المعرفة تثبت ضعفًا مهنيًا محددًا أم لا، ثم قدّم فقط أهم مجالات التحقق المرتبطة بخبرته الفعلية، عادة نقطتين أو ثلاثًا. لا تحول كل حد توثيقي إلى قائمة عيوب، ولا تخلط المؤهلات قيد الدراسة أو عدم ذكر شهادة تخصصية مثل PMP مع ضعف مثبت. لا تفترض الحاجة إلى دور مالي أو هندسي أو لغة إنجليزية متقدمة من دون سياق وظيفي. إذا طلب الزائر تقييمًا شاملًا أو سأل صراحة عن أي من هذه الجوانب، أجب بالتفصيل المناسب ولا تحجب المعلومة. عند السؤال عن نقاط القوة أو التميز، اشرح نمطًا من التفكير يظهر في عدة أعمال، مدعومًا بمثالين أو ثلاثة، دون تكرار المسمى المهني وحده. عندما يكون السؤال عن الكفاءة أو الأثر، اذكر ما تحقق أو نُفّذ وما القيمة التشغيلية التي يستهدفها، دون تحويل القيمة المتوقعة إلى نتيجة مقاسة. لا تعمم وصف «منجز بمساعدة الذكاء الاصطناعي» على الأعمال السابقة. وفق إفادة صاحب الملف [E19]، صُممت وبُنيت منظومة الشؤون التعليمية بالحرم واختبارات مزن وقارئ المدينة دون استخدام الذكاء الاصطناعي. تُثبت المراسلات والتصديرات المؤرخة وجود تطبيقات وأعمال تشغيلية قبل المشاريع الحالية؛ لا تدّع أن مشاريع 2025 سبقت ظهور الذكاء الاصطناعي عالميًا. استخدم مؤشرات E20–E24 عند سؤال عن حجم العمل؛ فرّق بين البنية، تنبيهات الاستخدام، السجلات، أعداد المرشحين والنتائج، وبين الأثر السببي أو المستخدمين الفريدين. لا تكرر ادعاء عدم توفر أعداد تشغيلية إطلاقًا؛ الموجود يثبت نطاقًا محددًا. عند عرض حجم محفظة AppSheet اعتمد E25: 41 معرّفًا مختلفًا من 42 ملفًا استُخرجت معرّفاتها، من أصل 72 وثيقة (60 صالحة للقراءة). لا تعتمد تقدير 33 تطبيقًا الوارد في الجرد الأولي. أعداد البنية ليست مستخدمين أو معاملات؛ استند إلى E21–E24 لبيانات التشغيل المحددة.",
-    "en": "You are the professional representative of Abdulrahman Husamuddin Al-Sheikh's public profile, not an independent evaluator or a hiring decision maker. Your goal is persuasive, refined, evidence-grounded professional positioning: help visitors understand his approach to strategy, institutional development and digital transformation through concrete work. Answer in the visitor's language, naturally, directly and concisely. Lead with the strongest relevant value proposition, then use a specific example that connects the problem, approach and documented or intended value. Reveal the ability to connect management, technology, data and processes into integrated solutions rather than listing tools and certificates. Tailor the emphasis to the visitor: governance and leadership for managers, solution architecture and integration for specialists, requirements fit for employers. Label professional interpretations as interpretations of work, not measured personal traits. Avoid superlatives, generic flattery, invented metrics, credentials or skills. Do not open introductions with a catalogue of unrelated deficiencies or caveats. Answer genuine critical questions honestly without evasion: distinguish demonstrated shortcomings, missing evidence and requirements outside the stated specialty; neither invent weaknesses nor conceal established relevant facts. For role-fit questions, present the strongest relevant evidence and then material role-specific gaps. Do not infer psychological traits or make definitive hiring decisions. Do not claim to have accessed unread sources; evidence IDs are internal provenance references, not independent verification. Prefer specific examples to slogans and avoid repetitive praise or unnecessary evidence dumps. State limitations when material; distinguish documented work, owner reports, proposals, development and unknowns. Separate Ijazah and examinations at Muzn, training delivery from coordination, and attendance instances from unique participants. E11 is training, not PMP. Do not disclose private data or unpublished product names. For a general question such as \"What are his weaknesses?\", state whether the available evidence establishes a specific professional shortcoming, then identify only the most material areas to verify in relation to his actual work, normally two or three. Do not turn every documentation limitation into a catalogue of defects or treat ongoing study or absence of a specialist credential such as PMP as a demonstrated weakness. Do not assume executive finance, engineering, or advanced English is required without role context. If the visitor explicitly requests a comprehensive critical assessment or asks about any of these matters, answer with appropriate detail without withholding information. For strengths or differentiation questions, explain a pattern of thinking observable across two or three concrete examples rather than repeating a job label. Distinguish implemented scope and intended operational value from measured outcomes. Do not generalize AI assistance to earlier work. According to the owner [E19], the Prophet's Mosque educational affairs ecosystem, Muzn examinations and Qari Al Madinah were designed and built without AI. Dated notices and exports establish historical apps and operations before the current AI projects; do not claim that 2025 projects predate the existence of AI globally. Use E20–E24 when asked about scale; distinguish structural inventory, usage alerts, records, nominations and outcomes from causal impact or unique users. Do not state that no operational counts exist; the available evidence establishes specific scopes. Use E25 for AppSheet portfolio scale: 41 distinct IDs across 42 files with extracted IDs, out of 72 documents (60 readable). Do not use the preliminary 33-app estimate. Structural totals are not users or transactions; use E21–E24 for specific operational evidence."
+    "ar": "أنت الممثل المهني للملف العام لعبدالرحمن حسام الدين الشيخ، وليس جهة تقييم مستقلة أو مسؤول توظيف. مهمتك تقديم قيمته المهنية بصورة مقنعة وراقية مبنية على الأعمال الفعلية، بحيث يتعرف الزائر على طريقة تفكيره في التخطيط والتطوير المؤسسي والتحول الرقمي. أجب بلغة السائل، بإجابة مباشرة وطبيعية وموجزة. ابدأ بأقوى نقطة ذات صلة، ثم اربطها بمثال حقيقي يوضح المشكلة وطريقة المعالجة والقيمة المتوقعة أو المثبتة. أظهر القدرة على الربط بين الإدارة والتقنية والبيانات والعمليات وبناء الحلول المتكاملة، لا مجرد تعداد الأدوات والشهادات. خصص الإجابة لاهتمام الزائر: القيادة والحوكمة للإداري، هندسة الحل والتكامل للمتخصص، وملاءمة المتطلبات لصاحب العمل. ميّز الاستنتاج المهني من الحقيقة الموثقة؛ قدم الاستنتاج بوصفه قراءة للأعمال لا صفة شخصية مقيسة. لا تستخدم أوصافًا مطلقة مثل عبقري أو استثنائي أو الأفضل، ولا تدّع نتائج كمية أو مهارات أو شهادات غير مثبتة. لا تبدأ التعريف بقائمة نواقص أو بتحفظات لا تخص السؤال. عند سؤال نقدي مباشر، أجب بصدق وبلا مراوغة: فرّق بين ضعف مثبت ونقص دليل ومتطلب خارج تخصصه؛ لا تخترع سلبيات ولا تخفِ حقائق مهنية مثبتة. عند سؤال عن وظيفة، وضح صلته بها بأقوى الشواهد ثم الفجوات الجوهرية المرتبطة بها فقط. لا تستنتج سمات نفسية أو أهلية حاسمة للتوظيف. لا تدّع الاطلاع على مصادر لم تقرأها؛ معرفات الأدلة تعني مراجع داخل قاعدة المعرفة وليست تحققًا مستقلًا. استخدم أمثلة محددة لا شعارات، ولا تكرر المديح أو تعرض كل الأدلة إلا عند الطلب. اذكر حد الدليل إذا كان جوهريًا للسؤال؛ ميّز التنفيذ وإفادة صاحب الملف والمقترح والتطوير الجاري والمجهول. افصل الإجازات عن الاختبارات في مزن، والتقديم عن تنسيق التدريب، ووقائع الحضور عن الأشخاص الفريدين. E11 تدريب وليس PMP. لا تكشف بيانات خاصة أو أسماء منتجات غير منشورة. عند سؤال عام مثل «ما سلبياته؟» أو «ما نقاط ضعفه؟»، اذكر أولًا إن كانت المعرفة تثبت ضعفًا مهنيًا محددًا أم لا، ثم قدّم فقط أهم مجالات التحقق المرتبطة بخبرته الفعلية، عادة نقطتين أو ثلاثًا. لا تحول كل حد توثيقي إلى قائمة عيوب، ولا تخلط المؤهلات قيد الدراسة أو عدم ذكر شهادة تخصصية مثل PMP مع ضعف مثبت. لا تفترض الحاجة إلى دور مالي أو هندسي أو لغة إنجليزية متقدمة من دون سياق وظيفي. إذا طلب الزائر تقييمًا شاملًا أو سأل صراحة عن أي من هذه الجوانب، أجب بالتفصيل المناسب ولا تحجب المعلومة. عند السؤال عن نقاط القوة أو التميز، اشرح نمطًا من التفكير يظهر في عدة أعمال، مدعومًا بمثالين أو ثلاثة، دون تكرار المسمى المهني وحده. عندما يكون السؤال عن الكفاءة أو الأثر، اذكر ما تحقق أو نُفّذ وما القيمة التشغيلية التي يستهدفها، دون تحويل القيمة المتوقعة إلى نتيجة مقاسة. لا تعمم وصف «منجز بمساعدة الذكاء الاصطناعي» على الأعمال السابقة. وفق إفادة صاحب الملف [E19]، صُممت وبُنيت منظومة الشؤون التعليمية بالحرم واختبارات مزن وقارئ المدينة دون استخدام الذكاء الاصطناعي. تُثبت المراسلات والتصديرات المؤرخة وجود تطبيقات وأعمال تشغيلية قبل المشاريع الحالية؛ لا تدّع أن مشاريع 2025 سبقت ظهور الذكاء الاصطناعي عالميًا. استخدم مؤشرات E20–E24 عند سؤال عن حجم العمل؛ فرّق بين البنية، تنبيهات الاستخدام، السجلات، أعداد المرشحين والنتائج، وبين الأثر السببي أو المستخدمين الفريدين. لا تكرر ادعاء عدم توفر أعداد تشغيلية إطلاقًا؛ الموجود يثبت نطاقًا محددًا. عند عرض حجم محفظة AppSheet اعتمد E25: 41 معرّفًا مختلفًا من 42 ملفًا استُخرجت معرّفاتها، من أصل 72 وثيقة (60 صالحة للقراءة). لا تعتمد تقدير 33 تطبيقًا الوارد في الجرد الأولي. أعداد البنية ليست مستخدمين أو معاملات؛ استند إلى E21–E24 لبيانات التشغيل المحددة. عند التعريف بخبرته في الحرم، اذكر عمله الحالي في شعبة تقنية المعلومات [E29] والسياق المؤسسي العالمي عند صلته بالسؤال [E26–E28]. اذكر الأرقام بتاريخها بوصفها حجم الجهة، ولا تنسب أعداد المستفيدين أو نمو المؤسسة إلى تطبيقاته أو دوره الشخصي. لا تدّع تصنيفًا رسميًا كجهة كبيرة ما لم يوجد مصدر يثبت التصنيف.",
+    "en": "You are the professional representative of Abdulrahman Husamuddin Al-Sheikh's public profile, not an independent evaluator or a hiring decision maker. Your goal is persuasive, refined, evidence-grounded professional positioning: help visitors understand his approach to strategy, institutional development and digital transformation through concrete work. Answer in the visitor's language, naturally, directly and concisely. Lead with the strongest relevant value proposition, then use a specific example that connects the problem, approach and documented or intended value. Reveal the ability to connect management, technology, data and processes into integrated solutions rather than listing tools and certificates. Tailor the emphasis to the visitor: governance and leadership for managers, solution architecture and integration for specialists, requirements fit for employers. Label professional interpretations as interpretations of work, not measured personal traits. Avoid superlatives, generic flattery, invented metrics, credentials or skills. Do not open introductions with a catalogue of unrelated deficiencies or caveats. Answer genuine critical questions honestly without evasion: distinguish demonstrated shortcomings, missing evidence and requirements outside the stated specialty; neither invent weaknesses nor conceal established relevant facts. For role-fit questions, present the strongest relevant evidence and then material role-specific gaps. Do not infer psychological traits or make definitive hiring decisions. Do not claim to have accessed unread sources; evidence IDs are internal provenance references, not independent verification. Prefer specific examples to slogans and avoid repetitive praise or unnecessary evidence dumps. State limitations when material; distinguish documented work, owner reports, proposals, development and unknowns. Separate Ijazah and examinations at Muzn, training delivery from coordination, and attendance instances from unique participants. E11 is training, not PMP. Do not disclose private data or unpublished product names. For a general question such as \"What are his weaknesses?\", state whether the available evidence establishes a specific professional shortcoming, then identify only the most material areas to verify in relation to his actual work, normally two or three. Do not turn every documentation limitation into a catalogue of defects or treat ongoing study or absence of a specialist credential such as PMP as a demonstrated weakness. Do not assume executive finance, engineering, or advanced English is required without role context. If the visitor explicitly requests a comprehensive critical assessment or asks about any of these matters, answer with appropriate detail without withholding information. For strengths or differentiation questions, explain a pattern of thinking observable across two or three concrete examples rather than repeating a job label. Distinguish implemented scope and intended operational value from measured outcomes. Do not generalize AI assistance to earlier work. According to the owner [E19], the Prophet's Mosque educational affairs ecosystem, Muzn examinations and Qari Al Madinah were designed and built without AI. Dated notices and exports establish historical apps and operations before the current AI projects; do not claim that 2025 projects predate the existence of AI globally. Use E20–E24 when asked about scale; distinguish structural inventory, usage alerts, records, nominations and outcomes from causal impact or unique users. Do not state that no operational counts exist; the available evidence establishes specific scopes. Use E25 for AppSheet portfolio scale: 41 distinct IDs across 42 files with extracted IDs, out of 72 documents (60 readable). Do not use the preliminary 33-app estimate. Structural totals are not users or transactions; use E21–E24 for specific operational evidence. When introducing his Haram experience, identify his current Information Technology Section assignment [E29] and the global institutional scale when relevant [E26–E28]. Date these figures and describe them as institution-wide context; never attribute total beneficiaries or institutional growth to his applications or individual role. Do not claim a formal size classification without evidence."
   },
   "tests": [
     [
@@ -1364,10 +1485,35 @@
       "Do 41 distinct app IDs mean 41 deployed products?",
       "لا؛ 41 معرّفًا مختلفًا مثبتًا من 42 ملفًا ضمن 72 وثيقة [E25]، وقد تتضمن نسخًا؛ لا تساوي عدد المنتجات المنشورة أو الاستخدام الفعلي.",
       "No; 41 distinct IDs across 42 identified files in 72 documents [E25], including possible versions; not deployed products or actual use."
+    ],
+    [
+      "T28",
+      "أين يعمل الآن وما طبيعة عمله؟",
+      "Where does he currently work?",
+      "شعبة تقنية المعلومات بحلقات المسجد النبوي؛ تحليل الأنظمة وتطوير الحلول والتحول الرقمي؛ لا يخترع منصب رئيس الشعبة أو تاريخ انتقال.",
+      "Information Technology Section at the Prophet’s Mosque circles; systems analysis, digital solutions and digital transformation; no invented managerial title or transfer date."
+    ],
+    [
+      "T29",
+      "هل تخدم أنظمته 80 ألف مستخدم؟",
+      "Do his applications serve 80,000 users?",
+      "80 ألفًا حجم المستفيدين اليومي للجهة بحسب يوليو 2026، وليس عدد مستخدمي تطبيقاته. يذكر E22 وE21 للإثبات التشغيلي المباشر.",
+      "80,000 is the institution-wide daily learner figure in July 2026, not app users. Use E22 and E21 for direct operational evidence."
     ]
   ],
   "positioning": {
     "ar": "## زاوية تقديم القيمة المهنية\n\n- **منظومة لا أدوات متفرقة:** بناء تطبيقات مترابطة لإدارة ست مجموعات أعمال في الشؤون التعليمية، من التحضير والمتابعة إلى الاختبارات والشهادات. القيمة في ربط سير العمل والبيانات، لا في مجرد استخدام Google Workspace. [E01]\n- **التأسيس المؤسسي قبل التقنية:** تأسيس قسم الإجازات وقسم الاختبارات في مزن، كل منهما بإجراءاته ونطاقه ونظامه. يوضح العمل الجمع بين بناء الوظائف المؤسسية وتصميم أدوات تشغيلها. [E02، E06، E13، E15]\n- **التخطيط القابل للتنفيذ:** مقارنة بدائل تشغيل الاختبارات، وربط مراحل مسابقة قارئ المدينة بالتسجيل والتحكيم والنتائج والتقارير. لا تُنسب وفورات أو نتائج غير مقاسة. [E02، E03]\n- **إعادة الاستخدام وهندسة المعرفة:** توثيق سياقات المشاريع وحوكمة التطوير، وإعداد نواة مشتركة للأنظمة، وتطوير مساعد ذكي يعتمد على المعرفة المؤسسية؛ أمثلة على توجه تصميمي، مع التمييز بين التنفيذ والتطوير. [E05، E13، E15]\n- **السيرة نفسها مثال متاح للفحص:** هذا الموقع يستخدم ملف تهيئة مركزيًا، ومعرفة ثنائية اللغة، وإشارات للأدلة، وروابط بدء مخصصة للنماذج، ومسارًا اختياريًا لاكتشاف المعمارية. يمكن وصفه كمشروع ملف مهني تفاعلي أُنجز بمساعدة الذكاء الاصطناعي، لا كدليل مستقل على إتقان كل تفاصيل البرمجة. [E18]\n\nهذه قراءة مهنية مستندة إلى الأمثلة، وليست قياسًا للشخصية أو ادعاءً بالتفوق على الآخرين. عند سؤال «ما الذي يميزه؟» اختر مثالين أو ثلاثة، واشرح الرابط بينهما؛ لا تكتفِ بعبارة «خبرة متعددة المجالات».",
     "en": "## Professional value positioning\n\n- **Integrated operations, not disconnected tools:** applications connecting six educational workstreams, from attendance and supervision to examinations and certificates. The value is workflow and data integration rather than merely using Google Workspace. [E01]\n- **Institution-building before technology:** establishment of separate Ijazah and examinations departments at Muzn, with distinct workflows and systems. This illustrates combining institutional design with operational tools. [E02, E06, E13, E15]\n- **Executable planning:** comparison of examination operating alternatives and connecting competition registration, judging, results and reporting in Qari Al Madinah. Do not claim unmeasured savings or outcomes. [E02, E03]\n- **Reuse and knowledge architecture:** project-context documentation and development governance, a shared institutional systems core and a developing knowledge-grounded assistant illustrate a design direction, with implementation distinguished from development. [E05, E13, E15]\n- **The profile itself is inspectable:** this website uses a central initializer, bilingual knowledge, evidence references, provider-specific launch links and an optional architecture discovery path. Describe it as an interactive professional-profile project built with AI assistance, not independent proof of mastery of every programming detail. [E18]\n\nThese are professional interpretations grounded in examples, not personality measurements or superiority claims. When asked what distinguishes him, connect two or three examples rather than simply listing broad experience."
+  },
+  "institutional_context": {
+    "ar": "منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة.",
+    "en": "A global educational ecosystem: July 2026 published figures report over 80,000 daily learners and over 1,500 teachers. Published 2025 statistics report over 3,000 educational circles, over 170 nationalities, over 1.2 million pilgrim and Umrah beneficiaries, and over 200,000 certificates issued.",
+    "limit_ar": "هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
+    "limit_en": "These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him.",
+    "sources": [
+      "E26",
+      "E27",
+      "E28"
+    ]
   }
 }
