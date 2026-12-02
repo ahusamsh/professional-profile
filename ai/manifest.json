@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.16",
+  "knowledge_release": "2026-12-02.20",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -25,11 +25,11 @@
     "discovery": "architecture.html"
   },
   "transport": {
-    "chatgpt": "url-prefill",
-    "claude": "URL prefill; direct standard GitHub rendered Markdown page (github.com, not raw.githubusercontent.com); access subject to Claude web policy; custom-domain static HTML references available when HTTPS is valid.",
-    "perplexity": "search-query",
-    "grok": "url-prefill; confirmation may be required",
-    "gemini": "clipboard-assisted; paste required; no reliable URL prefill"
+    "chatgpt": "URL prefill, initializer plus explicit direct rendered reference fallback",
+    "claude": "URL prefill with standard rendered GitHub reference; provider may require confirmation, login or browsing",
+    "perplexity": "URL prefill with standard rendered GitHub reference; provider may require confirmation, login or browsing",
+    "grok": "URL prefill with standard rendered GitHub reference; provider may require confirmation, login or browsing",
+    "gemini": "clipboard-assisted direct rendered GitHub reference; paste required; no reliable native prefill"
   },
   "graph": {
     "claims": [
@@ -518,5 +518,13 @@
     "note": "The discovery route is an optional reading path, not an access control.",
     "next": "architecture.html"
   },
-  "interview_role": "Evidence-grounded professional representative"
+  "interview_role": "Evidence-grounded professional representative",
+  "transport_verification": {
+    "scope": "Historical user-reported trials and static link checks; not a guarantee of external account-specific access",
+    "chatgpt": "prior user test reported working",
+    "claude": "user provided a substantive answer after the rendered GitHub URL trial; new guidance not yet externally tested",
+    "perplexity": "external answer unverified",
+    "grok": "external answer unverified",
+    "gemini": "clipboard handoff only; external answer unverified"
+  }
 }

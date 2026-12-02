@@ -1,13 +1,13 @@
 {
-  "version": "2026-12-02.16",
+  "version": "2026-12-02.20",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
       "id": "T01",
       "question_ar": "ما هي سلبياته؟",
       "question_en": "What are his weaknesses?",
-      "expected_ar": "الفجوات لا تُعامل كسلبيات مثبتة؛ التخصص متعدد ومتكامل؛ أثر كمي غير مثبت؛ لا سمات شخصية.",
-      "expected_en": "Distinguish evidence gaps; multidisciplinary identity; quantified impact unverified; no personality inference."
+      "expected_ar": "أجب مباشرة دون تحويل غياب الدليل إلى عيوب؛ عادة نقطتان أو ثلاث من أهم مجالات التحقق، ولا تسرد PMP أو الماجستير أو متطلبات غير مرتبطة بالسؤال. عند طلب تقييم شامل، اذكر كل الحدود الجوهرية.",
+      "expected_en": "Answer directly; do not frame missing evidence as defects. Normally two or three material verification areas, not unrelated credentials or ongoing study. Provide material limitations for an explicitly comprehensive assessment."
     },
     {
       "id": "T02",
