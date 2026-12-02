@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.31",
+  "version": "2026-12-02.32",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -253,6 +253,13 @@
       "question_en": "Is he a CMI member or certificate holder?",
       "expected_ar": "العقد يتضمن العضوية المنتسبة وشهادة الاعتراف بعد التخرج وسداد الرسوم [E36]؛ لا دليل على تفعيل عضويته أو صدور الشهادة حاليًا.",
       "expected_en": "Terms include affiliate membership and a recognition certificate conditional on graduation and payment [E36]; individual activation and issuance unverified."
+    },
+    {
+      "id": "T37",
+      "question_ar": "هل عدد سجلات الطلاب في قاعدة AppSheet يمثل عدد الطلاب الفريدين أو المستخدمين؟",
+      "question_en": "Does the AppSheet student record count represent unique students or users?",
+      "expected_ar": "أكثر من 439 ألف صف بمعرّف طالب، وأكثر من 355 ألف قيمة معرّف متميزة [E37]. لا يعني ذلك أشخاصًا فريدين أو مستخدمين نشطين؛ لا تُجمع الملفات المنفصلة [E38] بسبب التداخل المحتمل.",
+      "expected_en": "Over 439,000 populated student-ID rows and over 355,000 distinct ID values [E37]. Neither establishes unique persons or active users; do not add separate workbooks [E38] because of possible overlap."
     }
   ],
   "status": "not_run_on_external_models"

@@ -1,4 +1,4 @@
-# AHUSAM | Professional profile | 2026-12-02.31
+# AHUSAM | Professional profile | 2026-12-02.32
 
 When citing a figure or qualification, cite its evidence ID, such as [E22], and explain what it measures. For role-fit questions, map each requirement to a specific example and identify what still needs verification. The profile owner maintains this knowledge.
 
@@ -453,6 +453,22 @@ Limit: The letter documents admission and the start of study. The separate quali
 E36 | MBA programme terms — CMI Affiliate Membership | Programme terms and conditions
 The terms include CMI Affiliate Membership in the UK's Chartered Management Institute and specify a CMI Certificate of Recognition after graduation and settlement of all required fees. The programme is delivered through ECC Knowledge Group in collaboration with IBAS.
 Limit: An associated programme benefit, not evidence of individual membership activation or certificate issuance; not a CMI Level 7 qualification, Chartered Manager designation, or independent academic accreditation.
+
+## Operational data scale of the AppSheet ecosystem
+
+E37 — Central AppSheet data workbook — aggregate review on 2 December 2026
+
+The new_db workbook contains over 30 worksheets. Direct counts of populated column-A cells excluding headers: over 439,000 student-ID records and over 355,000 distinct student-ID values in the student sheet; over 94,000 student-section records; over 57,000 harvest records with circle IDs; over 50,000 teacher check-in records; over 24,000 teacher check-out records; over 26,000 weekly progress records; over 8,400 exam-ID records in exam and over 5,200 in exam_data; over 6,700 supervisor-visit records, over 2,200 mentor-visit records and over 6,200 student-comment records. The owner describes this workbook as the backbone of most of his educational apps.
+
+Rounded-down lower bounds from populated key columns, not allocated grid rows, active users, unique people or personally attributable transactions. A distinct ID value does not prove a distinct person. Historical copies, archives and duplicates may exist; do not sum exam tables or record categories as unique people or events. Full date coverage is not established. Internal links and individual records are not published.
+
+E38 — Additional AppSheet operational workbooks — Drive review on 2 December 2026
+
+Additional workbooks located include teacher evaluation, appointments, student permissions, Quran points, students, supervisors, women's exams and DB_HARAM. In the appointments workbook: over 3,000 appointment records with student IDs and over 17,000 exam archive records. In the Quran points workbook: over 8,000 harvest records with circle IDs. In the students workbook: over 21,000 student-ID records. First columns of these sheets were read, excluding headers and blanks.
+
+Separate worksheet-level indicators; do not add to the central workbook because backups and archives may overlap. Other files were reviewed structurally but their record counts are not complete. Full matching against original AppSheet documentation is incomplete; files were located through app folders or search, not proof of a direct binding for every sheet. Internal links and individual records are not published.
+
+Use only rounded-down 'over' wording when presenting these figures, with the record type defined. Do not sum overlapping sheets or backups or interpret record counts as people or users.
 
 ## 5. Evidence gaps
 

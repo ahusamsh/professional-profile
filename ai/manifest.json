@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.31",
+  "knowledge_release": "2026-12-02.32",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -53,7 +53,9 @@
           "E27",
           "E28",
           "E29",
-          "E30"
+          "E30",
+          "E37",
+          "E38"
         ]
       },
       {
@@ -642,6 +644,28 @@
           "ar": "شروط وأحكام البرنامج",
           "en": "Programme terms and conditions"
         }
+      },
+      {
+        "id": "E37",
+        "title": {
+          "ar": "القاعدة المركزية لمنظومة AppSheet — قراءة تجميعية بتاريخ 2 ديسمبر 2026",
+          "en": "Central AppSheet data workbook — aggregate review on 2 December 2026"
+        },
+        "type": {
+          "ar": "قاعدة تشغيلية تاريخية؛ قراءة فعلية للأعمدة المفتاحية",
+          "en": "Historical operational workbook; direct key-column reads"
+        }
+      },
+      {
+        "id": "E38",
+        "title": {
+          "ar": "ملفات تشغيلية إضافية لمنظومة AppSheet — مراجعة Drive بتاريخ 2 ديسمبر 2026",
+          "en": "Additional AppSheet operational workbooks — Drive review on 2 December 2026"
+        },
+        "type": {
+          "ar": "قراءة تجميعية لملفات تشغيلية منفصلة",
+          "en": "Aggregate reads of separate operational workbooks"
+        }
       }
     ],
     "metrics": [
@@ -847,6 +871,108 @@
         "id": "M34",
         "evidence": [
           "E27"
+        ]
+      },
+      {
+        "id": "M35",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M36",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M37",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M38",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M39",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M40",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M41",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M42",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M43",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M44",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M45",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M46",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M47",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M48",
+        "evidence": [
+          "E38"
+        ]
+      },
+      {
+        "id": "M49",
+        "evidence": [
+          "E38"
+        ]
+      },
+      {
+        "id": "M50",
+        "evidence": [
+          "E38"
+        ]
+      },
+      {
+        "id": "M51",
+        "evidence": [
+          "E38"
         ]
       }
     ],

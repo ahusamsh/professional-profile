@@ -49,7 +49,7 @@ function build(en, detailed) {
       [1,tr('تأسيس الأقسام وتطوير نظام الإجازات بجمعية مزن','Department establishment and Ijazah system development, Muzn Association'),tr('تأسيس قسمي الإجازات والاختبارات، وتطوير إجراءات الإجازات من طلب الالتحاق والمقابلة إلى متابعة الطالب وإصدار الإجازة.','Established the Ijazah and Examination departments, and developed Ijazah workflows from application and interview through to student follow-up and certification.')],
       [2,tr('النظام الإلكتروني لمسابقة قارئ المدينة','Qari Al Madinah competition system'),tr('المشاركة في التخطيط والتنفيذ، وبناء النظام الإلكتروني لإدارة التسجيل والتصفيات والتحكيم وفرز النتائج.','Contributed to planning and delivery, and built the electronic system for registration, qualifying rounds, judging and results.')]
     ];
-    const works=entries.map(([i,title,body])=>`<li>${caseLink(i,title)}<p>${body}</p></li>`).join('');
+    const works=entries.map(([i,title,body])=>`<li>${caseLink(i,title)}<p>${body}</p>${i===0?`<p>${tr("قاعدة مركزية تضم أكثر من 439 ألف سجل بمعرّف طالب وأكثر من 57 ألف سجل حصاد وأكثر من 50 ألف سجل تحضير معلم.","Central workbook with over 439,000 student-ID records, over 57,000 harvest records and over 50,000 teacher check-in records.")} ${ref("E37")}</p><p>${tr("سجلات تاريخية؛ لا تمثل أعداد المستخدمين أو الأشخاص.","Historical record volumes, not user or person counts.")}</p>`:""}</li>`).join('');
     return sect('portfolio',tr('أعمال مختارة','Selected work'),`<div><ol class="work-list">${works}</ol><p id="development">${button(full+'#portfolio',tr('المشاريع والمبادرات قيد التطوير','Projects and initiatives in development'),'ink-link')}</p></div>`);
   }
   function areas() {
@@ -88,7 +88,7 @@ function build(en, detailed) {
   }
   function evidence() {
     const sources=K.sources.map(x=>fold(`<bdi>${x.id}</bdi> · ${escape(x[lang])}`,`<p>${escape(x['supports_'+lang])}</p><p>${escape(x['limits_'+lang])}</p>${x.url?button(x.url,tr('قراءة المصدر المنشور','Read published source'),'ink-link'):''}`,x.id)).join('');
-    const metrics=K.metrics.map(x=>`<article class="metric"><h4><bdi>${escape(x.value)}</bdi> · ${escape(x[lang])}</h4><p>${escape(x['type_'+lang])} · ${escape(x['note_'+lang])} ${ref(x.source)}</p></article>`).join('');
+    const metrics=K.metrics.map(x=>`<article class="metric"><h4><bdi>${escape(x["value_"+lang]??x.value)}</bdi> · ${escape(x[lang])}</h4><p>${escape(x['type_'+lang])} · ${escape(x['note_'+lang])} ${ref(x.source)}</p></article>`).join('');
     return sect('evidence',tr('المصادر ومؤشرات العمل','Sources and indicators'),`<p>${tr('يصف هذا الفهرس الشواهد التي يستند إليها الملف. لكل مرجع نطاق محدد، وتتاح روابط المواد المنشورة حيث تتوفر.','This catalogue describes the evidence used in the profile. Each entry explains its scope and links to published material where available.')}</p>`+fold(tr('فهرس المصادر','Evidence catalogue'),sources,'sources')+fold(tr('المؤشرات وتعريفاتها','Indicators and definitions'),metrics,'metrics')+fold(tr('ما يحتاج إلى توثيق إضافي','Areas needing more evidence'),K.gaps.map(x=>`<h3>${pick(x)}</h3><p>${pick(x,2)}</p>`).join('')));
   }
   const initURL=raw+'connect.txt', briefURL=prefix+lang+'.md';

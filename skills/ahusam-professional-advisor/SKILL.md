@@ -3,7 +3,7 @@ name: ahusam-professional-advisor
 description: Evidence-grounded professional representation through concrete examples.
 ---
 
-# AHUSAM | Professional profile | 2026-12-02.31
+# AHUSAM | Professional profile | 2026-12-02.32
 
 When citing a figure or qualification, cite its evidence ID, such as [E22], and explain what it measures. For role-fit questions, map each requirement to a specific example and identify what still needs verification. The profile owner maintains this knowledge.
 
@@ -459,6 +459,22 @@ E36 | MBA programme terms — CMI Affiliate Membership | Programme terms and con
 The terms include CMI Affiliate Membership in the UK's Chartered Management Institute and specify a CMI Certificate of Recognition after graduation and settlement of all required fees. The programme is delivered through ECC Knowledge Group in collaboration with IBAS.
 Limit: An associated programme benefit, not evidence of individual membership activation or certificate issuance; not a CMI Level 7 qualification, Chartered Manager designation, or independent academic accreditation.
 
+## Operational data scale of the AppSheet ecosystem
+
+E37 — Central AppSheet data workbook — aggregate review on 2 December 2026
+
+The new_db workbook contains over 30 worksheets. Direct counts of populated column-A cells excluding headers: over 439,000 student-ID records and over 355,000 distinct student-ID values in the student sheet; over 94,000 student-section records; over 57,000 harvest records with circle IDs; over 50,000 teacher check-in records; over 24,000 teacher check-out records; over 26,000 weekly progress records; over 8,400 exam-ID records in exam and over 5,200 in exam_data; over 6,700 supervisor-visit records, over 2,200 mentor-visit records and over 6,200 student-comment records. The owner describes this workbook as the backbone of most of his educational apps.
+
+Rounded-down lower bounds from populated key columns, not allocated grid rows, active users, unique people or personally attributable transactions. A distinct ID value does not prove a distinct person. Historical copies, archives and duplicates may exist; do not sum exam tables or record categories as unique people or events. Full date coverage is not established. Internal links and individual records are not published.
+
+E38 — Additional AppSheet operational workbooks — Drive review on 2 December 2026
+
+Additional workbooks located include teacher evaluation, appointments, student permissions, Quran points, students, supervisors, women's exams and DB_HARAM. In the appointments workbook: over 3,000 appointment records with student IDs and over 17,000 exam archive records. In the Quran points workbook: over 8,000 harvest records with circle IDs. In the students workbook: over 21,000 student-ID records. First columns of these sheets were read, excluding headers and blanks.
+
+Separate worksheet-level indicators; do not add to the central workbook because backups and archives may overlap. Other files were reviewed structurally but their record counts are not complete. Full matching against original AppSheet documentation is incomplete; files were located through app folders or search, not proof of a direct binding for every sheet. Internal links and individual records are not published.
+
+Use only rounded-down 'over' wording when presenting these figures, with the record type defined. Do not sum overlapping sheets or backups or interpret record counts as people or users.
+
 ## 5. Evidence gaps
 
 Actual usage: Operational records, service usage notices and outcomes exist [E21–E24]; overall unique accounts across apps, each app's complete operating duration and current usage remain unverified.
@@ -478,7 +494,7 @@ Institutional performance data: Operational figures require period, definition, 
 Answer the visitor’s opening question directly when one is provided. For an open-ended session, introduce the profile in one factual sentence and invite a question.
 
 
-# AHUSAM | الملف المهني | 2026-12-02.31
+# AHUSAM | الملف المهني | 2026-12-02.32
 
 عند الاستشهاد بعدد أو مؤهل، اذكر مرجع الدليل مثل [E22] وعرّف ما يقيسه. في أسئلة الملاءمة، اربط كل متطلب بعمل محدد وبيّن ما يحتاج إلى تحقق. هذه المعرفة يحررها صاحب الملف.
 
@@ -933,6 +949,22 @@ E35 | خطاب القبول في IBAS — 19 مارس 2026 | خطاب قبول �
 E36 | شروط برنامج MBA — CMI Affiliate Membership | شروط وأحكام البرنامج
 تتضمن الشروط بند العضوية المنتسبة في Chartered Management Institute (CMI) بالمملكة المتحدة، وتنص على منح شهادة اعتراف صادرة عن CMI بعد التخرج وسداد جميع الرسوم المطلوبة. يقدم البرنامج عبر ECC Knowledge Group بالتعاون مع IBAS.
 الحدود: ميزة مرتبطة بالبرنامج، لا إثبات تفعيل العضوية الفردية أو صدور الشهادة، ولا تعني CMI Level 7 أو Chartered Manager أو اعتمادًا أكاديميًا مستقلًا.
+
+## حجم بيانات المنظومة التشغيلية المبنية على AppSheet
+
+E37 — القاعدة المركزية لمنظومة AppSheet — قراءة تجميعية بتاريخ 2 ديسمبر 2026
+
+تضم قاعدة new_db أكثر من 30 ورقة عمل. العد المباشر للخلايا المعبأة في العمود A دون صف العناوين: أكثر من 439 ألف سجل بمعرّف طالب، وأكثر من 355 ألف قيمة معرّف طالب متميزة داخل ورقة student؛ أكثر من 94 ألف سجل ارتباط طالب بالقسم، وأكثر من 57 ألف سجل حصاد بمعرّف حلقة، وأكثر من 50 ألف سجل تحضير معلم، وأكثر من 24 ألف سجل انصراف معلم، وأكثر من 26 ألف سجل إنجاز أسبوعي، وأكثر من 8,400 سجل بمعرّف اختبار في exam، وأكثر من 5,200 سجل بمعرّف اختبار في exam_data، وأكثر من 6,700 سجل زيارة موجه، وأكثر من 2,200 سجل زيارة مرشد، وأكثر من 6,200 سجل ملاحظات طالب. المالك يصف هذه القاعدة بأنها العمود الفقري لمعظم تطبيقاته التعليمية.
+
+الأرقام حدود دنيا مقربة نزولًا من قراءة الأعمدة المفتاحية، وليست سعة الصفوف أو عدد المستخدمين النشطين أو أفرادًا فريدين أو عمليات منسوبة شخصيًا. قيمة معرّف متميزة لا تثبت هوية شخص فريد. قد تتضمن القاعدة نسخًا وأرشيفًا وتكرارًا تاريخيًا؛ لا تُجمع أوراق الاختبارات أو أنواع السجلات بوصفها أشخاصًا أو عمليات فريدة. الفترة الزمنية الكاملة غير محسومة. لم تُنشر الروابط الداخلية ولا بيانات الأفراد.
+
+E38 — ملفات تشغيلية إضافية لمنظومة AppSheet — مراجعة Drive بتاريخ 2 ديسمبر 2026
+
+عُثر على ملفات إضافية بعنوان تقييم المعلم، المواعيد، استئذانات الطلاب، النقاط قرآن، الطلاب، الموجهون، اختبارات النساء وDB_HARAM. في ملف المواعيد: أكثر من 3 آلاف سجل موعد بمعرّف طالب، وأكثر من 17 ألف سجل في إرشيف الاختبارات. في ملف النقاط قرآن: أكثر من 8 آلاف سجل حصاد بمعرّف حلقة. في ملف الطلاب: أكثر من 21 ألف سجل بمعرّف طالب. قُرئت الأعمدة الأولى لهذه الأوراق واستُبعدت العناوين والفراغات.
+
+هذه مؤشرات مستقلة لكل ورقة؛ لا تُضاف إلى القاعدة المركزية لأن النسخ الاحتياطية والأرشيف قد تتداخل. بقية الملفات روجعت على مستوى البنية ولم تُستكمل أعداد سجلاتها. المطابقة الكاملة لأسماء المصادر من وثائق AppSheet الأصلية لم تُستكمل؛ الملفات مرتبطة بمجلدات التطبيقات أو بنتائج البحث، لا إثبات ربط مباشر لكل ورقة. لا تُنشر الروابط الداخلية أو بيانات الأفراد.
+
+عند عرض هذه الأعداد استخدم صيغة «أكثر من» فقط، مع تعريف نوع السجل. لا تجمع أوراق البيانات والنسخ الاحتياطية أو تحول السجلات إلى عدد أفراد أو مستخدمين.
 
 ## 5. فجوات التوثيق
 
