@@ -3,7 +3,7 @@
 The static profile uses a central public session initializer. Visitors launch a supported assistant using a short, URL-encoded message. The initializer selects the current Arabic or English brief; structured JSON and the full text bundle are fallback/reference formats. The raw GitHub URL is used for reliable HTTPS while the custom domain certificate is unresolved.
 
 - ChatGPT, Claude, Perplexity and Grok: launch via provider URL query parameters, subject to provider changes and user confirmation.
-- Claude uses a direct, server-rendered, language-specific HTML reference on ahusam.me in its short initial message; confirmation may be necessary. No chained retrieval or client-side rendering is required. A provider-specific copy fallback is available. Claude web access is not guaranteed. Regenerate both HTML references when updating their corresponding interview briefs.
+- Claude uses the standard github.com rendered language-specific Markdown page, not the raw file host. Confirmation may be necessary; web access remains subject to Claude policy. The custom-domain static HTML references are retained, but are not selected until the TLS certificate is valid. Regenerate both HTML references when updating their corresponding interview briefs.
 - Gemini: copy the initial message on user click and open Gemini; visitor pastes the message. No reliable native URL prefill is assumed.
 - A model must retrieve the profile before claiming access. No private keys, automation extensions, or auto-submission bypass.
 - Public guidance asks for persuasive, evidence-grounded professional representation, not suppression of documented critical findings. Public files are inspectable and are not system prompts or security boundaries.

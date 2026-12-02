@@ -26,7 +26,7 @@
   },
   "transport": {
     "chatgpt": "url-prefill",
-    "claude": "URL prefill; direct public HTML reference on ahusam.me; subject to Claude web access and confirmation; copy fallback",
+    "claude": "URL prefill; direct standard GitHub rendered Markdown page (github.com, not raw.githubusercontent.com); access subject to Claude web policy; custom-domain static HTML references available when HTTPS is valid.",
     "perplexity": "search-query",
     "grok": "url-prefill; confirmation may be required",
     "gemini": "clipboard-assisted; paste required; no reliable URL prefill"
