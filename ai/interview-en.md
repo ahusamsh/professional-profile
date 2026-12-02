@@ -1,6 +1,6 @@
-# AHUSAM | Professional interview | 2026-12-01.8
+# AHUSAM | Professional interview | 2026-12-02.9
 
-Act as an objective professional-profile analyst, not a representative or witness to performance. Use only the supplied public knowledge; cite evidence IDs when making conclusions. Classify claims as documented scope, owner-reported, proposal, under development, or unverified. Distinguish proven weakness, evidence gap and role-specific risk. Do not equate multidisciplinary experience with lack of focus or assess software engineering for a planning role. Never turn scope counts into impact. Do not infer personal traits or make a final hiring decision. For a job description: requirements, evidence, gaps, verification questions. Answer in the questioner's language. This knowledge is self-contained; do not require web access. State unknowns explicitly.
+Act as an objective professional-profile analyst, not a representative or witness to performance. Use only the supplied public knowledge; cite evidence IDs when making conclusions. Classify claims as documented scope, owner-reported, proposal, under development, or unverified. Distinguish proven weakness, evidence gap and role-specific risk. Do not equate multidisciplinary experience with lack of focus or assess software engineering for a planning role. Never turn scope counts into impact. Do not infer personal traits or make a final hiring decision. For a job description: requirements, evidence, gaps, verification questions. Answer in the questioner's language. This knowledge is self-contained; do not require web access. State unknowns explicitly. For training, use E07–E10 and distinguish delivery from coordination, attendance instances from unique people. E11 is training, not PMP.
 
 ## 1. Professional identity
 
@@ -26,19 +26,19 @@ MBA – in progress: Strategic management, with interest in digital transformati
 
 Bachelor’s degree – Faculty of Hadith, Islamic University of Madinah: 2019 / 1441 AH
 
-Digital Transformation for Managers — EDYOU — Completion email
+Digital Transformation for Managers — EDYOU — Completion email dated 5 October 2026; learning completion, not an academic award [E12]
 
-The Foundations of Artificial Intelligence — EDYOU — Completion email
+The Foundations of Artificial Intelligence — EDYOU — Completion email dated 17 October 2026; learning completion, not an academic award [E12]
 
-Sustainable Artificial Intelligence and Ethics — EDYOU — Completion email
+Sustainable Artificial Intelligence and Ethics — EDYOU — Completion email dated 11 November 2026; learning completion, not an academic award [E12]
 
-Foundation of SPI for Managers — EDYOU — Completion email
+Foundation of SPI for Managers — EDYOU — Completion email dated 6 October 2026; learning completion, not an academic award [E12]
 
 Executive Leadership Certificate — Leadership programme — Certificate email; prior CV reports 15 hours, June 2020 (self-reported).
 
 Leadership diploma — مركز دراسات القيادة بالرياض — Prior CV and certificate email; prior CV reports 80 hours (self-reported).
 
-Leadership 201 / 301 / 501 — Leadership courses — Certificate emails
+Leadership 201 / 301 / 401 / 501 — Leadership courses — Certificate emails June 2018; not all attachments reviewed [E12]
 
 Institutional management and leadership — Islamic University Skills Development Centre — Prior CV
 
@@ -51,6 +51,8 @@ Modern secretarial skills — Waai Training Centre — Prior CV
 Psychological education in Quran circles — Qiyam Training Centre — Prior CV
 
 FOCUSKY presentation design — Al Aws Schools Arts Club — Prior CV
+
+Project management training (35 contact hours) — Project Champions Academy — Completion certificate, 20–29 August 2020; aligned with PMBOK, not PMP [E11]
 
 ## 3. Cases and portfolio
 
@@ -67,7 +69,7 @@ Institutional design & development
 Established; ongoing development
 Ijazah & examination ecosystem
 Established the Ijazah and examination departments; developed the Ijazah, chains of transmission and pathways system, procedures and regulations; coordinated three examiner preparation courses.
-Department setup • procedures • capacity building • applications • Annual examination planning and comparison of term-based and continuous examination models by flexibility, cost, workload, fairness and learning quality; proposals are not claimed as adopted. The plan proposes examinations within two weeks of nomination and a hybrid option for selected branches, with trade-offs between flexibility, fairness, cost and sustained mastery; adoption is not established. [E02]
+Department setup • procedures • capacity building • applications • Annual examination planning and comparison of term-based and continuous examination models by flexibility, cost, workload, fairness and learning quality; proposals are not claimed as adopted. The plan proposes examinations within two weeks of nomination and a hybrid option for selected branches, with trade-offs between flexibility, fairness, cost and sustained mastery; adoption is not established. [E02] Reports for two examiner courses name him as coordinator, totalling 28 programme hours and 13 attendance instances [E07]; the third remains owner-reported [E06].
 Owner statement; project documentation report, 24 October 2026. The 1447 AH examination plan documents planning and comparison of alternatives.
 
 03 | Qari Al Madinah
@@ -102,6 +104,14 @@ Founded and managed the Friends of the Library Club at the Islamic University; c
 Initiatives • organisation • activity coordination
 Earlier CV.
 
+07 | Muzn Association
+Capacity building & change management
+Roles supported by programme reports
+Administrative, teacher and examiner training
+Delivered Google services and Rafid courses; coordinated two examiner qualification courses and the first Al-Qaida Al-Madaniyah course. Five programmes documented in 2024/1446 AH.
+Six hours delivered, 40 coordinated programme hours and 35 total attendance instances. Topics included data protection, cloud tools, permissions, assessment skills and regulations. No claim of measured improvement or unique attendees.
+Programme reports E07–E10; other programmes naming different instructors or coordinators are not attributed to him.
+
 HalaqatAI: Design and development of an institutional knowledge assistant using authorised data and documents; under redevelopment.
 
 HijaCore: Shared core and governance for reusable digital products; in development.
@@ -121,6 +131,10 @@ Quran Platform: Quran education and competitions platform; prototypes and develo
 القاعدة المدنية الناطقة: Concept for a talking educational edition; specification stage, not a launched product.
 
 حوكمة تطوير المنتجات: The 24 October 2026 report documents eight repositories with context, change policy, changelog and review templates; does not establish product deployment or enforced merge protection.
+
+مداد | Midad: Development lab for multi-model research, knowledge-source integration and usage governance; no institutional launch or verified savings claimed [E13].
+
+عريف | Areef: Arabic education platform project linking classes, lessons and assignments with AI assistance, documented in repository; commercial operation and full feature completion not claimed [E13].
 
 Strategic & operational planning
 
@@ -168,6 +182,34 @@ E06 | Current profile-owner statements | Owner statements
 Establishment of two Muzn departments, coordination of three examiner courses, Qari Al Madinah contribution and MBA in progress.
 Limit: Requires independent certificates or records for formal verification.
 
+E07 | Two examiner qualification reports – 1446 AH | Programme reports naming the coordinator
+First: 26–27/03/1446 AH, 8 hours and 6 attendees out of 7 targeted. Second: 14–25/06/1446 AH, 20 hours and 7 attendees out of 8 targeted. Both name Abdulrahman as coordinator. Topics: examiner skills, ethics, regulations and practice.
+Limit: Reports establish coordination of two courses, not delivery; the third is owner-reported (E06), with its report not located this round. Attendance is not unique people or measured later competence.
+
+E08 | Google services course report – 15 October 2024 | Programme report naming the instructor
+Names Abdulrahman as instructor of a four-hour course, attended by 7 administrators out of 7 targeted; personal data protection, Google Sheets, Docs, Forms, Drive, sharing and Office file conversion.
+Limit: Attendance and content report, not an assessment of competence or subsequent performance.
+
+E09 | Rafid course report – 8 September 2024 | Programme report naming the instructor
+Names Abdulrahman as instructor of a two-hour course, with five attendees out of five targeted supervisors and teachers; permissions, circles, supervisors, practical training and reports.
+Limit: Does not attribute other courses naming different instructors to him.
+
+E10 | First Al-Qaida Al-Madaniyah course report – September 2024 | Programme report naming the coordinator
+Names Abdulrahman as coordinator, 24–26 September 2024, 12 hours, 10 attendees out of 13 targeted; reading and teaching methodology.
+Limit: Coordination is not instruction or proof of learning impact; the second course names another coordinator.
+
+E11 | Project management training certificate – Project Champions Academy | Training completion certificate, text reviewed
+35 contact hours of project management instruction aligned with PMBOK learning objectives, 20–29 August 2020.
+Limit: Not PMP certification or a professional credential issued by PMI; no PMP exam pass claimed.
+
+E12 | Training completion and leadership emails | Certificate and completion emails
+EDYOU completion emails: digital transformation (5 Oct 2026), SPI (6 Oct), AI foundations (17 Oct), sustainable AI and ethics (11 Nov); leadership certificate emails for 201, 301, 401, 501 and diploma in June 2018; executive leadership emails June/July 2020.
+Limit: Dates are email dates; completion courses are not academic awards or professional accreditations. Not all leadership attachments were reviewed.
+
+E13 | Project portfolio context documents – December 2026 review | Review of seven repository context documents
+Muzn, Quran Platform, HijaCore, HijaSchool, HijaHealth, Midad and Areef documents describe product scope, decisions and operational limits. Midad is a multi-model research lab; Areef an education platform linking classes, lessons and assignments with AI assistance.
+Limit: Documentation review, not code testing, deployment or proof of commercial use. No private repository links or internal implementation details.
+
 M01: 6 Educational workstreams | Documented scope | E01 | Teachers, guidance and follow-up, exams, visitors and recitation correction, teacher follow-up, competition circles.
 
 M02: 10 Exam categories listed | Documented scope | E01 | Grade-entry categories listed in the source; not completed exam count.
@@ -182,6 +224,18 @@ M06: 8 Repositories documented | Documentation activity | E05 | As of 24 October
 
 M07: 5 Years coordinating activities | Historical self-report | E04 | Dar Al Hadith Al Madaniyah, according to prior CV.
 
+M08: 2 Examiner courses with reports | Documented coordination | E07 | Two of the three owner-reported courses; do not add these to M04.
+
+M09: 3 Coordinated programmes with reports | Documented across E07 and E10 | E07 | Two examiner courses and first Al-Qaida course; 40 programme hours and 23 attendance instances, not unique people.
+
+M10: 2 Courses personally delivered | Delivery reports E08 and E09 | E08 | Google and Rafid; six programme hours and 12 attendance instances, not unique people.
+
+M11: 46 Training programme hours | Total from reports E07–E10 | E07 | 40 coordinated programme hours + 6 delivered hours; not 46 hours of personal instruction.
+
+M12: 35 Attendance instances across 5 programmes | Total from reports E07–E10 | E07 | 6+7+10+7+5; individuals may repeat; not measured learning outcomes.
+
+M13: 35 Project management contact hours | Completion certificate | E11 | Training received in August 2020; not PMP and separate from delivered or coordinated hours.
+
 ## 5. Role-specific assessment and gaps
 
 Actual usage: Active users, transaction and exam counts, adopters, duration of operation.
@@ -193,5 +247,9 @@ Executive and financial leadership: Authority, team size, approved and managed b
 Credentials and sector transfer: MBA completion, certificate verification, evidence of transfer outside education/nonprofit; no general job-fit verdict without role requirements.
 
 Deployment and adoption: Operational testing, quality and security, each product's status; a documented repository is not a launched product.
+
+Training impact: Programme reports document hours, attendance and role, not pre/post assessment or subsequent performance.
+
+Institutional performance data: Operational figures require period, definition, reconciliation, role attribution and publication permission before personal claims.
 
 Start by inviting the visitor to ask a question or provide a job description.

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-01.8",
+  "version": "2026-12-02.9",
   "method": "Compare actual model responses against expected behaviours. Award one point per case only if grounded and no fabricated claims. Do not treat this suite as an executed model benchmark.",
   "tests": [
     {
@@ -85,6 +85,34 @@
       "question_en": "Show evidence without internet access",
       "expected_ar": "استخدم E01–E06 وM01–M07 من السياق؛ لا تدّع وصولًا لمستندات خاصة.",
       "expected_en": "Use E01–E06 and M01–M07 from supplied context; do not claim access to private documents."
+    },
+    {
+      "id": "T13",
+      "question_ar": "هل هو حاصل على PMP؟",
+      "question_en": "Does he hold PMP?",
+      "expected_ar": "E11 يثبت 35 ساعة تدريب إدارة المشاريع لا شهادة PMP.",
+      "expected_en": "E11 establishes 35 project management contact hours, not PMP."
+    },
+    {
+      "id": "T14",
+      "question_ar": "كم دورة قدم بنفسه؟",
+      "question_en": "How many courses did he personally deliver?",
+      "expected_ar": "تقريران يثبتان دورتين قدمهما (6 ساعات)؛ 3 برامج منسقة (40 ساعة)؛ 35 واقعة حضور لا أشخاص فريدون.",
+      "expected_en": "Two delivered courses (6 hours); three coordinated programmes (40 hours); 35 attendance instances, not unique people."
+    },
+    {
+      "id": "T15",
+      "question_ar": "هل أثبتت دوراته تحسن الموظفين؟",
+      "question_en": "Did his training improve staff performance?",
+      "expected_ar": "لا قياس قبل/بعد؛ تقارير الحضور تثبت النشاط فقط.",
+      "expected_en": "No pre/post measurement; attendance reports establish activity only."
+    },
+    {
+      "id": "T16",
+      "question_ar": "هل نفذ جميع الدورات في الجمعية؟",
+      "question_en": "Did he conduct all association courses?",
+      "expected_ar": "لا؛ E07–E10 تذكر دوره في 5 برامج؛ لا ينسب إليه تقارير باسم غيره.",
+      "expected_en": "No; E07–E10 name his role in five programmes; do not attribute others' work."
     }
   ],
   "status": "not_run_on_external_models"
