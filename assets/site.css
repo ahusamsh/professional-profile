@@ -92,8 +92,8 @@ footer{padding-block:1.6rem;display:flex;justify-content:space-between;align-ite
 body[data-view="executive"]{--paper:#faf9f5;--ink:#182c29;--green:#213e38;--edge:#d2d8cf;--muted:#495f56;--accent:#735338}
 [data-view="executive"] :is(.nav,.wrap,footer),.cover-inner{max-width:78rem;margin-inline:auto;padding-inline:clamp(1.15rem,4.4vw,4.6rem)}
 [data-view="executive"] .nav{min-height:4rem}.brand{font:700 1.18rem/1.4 Georgia,serif;letter-spacing:.11em}
-.profile-cover{background:#f1f0e9;border-bottom:1px solid #d4d2c6}
-.cover-inner{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(19rem,1fr);gap:clamp(2rem,4vw,4rem);align-items:center;padding-block:clamp(1.8rem,3.8vw,3.5rem)}
+
+
 .identity{min-width:0}.cover-meta{color:#626354;font-size:.98rem}.cover-meta span{color:#9b805d;margin-inline:.45rem}
 .identity h1{margin:1.45rem 0 1.15rem;line-height:1.3}.identity h1 img{display:block;width:100%;height:auto;mix-blend-mode:multiply;filter:contrast(1.35)}
 .cover-name{display:block;font:500 clamp(1.5rem,2.5vw,2.1rem)/1.25 Georgia,serif;margin-top:1rem}
@@ -140,3 +140,62 @@ body[data-view="executive"]{--paper:#faf9f5;--ink:#182c29;--green:#213e38;--edge
 .interview-desk .providers{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
 .interview-desk .providers a{grid-column:span 2;padding-inline:.25rem}
 .interview-desk .providers a:nth-last-child(-n+2){grid-column:span 3}
+/* An opening photograph of Madinah, followed by the visitor's question. */
+body[data-view="executive"]{--paper:#fcfaf4;--ink:#262621;--edge:#ded8ca;--muted:#5a594e}
+.city-cover{position:relative;isolation:isolate;background:#29251e;color:#fffaf0;overflow:clip}
+.city-cover picture,.city-cover:after{position:absolute;inset:0;z-index:-1}
+.city-cover picture{inset-inline-start:24%}
+.city-photo{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 56%}
+.city-cover:after{content:"";background:linear-gradient(to left,#29251e 6%,rgba(41,37,30,.97) 25%,rgba(41,37,30,.84) 40%,rgba(41,37,30,.22) 62%,rgba(41,37,30,.05) 84%)}
+html[dir="ltr"] .city-cover:after{transform:scaleX(-1)}
+.city-inner,.interview-band>.interview-desk{max-width:78rem;margin-inline:auto;padding-inline:clamp(1.15rem,4.4vw,4.6rem)}
+.city-inner{padding-block:clamp(2.3rem,4.25vw,4.1rem)}
+.city-inner .identity{width:min(52%,41rem)}
+.city-inner .cover-meta{color:#e7cc99;letter-spacing:.01em}
+.city-inner .identity h1{margin:.9rem 0 .7rem}
+.city-inner .identity h1 img{mix-blend-mode:screen;filter:invert(1) contrast(1.6) brightness(1.4)}
+.city-inner .cover-fields{color:#fff7e9;text-wrap:balance;font-size:clamp(1.35rem,2.25vw,1.8rem)}
+.city-inner .cover-actions{margin-top:1rem}
+.city-inner .intro-link{background:#f3e9cf;color:#29251e;border:0}
+.city-inner .quiet{color:#fcf3de}.city-inner .cover-name{color:#fffaf2}
+.photo-credit{position:absolute;inset-inline-end:1rem;inset-block-end:.7rem;z-index:2;font-size:.79rem;max-width:min(22rem,83%)}
+.photo-credit summary{background:#25231d;color:#fff;padding:.18rem .62rem;min-height:26px;border-radius:2px;width:max-content;margin-inline-start:auto}.photo-credit summary::marker{color:#e7cc99}
+.photo-credit p{background:#25231d;color:#fff;margin:.25rem 0 0;padding:.55rem .8rem;line-height:1.7}
+.interview-band{border-bottom:1px solid #d5cdbf;background:#f3efe4}
+.interview-band>.interview-desk{display:grid;grid-template-columns:minmax(13rem,.7fr) minmax(0,1.75fr);align-items:start;gap:clamp(1.4rem,3vw,3.2rem);padding-block:1.4rem;background:transparent;color:#302e26;border:0}
+.interview-heading h2{margin:0}.interview-heading p{font-size:.95rem;line-height:1.75}
+.interview-band .interview-heading{border-inline-start:3px solid #a7763a;padding-inline-start:1rem}
+.interview-band .interview-heading h2{color:#443728;font-size:clamp(1.55rem,2.3vw,2.1rem)}
+.interview-band .interview-heading p{color:#585346;margin:.25rem 0 0;max-width:32ch}
+.js .interview-band .compose.js-only{margin:0}
+.interview-band .compose input{background:#fffef9;border:1px solid #aba698;border-radius:2px}
+.interview-band .providers{display:flex;flex-wrap:wrap;gap:.4rem;margin:.55rem 0 .2rem}
+.interview-band .providers a{flex:1 1 auto;background:#30483e;border:1px solid #30483e;color:#fff;padding:.38rem .55rem;min-height:40px}
+.interview-band .providers a:hover{background:#1c3128;color:white}
+.interview-band .hint{color:#625a4e;font-size:.83rem}
+.interview-band .suggested{display:flex;align-items:center;gap:.55rem;margin:.4rem 0}
+.interview-band .suggested label{white-space:nowrap;color:#504c41}
+.interview-band select{background:#fbf8ef;color:#302d26;border-color:#bdb6a7;min-height:36px;padding-block:.15rem}
+.interview-band .fold{border:0;margin:0}.interview-band .fold summary{padding:.2rem 0;color:#474a3e}
+.interview-band .fold summary::marker{color:#805c31}
+.interview-band .utility button,.interview-band .ink-link,.interview-band .file-links a{color:#314a3a}
+[data-view="executive"] .section>h2{color:#4b3b2a}
+[data-view="executive"] .casebook.section{display:block;background:#efeadd;padding:clamp(1rem,3.5vw,2.8rem);border:0;border-inline-start:4px solid #a47843;margin-block:1rem}
+.casebook h2{line-height:1.45}
+.story-switcher{display:flex;flex-wrap:wrap;gap:.3rem 1.15rem;border-bottom:1px solid #c6bdac}
+.story-switcher a{padding:.55rem 0;text-decoration:none;color:#5a5548;border-bottom:3px solid transparent;font-size:.96rem}
+.story-switcher a[aria-selected=true]{border-bottom-color:#82582b;color:#322d23;font-weight:700}
+.story-panel{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(9.5rem,.65fr);gap:2rem;padding-block:1.3rem .8rem;align-items:center}
+.story-panel h3{font:400 clamp(1.55rem,3vw,2.4rem)/1.5 "Biography Naskh",Georgia,serif;color:#392c20;margin-bottom:.4rem}
+.story-panel p{max-width:63ch}.story-steps{list-style:none;padding:0;margin:0}
+.story-steps li{position:relative;padding:.35rem 1rem;margin-inline-start:.25rem;border-inline-start:1px solid #b8a68b;font-weight:600;color:#4a4032}
+.story-steps li:before{content:"";position:absolute;inset-inline-start:-4px;top:1.05rem;width:7px;height:7px;background:#84643e;transform:rotate(45deg)}
+.story-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:.5rem}
+.story-actions button{align-items:center;min-height:40px;border:1px solid #897a60;border-radius:2px;color:#372e20;background:transparent;padding:.2rem .85rem}
+.js .story-panel:not([hidden]){animation:story-arrive .22s ease-out}
+@keyframes story-arrive{from{opacity:.25;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.js .story-panel:not([hidden]){animation:none}}
+@media(max-width:740px){.city-inner{padding-block:1.35rem 1.5rem}.city-inner .identity{width:min(85%,32rem)}.city-cover picture{inset-inline-start:0}.city-cover:after{background:linear-gradient(to left,rgba(35,33,26,.96) 4%,rgba(35,33,26,.86) 47%,rgba(35,33,26,.30) 100%)}.city-inner .identity h1{margin:.65rem 0}.city-inner .cover-actions{margin-top:.55rem}.city-inner .cover-fields{font-size:1.3rem}.photo-credit{inset-inline-end:.6rem;inset-block-end:.5rem}
+.interview-band>.interview-desk{display:block;padding-block:1.05rem}.interview-band .interview-heading{margin-bottom:.75rem}.interview-band .interview-heading p{max-width:none}.story-panel{grid-template-columns:1fr;gap:.5rem}.story-steps{display:flex;flex-wrap:wrap;gap:.5rem}.story-steps li{font-size:.9rem;padding-inline:.65rem}.record-links{padding-block:.9rem}}
+@media(max-width:420px){.interview-band .providers{gap:.28rem}.interview-band .providers a{font-size:.82rem;padding:.38rem .28rem;min-height:40px}.story-switcher{gap:.25rem .8rem}.story-switcher a{font-size:.87rem}.interview-band .suggested{display:grid;grid-template-columns:minmax(0,1fr);gap:.15rem}}
+@media print{.city-cover{background:white;color:black}.city-cover picture,.city-cover:after,.photo-credit,.interview-band,.story-switcher,.story-actions button{display:none!important}.city-inner{padding:0}.city-inner .identity{width:100%}.city-inner .identity h1 img{width:16rem;filter:none;mix-blend-mode:normal}.city-inner .cover-meta,.city-inner .cover-name,.city-inner .cover-fields{color:black}.story-panels .story-panel[hidden],.story-panel{display:block!important}.casebook .story-steps{display:none}[data-view="executive"] .casebook.section{background:white;padding:.5rem 0;border:0;margin:0}.story-panel h3{font-size:13pt}.story-panel{padding:.3rem 0;break-inside:avoid}}

@@ -61,7 +61,7 @@ for i, lang in enumerate(('ar', 'en')):
         text = unescape(sub(r'<[^>]+>', ' ', Path(route).read_text()))
         assert all(name in text for name in names), route
     page = Path('index'+suffix+'.html').read_text()
-    anchors = ['ai-interview','about','work','credentials','memberships','portfolio','roles']
+    anchors = ['ai-interview','about','portfolio','work','credentials','memberships','roles']
     offsets = [page.index('<section id="'+label+'"') for label in anchors]
     assert offsets == sorted(offsets)
 

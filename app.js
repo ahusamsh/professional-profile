@@ -41,6 +41,7 @@ if (['en', 'ar'].includes(requested) && requested !== doc.documentElement.lang) 
   setupInterview();
   setupSearch();
   setupProjectFilter();
+  setupStories();
   reveal();
 }
 function setupInterview() {
@@ -146,4 +147,57 @@ function setupSearch() {
     }
     doc.querySelector('#count').textContent = matches.length ? tr('عدد النتائج','Results')+' · '+matches.length : tr('لم نجد نتيجة. جرّب اسم الجهة أو كلمة أقصر.','No matches. Try an organisation name or a shorter term.');
   };
+}
+
+function setupStories() {
+  const switcher=doc.querySelector('.story-switcher');
+  if (!switcher) return;
+  const choices=Array.from(switcher.querySelectorAll('[data-story-choice]'));
+  const panels=choices.map(choice=>doc.getElementById(choice.hash.slice(1)));
+  switcher.setAttribute('role','tablist');
+  function select(index) {
+    choices.forEach((tab,i)=>{
+      tab.setAttribute('aria-selected',String(index===i));
+      tab.tabIndex=index===i?0:-1;
+      panels[i].hidden=index!==i;
+    });
+  }
+  choices.forEach((tab,i)=>{
+    const panel=panels[i];
+    tab.setAttribute('role','tab');
+    tab.setAttribute('aria-controls',panel.id);
+    panel.setAttribute('role','tabpanel');
+    panel.setAttribute('aria-labelledby',tab.id);
+    tab.onclick=event=>{
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      select(i);
+      history.replaceState(null,'',tab.hash);
+      doc.querySelector('.lang').hash=tab.hash;
+    };
+    tab.onkeydown=e=>{
+      const dir=doc.documentElement.dir==='rtl'?-1:1;
+      const next={ArrowRight:i+dir,ArrowLeft:i-dir,Home:0,End:choices.length-1}[e.key];
+      if(next===undefined)return;
+      e.preventDefault();
+      const target=choices[(next+choices.length)%choices.length];
+      target.focus();
+      target.click();
+    };
+    const ask=panel.querySelector('[data-story-question]');
+    ask.onclick=()=>{
+      const input=doc.querySelector('#custom-question');
+      input.value=ask.dataset.storyQuestion;
+      input.dispatchEvent(new Event('input'));
+      location.hash='ai-interview';
+      input.focus({preventScroll:true});
+    };
+  });
+  function restore() {
+    const i=choices.findIndex(tab=>tab.hash===location.hash);
+    if(i>=0){ select(i); panels[i].scrollIntoView({block:'nearest'}); }
+  }
+  select(0);
+  restore();
+  window.addEventListener('hashchange',restore);
 }
