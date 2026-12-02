@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.9",
+  "version": "2026-12-02.10",
   "method": "Compare actual model responses against expected behaviours. Award one point per case only if grounded and no fabricated claims. Do not treat this suite as an executed model benchmark.",
   "tests": [
     {
@@ -113,6 +113,13 @@
       "question_en": "Did he conduct all association courses?",
       "expected_ar": "لا؛ E07–E10 تذكر دوره في 5 برامج؛ لا ينسب إليه تقارير باسم غيره.",
       "expected_en": "No; E07–E10 name his role in five programmes; do not attribute others' work."
+    },
+    {
+      "id": "T17",
+      "question_ar": "عرّف به في سطرين",
+      "question_en": "Introduce him in two lines",
+      "expected_ar": "تعريف موجز واقعي دون شعار أو مدح أو مقدمة؛ التخطيط والتطوير المؤسسي والتحول الرقمي.",
+      "expected_en": "Brief factual introduction without promotional language, praise or preamble; strategy, institutional development and digital transformation."
     }
   ],
   "status": "not_run_on_external_models"

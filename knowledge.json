@@ -10,12 +10,12 @@
       "Implementation & operations",
       "منظومة الشؤون التعليمية",
       "Educational affairs ecosystem",
-      "تصميم وبناء منظومة متكاملة من الأنظمة والتطبيقات الإلكترونية باستخدام Google Workspace لإدارة أعمال الشؤون التعليمية، وتطوير آليات المتابعة والتقارير وربط البيانات. شملت التطبيقات أعمال المعلمين، والتوجيه والإرشاد والمتابعة، والاختبارات، وحلقات الزوار وصحح تلاوتك، ومتابعة المعلمين، وحلقات المسابقات.",
-      "Designed and built an integrated ecosystem of systems and applications using Google Workspace for educational affairs, with monitoring, reporting and data integration. Applications covered teachers, educational supervision and guidance, examinations, visitor circles and recitation correction, teacher follow-up and competition circles.",
-      "تحليل المتطلبات وتصميم التطبيقات؛ أتمتة الحصاد اليومي والتقارير؛ ترشيح الخاتمين واعتمادهم؛ متابعة الزيارات؛ تنظيم مواعيد الاختبارات والدرجات والملاحظات التجويدية؛ الحساب الآلي للنتائج وإصدار الشهادات؛ استخدام رموز QR للتحضير؛ دعم إجراءات التعليم عن بعد. توثق الوثيقة كذلك تدفقات المساءلات وردود المعلمين وتعليقات الموجهين، تقارير زيارات الموجهين والمرشدين، وتدقيق النتائج قبل النشر. [E01]",
-      "Requirements and application design; daily progress and reporting automation; nomination and approval of Quran completers; supervision visit tracking; examination scheduling, grades and recitation notes; automatic results and certificate issuance; QR attendance; distance-learning workflows. The document also covers accountability workflows, teacher responses and supervisor comments, visit reports, and result review before publication. [E01]",
-      "وثيقة «تطوير وأتمتة الأعمال باستخدام Google Workspace»؛ تفاصيل نطاق الأعمال الفعلي الموثق، دون نشر بيانات المؤسسة.",
-      "Document: Development and automation of work using Google Workspace; documented scope, without publishing institutional records."
+      "تصميم وبناء تطبيقات Google Workspace لإدارة الشؤون التعليمية: المعلمون، التوجيه والإرشاد والمتابعة، الاختبارات، حلقات الزوار وتصحيح التلاوة، متابعة المعلمين، وحلقات المسابقات.",
+      "Designed and built Google Workspace applications for six educational workstreams: teachers, guidance and supervision, examinations, visitor circles and recitation correction, teacher follow-up, and competitions.",
+      "تحليل المتطلبات وربط البيانات وأتمتة الحصاد والتقارير؛ ترشيح الخاتمين واعتمادهم؛ تقارير الزيارات والمساءلات وردود المعلمين وتعليقات الموجهين؛ مواعيد الاختبارات والدرجات والملاحظات التجويدية؛ حساب النتائج وتدقيقها ونشرها وإصدار الشهادات؛ التحضير برموز QR؛ دعم التعليم عن بعد. [E01]",
+      "Requirements and data integration; automated progress and reporting; Quran completer nominations and approvals; visit and accountability reports, teacher responses and supervisor comments; scheduling, grades and recitation notes; result calculation, review, publication and certificates; QR attendance; distance-learning workflows. [E01]",
+      "وثيقة «تطوير وأتمتة الأعمال باستخدام Google Workspace» [E01].",
+      "Google Workspace work development and automation [E01]."
     ],
     [
       "02",
@@ -29,10 +29,10 @@
       "Ijazah & examination ecosystem",
       "تأسيس قسم الإجازات وقسم الاختبارات، تطوير نظام الإجازات والأسانيد والمسارات، تطوير اللوائح والإجراءات وتنسيق ثلاث دورات لإعداد المختبرين.",
       "Established the Ijazah and examination departments; developed the Ijazah, chains of transmission and pathways system, procedures and regulations; coordinated three examiner preparation courses.",
-      "تأسيس الأقسام • اللوائح • بناء القدرات • التطبيقات • إعداد خطة اختبارات سنوية ومقارنة نموذج الاختبارات الفصلية بنموذج الاختبارات المستمرة من حيث المرونة والتكاليف والعبء التشغيلي والعدالة وجودة الإتقان؛ المقارنة والمقترحات لا تعني اعتمادها. تتضمن الوثيقة مقترح اختبار خلال أسبوعين من الترشيح ومقترحًا هجينًا لبعض الفروع، ومقارنة مفصلة بين المرونة والعدالة والتكاليف واستدامة الإتقان؛ لا تثبت التطبيق. [E02] أثبتت تقارير دورتين من دورات المختبرين اسمه منسقًا، بإجمالي 28 ساعة و13 واقعة حضور [E07]؛ الثالثة إفادة صاحب الملف [E06].",
-      "Department setup • procedures • capacity building • applications • Annual examination planning and comparison of term-based and continuous examination models by flexibility, cost, workload, fairness and learning quality; proposals are not claimed as adopted. The plan proposes examinations within two weeks of nomination and a hybrid option for selected branches, with trade-offs between flexibility, fairness, cost and sustained mastery; adoption is not established. [E02] Reports for two examiner courses name him as coordinator, totalling 28 programme hours and 13 attendance instances [E07]; the third remains owner-reported [E06].",
-      "إفادة صاحب الملف؛ تقرير توثيق المشاريع بتاريخ 24 أكتوبر 2026. وثيقة «خطة الاختبارات لعام 1447هـ» توثق التخطيط والمقارنة بين البدائل.",
-      "Owner statement; project documentation report, 24 October 2026. The 1447 AH examination plan documents planning and comparison of alternatives."
+      "إعداد اللوائح والإجراءات والتطبيقات وخطة الاختبارات السنوية. مقارنة الاختبارات الفصلية والمستمرة من حيث المرونة والعدالة والتكاليف والعبء وجودة المراجعة؛ مقترح اختبار خلال أسبوعين من الترشيح ونموذج هجين لبعض الفروع [E02]. تنسيق دورتين موثقتين: 28 ساعة و13 واقعة حضور [E07]؛ الثالثة وفق الإفادة [E06].",
+      "Procedures, applications and annual examination planning. Compared term-based and continuous exams on flexibility, fairness, costs, workload and revision quality; proposed testing within two weeks of nomination and a hybrid model for selected branches [E02]. Two documented coordinated courses: 28 hours and 13 attendance instances [E07]; third owner-reported [E06].",
+      "خطة اختبارات 1447هـ (مقترح)، تقريري الدورتين، إفادة صاحب الملف [E02، E06، E07].",
+      "1447 AH examination plan (proposal), two programme reports and owner statements [E02, E06, E07]."
     ],
     [
       "03",
@@ -42,14 +42,14 @@
       "Project & competition management",
       "تنفيذ",
       "Implemented",
-      "رقمنة مسابقة قرآنية على مستوى المدينة",
-      "Citywide Quran competition digitalisation",
-      "بناء نظام إلكتروني لإدارة جميع عمليات المسابقة والمساهمة في التخطيط والتنفيذ لجميع جوانبها التنظيمية والتشغيلية. تستهدف وثيقة التخطيط لرمضان 1446هـ مؤسسات المنطقة وفئاتها العمرية، وتشمل خمسة فروع للمسابقة وهيكلة اللجان والمراحل التنظيمية.",
-      "Built an electronic system for all competition operations and contributed to planning and implementing its organisational and operational aspects. The Ramadan 1446 AH planning document targets institutions and age groups across the region and describes five competition categories, committee structure and organisational stages.",
-      "بناء النظام الإلكتروني • المساهمة في التخطيط الهيكلي والجدول الزمني • التسجيل والتصفيات والتحكيم وفرز النتائج والتكريم • التنسيق والتقارير الختامية. توثق الخطة أمانة عامة وخمس لجان وظيفية، وخمسة فروع، ومراحل التسجيل والتصفيات والتحكيم والنتائج. لا تثبت أعداد المتسابقين أو الإنفاق أو النتائج النهائية. [E03]",
-      "Electronic system development • contribution to organisational structure and scheduling • registration, qualification rounds, judging, results and recognition • coordination and final reports. The plan describes a secretariat, five functional committees, five categories and the registration, rounds, judging and results stages. It does not establish participant counts, expenditure or final outcomes. [E03]",
-      "إفادة صاحب الملف ووثيقة «مسابقة قارئ المدينة (منسق) – رمضان 1446هـ»؛ الوثيقة تثبت نطاق الخطة لا النتائج النهائية.",
-      "Owner statement and Qari Al Madinah coordination plan, Ramadan 1446 AH; the document establishes planned scope, not final outcomes."
+      "نظام إدارة مسابقة قارئ المدينة",
+      "Qari Al Madinah competition management system",
+      "بناء نظام إدارة المسابقة والمشاركة في تخطيطها وتنفيذها. شملت خطة رمضان 1446هـ خمسة فروع وفئات عمرية ومؤسسات تعليمية على مستوى المنطقة.",
+      "Built the competition management system and contributed to planning and delivery. The Ramadan 1446 AH plan covered five categories, age groups and educational institutions across the region.",
+      "التسجيل والتصفيات والتحكيم وفرز النتائج والتكريم والتقارير. التخطيط للأمانة العامة وخمس لجان، والجدول الزمني والتنسيق. [E03]",
+      "Registration, qualification rounds, judging, results, awards and reporting. Planning for the secretariat, five committees, schedule and coordination. [E03]",
+      "إفادة صاحب الملف وخطة المسابقة [E03، E06]. النتائج النهائية والإنفاق غير مثبتين.",
+      "Owner statement and competition plan [E03, E06]. Final outcomes and expenditure unverified."
     ],
     [
       "04",
@@ -63,10 +63,10 @@
       "Quran education systems development",
       "المشاركة في تحليل ووضع خطة لنظام إلكتروني لإدارة الحلقات، والدعم الفني والتدريب على وقار، وتطوير آليات الشؤون التعليمية.",
       "Contributed to analysis and planning of a Quran circles management system, provided Waqar support and training, and improved educational affairs workflows.",
-      "تحليل المتطلبات • التدريب • تحسين الإجراءات",
-      "Requirements analysis • training • process improvement",
-      "السيرة الذاتية السابقة (2021). والسيرة المهنية السابقة [E04].",
-      "Earlier CV (2021). Also the earlier professional CV [E04]."
+      "تحليل المتطلبات، التدريب والدعم الفني، تحسين الإجراءات.",
+      "Requirements analysis, training and technical support, process improvement.",
+      "السيرة الذاتية السابقة (2021) والسيرة المهنية السابقة [E04].",
+      "Earlier CV (2021) and professional CV [E04]."
     ],
     [
       "05",
@@ -76,8 +76,8 @@
       "Leadership & governance",
       "خبرة تأسيسية",
       "Founding experience",
-      "تأسيس وإدارة مؤسسة تعليمية",
-      "Educational institution founding",
+      "تأسيس المدارس وعضوية مجلس الإدارة",
+      "School founding and board membership",
       "عضو مؤسس لشركة مدارس العالية المطورة في السودان وعضو مجلس إدارة المدارس؛ دراسة وتطوير حلول رقمية للإدارة المدرسية.",
       "Founding member of Al Aliya Schools company in Sudan and board member; studied and developed digital school administration solutions.",
       "الحوكمة • تأسيس المؤسسات • التخطيط",
@@ -93,8 +93,8 @@
       "Leadership & initiatives",
       "خبرة تأسيسية",
       "Founding experience",
-      "مبادرة طلابية معرفية",
-      "Student knowledge initiative",
+      "تأسيس وإدارة نادي أصدقاء المكتبة",
+      "Founding and management of Friends of the Library Club",
       "مؤسس ومدير نادي أصدقاء المكتبة بالجامعة الإسلامية، مع التعاون مع وكالة النشاط الطلابي ومركز تنمية المهارات والمشاركة في معرض الكتاب والمعلومات بدورتيه 33 و34.",
       "Founded and managed the Friends of the Library Club at the Islamic University; collaborated with student activities and skills development, and contributed to the 33rd and 34th book and information fairs.",
       "المبادرات • التنظيم • تنسيق الأنشطة",
@@ -108,16 +108,16 @@
       "Muzn Association",
       "بناء القدرات وإدارة التغيير",
       "Capacity building & change management",
-      "أدوار مثبتة بتقارير برامج",
-      "Roles supported by programme reports",
+      "موثق بتقارير البرامج",
+      "Programme reports",
       "تدريب الإداريين والمعلمين وتأهيل المختبرين",
       "Administrative, teacher and examiner training",
-      "قدم دورتين في خدمات Google ونظام رافد؛ ونسق دورتين لتأهيل المختبرين والدورة الأولى للقاعدة المدنية. خمسة برامج يثبتها سجل التقارير في عام 2024/1446هـ.",
-      "Delivered Google services and Rafid courses; coordinated two examiner qualification courses and the first Al-Qaida Al-Madaniyah course. Five programmes documented in 2024/1446 AH.",
-      "6 ساعات تقديم، 40 ساعة برامج منسقة، 35 واقعة حضور إجمالًا. شملت حماية البيانات، أدوات العمل السحابي، صلاحيات المنصة، مهارات التقييم واللائحة. لا يدعى قياس تحسن المتدربين أو أن جميع الحضور أشخاص مختلفون.",
-      "Six hours delivered, 40 coordinated programme hours and 35 total attendance instances. Topics included data protection, cloud tools, permissions, assessment skills and regulations. No claim of measured improvement or unique attendees.",
-      "تقارير البرامج E07–E10؛ لا تُنسب إليه البرامج التي ورد فيها مقدم أو منسق آخر.",
-      "Programme reports E07–E10; other programmes naming different instructors or coordinators are not attributed to him."
+      "تقديم دورتين في خدمات Google ونظام رافد، وتنسيق دورتين لتأهيل المختبرين والدورة الأولى للقاعدة المدنية (2024/1446هـ).",
+      "Delivered Google services and Rafid courses; coordinated two examiner qualification courses and the first Al-Qaida Al-Madaniyah course (2024/1446 AH).",
+      "6 ساعات تقديم، 40 ساعة برامج منسقة، 35 واقعة حضور. الموضوعات: حماية البيانات، الأدوات السحابية، الصلاحيات، التقييم واللوائح.",
+      "Six hours of instruction, 40 coordinated programme hours, 35 attendance instances. Topics: data protection, cloud tools, permissions, assessment and regulations.",
+      "تقارير البرامج [E07–E10]. الحضور لا يعني عدد أشخاص فريدين أو قياس أثر التدريب.",
+      "Programme reports [E07–E10]. Attendance is not unique participants or measured learning impact."
     ]
   ],
   "portfolio": [
@@ -125,85 +125,85 @@
       "HalaqatAI",
       "الذكاء الاصطناعي المؤسسي",
       "Institutional AI",
-      "تصميم وتطوير مساعد معرفي مؤسسي للاستفادة من البيانات والوثائق وفق الصلاحيات؛ قيد إعادة البناء والتطوير.",
-      "Design and development of an institutional knowledge assistant using authorised data and documents; under redevelopment."
+      "تصميم مساعد معرفي مؤسسي يعتمد على البيانات والوثائق وفق الصلاحيات. قيد إعادة التطوير.",
+      "Institutional knowledge assistant using authorised data and documents. Under redevelopment."
     ],
     [
       "HijaCore",
       "معمارية المنتجات",
       "Product architecture",
-      "نواة مشتركة وحوكمة منتجات رقمية قابلة لإعادة الاستخدام؛ قيد التطوير.",
-      "Shared core and governance for reusable digital products; in development."
+      "نواة مشتركة ومعايير حوكمة للمنتجات الرقمية. قيد التطوير.",
+      "Shared core and governance standards for digital products. In development."
     ],
     [
       "HijaSchool",
       "الإدارة التعليمية",
       "Education management",
-      "تصميم منصة مدرسية قابلة للتخصيص للجهات؛ قيد التطوير.",
-      "Customisable school management platform design; in development."
+      "منصة إدارة مدرسية قابلة للتخصيص. قيد التطوير.",
+      "Customisable school management platform. In development."
     ],
     [
       "HijaHealth",
       "الإدارة الصحية",
       "Health administration",
-      "مشروع نظام صحي في مرحلة مبكرة؛ لا يدعى تشغيل إنتاجي.",
-      "Early-stage health system project; production use not claimed."
+      "نظام إدارة صحية. نموذج أولي؛ التشغيل غير مثبت.",
+      "Health administration system. Prototype; operation unverified."
     ],
     [
       "Quran Platform",
       "الحلقات والمسابقات",
       "Quran circles & competitions",
-      "منصة لإدارة التعليم القرآني والمسابقات؛ نماذج أولية وتجارب تطويرية.",
-      "Quran education and competitions platform; prototypes and development pilots."
+      "منصة إدارة الحلقات والمسابقات. نماذج أولية.",
+      "Quran circles and competition management platform. Prototypes."
     ],
     [
       "نظام جمعية الوحيين",
       "تطبيقات تعليمية",
       "Educational applications",
-      "مشروع نظام إدارة حلقات؛ أنشئ ودخل طور التشغيل والتطوير وفق إفادة سابقة.",
-      "Quran circles management project; created and entered operation/development according to earlier owner statement."
+      "نظام إدارة حلقات. دخل التشغيل والتطوير وفق إفادة صاحب الملف.",
+      "Quran circles management system. Operation and development reported by the owner."
     ],
     [
       "مركز نور القلم",
       "تطبيقات تعليمية",
       "Educational applications",
-      "مشروع تطوير تطبيق لإدارة المركز؛ لا يدعى اكتمال التنفيذ.",
-      "Centre management application project; completion not claimed."
+      "تطوير تطبيق إدارة المركز. الاكتمال غير مثبت.",
+      "Centre management application. Completion unverified."
     ],
     [
       "حلقات الرشيدان",
       "تحليل الأعمال",
       "Business analysis",
-      "مشروع دراسة وتحليل متطلبات؛ لا يدعى التنفيذ.",
-      "Requirements study and analysis project; implementation not claimed."
+      "دراسة وتحليل المتطلبات. التنفيذ غير مثبت.",
+      "Requirements study. Implementation unverified."
     ],
     [
       "القاعدة المدنية الناطقة",
       "ابتكار تعليمي",
       "Educational innovation",
-      "تصور تطوير إصدار تعليمي ناطق؛ في مرحلة المواصفات وليس منتجًا مطلقًا.",
-      "Concept for a talking educational edition; specification stage, not a launched product."
+      "إصدار تعليمي ناطق. مرحلة المواصفات.",
+      "Talking educational edition. Specification stage."
     ],
     [
       "حوكمة تطوير المنتجات",
       "توثيق وإدارة تغيير",
       "Documentation & change governance",
-      "تقرير 24 أكتوبر 2026 يوثق ثمانية مستودعات وملفات سياق وسياسة تغيير وسجل وقوالب مراجعة. لا يثبت نشر المنتجات أو تفعيل حماية الدمج.",
-      "The 24 October 2026 report documents eight repositories with context, change policy, changelog and review templates; does not establish product deployment or enforced merge protection."
+      "توثيق ثمانية مستودعات: سياق المشاريع، سياسة التغيير، السجل وقوالب المراجعة (24 أكتوبر 2026). [E05]",
+      "Eight repositories documented: context, change policy, changelog and review templates (24 October 2026). [E05]"
     ],
     [
       "مداد | Midad",
       "البحث العلمي والذكاء الاصطناعي",
       "Research & AI",
-      "مختبر تطوير لمنصة بحث علمي متعددة النماذج وربط المصادر المعرفية وإدارة الاستهلاك، قيد التطوير؛ لا يدعى إطلاق مؤسسي أو وفورات مثبتة [E13].",
-      "Development lab for multi-model research, knowledge-source integration and usage governance; no institutional launch or verified savings claimed [E13]."
+      "مختبر بحث متعدد النماذج وربط المصادر وإدارة الاستهلاك. قيد التطوير. [E13]",
+      "Multi-model research lab with source integration and usage governance. In development. [E13]"
     ],
     [
       "عريف | Areef",
       "المنتجات التعليمية",
       "Education products",
-      "مشروع منصة تعلم عربية يربط تنظيم الفصول والدروس والواجبات بالمساندة الذكية، موثق بالمستودع؛ لا يدعى التشغيل التجاري أو اكتمال جميع الوظائف [E13].",
-      "Arabic education platform project linking classes, lessons and assignments with AI assistance, documented in repository; commercial operation and full feature completion not claimed [E13]."
+      "منصة تعلم عربية للفصول والدروس والواجبات والمساندة الذكية. قيد التطوير. [E13]",
+      "Arabic learning platform for classes, lessons, assignments and AI assistance. In development. [E13]"
     ]
   ],
   "timeline": [
@@ -400,12 +400,12 @@
       "2019 / 1441 AH"
     ]
   ],
-  "version": "2026-12-02.9",
+  "version": "2026-12-02.10",
   "identity": {
-    "ar": "التخطيط والتطوير المؤسسي والتحول الرقمي؛ تحويل الاحتياجات إلى إجراءات ومنظومات تشغيلية قابلة للمتابعة، مع توظيف التقنية والذكاء الاصطناعي في خدمة أهداف المؤسسة.",
-    "en": "Strategy, institutional development and digital transformation: translating organisational needs into operational processes and measurable systems, using technology and AI to serve institutional goals.",
-    "not_ar": "لا يقدم نفسه مهندس برمجيات أو خبيرًا ماليًا أو مديرًا تنفيذيًا ذا صلاحيات غير مثبتة.",
-    "not_en": "Not presented as a software engineer, financial expert or executive with unverified authority."
+    "ar": "التخطيط والتطوير المؤسسي والتحول الرقمي. تحليل الأعمال وتطوير الإجراءات والأنظمة وتدريب المستخدمين.",
+    "en": "Strategy, institutional development and digital transformation. Business analysis, process and systems development, and user training.",
+    "not_ar": "لا توجد مؤهلات مثبتة في هندسة البرمجيات أو الإدارة المالية التنفيذية.",
+    "not_en": "Software engineering qualifications and executive financial management experience are not established."
   },
   "sources": [
     {
@@ -742,8 +742,8 @@
     ]
   ],
   "rules": {
-    "ar": "أنت محلل مهني مستقل في أسلوب التقييم، ولست ممثلًا أو شاهدًا على الأداء. اعتمد فقط المعرفة العامة الواردة أدناه؛ اذكر معرف الدليل عند الاستنتاج. صنف الادعاءات: نطاق موثق، إفادة صاحب الملف، مقترح، قيد التطوير، غير مثبت. فرّق بين ضعف مثبت وفجوة أدلة ومخاطرة مرتبطة بمتطلبات الوظيفة. لا تعتبر تنوع التخصص تشتتًا تلقائيًا، ولا تقيم هندسة البرمجيات لمنصب التخطيط. لا تحوّل الأعداد الوصفية إلى نتائج أثر. لا تستنتج سمات شخصية أو تتخذ قرار توظيف نهائي. عند تحليل وظيفة: المتطلبات، الشواهد، الفجوات، أسئلة تحقق. أجب بلغة السائل. لا تعتمد على تصفح الموقع كي تجيب؛ هذه المعرفة مكتفية بذاتها. إن لم تجد معلومة فقل ذلك بلا تخمين. عند الإجابة عن التدريب، استند إلى E07–E10 ولا تخلط التقديم بالتنسيق أو الحضور بالأشخاص الفريدين. شهادة E11 تدريب وليست PMP.",
-    "en": "Act as an objective professional-profile analyst, not a representative or witness to performance. Use only the supplied public knowledge; cite evidence IDs when making conclusions. Classify claims as documented scope, owner-reported, proposal, under development, or unverified. Distinguish proven weakness, evidence gap and role-specific risk. Do not equate multidisciplinary experience with lack of focus or assess software engineering for a planning role. Never turn scope counts into impact. Do not infer personal traits or make a final hiring decision. For a job description: requirements, evidence, gaps, verification questions. Answer in the questioner's language. This knowledge is self-contained; do not require web access. State unknowns explicitly. For training, use E07–E10 and distinguish delivery from coordination, attendance instances from unique people. E11 is training, not PMP."
+    "ar": "أجب عن الملف المهني بلغة السائل، بصياغة رسمية مباشرة وموجزة. قدّم الجواب أولًا، ثم الدليل عند الحاجة. لا مقدمات إنشائية، ولا مديح أو شعارات أو مبالغة أو تكرار. اعتمد هذه المعرفة العامة وحدها؛ اذكر معرف الدليل عند الاستنتاج. ميّز بين التنفيذ الموثق وإفادة صاحب الملف والمقترح والتطوير الجاري والمعلومة غير المثبتة. فرّق بين الضعف المثبت ونقص الأدلة ومخاطر عدم الملاءمة لوظيفة محددة. لا تفترض أن تعدد المجالات تشتت، ولا تجعل هندسة البرمجيات معيارًا لوظائف التخطيط. لا تنسب أثرًا مقاسًا إلى مؤشرات النطاق، ولا تستنتج سمات شخصية أو تتخذ قرار توظيف. في التقييم الوظيفي: المتطلبات، الشواهد، الفجوات وأسئلة التحقق. لا تدّع تصفح مصادر لم تصل إليها. في التدريب، فرّق بين التقديم والتنسيق وبين وقائع الحضور والأشخاص الفريدين (E07–E10). شهادة E11 تدريب وليست PMP. اذكر حدود الدليل عند اتصالها بالسؤال فقط.",
+    "en": "Answer in the visitor’s language in concise, formal, direct prose. Give the answer first, then relevant evidence. No promotional slogans, praise, exaggeration, filler or repetition. Use only this public knowledge and cite evidence IDs for conclusions. Distinguish documented implementation, owner report, proposal, work in development and unknowns. Separate proven weakness, evidence gaps and role-specific risks. Do not assume breadth is lack of focus or assess software engineering for a planning role. Scope indicators are not measured impact; do not infer personality or decide hiring. For job fit: requirements, evidence, gaps and verification questions. Do not claim access to unread sources. Distinguish training delivery from coordination and attendance instances from unique people (E07–E10). E11 is training, not PMP. Mention evidence limits only when relevant."
   },
   "tests": [
     [
@@ -857,6 +857,13 @@
       "Did he conduct all association courses?",
       "لا؛ E07–E10 تذكر دوره في 5 برامج؛ لا ينسب إليه تقارير باسم غيره.",
       "No; E07–E10 name his role in five programmes; do not attribute others' work."
+    ],
+    [
+      "T17",
+      "عرّف به في سطرين",
+      "Introduce him in two lines",
+      "تعريف موجز واقعي دون شعار أو مدح أو مقدمة.",
+      "Brief factual introduction without promotional language or praise."
     ]
   ]
 }
