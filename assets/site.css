@@ -136,3 +136,7 @@ body[data-view="executive"]{--paper:#faf9f5;--ink:#182c29;--green:#213e38;--edge
 }
 @media(max-width:480px){.interview-desk .providers a{font-size:.86rem;padding:.4rem .55rem}.cover-fields{font-size:1.35rem}.record-link{font-size:.89rem}}
 @media print{.cover-inner{display:block;padding:0}.profile-cover,.cover-inner{background:white;border:0}.identity{max-width:100%}.identity h1 img{width:18rem}.cover-name,.cover-fields{font-size:13pt}.cover-actions,.record-links,.interview-desk,.project-filter{display:none!important}[data-view="executive"] .section{display:block;padding:.55rem 0}[data-view="executive"] .section>h2{font-size:15pt;margin-bottom:.3rem}.work-list .ink-link{display:inline!important;color:black}.bio-prose{line-height:1.55}}
+.cover-fields{text-wrap:balance}
+.interview-desk .providers{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.interview-desk .providers a{grid-column:span 2;padding-inline:.25rem}
+.interview-desk .providers a:nth-last-child(-n+2){grid-column:span 3}
