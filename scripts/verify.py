@@ -61,6 +61,12 @@ for i, lang in enumerate(('ar', 'en')):
         text = unescape(sub(r'<[^>]+>', ' ', Path(route).read_text()))
         assert all(name in text for name in names), route
     page = Path('index'+suffix+'.html').read_text()
-    anchors = ['about','work','credentials','memberships','portfolio','ai-interview']
+    anchors = ['ai-interview','about','work','credentials','memberships','portfolio','roles']
     offsets = [page.index('<section id="'+label+'"') for label in anchors]
     assert offsets == sorted(offsets)
+
+    interview = page.split('<section id="ai-interview"', 1)[1].split('</section>', 1)[0]
+    assert interview.index('data-provider="ChatGPT"') < interview.index('<details')
+    assert interview.count('data-provider=') == 5
+    assert 'id="custom-question"' in interview and 'download="SKILL.md"' in interview
+    assert all('href="details'+suffix+'.html#'+key+'"' in page for key in ('assistant','journey','portfolio','training','evidence','capabilities'))

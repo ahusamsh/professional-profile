@@ -2,6 +2,7 @@
 const doc = document;
 const en = doc.documentElement.lang === 'en';
 const tr = (ar, english) => en ? english : ar;
+const normalize = str => str.toLowerCase().normalize('NFKC').replace(/[\u064b-\u065f\u0670ـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
 const requested = new URLSearchParams(location.search).get('lang');
 if (['en', 'ar'].includes(requested) && requested !== doc.documentElement.lang) {
   const target = new URL(doc.querySelector('.lang').href);
@@ -39,17 +40,20 @@ if (['en', 'ar'].includes(requested) && requested !== doc.documentElement.lang) 
   });
   setupInterview();
   setupSearch();
+  setupProjectFilter();
   reveal();
 }
 function setupInterview() {
   const config = doc.querySelector('#interview-config').dataset;
   const topic = doc.querySelector('#topic');
   topic.disabled = false;
+  const custom = doc.querySelector('#custom-question');
+  const questionText = () => custom.value.trim() || topic.value;
   const links = Array.from(doc.querySelectorAll('[data-provider]'));
   const status = doc.querySelector('#copy-status');
   const manual = doc.querySelector('#manual');
   const message = (initializer = false) => [
-    config.prompt, initializer ? config.initializer : '', config.reference, topic.value
+    config.prompt, initializer ? config.initializer : '', config.reference, questionText()
   ].filter(Boolean).join('\n');
   function sync() {
     for (const link of links) {
@@ -71,12 +75,17 @@ function setupInterview() {
       status.textContent = tr('النص محدد وجاهز للنسخ اليدوي.','The text is selected for manual copying.');
     }
   }
-  topic.addEventListener('change', sync);
+  custom.addEventListener('input', sync);
+  topic.addEventListener('change', () => {
+    custom.value = topic.value;
+    sync();
+  });
+  sync();
   doc.querySelector('[data-provider="Gemini"]').onclick = () => { void copy(message()); };
   for (const btn of doc.querySelectorAll('[data-copy]')) {
     btn.onclick = async () => {
       if (btn.dataset.copy !== 'full') return copy(message(btn.dataset.copy === 'short'));
-      const question = topic.value;
+      const question = questionText();
       try {
         const response = await fetch('ai/interview-' + doc.documentElement.lang + '.md');
         if (!response.ok) throw new Error();
@@ -89,10 +98,30 @@ function setupInterview() {
     };
   }
 }
+function setupProjectFilter() {
+  const input = doc.querySelector('#project-search');
+  if (!input) return;
+  const projects = Array.from(doc.querySelectorAll('.project'));
+  function filter() {
+    const terms = normalize(input.value.trim()).split(/\s+/).filter(Boolean);
+    let count = 0;
+    for (const item of projects) {
+      const content = normalize(item.textContent);
+      item.hidden = terms.some(term => !content.includes(term));
+      if (!item.hidden) count++;
+    }
+    doc.querySelector('#project-count').textContent = terms.length ? tr('المشاريع المطابقة','Matching projects')+' · '+count : '';
+  }
+  input.addEventListener('input',filter);
+  window.addEventListener('hashchange', () => {
+    const target=doc.getElementById(location.hash.slice(1));
+    if (target?.closest('.project[hidden]')) { input.value=''; filter(); target.scrollIntoView(); }
+  });
+}
 function setupSearch() {
   const form = doc.querySelector('#search-form');
   if (!form) return;
-  const normalize = str => str.toLowerCase().normalize('NFKC').replace(/[\u064b-\u065f\u0670ـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
+
   const records = [];
   for (const node of doc.querySelectorAll('.career-row, .project, #cases .fold, #sources .fold, .metric, .training, .qual, .skills li, #journey article, #evidence .fold-body > h3')) {
     const title = node.querySelector('h3,h4,summary')?.textContent || node.textContent;
