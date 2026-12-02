@@ -551,14 +551,8 @@
   ],
   "education": [
     [
-      "ماجستير إدارة الأعمال (MBA) — الذكاء الاصطناعي",
-      "Master of Business Administration (MBA) — Artificial Intelligence",
-      "International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة",
-      "International Business Academy of Switzerland (IBAS) — Switzerland | In progress"
-    ],
-    [
-      "ماجستير إدارة الأعمال (MBA) — التحول الرقمي",
-      "Master of Business Administration (MBA) — Digital Transformation",
+      "ماجستير إدارة الأعمال في الذكاء الاصطناعي والتحول الرقمي",
+      "MBA in Artificial Intelligence and Digital Transformation",
       "International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة",
       "International Business Academy of Switzerland (IBAS) — Switzerland | In progress"
     ],
@@ -569,7 +563,7 @@
       "2019 / 1441 AH"
     ]
   ],
-  "version": "2026-12-02.28",
+  "version": "2026-12-02.30",
   "identity": {
     "ar": "التخطيط والتطوير المؤسسي والتحول الرقمي. خبرة في تحليل الأعمال وتأسيس الأقسام وتطوير الإجراءات والأنظمة، وإدارة المبادرات.",
     "en": "Strategy, institutional development and digital transformation. Experience in business analysis, department establishment, process and systems development, and initiative management.",
@@ -1024,8 +1018,8 @@
       "source": "E06",
       "type_ar": "إفادة تنفيذ",
       "type_en": "Owner-reported implementation",
-      "note_ar": "تنسيق ثلاث دورات؛ لا توجد أعداد حضور أو نتائج قياس أثر.",
-      "note_en": "Three courses coordinated; attendance and impact not verified."
+      "note_ar": "تنسيق ثلاث دورات بحسب إفادة صاحب الملف. يتوافر تقريران لدورتين منها في E07.",
+      "note_en": "Three courses coordinated according to the profile owner. E07 contains reports for two of them."
     },
     {
       "id": "M05",
@@ -1691,9 +1685,5 @@
     "detail_en": "An associated MBA programme benefit; Certificate of Recognition subject to graduation and settlement of required fees.",
     "source": "E36",
     "status": "Programme benefit; individual membership activation and certificate issuance not verified"
-  },
-  "education_note": {
-    "ar": "التخصصان ضمن برنامج MBA وفق خطاب القبول.",
-    "en": "Both majors are within the MBA programme, according to the admission letter."
   }
 }

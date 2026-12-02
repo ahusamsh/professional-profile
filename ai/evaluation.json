@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.28",
+  "version": "2026-12-02.30",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {

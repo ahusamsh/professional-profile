@@ -1,0 +1,51 @@
+"""Run from the repository root after node scripts/build.mjs. Uses only Python 3."""
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+import json
+
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.ids, self.refs, self.headings = set(), [], 0
+        self.feed(path.read_text())
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if 'id' in a:
+            assert a['id'] not in self.ids, ('duplicate ID', a['id'])
+            self.ids.add(a['id'])
+        if tag == 'h1':
+            self.headings += 1
+        if tag in ('a','img','script','link'):
+            self.refs.append(a.get('href',a.get('src','')))
+
+pages = {p.resolve(): Page(p) for p in Path('.').rglob('*.html')}
+for path, page in pages.items():
+    assert page.headings == 1, path
+    for address in page.refs:
+        url = urlsplit(address)
+        if url.scheme or url.netloc:
+            continue
+        dest = (path.parent / unquote(url.path)).resolve() if url.path else path
+        assert dest.is_file(), (path, address)
+        if url.fragment and dest in pages:
+            assert url.fragment in pages[dest].ids, (path, address)
+data=json.loads(Path('knowledge.json').read_text())
+manifest=json.loads(Path('ai/manifest.json').read_text())
+evaluation=json.loads(Path('ai/evaluation.json').read_text())
+assert data['version']==manifest['knowledge_release']==evaluation['version']
+graph=manifest['graph']
+ids={s['id'] for s in data['sources']}
+assert ids=={s['id'] for s in graph['sources']}
+assert {m['id']:m['source'] for m in data['metrics']}=={m['id']:m['evidence'][0] for m in graph['metrics']}
+assert [c['id'] for c in graph['claims']]==['C'+c[0] for c in data['cases']]
+for claim in graph['claims']+graph['metrics']:
+    assert claim['evidence'] and set(claim['evidence'])<=ids
+for lang, filename in [('ar','details.html'),('en','details-en.html')]:
+    brief=Path('ai/interview-'+lang+'.md').read_text().strip()
+    for pack in ['llms-full.txt','skills/ahusam-professional-advisor/SKILL.md']:
+        assert brief in Path(pack).read_text()
+    assert data['version'] in brief
+    assert ids <= pages[Path(filename).resolve()].ids
+assert all(q.get('question_ar') and q.get('question_en') for q in evaluation['tests'])
+print(f'{len(pages)} HTML pages, {sum(len(p.refs) for p in pages.values())} links and assets, {len(ids)} sources, {len(graph["claims"])} cases, {len(graph["metrics"])} indicators, {len(evaluation["tests"])} bilingual evaluation scenarios.')
