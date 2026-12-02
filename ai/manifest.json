@@ -1,0 +1,480 @@
+{
+  "protocol": "AH/1",
+  "protocol_version": "1.0",
+  "knowledge_release": "2026-12-02.12",
+  "subject": {
+    "ar": "عبدالرحمن حسام الدين الشيخ",
+    "en": "Abdulrahman Husamuddin Al-Sheikh"
+  },
+  "visibility": "public",
+  "entrypoint": "../connect.txt",
+  "resources": {
+    "arabic": "interview-ar.md",
+    "english": "interview-en.md",
+    "structured": "../knowledge.json",
+    "bundle": "../llms-full.txt",
+    "evaluation": "evaluation.json",
+    "discovery": "architecture.html"
+  },
+  "transport": {
+    "chatgpt": "url-prefill",
+    "claude": "url-prefill; confirmation may be required",
+    "perplexity": "search-query",
+    "grok": "url-prefill; confirmation may be required",
+    "gemini": "clipboard-assisted; paste required; no reliable URL prefill"
+  },
+  "graph": {
+    "claims": [
+      {
+        "id": "C01",
+        "title": {
+          "ar": "منظومة الشؤون التعليمية",
+          "en": "Educational affairs ecosystem"
+        },
+        "status": {
+          "ar": "تنفيذ وخبرة تشغيلية",
+          "en": "Implementation & operations"
+        },
+        "evidence": [
+          "E01"
+        ]
+      },
+      {
+        "id": "C02",
+        "title": {
+          "ar": "قسم الإجازات",
+          "en": "Ijazah department"
+        },
+        "status": {
+          "ar": "تأسيس وتطوير مستمر",
+          "en": "Established; ongoing development"
+        },
+        "evidence": [
+          "E06",
+          "E13",
+          "E15"
+        ]
+      },
+      {
+        "id": "C03",
+        "title": {
+          "ar": "نظام إدارة مسابقة قارئ المدينة",
+          "en": "Qari Al Madinah competition management system"
+        },
+        "status": {
+          "ar": "تنفيذ",
+          "en": "Implemented"
+        },
+        "evidence": [
+          "E03",
+          "E06"
+        ]
+      },
+      {
+        "id": "C04",
+        "title": {
+          "ar": "تطوير أنظمة التعليم القرآني",
+          "en": "Quran education systems development"
+        },
+        "status": {
+          "ar": "خبرة إدارية",
+          "en": "Administrative experience"
+        },
+        "evidence": [
+          "E04",
+          "E14"
+        ]
+      },
+      {
+        "id": "C05",
+        "title": {
+          "ar": "تأسيس المدارس والحوكمة",
+          "en": "School ownership and governance"
+        },
+        "status": {
+          "ar": "ملكية وعضوية مجلس الإدارة",
+          "en": "Ownership and board membership"
+        },
+        "evidence": [
+          "E14",
+          "E15"
+        ]
+      },
+      {
+        "id": "C06",
+        "title": {
+          "ar": "تأسيس وإدارة نادي أصدقاء المكتبة",
+          "en": "Founding and management of Friends of the Library Club"
+        },
+        "status": {
+          "ar": "خبرة تأسيسية",
+          "en": "Founding experience"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "id": "C07",
+        "title": {
+          "ar": "تدريب الإداريين والمعلمين وتأهيل المختبرين",
+          "en": "Administrative, teacher and examiner training"
+        },
+        "status": {
+          "ar": "موثق بتقارير البرامج",
+          "en": "Programme reports"
+        },
+        "evidence": [
+          "E07",
+          "E10"
+        ]
+      },
+      {
+        "id": "C08",
+        "title": {
+          "ar": "قسم الاختبارات",
+          "en": "Examination department"
+        },
+        "status": {
+          "ar": "تأسيس وتنفيذ",
+          "en": "Establishment and implementation"
+        },
+        "evidence": [
+          "E02",
+          "E06",
+          "E07",
+          "E14",
+          "E15"
+        ]
+      },
+      {
+        "id": "C09",
+        "title": {
+          "ar": "معرض الكتاب والمعلومات",
+          "en": "Book and Information Fair"
+        },
+        "status": {
+          "ar": "مشاركة",
+          "en": "Participation"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "id": "C10",
+        "title": {
+          "ar": "الملتقى الرمضاني 1439هـ",
+          "en": "Ramadan gathering, 1439 AH"
+        },
+        "status": {
+          "ar": "تنفيذ",
+          "en": "Delivery"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "id": "C11",
+        "title": {
+          "ar": "تنسيق الأنشطة والتعاون الإداري",
+          "en": "Activity coordination and administrative collaboration"
+        },
+        "status": {
+          "ar": "خبرة سابقة",
+          "en": "Earlier experience"
+        },
+        "evidence": [
+          "E14",
+          "E15"
+        ]
+      },
+      {
+        "id": "C12",
+        "title": {
+          "ar": "نظام توثيق وجبات الإفطار",
+          "en": "Iftar meal documentation system"
+        },
+        "status": {
+          "ar": "مشروع سابق",
+          "en": "Earlier project"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "id": "C13",
+        "title": {
+          "ar": "نظام المخزون والجرد والفواتير",
+          "en": "Inventory, stocktaking and invoicing system"
+        },
+        "status": {
+          "ar": "مشروع سابق",
+          "en": "Earlier project"
+        },
+        "evidence": [
+          "E14"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "E01",
+        "title": {
+          "ar": "تطوير وأتمتة الأعمال باستخدام Google Workspace",
+          "en": "Google Workspace work development and automation"
+        },
+        "type": {
+          "ar": "وثيقة نطاق عمل أصلية",
+          "en": "Original scope document"
+        }
+      },
+      {
+        "id": "E02",
+        "title": {
+          "ar": "خطة الاختبارات لعام 1447هـ – مزن",
+          "en": "Muzn 1447 AH examination plan"
+        },
+        "type": {
+          "ar": "وثيقة تخطيط أصلية",
+          "en": "Original planning document"
+        }
+      },
+      {
+        "id": "E03",
+        "title": {
+          "ar": "مسابقة قارئ المدينة المنورة – رمضان 1446هـ",
+          "en": "Qari Al Madinah competition plan, Ramadan 1446 AH"
+        },
+        "type": {
+          "ar": "وثيقة تنظيمية أصلية",
+          "en": "Original organisation plan"
+        }
+      },
+      {
+        "id": "E04",
+        "title": {
+          "ar": "السيرة الذاتية المهنية السابقة – نسخة أكتوبر 2026",
+          "en": "Earlier professional CV – October 2026 copy"
+        },
+        "type": {
+          "ar": "إفادة ذاتية مكتوبة",
+          "en": "Written self-report"
+        }
+      },
+      {
+        "id": "E05",
+        "title": {
+          "ar": "تقرير توثيق المشاريع – 24 أكتوبر 2026",
+          "en": "Project documentation report – 24 October 2026"
+        },
+        "type": {
+          "ar": "تقرير توثيق ومراجعة مستودعات",
+          "en": "Repository documentation review"
+        }
+      },
+      {
+        "id": "E06",
+        "title": {
+          "ar": "إفادات صاحب الملف الحالية",
+          "en": "Current profile-owner statements"
+        },
+        "type": {
+          "ar": "إفادة صاحب الملف",
+          "en": "Owner statements"
+        }
+      },
+      {
+        "id": "E07",
+        "title": {
+          "ar": "تقريرا تأهيل المختبرين الأول والثاني – 1446هـ",
+          "en": "Two examiner qualification reports – 1446 AH"
+        },
+        "type": {
+          "ar": "تقارير برامج تسمي المنسق",
+          "en": "Programme reports naming the coordinator"
+        }
+      },
+      {
+        "id": "E08",
+        "title": {
+          "ar": "تقرير دورة استخدام خدمات قوقل – 15 أكتوبر 2024",
+          "en": "Google services course report – 15 October 2024"
+        },
+        "type": {
+          "ar": "تقرير برنامج يسمي المقدم",
+          "en": "Programme report naming the instructor"
+        }
+      },
+      {
+        "id": "E09",
+        "title": {
+          "ar": "تقرير دورة رافد – جامع الخندق – 8 سبتمبر 2024",
+          "en": "Rafid course report – 8 September 2024"
+        },
+        "type": {
+          "ar": "تقرير برنامج يسمي المقدم",
+          "en": "Programme report naming the instructor"
+        }
+      },
+      {
+        "id": "E10",
+        "title": {
+          "ar": "تقرير دورة القاعدة المدنية الأولى – سبتمبر 2024",
+          "en": "First Al-Qaida Al-Madaniyah course report – September 2024"
+        },
+        "type": {
+          "ar": "تقرير برنامج يسمي المنسق",
+          "en": "Programme report naming the coordinator"
+        }
+      },
+      {
+        "id": "E11",
+        "title": {
+          "ar": "شهادة إتمام تدريب إدارة المشاريع – Project Champions Academy",
+          "en": "Project management training certificate – Project Champions Academy"
+        },
+        "type": {
+          "ar": "شهادة إتمام تدريب تمت مراجعة نصها",
+          "en": "Training completion certificate, text reviewed"
+        }
+      },
+      {
+        "id": "E12",
+        "title": {
+          "ar": "رسائل إتمام التدريب والقيادة – البريد الشخصي",
+          "en": "Training completion and leadership emails"
+        },
+        "type": {
+          "ar": "رسائل شهادات وإتمام",
+          "en": "Certificate and completion emails"
+        }
+      },
+      {
+        "id": "E13",
+        "title": {
+          "ar": "وثائق سياق محفظة المشاريع – مراجعة ديسمبر 2026",
+          "en": "Project portfolio context documents – December 2026 review"
+        },
+        "type": {
+          "ar": "مراجعة وثائق سبعة مستودعات",
+          "en": "Review of seven repository context documents"
+        }
+      },
+      {
+        "id": "E14",
+        "title": {
+          "ar": "السير الذاتية السابقة (2020 ونسخ 2025–2026)",
+          "en": "Earlier CVs (2020 and 2025–2026 copies)"
+        },
+        "type": {
+          "ar": "سجل مهني ذاتي",
+          "en": "Owner-authored career records"
+        }
+      },
+      {
+        "id": "E15",
+        "title": {
+          "ar": "تصحيحات صاحب السيرة – 2 ديسمبر 2026",
+          "en": "Owner’s profile corrections – 2 December 2026"
+        },
+        "type": {
+          "ar": "إفادة حديثة",
+          "en": "Current owner statement"
+        }
+      }
+    ],
+    "metrics": [
+      {
+        "id": "M01",
+        "evidence": [
+          "E01"
+        ]
+      },
+      {
+        "id": "M02",
+        "evidence": [
+          "E01"
+        ]
+      },
+      {
+        "id": "M03",
+        "evidence": [
+          "E06"
+        ]
+      },
+      {
+        "id": "M04",
+        "evidence": [
+          "E06"
+        ]
+      },
+      {
+        "id": "M05",
+        "evidence": [
+          "E03"
+        ]
+      },
+      {
+        "id": "M06",
+        "evidence": [
+          "E05"
+        ]
+      },
+      {
+        "id": "M07",
+        "evidence": [
+          "E04"
+        ]
+      },
+      {
+        "id": "M08",
+        "evidence": [
+          "E07"
+        ]
+      },
+      {
+        "id": "M09",
+        "evidence": [
+          "E07"
+        ]
+      },
+      {
+        "id": "M10",
+        "evidence": [
+          "E08"
+        ]
+      },
+      {
+        "id": "M11",
+        "evidence": [
+          "E07"
+        ]
+      },
+      {
+        "id": "M12",
+        "evidence": [
+          "E07"
+        ]
+      },
+      {
+        "id": "M13",
+        "evidence": [
+          "E11"
+        ]
+      }
+    ]
+  },
+  "invariants": [
+    "Every listed claim and metric references an existing evidence ID.",
+    "The bilingual briefs and bundle identify the same knowledge release.",
+    "No private source documents, keys or user session data are required.",
+    "Evidence links indicate provenance, not independent authentication."
+  ],
+  "discovery": {
+    "note": "The discovery route is an optional reading path, not an access control.",
+    "next": "architecture.html"
+  }
+}

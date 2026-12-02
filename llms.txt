@@ -1,0 +1,12 @@
+# AHUSAM
+> Public professional profile of Abdulrahman Husamuddin Al-Sheikh. Owner-maintained knowledge, bilingual, with evidence and explicit scope.
+
+## Start an interview
+- [Session initializer](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/connect.txt): Retrieve the relevant profile, then invite the visitor's questions.
+
+## Knowledge
+- [Arabic profile](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/ai/interview-ar.md)
+- [English profile](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/ai/interview-en.md)
+- [Structured data](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/knowledge.json)
+- [Complete text bundle](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/llms-full.txt)
+- [Protocol manifest](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/ai/manifest.json)

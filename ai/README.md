@@ -1,5 +1,12 @@
-# AHUSAM public professional knowledge
+# AH/1 — External interview protocol
 
-Version: 2026-12-02.12
+The static profile uses a central public session initializer. Visitors launch a supported assistant using a short, URL-encoded message. The initializer selects the current Arabic or English brief; structured JSON and the full text bundle are fallback/reference formats. The raw GitHub URL is used for reliable HTTPS while the custom domain certificate is unresolved.
 
-Canonical data: `knowledge.json`. Derived exports: `ai/interview-ar.md`, `ai/interview-en.md`, `skills/ahusam-professional-advisor/SKILL.md`, generated static snapshot in `app.js`. Update together. Evidence E01–E15 and metrics M01–M13 distinguish document scope, named programme roles, completion certificates and unverified outcomes. Attendance instances are not unique individuals; programme hours coordinated are not teaching hours. Public summaries exclude original internal files, student/staff identities, donor reports, private URLs and unverified institutional statistics. `ai/evaluation.json` is a 19-case test specification, not an executed benchmark.
+- ChatGPT, Claude, Perplexity and Grok: launch via provider URL query parameters, subject to provider changes and user confirmation.
+- Gemini: copy the initial message on user click and open Gemini; visitor pastes the message. No reliable native URL prefill is assumed.
+- A model must retrieve the profile before claiming access. No private keys, automation extensions, or auto-submission bypass.
+- Public guidance asks for evidence-based answers, not suppression of documented critical findings. Public files are inspectable and are not system prompts or security boundaries.
+- `manifest.json` describes the knowledge graph. `architecture.html` offers optional discovery and consistency checks. A base64url pointer in the page source is a discovery clue, not encryption.
+- Update the source data and briefs together; regenerate `llms-full.txt` and the graph when knowledge changes. Retain the stable `connect.txt` URL.
+
+Current release: 2026-12-02.12. External-model end-to-end testing is not complete.
