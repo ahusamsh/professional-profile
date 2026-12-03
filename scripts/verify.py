@@ -67,7 +67,7 @@ for i, lang in enumerate(('ar', 'en')):
 
     interview = page.split('<section id="ai-interview"', 1)[1].split('</section>', 1)[0]
     assert interview.index('data-provider="ChatGPT"') < interview.index('<details')
-    assert interview.count('data-provider=') == 5
+    assert interview.count('data-provider=') == 4
     assert 'id="custom-question"' in interview and 'download="SKILL.md"' in interview
     assert all('href="details'+suffix+'.html#'+key+'"' in page for key in ('assistant','journey','portfolio','training','evidence','capabilities'))
 
@@ -76,7 +76,7 @@ for filename in ('index.html', 'index-en.html', 'details.html', 'details-en.html
     page = Path(filename).read_text()
     assert 'id="contact"' in page and 'href="#contact"' in page
     assert 'href="mailto:ahusam.sh@gmail.com"' in page
-    assert page.count('data-provider=') == 5
+    assert page.count('data-provider=') == 4
     assert 'application/ld+json' in page
 
 # Editorial profile layout: keep career identity separate from the interview.

@@ -50,29 +50,12 @@ function setupInterview() {
   const custom = doc.querySelector('#custom-question');
   const questionText = () => custom.value.trim() || topic.value;
   const links = Array.from(doc.querySelectorAll('[data-provider]'));
-  const status = doc.querySelector('#copy-status');
-  const manual = doc.querySelector('#manual');
   const message = (initializer = false) => [
     config.prompt, initializer ? config.initializer : '', config.reference, questionText()
   ].filter(Boolean).join('\n');
   function sync() {
     for (const link of links) {
-      if (link.dataset.provider !== 'Gemini') link.href = link.dataset.base + encodeURIComponent(message(link.dataset.provider === 'ChatGPT'));
-    }
-    manual.hidden = true;
-    status.textContent = '';
-  }
-  async function copy(text) {
-    try {
-      await navigator.clipboard.writeText(text);
-      manual.hidden = true;
-      status.textContent = tr('تم النسخ. الصق النص في محادثتك.','Copied. Paste the text into your conversation.');
-    } catch {
-      manual.hidden = false;
-      manual.value = text;
-      manual.focus();
-      manual.select();
-      status.textContent = tr('النص محدد وجاهز للنسخ اليدوي.','The text is selected for manual copying.');
+      link.href = link.dataset.base + encodeURIComponent(message(link.dataset.provider === 'ChatGPT'));
     }
   }
   custom.addEventListener('input', sync);
@@ -81,23 +64,8 @@ function setupInterview() {
     sync();
   });
   sync();
-  doc.querySelector('[data-provider="Gemini"]').onclick = () => { void copy(message()); };
-  for (const btn of doc.querySelectorAll('[data-copy]')) {
-    btn.onclick = async () => {
-      if (btn.dataset.copy !== 'full') return copy(message(btn.dataset.copy === 'short'));
-      const question = questionText();
-      try {
-        const response = await fetch('ai/interview-' + doc.documentElement.lang + '.md');
-        if (!response.ok) throw new Error();
-        const brief = await response.text();
-        if (!brief.startsWith('# AHUSAM')) throw new Error();
-        await copy(brief + '\n\n' + question);
-      } catch {
-        status.textContent = tr('تعذر تحميل الملف. افتح رابط المرجع المهني لقراءته أو نسخه.','Could not load the brief. Open the professional reference to read or copy it.');
-      }
-    };
-  }
 }
+
 function setupProjectFilter() {
   const input = doc.querySelector('#project-search');
   if (!input) return;

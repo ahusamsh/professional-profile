@@ -200,3 +200,5 @@ footer{padding-block:1.4rem;color:var(--muted);border-top:0}
  .work-list{display:block}.work-list li{display:block;padding:.3rem 0;border:0}.work-list li::before{display:none}.work-list .ink-link{display:inline!important;color:black}.bio-prose{line-height:1.55}
  .contact-email{color:black;min-height:0;font-size:10pt;margin-top:0}.contact-content p{display:none}.contact-section{padding-block:.35rem!important}
 }
+
+.providers a{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;direction:ltr}.providers img{width:20px;height:20px;flex:none}
