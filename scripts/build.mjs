@@ -19,7 +19,7 @@ function build(en, detailed) {
   const pick = (row,i=0) => escape(row[i+Number(en)]);
   const home=file(en,false), full=file(en,true);
   const name=tr('عبدالرحمن حسام الدين الشيخ','Abdulrahman Husamuddin Al-Sheikh');
-  const fields=tr('التخطيط الاستراتيجي والتطوير المؤسسي والتحول الرقمي','Strategic planning, institutional development and digital transformation');
+  const fields=tr('الإدارة والتخطيط وتطوير الأنظمة','Administration, planning and systems development');
   const ref = id => `<a class="ref" href="${detailed?'':full}#${id}" aria-label="${tr('مرجع','Source')} ${id}"><bdi>${id}</bdi></a>`;
   const refs = ids => ids.map(ref).join(' ');
   const sect = (id,title,body,cls='') => `<section id="${id}" class="section ${cls}"><h2>${title}</h2>${body}</section>`;
@@ -29,10 +29,10 @@ function build(en, detailed) {
   const contactEmail='ahusam.sh@gmail.com';
   const contactLabel=tr('التواصل المهني','Professional contact');
   const contactLink=button('#contact',contactLabel,'contact-link');
-  const lead=tr('ربط التخطيط بالعمليات والأنظمة والبيانات، وتحويل الاحتياجات المؤسسية إلى حلول قابلة للتطبيق.','Connecting strategy, processes, systems and data to turn institutional needs into practical solutions.');
+  const lead=tr('خبرة في أعمال التعليم، وتنظيم الإجراءات، وبناء التطبيقات الإلكترونية.','Experience in educational administration, organising procedures and building applications.');
   const contact=sect('contact',contactLabel,`<div class="contact-content"><p>${tr('للتواصل بشأن الفرص المهنية والمشاريع والاستشارات والتعاون المؤسسي.','For professional opportunities, projects, advisory enquiries and institutional collaboration.')}</p><a class="contact-email" href="mailto:${contactEmail}" dir="ltr">${contactEmail}</a></div>`,'contact-section');
   const print=`<button class="quiet js-only" type="button" data-print>${tr('طباعة السيرة','Print profile')}</button>`;
-  const heroText=tr('يعمل عبدالرحمن حسام الدين الشيخ في مجالات التخطيط الاستراتيجي والتطوير المؤسسي والتحول الرقمي، ويركز على تحويل احتياجات المؤسسات إلى إجراءات واضحة وأنظمة مترابطة قابلة للتشغيل. بدأ مساره المهني في حلقات المسجد النبوي عام 2015 في القبول والتسجيل وتنسيق الاختبارات، ويعمل حاليًا في شعبة تقنية المعلومات على تحليل الأنظمة وتطوير أعمال الشؤون التعليمية.','Abdulrahman Husamuddin Al-Sheikh works across strategic planning, institutional development and digital transformation, focusing on translating institutional needs into clear processes and integrated operational systems. He began his career in the Prophet’s Mosque Quran circles in 2015 in admissions, registration and examination coordination, and now works in the Information Technology Section on systems analysis and educational affairs development.');
+  const heroText=tr('بدأ عبدالرحمن حسام الدين الشيخ مساره المهني في حلقات المسجد النبوي عام 2015، وعمل في القبول والتسجيل والاختبارات والشؤون التعليمية، ويعمل حاليًا في شعبة تقنية المعلومات. شارك في إعداد الخطط والبرامج التعليمية، وبنى أنظمة وتطبيقات لإدارة أعمال الحلقات والمعلمين والطلاب والاختبارات والتوجيه والمتابعة.','Abdulrahman Husamuddin Al-Sheikh began his career in the Prophet’s Mosque Quran circles in 2015. He worked in admissions, registration, examinations and educational affairs, and currently works in the Information Technology Section. He contributed to educational plans and programmes and built systems and applications for circles, teachers, students, examinations, guidance and supervision.');
   function hero() {
     if (detailed) return `<div id="top" class="detail-intro">${button(home,tr('السيرة الذاتية','Biography'),'ink-link')}<h1>${tr('السيرة المهنية التفصيلية','Full professional record')}</h1><p>${name} · ${kicker} · ${escape(K.identity['nationality_'+lang])}</p><div class="actions">${button('#assistant',tr('البحث في السيرة','Search the record'),'outline')}${contactLink}${print}</div></div>`;
     const profileActions = button(full,tr('السيرة التفصيلية','Full biography'),'intro-link') + contactLink + print;
@@ -54,9 +54,9 @@ function build(en, detailed) {
   }
   function areas() {
     const groups=[
-      ['التخطيط والاستراتيجية','Strategy and planning',[1,2,4,5]],
-      ['التطوير المؤسسي','Institutional development',[1,4,5,3]],
-      ['التحول الرقمي','Digital transformation',[0,2,3,1]],
+      ['إعداد الخطط والبرامج','Planning and programme preparation',[1,2,4,5]],
+      ['تأسيس الأقسام وتنظيم العمل','Department establishment and administration',[1,4,5,3]],
+      ['بناء الأنظمة وأتمتة الإجراءات','Systems and procedure automation',[0,2,3,1]],
       ['إدارة المشاريع','Project management',[2,5,1,0]]
     ];
     const list=groups.map(([ar,eng,ids])=>fold(tr(ar,eng),'<ul class="area-cases">'+ids.map(i=>'<li>'+caseLink(i,pick(K.cases[i],7))+'</li>').join('')+'</ul>')).join('');
@@ -93,7 +93,7 @@ function build(en, detailed) {
   }
   const initURL=raw+'connect.txt', briefURL=prefix+lang+'.md';
   const prompt=tr('اقرأ الملف المهني العام ثم أجب بالعربية عن سؤالي مستشهدًا بمعرّفات الأدلة ذات الصلة.','Read the public profile, then answer my question in English using the relevant evidence IDs.');
-  const prompts=[tr('كيف حوّل احتياجات الشؤون التعليمية إلى نظام عمل؟','How did he turn educational requirements into a working system?'),tr('ما الفرق بين دوره في الإجازات ودوره في الاختبارات؟','How did his roles in Ijazah and examinations differ?'),tr('ما الشواهد التي تساند ترشيحه لدور في التطوير المؤسسي؟','What evidence supports his fit for an institutional development role?')];
+  const prompts=[tr('كيف حوّل احتياجات الشؤون التعليمية إلى نظام عمل؟','How did he turn educational requirements into a working system?'),tr('ما الفرق بين دوره في الإجازات ودوره في الاختبارات؟','How did his roles in Ijazah and examinations differ?'),tr('ما الأقسام التي أسسها، وما الأنظمة التي بناها؟','Which departments did he establish, and what systems did he build?')];
   function interview() {
     const heading=tr('اسأل الذكاء الاصطناعي عني','Ask AI about me');
     const links=providers.map(([n,url])=>{
@@ -118,7 +118,7 @@ function build(en, detailed) {
   const contents=`<nav class="record-links" aria-label="${tr('فهرس السيرة التفصيلية','Full biography contents')}">${destinations.map(([id,a,b])=>button(full+'#'+id,tr(a,b),'record-link')).join('')}</nav>`;
   const title=name+' | '+(detailed?tr('السيرة التفصيلية','Full professional record'):fields);
   const html=`<!doctype html>
-<html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${escape(heroText)}"><meta name="theme-color" content="#202a34"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","@id":"https://ahusam.me/#person","name":name,"alternateName":"AHUSAM","url":"https://ahusam.me/","knowsAbout":en?["Strategic planning","Institutional development","Digital transformation"]:["التخطيط الاستراتيجي","التطوير المؤسسي","التحول الرقمي"]})}</script><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(heroText)}"><meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:locale" content="${en?'en_GB':'ar_SA'}"><link rel="canonical" href="https://ahusam.me/${file(en,detailed)==='index.html'?'':file(en,detailed)}"><link rel="alternate" hreflang="ar" href="https://ahusam.me/${file(false,detailed)}"><link rel="alternate" hreflang="en" href="https://ahusam.me/${file(true,detailed)}"><link rel="describedby" href="ai/manifest.json" type="application/json"><link rel="stylesheet" href="assets/site.css?v=34"><script defer src="app.js?v=32"></script></head>
+<html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${escape(heroText)}"><meta name="theme-color" content="#202a34"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","@id":"https://ahusam.me/#person","name":name,"alternateName":"AHUSAM","url":"https://ahusam.me/","knowsAbout":en?["Administration","Planning","Systems development"]:["الإدارة","التخطيط","تطوير الأنظمة"]})}</script><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(heroText)}"><meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:locale" content="${en?'en_GB':'ar_SA'}"><link rel="canonical" href="https://ahusam.me/${file(en,detailed)==='index.html'?'':file(en,detailed)}"><link rel="alternate" hreflang="ar" href="https://ahusam.me/${file(false,detailed)}"><link rel="alternate" hreflang="en" href="https://ahusam.me/${file(true,detailed)}"><link rel="describedby" href="ai/manifest.json" type="application/json"><link rel="stylesheet" href="assets/site.css?v=34"><script defer src="app.js?v=32"></script></head>
 <body data-view="${detailed?'details':'executive'}"><a class="skip" href="#main">${tr('انتقل إلى المحتوى','Skip to content')}</a><header><div class="nav"><a href="${home}" class="brand" dir="ltr">AHUSAM</a><nav aria-label="${tr('التنقل الرئيسي','Main navigation')}">${nav.map(([id,a,b])=>button('#'+id,tr(a,b),'nav-link')).join('')}</nav><a class="lang" hreflang="${tr('en','ar')}" lang="${tr('en','ar')}" href="${file(!en,detailed)}">${tr('English','العربية')}</a></div></header><main id="main" tabindex="-1">${hero()}<div class="wrap">${detailed?search+career(false)+cases()+chronology+projects()+qualifications()+skills+evidence()+interview():interview()+contents+biography()+career(true)+qualifications()+membership+selected()+areas()}${contact}</div></main><footer><div><b dir="ltr">AHUSAM</b><span>${name}</span></div><div>${button(detailed?home:full,detailed?tr('السيرة الذاتية','Biography'):tr('السيرة التفصيلية','Full profile'),'ink-link')}${print}</div></footer></body></html>\n`;
   fs.writeFileSync(file(en,detailed),html);
 }

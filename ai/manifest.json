@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.32",
+  "knowledge_release": "2026-12-02.33",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -1017,7 +1017,7 @@
     "note": "The discovery route is an optional reading path, not an access control.",
     "next": "architecture.html"
   },
-  "interview_role": "Evidence-grounded professional representative",
+  "interview_role": "Evidence-grounded professional record assistant",
   "transport_verification": {
     "scope": "Historical user-reported trials and static link checks; not a guarantee of external account-specific access",
     "chatgpt": "prior user test reported working",
@@ -1028,7 +1028,7 @@
   },
   "professional_assessment": {
     "basis_release": "2026-12-02.24",
-    "kind": "indicative ChatGPT analysis; not independent certification",
+    "kind": "historical indicative reading, limitations only; not a rank or certification",
     "framework": "https://sfia-online.org/en/sfia-9/responsibilities",
     "location": "included in both interview briefs and knowledge.json",
     "render_on_cv": false
