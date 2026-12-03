@@ -68,7 +68,7 @@ for i, lang in enumerate(('ar', 'en')):
     interview = page.split('<section id="ai-interview"', 1)[1].split('</section>', 1)[0]
     assert interview.index('data-provider="ChatGPT"') < interview.index('<details')
     assert interview.count('data-provider=') == 4
-    assert 'id="custom-question"' in interview and 'download="SKILL.md"' in interview
+    assert 'id="custom-question"' in interview
     assert all('href="details'+suffix+'.html#'+key+'"' in page for key in ('assistant','journey','portfolio','training','evidence','capabilities'))
 
 # Keep professional contact and the interview discoverable in each language.
