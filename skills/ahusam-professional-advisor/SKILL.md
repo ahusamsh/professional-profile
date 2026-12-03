@@ -154,9 +154,9 @@ Earlier CVs [E04, E14].
 
 05 | Al Aliya Schools
 Leadership & governance
-Ownership and board membership
-School ownership and governance
-Co-owner, founding member and board member of Al Aliya Schools in Sudan.
+Founding and board membership
+School founding and governance
+Founding member and board member of Al Aliya Schools in Sudan.
 Developed the schools’ visual identity and actively contributed to board deliberations and decisions.
 Earlier CV and owner statement [E14, E15].
 
@@ -331,7 +331,7 @@ Dar Al Hadith activity coordination and computer support; Friends of the Library
 Limit: Owner-authored CVs; do not independently establish impact or current operation.
 
 E15 | Owner’s profile corrections – 2 December 2026 | Current owner statement
-Separate Ijazah and examination work; school ownership, visual identity and board decisions; two separate MBA qualifications in progress at IBAS, in Artificial Intelligence and in Digital Transformation; Leadership 101 completion.
+Separate Ijazah and examination work; school founding, visual identity and board decisions; two separate MBA qualifications in progress at IBAS, in Artificial Intelligence and in Digital Transformation; Leadership 101 completion.
 Limit: Do not claim an awarded degree or unspecified awarding institution; programme titles and specialisations are owner-reported.
 
 M01: 6 Educational workstreams | Documented scope | E01 | Teachers, guidance and follow-up, exams, visitors and recitation correction, teacher follow-up, competition circles.
@@ -633,9 +633,9 @@ Answer the visitor’s opening question directly when one is provided. For an op
 
 05 | مدارس العالية المطورة
 القيادة والحوكمة
-ملكية وعضوية مجلس الإدارة
+عضوية تأسيس ومجلس الإدارة
 تأسيس المدارس والحوكمة
-مالك مشارك وعضو مؤسس في شركة مدارس العالية المطورة بالسودان، وعضو مجلس إدارتها.
+عضو مؤسس في شركة مدارس العالية المطورة بالسودان، وعضو مجلس إدارتها.
 بناء الهوية البصرية للمدارس والمشاركة الفعالة في مناقشات مجلس الإدارة وقراراته.
 السيرة السابقة وإفادة صاحب الملف [E14، E15].
 
@@ -810,7 +810,7 @@ E14 | السير الذاتية السابقة (2020 ونسخ 2025–2026) | س�
 الحدود: إفادات في السير الذاتية، لا تثبت وحدها حجم الأثر أو التشغيل الحالي.
 
 E15 | تصحيحات صاحب السيرة – 2 ديسمبر 2026 | إفادة حديثة
-استقلال أعمال الإجازات والاختبارات؛ ملكية مدارس العالية وتطوير هويتها البصرية والمشاركة في قرارات مجلس الإدارة؛ دراسة شهادتي ماجستير منفصلتين في إدارة الأعمال لدى IBAS، إحداهما في الذكاء الاصطناعي والأخرى في التحول الرقمي؛ إتمام القيادة 101.
+استقلال أعمال الإجازات والاختبارات؛ عضوية تأسيس مدارس العالية وتطوير هويتها البصرية والمشاركة في قرارات مجلس الإدارة؛ دراسة شهادتي ماجستير منفصلتين في إدارة الأعمال لدى IBAS، إحداهما في الذكاء الاصطناعي والأخرى في التحول الرقمي؛ إتمام القيادة 101.
 الحدود: لا تُنسب درجة ماجستير مكتملة أو جهة مانحة غير محددة؛ المسمى والتخصصات وفق إفادة صاحب الملف.
 
 M01: 6 مجالات عمل تعليمية | نطاق موثق | E01 | المعلمون، التوجيه والمتابعة، الاختبارات، الزوار وتصحيح التلاوة، متابعة المعلمين، حلقات المسابقات.

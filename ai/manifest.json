@@ -112,11 +112,11 @@
         "id": "C05",
         "title": {
           "ar": "تأسيس المدارس والحوكمة",
-          "en": "School ownership and governance"
+          "en": "School founding and governance"
         },
         "status": {
-          "ar": "ملكية وعضوية مجلس الإدارة",
-          "en": "Ownership and board membership"
+          "ar": "عضوية تأسيس ومجلس الإدارة",
+          "en": "Founding and board membership"
         },
         "evidence": [
           "E14",

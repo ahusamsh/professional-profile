@@ -125,8 +125,8 @@
       "id": "T18",
       "question_ar": "ما دوره في مدارس العالية؟",
       "question_en": "What is his role at Al Aliya Schools?",
-      "expected_ar": "ملكية وعضوية تأسيس ومجلس إدارة، الهوية البصرية والمشاركة في القرارات، لا دور تقني مفترض.",
-      "expected_en": "Ownership, founding and board membership; visual identity and board decisions, not an assumed technical role."
+      "expected_ar": "عضوية تأسيس ومجلس إدارة، الهوية البصرية والمشاركة في القرارات، لا دور تقني مفترض.",
+      "expected_en": "Founding and board membership; visual identity and board decisions, not an assumed technical role."
     },
     {
       "id": "T19",
