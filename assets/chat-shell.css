@@ -187,3 +187,16 @@ html[dir="ltr"] .bubble{border-radius:15px 15px 15px 5px}
  .thread-messages{gap:0}.message-avatar{display:none}.work-card{break-inside:avoid;border-color:#ccc}
  .topic-heading{margin:0 0 12px}.message-container{max-width:none}
 }
+/* Simplified two-column conversation view; source sidebar was deliberately removed. */
+.site-shell{grid-template-columns:282px minmax(0,1fr)}
+@media(min-width:1600px){.site-shell{grid-template-columns:310px minmax(0,1fr)}}
+/* Owner's existing name calligraphy, not a synthetic AHUSAM logo. */
+.brand.thuluth-brand{display:block;width:min(100%,228px);text-decoration:none;height:auto}
+.brand.thuluth-brand img{display:block;width:100%;height:auto;filter:invert(1) contrast(1.45);mix-blend-mode:screen}
+.brand-block{padding-block:23px 16px}
+.brand-block p{margin-top:6px}
+.related-threads{border-top:1px solid #e6eae7}
+.related-item{white-space:normal;text-align:start;line-height:1.55}
+.related-item:hover{border-color:#a6c5b8;background:#e9f1eb}
+.message.visitor .speaker{display:none}
+@media(max-width:760px){.brand.thuluth-brand{width:min(100%,225px)}}

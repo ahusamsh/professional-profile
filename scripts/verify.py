@@ -66,7 +66,7 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=1' in html and 'assets/chat-shell.css?v=1' in html
+    assert 'assets/chat-shell.js?v=2' in html and 'assets/chat-shell.css?v=2' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -76,6 +76,13 @@ for i, lang in enumerate(('ar','en')):
     assert len(set(topicids))==len(topicids)
     assert all(topic['question'] and topic['body'] for topic in payload['topics'])
     assert all(ev in ids for topic in payload['topics'] for ev in topic['sources'])
+    assert all(len(topic['followups']) >= 2 for topic in payload['topics'])
+    assert all(f['question'] and f['answer'] and f['answer'] != topic['body']
+               for topic in payload['topics'] for f in topic['followups'])
+    assert len({topic['id'] for topic in payload['topics']}) == len(payload['topics'])
+    assert 'class="source-rail"' not in html and 'سؤال الزائر' not in html
+    assert 'assets/name-thuluth.png' in html
+
     assert all('case-'+b['id'] in pages[Path('details'+suffix+'.html').resolve()].ids
                for topic in payload['topics'] for b in topic['blocks'] if b['kind']=='case')
     assert all(term in html for term in ('me@ahusam.me','application/ld+json'))
@@ -89,3 +96,10 @@ for filename in ('details.html','details-en.html'):
 assert all(Path(item).is_file() for item in
            ('scripts/build_chat.py','assets/chat-shell.js','assets/chat-shell.css'))
 print('Conversational profile: bilingual topics, evidence links, contact, and detailed record verified.')
+
+# The external AI action must use the profile's own domain and a question,
+# not a raw GitHub URL or a hard-coded unrelated question.
+action=Path('assets/chat-shell.js').read_text(encoding='utf8')
+assert 'https://ahusam.me/ai/interview-' in action
+assert 'createChatGPTLink(followup.question)' in action
+assert 'raw.githubusercontent.com' not in action

@@ -10,7 +10,7 @@ def ev(i):
     row=k['cases'][i]
     return list(dict.fromkeys(re.findall(r'E\d{2}',row[13]+' '+row[11])))[:6]
 topics=[
- ('about',0,'من هو عبدالرحمن حسام الدين؟','من هو عبدالرحمن؟','Who is Abdulrahman?','A concise professional introduction','نبذة تعريف شخص سيرة مهنية خبرة','who career profile biography',[],[], 'about'),
+ ('about',0,'المسار المهني','ملخص الخبرات والأعمال','Professional journey','A concise professional introduction','نبذة تعريف شخص سيرة مهنية خبرة','who career profile biography',[],[], 'about'),
  ('haram',1,'كيف بنى منظومة الشؤون التعليمية؟','الحرم وحلقات القرآن والأنظمة','What did he build for Quran circles?','Educational affairs and operational systems','حرم حلقات معلمين شؤون تعليمية جوجل بيانات اتمتة','mosque circles teachers educational apps systems',[0,3],[], ''),
  ('muzn',1,'ماذا أسّس في جمعية مزن؟','الإجازات والاختبارات والتدريب','What did he establish at Muzn?','Ijazah, examinations and training','مزن اجازات اختبارات مختبرين رافد تأسيس','muzn ijazah exam department training',[1,7,6],[], ''),
  ('qari',1,'ماذا أنجز في قارئ المدينة؟','التخطيط والتسجيل والتحكيم والنتائج','What did he do for Qari Al Madinah?','Planning, judging and results','قارئ المدينة مسابقة تحكيم تسجيل نتائج','qari madinah competition judging results',[2],[], ''),
@@ -23,17 +23,105 @@ topics=[
 ]
 ui={
 'ar':{
-'group':['البداية','أعمال أساسية','المؤهلات والأدلة'],
-'brand':'ملف مهني تفاعلي','new':'بدء محادثة','record':'السيرة التفصيلية','contact':'التواصل','lang':'English','meta':'مبني على خبرات وأعمال موثقة','mode':'استكشف المسار المهني','assistant':'الملف المهني','visitor':'سؤال الزائر','status':'إجابة من ملف مهني منشور','prompt':'اسأل عن الخبرات أو المشروعات…','send':'أرسل','note':'تستند الإجابات إلى السيرة المنشورة، وليست ردود نموذج ذكاء اصطناعي مباشر.','also':'تابع الاستكشاف','sources':'الأدلة والشواهد','full':'فتح المرجع الكامل','email':'البريد المهني','menu':'قائمة المحادثات','close':'إغلاق القائمة','evidence':'اطّلع على الأدلة المرتبطة','identity':'عبدالرحمن حسام الدين الشيخ','subtitle':'أسئلة عن العمل، وإجابات يمكن الرجوع إلى مصادرها.','test':'جرّب سؤالًا آخر','type':'موضوعات جاهزة','link':'عرض تفاصيل العمل','unmatched':'لم أجد إجابة موثقة مباشرة لهذا السؤال ضمن الموضوعات المتاحة. يمكنك الانتقال إلى المرجع الكامل أو متابعة السؤال في مساعد ذكاء اصطناعي خارجي.','external':'استكمل السؤال في ChatGPT','sourceInfo':'مصادر الإجابة','process':'أعمال ونتائج موثقة','none':'لا توجد أدلة منفصلة مسجلة لهذا الموضوع','noJS':'فعّل JavaScript لاستعراض المحادثات، أو استخدم السيرة التفصيلية.','subject':'الموضوع','foot':'ملف يحرره صاحبه؛ ليس تقييمًا مهنيًا مستقلًا.'
+'group':['البداية','أعمال أساسية','المؤهلات والمشاريع'],
+'brand':'ملف مهني تفاعلي','new':'بدء محادثة','record':'السيرة التفصيلية','contact':'التواصل','lang':'English','meta':'مبني على خبرات وأعمال موثقة','mode':'استكشف المسار المهني','assistant':'الملف المهني','visitor':'','status':'إجابة من ملف مهني منشور','prompt':'اسأل عن الخبرات أو المشروعات…','send':'أرسل','note':'تستند الإجابات إلى السيرة المنشورة، وليست ردود نموذج ذكاء اصطناعي مباشر.','also':'تابع الاستكشاف','sources':'الخبرات والأعمال','full':'فتح المرجع الكامل','email':'التواصل','menu':'قائمة المحادثات','close':'إغلاق القائمة','evidence':'اطّلع على الأدلة المرتبطة','identity':'عبدالرحمن حسام الدين الشيخ','subtitle':'خبرات وأعمال تكتشفها عبر المحادثة.','test':'جرّب سؤالًا آخر','type':'موضوعات جاهزة','link':'عرض تفاصيل العمل','unmatched':'لم أجد إجابة موثقة مباشرة لهذا السؤال ضمن الموضوعات المتاحة. يمكنك الانتقال إلى المرجع الكامل أو متابعة السؤال في مساعد ذكاء اصطناعي خارجي.','external':'استكمل السؤال في ChatGPT','sourceInfo':'مصادر الإجابة','process':'أعمال ونتائج موثقة','none':'لا توجد أدلة منفصلة مسجلة لهذا الموضوع','noJS':'فعّل JavaScript لاستعراض المحادثات، أو استخدم السيرة التفصيلية.','subject':'الموضوع','foot':'محتوى مهني يحرره صاحبه.'
 },
 'en':{
-'group':['Start here','Key work','Qualifications and evidence'],
-'brand':'Interactive professional record','new':'Start conversation','record':'Full professional record','contact':'Contact','lang':'العربية','meta':'Grounded in documented work','mode':'Explore the professional record','assistant':'Professional record','visitor':'Visitor question','status':'From the published professional record','prompt':'Ask about experience or projects…','send':'Send','note':'Answers are from a published profile, not a live AI model.','also':'Explore next','sources':'Evidence and sources','full':'Read full reference','email':'Professional email','menu':'Conversations','close':'Close conversations','evidence':'Explore related evidence','identity':'Abdulrahman Husamuddin Al-Sheikh','subtitle':'Questions about work, with answers linked to supporting sources.','test':'Try another question','type':'Prepared topics','link':'Read the work record','unmatched':'There is no verified prepared answer for this question. You can explore the complete record or continue in an external AI assistant.','external':'Continue in ChatGPT','sourceInfo':'Answer sources','process':'Documented work and outcomes','none':'No separate sources listed for this topic','noJS':'Enable JavaScript to browse conversations, or open the detailed CV.','subject':'Topic','foot':'Owner-maintained record, not an independent professional assessment.'
+'group':['Start here','Key work','Qualifications and projects'],
+'brand':'Interactive professional record','new':'Start conversation','record':'Full professional record','contact':'Contact','lang':'العربية','meta':'Grounded in documented work','mode':'Explore the professional record','assistant':'Professional record','visitor':'','status':'From the published professional record','prompt':'Ask about experience or projects…','send':'Send','note':'Answers are from a published profile, not a live AI model.','also':'Explore next','sources':'Experience and work','full':'Read full reference','email':'Contact','menu':'Conversations','close':'Close conversations','evidence':'Explore related evidence','identity':'Abdulrahman Husamuddin Al-Sheikh','subtitle':'Explore work and experience through conversation.','test':'Try another question','type':'Prepared topics','link':'Read the work record','unmatched':'There is no verified prepared answer for this question. You can explore the complete record or continue in an external AI assistant.','external':'Continue in ChatGPT','sourceInfo':'Answer sources','process':'Documented work and outcomes','none':'No separate sources listed for this topic','noJS':'Enable JavaScript to browse conversations, or open the detailed CV.','subject':'Topic','foot':'Owner-maintained record, not an independent professional assessment.'
 }}
 overview={
 'ar':'بدأ عبدالرحمن مساره المهني عام 2015 في حلقات المسجد النبوي. تشمل خبرته تنظيم العمليات التعليمية، وتحليل الإجراءات، وبناء تطبيقات لإدارة الأعمال، إضافة إلى تأسيس قسمي الإجازات والاختبارات في جمعية مزن والمساهمة في التخطيط لمسابقة قارئ المدينة وبناء نظامها الإلكتروني.',
 'en':'Abdulrahman began his professional career in 2015 with the Prophet’s Mosque Quran circles. His record includes educational operations, process analysis and building applications, together with establishing Ijazah and examination departments at Muzn and contributing to the planning and software for Qari Al Madinah.'
 }
+def clean_case(i,english=False):
+    row=k['cases'][i]
+    txt=row[12 if english else 11]
+    # Prefer the owner's recorded task details; avoid citation markers in the conversational UI.
+    txt=txt.split('[E')[0].strip()
+    return txt
+
+def topic_followups(tid,english=False):
+    ar=not english
+    def qa(ar_question,en_question,ar_answer,en_answer):
+        return dict(question=en_question if english else ar_question,
+                    answer=en_answer if english else ar_answer)
+    def from_case(ar_question,en_question,i):
+        a=clean_case(i,False)
+        b=clean_case(i,True)
+        return qa(ar_question,en_question,a,b)
+    if tid=='about':
+        return [
+            from_case('ما طبيعة العمل الذي نفذه في حلقات المسجد النبوي؟','What did he do at the Prophet’s Mosque circles?',0),
+            from_case('كيف شارك في تأسيس أعمال الإجازات؟','What was his role in establishing Ijazah operations?',1),
+            from_case('ما مساهمته في مسابقة قارئ المدينة؟','What did he contribute to Qari Al Madinah?',2)]
+    if tid=='haram':
+        return [
+            from_case('ما الإجراءات التي شملتها التطبيقات؟','Which workflows did the applications cover?',0),
+            from_case('ما دوره في تحليل الأنظمة ودعم مستخدميها؟','How did he contribute to requirements and user support?',3),
+            qa('هل بُنيت منظومة الشؤون التعليمية باستخدام الذكاء الاصطناعي؟','Was the educational affairs system built with AI?',
+               'وفق إفادة صاحب الملف، أُنجزت المنظومة الأصلية دون ذكاء اصطناعي.',
+               'According to the profile owner, the original system was built without AI.')]
+    if tid=='muzn':
+        return [
+            from_case('ما الإجراءات التي نظمها في قسم الإجازات؟','Which Ijazah department processes did he organise?',1),
+            from_case('كيف نظم إجراءات الاختبارات والنتائج؟','How did he organise examination workflows and results?',7),
+            from_case('ما البرامج والدورات التي قدمها أو نسقها؟','Which training courses did he deliver or coordinate?',6)]
+    if tid=='qari':
+        return [
+            from_case('ما الوظائف التي شملها نظام المسابقة؟','Which functions did the competition system cover?',2),
+            qa('هل بُني نظام المسابقة بالذكاء الاصطناعي؟','Was AI used to build the competition system?',
+               'بحسب إفادة صاحب الملف، بُني نظام مسابقة قارئ المدينة دون الاعتماد على الذكاء الاصطناعي.',
+               'According to the profile owner, the Qari Al Madinah competition system was built without AI.'),
+            qa('هل توجد نتائج نهائية موثقة للمسابقة؟','Are the competition’s final results verified?',
+               'توثق بيانات الملف أعمال التخطيط وبناء النظام، لكنها لا تثبت النتائج النهائية أو الإنفاق.',
+               'The record describes planning and system development, but does not independently establish the final outcomes or expenditure.')]
+    if tid=='methods':
+        return [
+            from_case('ما أمثلة ربط البيانات بالإجراءات اليومية؟','What are examples of linking data to daily processes?',0),
+            from_case('ما الذي شمله تحليل متطلبات أنظمة الحلقات؟','What did Quran circles requirements analysis include?',3),
+            from_case('كيف انتقلت إجراءات الاختبارات إلى نظام إلكتروني؟','How were examination processes digitised?',7)]
+    if tid=='education':
+        first,second,third=k['education'][:3]
+        return [
+            qa('ما التخصصان اللذان يدرسهما حاليًا؟','Which specialisations is he currently studying?',
+               first[0]+'، و'+second[0]+'؛ كلاهما قيد الدراسة.',
+               first[1]+' and '+second[1]+'; both are in progress.'),
+            qa('ما المؤهل الجامعي المكتمل؟','Which university qualification is completed?',
+               third[0]+'، '+third[2]+'.',
+               third[1]+', '+third[3]+'.'),
+            qa('ما المؤسسة التي يدرس فيها الماجستير؟','Where is he studying for the MBA?',
+               first[2]+'، وقيد الدراسة.',
+               first[3]+', in progress.')]
+    if tid=='numbers':
+        m=k['metrics']
+        def metric_answer(i):
+            x=m[i]
+            return str(x['value'])+' '+x['ar' if ar else 'en']+'؛ '+x['note_ar' if ar else 'note_en']
+        return [
+            qa('ماذا يمثل رقم الأقسام في مزن؟','What does the Muzn department count mean?',
+               metric_answer(2), metric_answer(2)),
+            qa('ما مدى توثيق دورات إعداد المختبرين؟','How are the examiner courses documented?',
+               metric_answer(3)+' '+metric_answer(7),
+               metric_answer(3)+' '+metric_answer(7)),
+            qa('هل فروع قارئ المدينة رقم مخطط أم منفذ؟','Were the Qari Al Madinah categories planned or completed?',
+               metric_answer(4), metric_answer(4))]
+    if tid=='initiatives':
+        return [qa('ما فكرة HalaqatAI؟','What is HalaqatAI?',k['portfolio'][0][3],k['portfolio'][0][4]),
+                qa('ما المقصود بالنواة المشتركة للأنظمة؟','What is the shared systems core?',k['portfolio'][1][3],k['portfolio'][1][4]),
+                qa('ما وضع منصة الحلقات والمسابقات؟','What is the Quran circles platform status?',k['portfolio'][2][3],k['portfolio'][2][4])]
+    if tid=='other':
+        return [from_case('ما دوره في تأسيس مدارس العالية؟','What was his role at Al Aliya Schools?',4),
+                from_case('كيف أسس نادي أصدقاء المكتبة؟','What did he do for Friends of the Library Club?',5),
+                from_case('ما أمثلة الأنظمة التشغيلية السابقة؟','What are examples of his earlier operational tools?',11)]
+    if tid=='contact':
+        return [qa('ما عنوان التواصل المباشر؟','What is the direct contact address?',
+                   'يمكن التواصل عبر me@ahusam.me.', 'The contact address is me@ahusam.me.'),
+                qa('أين أجد السيرة التفصيلية؟','Where is the detailed record?',
+                   'تتوفر السيرة التفصيلية على https://ahusam.me/details.html',
+                   'The detailed record is at https://ahusam.me/details-en.html')]
+    return []
+
 for lang in ('ar','en'):
     en=lang=='en'; side=1 if en else 0; t=ui[lang]; detail='details-en.html' if en else 'details.html'
     built=[]
@@ -70,7 +158,7 @@ for lang in ('ar','en'):
         elif special=='education':sources=['E15','E35','E14']
         elif special=='initiatives':sources=['E13']
         sources=[x for x in sources if any(z['id']==x for z in k['sources'])]
-        built.append(dict(id=tid,group=group,question=question,description=desc,search=se if en else searcha,body=body,blocks=blocks,sources=sources))
+        built.append(dict(id=tid,group=group,question=question,description=desc,search=se if en else searcha,body=body,blocks=blocks,sources=sources,followups=topic_followups(tid,en)))
     menu=[]
     for g,title in enumerate(t['group']):
         entries=[]
@@ -86,28 +174,28 @@ for lang in ('ar','en'):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=1"><script defer src="assets/chat-shell.js?v=1"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=2"><script defer src="assets/chat-shell.js?v=2"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
 <aside class="sidebar" id="sidebar" aria-label="__MENU_LABEL__">
-<div class="brand-block"><a class="brand" href="__HOME__">AH<span>◈</span>USAM</a><p>__BRAND__</p></div>
+<div class="brand-block"><a class="brand thuluth-brand" href="__HOME__"><img src="assets/name-thuluth.png" alt="__IDENTITY__" width="2300" height="400"></a><p>__BRAND__</p></div>
 <a href="#main" class="new-session"><span aria-hidden="true">＋</span>__NEW__</a>
 <div class="sidebar-scroll">__MENU__</div>
-<div class="sidebar-footer"><div class="side-person"><span class="mini-avatar">AH</span><span><strong>__IDENTITY__</strong><small>__META_SHORT__</small></span></div><a class="full-record" href="__DETAIL__">__RECORD__ <span aria-hidden="true">↗</span></a></div>
+<div class="sidebar-footer"><div class="side-person"><span class="mini-avatar">✦</span><span><strong>__IDENTITY__</strong><small>__META_SHORT__</small></span></div><a class="full-record" href="__DETAIL__">__RECORD__ <span aria-hidden="true">↗</span></a></div>
 </aside>
 <div id="scrim" class="scrim" hidden></div>
 <main id="main" class="workspace"><header class="workspace-header">
-<div class="header-start"><button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="__MENU_LABEL__">☰</button><div class="header-label"><small>AHUSAM <span>/</span> __MODE__</small><strong id="active-topic">__WELCOME_TOPIC__</strong></div></div>
+<div class="header-start"><button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="__MENU_LABEL__">☰</button><div class="header-label"><small>AHUSAM <span>/</span> __MODE__</small><strong id="active-topic">__BRAND__</strong></div></div>
 <div class="header-actions"><a id="language-link" href="__ALT_HOME__" lang="__ALT_LANG__">__LANG_LABEL__</a><a href="mailto:__EMAIL__" class="email-action">__CONTACT__ <span aria-hidden="true">↗</span></a></div></header>
 <section class="chat-scroll" id="chat-scroll" tabindex="-1" aria-label="__PROCESS__"><div class="chat-inner">
-<div class="chat-topmark"><span class="topmark-avatar">AH</span><span>__MODE__</span></div>
+<div class="chat-topmark"><span class="topmark-avatar">✦</span><span>__MODE__</span></div>
 <div class="topic-heading"><p class="eyebrow">__SUBHEAD__</p><h1 id="topic-heading">__WELCOME_TOPIC__</h1><p id="topic-summary">__WELCOME_DESC__</p></div>
 <div id="thread-messages" class="thread-messages" aria-live="polite" aria-relevant="additions"></div>
 <div class="related-threads"><h2>__ALSO__</h2><div id="related-list" class="related-list"></div></div>
 </div></section>
 <div class="compose-wrapper"><form id="compose-form" class="compose-form"><label class="sr-only" for="compose-input">__PROMPT__</label><textarea id="compose-input" rows="1" maxlength="900" placeholder="__PROMPT__" aria-label="__PROMPT__"></textarea><button type="submit" class="compose-send" id="compose-send" aria-label="__SEND__">↑</button></form><p class="compose-hint">__NOTE__</p></div>
-</main><aside class="source-rail" aria-label="__EVIDENCE__"><div class="rail-head"><span>AH / DOSSIER</span><h2>__SOURCE_INFO__</h2><p>__FOOT__</p></div><div class="rail-sources" id="rail-sources"></div><div class="rail-footer"><small>__EMAIL_LABEL__</small><a href="mailto:__EMAIL__" dir="ltr">__EMAIL__</a><a href="__DETAIL__">__FULL__ ↗</a></div></aside>
+</main>
 </div>
 <script type="application/json" id="chat-data">__DATA__</script>
 <noscript><style>.site-shell{display:none}body{overflow:auto}</style><div class="no-script"><h2>__IDENTITY__</h2><p>__NOJS__</p><a href="__DETAIL__">__FULL__</a> · <a href="mailto:__EMAIL__">__EMAIL__</a>__NO_SCRIPT_CONTENT__</div></noscript>

@@ -6,10 +6,8 @@
   const isEnglish = model.lang === 'en';
   const topics = model.topics;
   const byId = new Map(topics.map(x => [x.id, x]));
-  const refs = new Map(model.allSources.map(x => [x.id, x]));
   const thread = $('thread-messages');
   const related = $('related-list');
-  const sourceRail = $('rail-sources');
   const scroller = $('chat-scroll');
   const input = $('compose-input');
   const form = $('compose-form');
@@ -30,16 +28,6 @@
     return a;
   };
   const detailUrl = anchor => model.detail + '#' + anchor;
-  const sourceAnchor = (source, small) => {
-    const item = refs.get(source);
-    const a = link(source, detailUrl(source), small ? 'evidence-chip' : 'source-card');
-    a.setAttribute('aria-label', ui.sources + ' ' + source);
-    if (!small) {
-      append(a, make('strong', '', item ? item.title : source),
-        make('span', 'source-meta', item ? item.supports : ui.full));
-    }
-    return a;
-  };
   const closeSidebar = () => {
     sidebar.classList.remove('sidebar-open');
     scrim.hidden = true;
@@ -57,11 +45,6 @@
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') closeSidebar();
   });
-  const sourceList = ids => {
-    const line = make('div', 'evidence-list');
-    for (const id of ids.slice(0, 8)) line.append(sourceAnchor(id, true));
-    return line;
-  };
   const renderBlocks = (container, item) => {
     for (const block of item.blocks) {
       if (block.kind === 'case') {
@@ -73,13 +56,12 @@
         append(foot, make('span', 'case-status', block.status),
           link(ui.link + ' ↗', detailUrl('case-' + block.id), 'case-link'));
         box.append(foot);
-        if (block.evidence.length) box.append(sourceList(block.evidence));
         container.append(box);
       } else if (block.kind === 'metric') {
         const row = make('div', 'metric-card');
         const info = make('div', 'metric-info');
         append(info, make('strong', '', String(block.value)), make('span', '', block.title));
-        append(row, info, make('p', '', block.text), sourceList(block.evidence));
+        append(row, info, make('p', '', block.text));
         container.append(row);
       } else if (block.kind === 'education') {
         const box = make('div', 'education-item');
@@ -92,8 +74,7 @@
         container.append(box);
       } else if (block.kind === 'contact') {
         const box = make('div', 'contact-line');
-        append(box, make('span', 'contact-label', ui.email),
-          link(block.email, 'mailto:' + block.email, 'contact-address'));
+        append(box, link(block.email, 'mailto:' + block.email, 'contact-address'));
         container.append(box);
       } else if (block.kind === 'links') {
         const row = make('div', 'answer-links');
@@ -111,28 +92,44 @@
   };
   const makeBubble = (role, text) => {
     const row = make('div', 'message ' + role);
-    const icon = make('span', 'message-avatar', role === 'assistant' ? 'AH' : '↳');
+    const icon = make('span', 'message-avatar', role === 'assistant' ? '✦' : '↳');
     const bubble = make('div', 'message-container');
-    append(bubble, make('span', 'speaker', role === 'assistant' ? ui.assistant : ui.visitor),
-      make('div', 'bubble', text));
+    if (role === 'assistant') bubble.append(make('span', 'speaker', ui.assistant));
+    bubble.append(make('div', 'bubble', text));
     append(row, icon, bubble);
     return row;
   };
-  const drawEvidence = (topic) => {
-    sourceRail.replaceChildren();
-    const heading = make('p', 'rail-label', ui.sources);
-    sourceRail.append(heading);
-    if (!topic.sources.length) {
-      sourceRail.append(make('p', 'rail-empty', ui.none));
-    } else {
-      topic.sources.forEach(id => sourceRail.append(sourceAnchor(id, false)));
-    }
-    sourceRail.append(link(ui.full + ' ↗', detailUrl('evidence'), 'rail-full-link'));
+  const createChatGPTLink = question => {
+    const source = 'https://ahusam.me/ai/interview-' + model.lang + '.md';
+    const prompt = isEnglish
+      ? 'Read the public professional record at ' + source + '\nQuestion: ' + question +
+        '\nAnswer based on the linked record. If you cannot access the URL, say so instead of assuming its contents.'
+      : 'اقرأ الملف المهني المنشور في الرابط التالي: ' + source + '\nالسؤال: ' + question +
+        '\nأجب بناءً على الملف. إن تعذر فتح الرابط فاذكر ذلك ولا تفترض محتواه.';
+    const a = link(ui.external + ' ↗',
+      'https://chatgpt.com/?q=' + encodeURIComponent(prompt), 'external-ai');
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    return a;
+  };
+  const appendFollowup = followup => {
+    thread.append(makeBubble('visitor', followup.question));
+    const assistant = make('div', 'message assistant');
+    const avatar = make('span', 'message-avatar', '✦');
+    const container = make('div', 'message-container');
+    append(container, make('span', 'speaker', ui.assistant),
+      make('p', 'assistant-intro', followup.answer));
+    const footer = make('div', 'answer-footer');
+    footer.append(createChatGPTLink(followup.question));
+    container.append(footer);
+    append(assistant, avatar, container);
+    thread.append(assistant);
+    scroller.scrollTop = scroller.scrollHeight;
   };
   const render = (item, originalQuestion, missed) => {
     active = item;
     document.title = item.question + ' | AHUSAM';
-    $('active-topic').textContent = item.question;
+    $('active-topic').textContent = ui.brand;
     $('topic-heading').textContent = item.question;
     $('topic-summary').textContent = item.description;
     $('language-link').href = (isEnglish ? 'index.html' : 'index-en.html') + '#' + item.id;
@@ -143,43 +140,28 @@
     const user = makeBubble('visitor', originalQuestion || item.question);
     thread.append(user);
     const assistant = make('div', 'message assistant');
-    const avatar = make('span', 'message-avatar', 'AH');
+    const avatar = make('span', 'message-avatar', '✦');
     const container = make('div', 'message-container');
     append(container, make('span', 'speaker', ui.assistant + ' · ' + ui.status),
       make('p', 'assistant-intro', missed ? ui.unmatched : item.body));
     if (!missed) renderBlocks(container, item);
     const more = make('div', 'answer-footer');
     more.append(link(ui.full + ' ↗', model.detail, 'outline-link'));
-    const external = make('a', 'external-ai', ui.external + ' ↗');
-    const promptText = (isEnglish ?
-      'Read this public professional record and answer based on its evidence IDs: ' :
-      'اقرأ الملف المهني التالي وأجب عن السؤال بالأدلة دون اختلاق معلومات: ') +
-      'https://raw.githubusercontent.com/ahusamsh/professional-profile/main/ai/interview-' + model.lang + '.md\n' +
-      (originalQuestion || item.question);
-    external.href = 'https://chatgpt.com/?q=' + encodeURIComponent(promptText);
-    external.target = '_blank';
-    external.rel = 'noopener noreferrer';
-    more.append(external);
+    more.append(createChatGPTLink(originalQuestion || item.question));
     container.append(more);
     append(assistant, avatar, container);
     thread.append(assistant);
     related.replaceChildren();
-    const relatedIds = item.id === 'about' ? ['haram', 'muzn', 'qari'] :
-      item.id === 'haram' ? ['methods', 'muzn', 'numbers'] :
-      item.id === 'muzn' ? ['qari', 'numbers', 'education'] :
-      item.id === 'qari' ? ['haram', 'methods', 'other'] :
-      item.id === 'education' ? ['about', 'methods', 'initiatives'] :
-      item.id === 'numbers' ? ['haram', 'muzn', 'qari'] :
-      ['about', 'haram', 'muzn'];
-    relatedIds.filter(id => id !== item.id).forEach(id => {
-      const t = byId.get(id);
-      if (!t) return;
-      const b = make('button', 'related-item', t.question + ' ↗');
+    for (const f of (item.followups || [])) {
+      if (!f.question || !f.answer) continue;
+      const b = make('button', 'related-item', f.question + ' ↗');
       b.type = 'button';
-      b.addEventListener('click', () => navigate(id));
+      b.addEventListener('click', () => {
+        b.remove();
+        appendFollowup(f);
+      });
       related.append(b);
-    });
-    drawEvidence(item);
+    }
     scroller.scrollTop = 0;
     closeSidebar();
   };
