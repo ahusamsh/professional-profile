@@ -563,6 +563,12 @@
       "International Business Academy of Switzerland (IBAS) — Switzerland | In progress"
     ],
     [
+      "ماجستير الحديث الشريف وعلومه",
+      "Master’s in Hadith and its Sciences",
+      "جامعة أم درمان الإسلامية، السودان | قيد الدراسة",
+      "Omdurman Islamic University, Sudan | In progress"
+    ],
+    [
       "بكالوريوس كلية الحديث – الجامعة الإسلامية بالمدينة المنورة",
       "Bachelor’s degree – Faculty of Hadith, Islamic University of Madinah",
       "2019 / 1441 هـ",
@@ -1938,13 +1944,13 @@
   "public_contact": {
     "nationality_ar": "سوداني، بريطاني",
     "nationality_en": "Sudanese and British",
-    "date_of_birth": "1995-07-06",
-    "birth_ar": "6 يوليو 1995",
-    "birth_en": "6 July 1995",
+    "date_of_birth": "1995",
+    "birth_ar": "1995م / 1416هـ",
+    "birth_en": "1995 CE / 1416 AH",
     "phone": "+966559860271",
     "location_ar": "المدينة المنورة، المملكة العربية السعودية",
     "location_en": "Madinah, Saudi Arabia",
-    "marital_status_ar": null,
-    "marital_status_en": null
+    "marital_status_ar": "متزوج، ولديه 3 أطفال",
+    "marital_status_en": "Married, 3 children"
   }
 }

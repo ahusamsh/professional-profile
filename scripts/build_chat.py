@@ -54,11 +54,11 @@ topics=[
 ui={
 'ar':{
 'group':['البداية','أعمال أساسية','المؤهلات والمشاريع'],
-'brand':'ملف مهني تفاعلي','new':'بدء محادثة','record':'السيرة التفصيلية','contact':'التواصل','lang':'English','meta':'خبرات في الإدارة وتطوير الأنظمة','mode':'استكشف المسار المهني','assistant':'الملف المهني','visitor':'','status':'خلاصة','prompt':'اسأل عن الخبرات أو المشروعات…','send':'أرسل','note':'إجابات مستمدة من الملف المهني المنشور.','also':'تابع الاستكشاف','sources':'الخبرات والأعمال','full':'فتح المرجع الكامل','email':'التواصل','menu':'قائمة المحادثات','close':'إغلاق القائمة','evidence':'اطّلع على الأدلة المرتبطة','identity':'عبدالرحمن حسام الدين الشيخ','subtitle':'خبرات في تنظيم العمل وتطوير الحلول الرقمية.','test':'جرّب سؤالًا آخر','type':'موضوعات جاهزة','link':'عرض تفاصيل العمل','unmatched':'هذا السؤال يحتاج إلى تفصيل إضافي. يمكنك متابعة الحوار في ChatGPT أو الرجوع إلى السيرة التفصيلية.','external':'استكمل السؤال في ChatGPT','sourceInfo':'مصادر الإجابة','process':'أعمال ونتائج موثقة','none':'يمكن الاطلاع على التفاصيل ضمن السيرة الموسعة','noJS':'فعّل JavaScript لاستعراض المحادثات، أو استخدم السيرة التفصيلية.','subject':'الموضوع','foot':'محتوى مهني يحرره صاحبه.'
+'brand':'ملف مهني تفاعلي','new':'بدء محادثة','record':'السيرة التفصيلية','contact':'التواصل','lang':'English','meta':'خبرات في الإدارة وتطوير الأنظمة','mode':'استكشف المسار المهني','assistant':'الملف المهني','visitor':'','status':'خلاصة','prompt':'اسأل عن الخبرات أو المشروعات…','send':'أرسل','note':'','also':'تابع الاستكشاف','sources':'الخبرات والأعمال','full':'فتح المرجع الكامل','email':'التواصل','menu':'قائمة المحادثات','close':'إغلاق القائمة','evidence':'اطّلع على الأدلة المرتبطة','identity':'عبدالرحمن حسام الدين الشيخ','subtitle':'خبرات في تنظيم العمل وتطوير الحلول الرقمية.','test':'جرّب سؤالًا آخر','type':'موضوعات جاهزة','link':'عرض تفاصيل العمل','unmatched':'هذا السؤال يحتاج إلى تفصيل إضافي. يمكنك متابعة الحوار في ChatGPT أو الرجوع إلى السيرة التفصيلية.','external':'استكمل السؤال في ChatGPT','sourceInfo':'مصادر الإجابة','process':'أعمال ونتائج موثقة','none':'يمكن الاطلاع على التفاصيل ضمن السيرة الموسعة','noJS':'فعّل JavaScript لاستعراض المحادثات، أو استخدم السيرة التفصيلية.','subject':'الموضوع','foot':'محتوى مهني يحرره صاحبه.'
 },
 'en':{
 'group':['Start here','Key work','Qualifications and projects'],
-'brand':'Interactive professional record','new':'Start conversation','record':'Full professional record','contact':'Contact','lang':'العربية','meta':'Administration and systems experience','mode':'Explore the professional record','assistant':'Professional record','visitor':'','status':'Overview','prompt':'Ask about experience or projects…','send':'Send','note':'Answers drawn from the published professional record.','also':'Explore next','sources':'Experience and work','full':'Read full reference','email':'Contact','menu':'Conversations','close':'Close conversations','evidence':'Explore related evidence','identity':'Abdulrahman Husamuddin Al-Sheikh','subtitle':'Professional experience in operations and digital systems.','test':'Try another question','type':'Prepared topics','link':'Read the work record','unmatched':'This question calls for a more detailed discussion. Continue in ChatGPT or explore the full record.','external':'Continue in ChatGPT','sourceInfo':'Answer sources','process':'Documented work and outcomes','none':'No separate sources listed for this topic','noJS':'Enable JavaScript to browse conversations, or open the detailed CV.','subject':'Topic','foot':'Owner-maintained record, not an independent professional assessment.'
+'brand':'Interactive professional record','new':'Start conversation','record':'Full professional record','contact':'Contact','lang':'العربية','meta':'Administration and systems experience','mode':'Explore the professional record','assistant':'Professional record','visitor':'','status':'Overview','prompt':'Ask about experience or projects…','send':'Send','note':'','also':'Explore next','sources':'Experience and work','full':'Read full reference','email':'Contact','menu':'Conversations','close':'Close conversations','evidence':'Explore related evidence','identity':'Abdulrahman Husamuddin Al-Sheikh','subtitle':'Professional experience in operations and digital systems.','test':'Try another question','type':'Prepared topics','link':'Read the work record','unmatched':'This question calls for a more detailed discussion. Continue in ChatGPT or explore the full record.','external':'Continue in ChatGPT','sourceInfo':'Answer sources','process':'Documented work and outcomes','none':'No separate sources listed for this topic','noJS':'Enable JavaScript to browse conversations, or open the detailed CV.','subject':'Topic','foot':'Owner-maintained record, not an independent professional assessment.'
 }}
 overview={
 'ar':'بدأ عبدالرحمن مساره المهني عام 2015 في حلقات المسجد النبوي. تشمل خبرته تنظيم العمليات التعليمية، وتحليل الإجراءات، وبناء تطبيقات لإدارة الأعمال، إضافة إلى تأسيس قسمي الإجازات والاختبارات في جمعية مزن والمساهمة في التخطيط لمسابقة قارئ المدينة وبناء نظامها الإلكتروني.',
@@ -117,16 +117,16 @@ def topic_followups(tid,english=False):
             from_case('ما الذي شمله تحليل متطلبات أنظمة الحلقات؟','What did Quran circles requirements analysis include?',3),
             from_case('كيف انتقلت إجراءات الاختبارات إلى نظام إلكتروني؟','How were examination processes digitised?',7)]
     if tid=='education':
-        first,second,third=k['education'][:3]
+        first,second,hadith,third=k['education'][:4]
         return [
-            qa('ما التخصصان اللذان يدرسهما حاليًا؟','Which specialisations is he currently studying?',
-               first[0]+'، و'+second[0]+'؛ كلاهما قيد الدراسة.',
+            qa('ما دراسات الماجستير التي يواصلها؟','Which master’s programmes is he studying?',
+               hadith[0]+'، إلى جانب '+first[0]+' و'+second[0]+'؛ جميعها قيد الدراسة.',
                first[1]+' and '+second[1]+'; both are in progress.'),
             qa('ما المؤهل الجامعي المكتمل؟','Which university qualification is completed?',
                third[0]+'، '+third[2]+'.',
                third[1]+', '+third[3]+'.'),
-            qa('ما المؤسسة التي يدرس فيها الماجستير؟','Where is he studying for the MBA?',
-               first[2]+'، وقيد الدراسة.',
+            qa('أين يدرس برامج الماجستير؟','Which institutions is he studying his master’s degrees with?',
+               hadith[2]+'؛ وكذلك '+first[2]+'.',
                first[3]+', in progress.')]
     if tid=='numbers':
         m=k['metrics']
@@ -172,7 +172,7 @@ for lang in ('ar','en'):
             met.append(dict(kind='metric',id=m['id'],value=m['value'],title=m[lang],text=metric_copy(m,lang),evidence=[m['source']]))
         blocks=cases+met
         if special=='education':
-            blocks += [dict(kind='education',title=r[side],text=r[side+2]) for r in k['education']]
+            blocks += [dict(kind='education',title=r[side],text=r[side+2]) for r in [k['education'][2],k['education'][0],k['education'][1],k['education'][3]]]
         if special=='initiatives':
             blocks += [dict(kind='project',title=r[0],organisation=r[2 if en else 1],text=professional_copy(r[4 if en else 3])) for r in k['portfolio'][:5]]
         if special in ('about','personal'):
@@ -195,7 +195,7 @@ for lang in ('ar','en'):
         if special=='personal':
             body='بيانات التعريف والتواصل، إلى جانب الملف المهني والخبرات.' if not en else 'Personal and contact details alongside the professional record.'
         elif special=='education':
-            body='Two MBA specialisations are in progress, while the bachelor’s degree is completed.' if en else 'دراستا الماجستير قيد الدراسة، أما البكالوريوس فهو مؤهل مكتمل.'
+            body='Studying Hadith and its Sciences at Omdurman Islamic University and two MBA specialisations at IBAS; bachelor’s degree completed.' if en else 'يدرس ماجستير الحديث الشريف وعلومه بجامعة أم درمان الإسلامية، وبرنامجَي ماجستير إدارة الأعمال في الذكاء الاصطناعي والتحول الرقمي لدى IBAS، إلى جانب بكالوريوس مكتمل من الجامعة الإسلامية بالمدينة المنورة.'
         elif special=='numbers':
             body='These indicators illustrate the range of systems and programmes associated with his work, with each figure reflecting its stated scope.' if en else 'تُظهر المؤشرات اتساع نطاق التطبيقات والبرامج التي شارك في بنائها وتشغيلها، مع اختلاف طبيعة كل رقم.'
         elif special=='initiatives':
@@ -225,23 +225,23 @@ for lang in ('ar','en'):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=5"><script defer src="assets/chat-shell.js?v=5"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=6"><script defer src="assets/chat-shell.js?v=6"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
 <aside class="sidebar" id="sidebar" aria-label="__MENU_LABEL__">
-<div class="brand-block"><a class="brand thuluth-brand" href="__HOME__"><img src="assets/name-thuluth.png" alt="__IDENTITY__" width="2300" height="400"></a><p>__BRAND__</p></div>
+<div class="brand-block"><a class="brand thuluth-brand" href="__HOME__"><img src="assets/name-thuluth.png" alt="__IDENTITY__" width="2300" height="400"></a></div>
 <a href="#main" class="new-session"><span aria-hidden="true">＋</span>__NEW__</a>
 <div class="sidebar-scroll">__MENU__</div>
-<div class="sidebar-footer"><div class="side-person"><span class="mini-avatar">✦</span><span><strong>__IDENTITY__</strong><small>__META_SHORT__</small></span></div><a class="full-record" href="__DETAIL__">__RECORD__ <span aria-hidden="true">↗</span></a></div>
+<div class="sidebar-footer"><a class="full-record" href="__DETAIL__">__RECORD__ <span aria-hidden="true">↗</span></a></div>
 </aside>
 <div id="scrim" class="scrim" hidden></div>
 <main id="main" class="workspace"><header class="workspace-header">
-<div class="header-start"><button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="__MENU_LABEL__">☰</button><div class="header-label"><small>AHUSAM <span>/</span> __MODE__</small><strong id="active-topic">__BRAND__</strong></div></div>
+<div class="header-start"><button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="__MENU_LABEL__">☰</button></div>
 <div class="header-actions"><a id="language-link" href="__ALT_HOME__" lang="__ALT_LANG__">__LANG_LABEL__</a><a href="mailto:__EMAIL__" class="email-action">__CONTACT__ <span aria-hidden="true">↗</span></a></div></header>
 <section class="chat-scroll" id="chat-scroll" tabindex="-1" aria-label="__PROCESS__"><div class="chat-inner">
-<div class="chat-topmark"><span class="topmark-avatar">✦</span><span>__MODE__</span></div>
-<div class="topic-heading"><p class="eyebrow">__SUBHEAD__</p><h1 id="topic-heading">__WELCOME_TOPIC__</h1><p id="topic-summary">__WELCOME_DESC__</p></div>
+
+<div class="topic-heading"><h1 id="topic-heading">__WELCOME_TOPIC__</h1><p id="topic-summary">__WELCOME_DESC__</p></div>
 <div id="thread-messages" class="thread-messages" aria-live="polite" aria-relevant="additions"></div>
 <div class="related-threads"><h2>__ALSO__</h2><div id="related-list" class="related-list"></div></div>
 </div></section>

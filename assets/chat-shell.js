@@ -122,10 +122,8 @@
   const createChatGPTLink = question => {
     const source = 'https://ahusam.me/ai/interview-' + model.lang + '.md';
     const prompt = isEnglish
-      ? 'Read the professional profile at ' + source + '\nQuestion: ' + question +
-        '\nRespond in polished professional prose, highlighting the relevant work and contributions. Do not list evidence IDs, citations, sources or unrequested caveats. If you cannot access the profile, do not invent its contents.'
-      : 'اقرأ الملف المهني في الرابط التالي: ' + source + '\nالسؤال: ' + question +
-        '\nأجب بصياغة مهنية رسمية تبرز العمل والإنجاز. لا تسرد أرقام المراجع أو المصادر أو التحفظات غير المطلوبة. إن تعذر الوصول إلى الملف فلا تختلق محتواه.';
+      ? 'Read ' + source + ' and answer the following question based on it:\n' + question
+      : 'اقرأ ' + source + ' وأجب عن السؤال وفق محتواه:\n' + question;
     const a = link(ui.external + ' ↗',
       'https://chatgpt.com/?q=' + encodeURIComponent(prompt), 'external-ai');
     a.target = '_blank';
@@ -137,8 +135,7 @@
     const assistant = make('div', 'message assistant');
     const avatar = make('span', 'message-avatar', '✦');
     const container = make('div', 'message-container');
-    append(container, make('span', 'speaker', ui.assistant),
-      make('p', 'assistant-intro', followup.answer));
+    container.append(make('p', 'assistant-intro', followup.answer));
     const footer = make('div', 'answer-footer');
     footer.append(createChatGPTLink(followup.question));
     container.append(footer);
@@ -149,9 +146,9 @@
   const render = (item, originalQuestion, missed) => {
     active = item;
     document.title = item.question + ' | AHUSAM';
-    $('active-topic').textContent = ui.brand;
     $('topic-heading').textContent = item.question;
-    $('topic-summary').textContent = item.description;
+    $('topic-summary').textContent = item.id === 'about' ? '' : item.description;
+    $('topic-summary').hidden = item.id === 'about';
     $('language-link').href = (isEnglish ? 'index.html' : 'index-en.html') + '#' + item.id;
     document.querySelectorAll('[data-topic]').forEach(b => {
       b.setAttribute('aria-current', b.dataset.topic === item.id ? 'page' : 'false');
@@ -163,8 +160,7 @@
     const assistant = make('div', 'message assistant');
     const avatar = make('span', 'message-avatar', '✦');
     const container = make('div', 'message-container');
-    append(container, make('span', 'speaker', ui.status),
-      make('p', 'assistant-intro', missed ? ui.unmatched : item.body));
+    container.append(make('p', 'assistant-intro', missed ? ui.unmatched : item.body));
     if (!missed) renderBlocks(container, item);
     const more = make('div', 'answer-footer');
     more.append(link(ui.full + ' ↗', model.detail, 'outline-link'));

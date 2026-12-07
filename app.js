@@ -50,12 +50,12 @@ function setupInterview() {
   const custom = doc.querySelector('#custom-question');
   const questionText = () => custom.value.trim() || topic.value;
   const links = Array.from(doc.querySelectorAll('[data-provider]'));
-  const message = (initializer = false) => [
-    config.prompt, initializer ? config.initializer : '', config.reference, questionText()
+  const message = () => [
+    config.prompt, config.reference, questionText()
   ].filter(Boolean).join('\n');
   function sync() {
     for (const link of links) {
-      link.href = link.dataset.base + encodeURIComponent(message(link.dataset.provider === 'ChatGPT'));
+      link.href = link.dataset.base + encodeURIComponent(message());
     }
   }
   custom.addEventListener('input', sync);

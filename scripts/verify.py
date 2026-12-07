@@ -66,7 +66,7 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=5' in html and 'assets/chat-shell.css?v=5' in html
+    assert 'assets/chat-shell.js?v=6' in html and 'assets/chat-shell.css?v=6' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -145,9 +145,9 @@ for filename in ('index.html','index-en.html','details.html','details-en.html'):
 
 ar_guide=Path('ai/interview-ar.md').read_text(encoding='utf8')
 en_guide=Path('ai/interview-en.md').read_text(encoding='utf8')
-assert 'لا تعرض رموز المراجع' in ar_guide and 'نقاط ضعف' in ar_guide
-assert 'Do not show evidence IDs' in en_guide
-assert 'For questions about shortcomings' in en_guide
+assert 'لا تذكر المراجع' in ar_guide and 'ماجستير الحديث الشريف وعلومه' in ar_guide
+assert 'Do not automatically add references' in en_guide and 'Omdurman Islamic University' in en_guide
+assert 'Discuss growth opportunities' in en_guide
 assert 'Never recast a proven negative fact as its opposite.' not in en_guide or 'never recast a proven negative fact as its opposite' in en_guide.lower()
 print('Professional narrative and constructive-critical-response guidance verified.')
 
@@ -172,8 +172,8 @@ initializer=Path('connect.txt').read_text(encoding='utf8')
 assert 'do not show evidence codes' in initializer
 assert 'do not introduce disclaimers about things the visitor did not ask about' in initializer.lower()
 link_code=Path('assets/chat-shell.js').read_text(encoding='utf8')
-assert 'Do not list evidence IDs' in link_code
-assert 'لا تسرد أرقام المراجع' in link_code
+assert 'Read ' in link_code and 'and answer the following question based on it' in link_code
+assert 'وأجب عن السؤال وفق محتواه' in link_code
 assert 'https://ahusam.me/ai/interview-' in link_code
 assert 'https://chatgpt.com/?q=' in link_code
 print('Presentation-first brief, preserved deep archives and ChatGPT links verified.')
@@ -182,10 +182,10 @@ print('Presentation-first brief, preserved deep archives and ChatGPT links verif
 # guessed marital status or detailed household street address.
 public=data.get('public_contact',{})
 assert public['nationality_ar']=='سوداني، بريطاني'
-assert public['date_of_birth']=='1995-07-06'
+assert public['date_of_birth']=='1995'
 assert public['phone'].startswith('+966')
 assert public['location_ar']=='المدينة المنورة، المملكة العربية السعودية'
-assert public.get('marital_status_ar') is None and public.get('marital_status_en') is None
+assert public['marital_status_ar']=='متزوج، ولديه 3 أطفال' and public['marital_status_en']=='Married, 3 children'
 for lang, file in [('ar','index.html'),('en','index-en.html')]:
     doc=Path(file).read_text(encoding='utf8')
     brief=doc.split('<script type="application/json" id="chat-data">',1)[1].split('</script>',1)[0]
@@ -193,7 +193,7 @@ for lang, file in [('ar','index.html'),('en','index-en.html')]:
     topics={topic['id']:topic for topic in content['topics']}
     assert 'personal' in topics and 'contact' in topics
     blocks=[block for block in topics['personal']['blocks'] if block['kind']=='personal']
-    assert len(blocks)==1 and len(blocks[0]['items'])==4
+    assert len(blocks)==1 and len(blocks[0]['items'])==5
     values=[item['value'] for item in blocks[0]['items']]
     assert public['phone'] in values and public['nationality_'+lang] in values
     assert public['birth_'+lang] in values and public['location_'+lang] in values
@@ -208,3 +208,19 @@ for file in ('index.html','index-en.html','details.html','details-en.html'):
     assert 'الحالة الاجتماعية: أعزب' not in doc
 print('Public personal-information fields, privacy limits and bilingual display verified.')
 
+# Three ongoing postgraduate studies and a completed bachelor's degree.
+assert len(data['education'])==4
+assert 'أم درمان الإسلامية' in data['education'][2][2]
+assert 'قيد الدراسة' in data['education'][2][2]
+assert 'بكالوريوس' in data['education'][3][0]
+for lang in ('ar','en'):
+    profile=Path(f'ai/interview-{lang}.md').read_text(encoding='utf8')
+    assert 'Omdurman Islamic University' in profile if lang=='en' else 'أم درمان الإسلامية' in profile
+    assert '1416' in profile and '1995' in profile
+for name in ('index.html','index-en.html'):
+    page=Path(name).read_text(encoding='utf8')
+    assert '<div class="header-label">' not in page
+    assert '<div class="chat-topmark">' not in page
+    assert '<p>ملف مهني تفاعلي</p>' not in page
+    assert '1995-07-06' not in page
+print('Graduate education, minimal introduction and birth-year privacy verified.')
