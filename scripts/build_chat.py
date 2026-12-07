@@ -1,4 +1,4 @@
-from pathlib import Path
+﻿from pathlib import Path
 from html import escape
 import json,re
 
@@ -202,7 +202,7 @@ for lang in ('ar','en'):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=2"><script defer src="assets/chat-shell.js?v=2"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=2"><script defer src="assets/chat-shell.js?v=3"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
@@ -250,3 +250,4 @@ for lang in ('ar','en'):
     assert '__' not in page, 'Unreplaced placeholder'
     (root/('index-en.html' if en else 'index.html')).write_text(page,encoding='utf-8')
 print('Chat home built, Arabic and English; all topics derived from knowledge.json')
+

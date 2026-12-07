@@ -66,7 +66,7 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=2' in html and 'assets/chat-shell.css?v=2' in html
+    assert 'assets/chat-shell.js?v=3' in html and 'assets/chat-shell.css?v=2' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -177,3 +177,4 @@ assert 'لا تسرد أرقام المراجع' in link_code
 assert 'https://ahusam.me/ai/interview-' in link_code
 assert 'https://chatgpt.com/?q=' in link_code
 print('Presentation-first brief, preserved deep archives and ChatGPT links verified.')
+
