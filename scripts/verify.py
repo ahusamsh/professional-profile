@@ -75,7 +75,7 @@ for i, lang in enumerate(('ar', 'en')):
 for filename in ('index.html', 'index-en.html', 'details.html', 'details-en.html'):
     page = Path(filename).read_text()
     assert 'id="contact"' in page and 'href="#contact"' in page
-    assert 'href="mailto:ahusam.sh@gmail.com"' in page
+    assert 'href="mailto:me@ahusam.me"' in page
     assert page.count('data-provider=') == 4
     assert 'application/ld+json' in page
 
