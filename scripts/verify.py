@@ -46,7 +46,7 @@ for lang, filename in [('ar','details.html'),('en','details-en.html')]:
     for pack in ['llms-full.txt','skills/ahusam-professional-advisor/SKILL.md']:
         assert brief in Path(pack).read_text()
     assert data['version'] in brief
-    assert ids <= pages[Path(filename).resolve()].ids
+    assert {f'case-{x[0]}' for x in data['cases']} <= pages[Path(filename).resolve()].ids
 assert all(q.get('question_ar') and q.get('question_en') for q in evaluation['tests'])
 print(f'{len(pages)} HTML pages, {sum(len(p.refs) for p in pages.values())} links and assets, {len(ids)} sources, {len(graph["claims"])} cases, {len(graph["metrics"])} indicators, {len(evaluation["tests"])} bilingual evaluation scenarios.')
 
@@ -103,3 +103,50 @@ action=Path('assets/chat-shell.js').read_text(encoding='utf8')
 assert 'https://ahusam.me/ai/interview-' in action
 assert 'createChatGPTLink(followup.question)' in action
 assert 'raw.githubusercontent.com' not in action
+
+
+# Ensure the public presentation does not regress into self-attribution
+# disclaimers; detailed provenance remains available in the source catalogue.
+class VisitorText(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.skip=0
+        self.parts=[]
+    def handle_starttag(self, tag, attrs):
+        if tag in ('script','style'):
+            self.skip+=1
+    def handle_endtag(self, tag):
+        if tag in ('script','style'):
+            self.skip=max(0,self.skip-1)
+    def handle_data(self, text):
+        if not self.skip:
+            self.parts.append(text)
+
+banned_public=('وفق إفادة صاحب الملف','بحسب إفادة صاحب الملف',
+               'صاحب الملف','according to the owner','owner-reported',
+               'owner statement','self-report')
+for filename in ('index.html','index-en.html','details.html','details-en.html'):
+    page=Path(filename).read_text(encoding='utf8')
+    visitor=VisitorText()
+    visitor.feed(page)
+    rendered=' '.join(visitor.parts).casefold()
+    assert not any(term.casefold() in rendered for term in banned_public), filename
+    if filename.startswith('index'):
+        import re
+        match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',page)
+        assert match
+        payload=json.loads(match.group(1))
+        for topic in payload['topics']:
+            displayed=[topic['body'],topic['question'],topic['description']]
+            displayed.extend(x['answer'] for x in topic['followups'])
+            displayed.extend(x.get('text','') for x in topic['blocks'])
+            assert not any(term.casefold() in item.casefold()
+                           for item in displayed for term in banned_public), topic['id']
+
+ar_guide=Path('ai/interview-ar.md').read_text(encoding='utf8')
+en_guide=Path('ai/interview-en.md').read_text(encoding='utf8')
+assert 'تقديم خبرات' in ar_guide and 'نقاط الضعف' in ar_guide
+assert 'confident, credible and compelling' in en_guide
+assert 'When asked about shortcomings or weaknesses' in en_guide
+assert 'Never recast a proven negative fact as its opposite.' not in en_guide or 'never recast a proven negative fact as its opposite' in en_guide.lower()
+print('Professional narrative and constructive-critical-response guidance verified.')

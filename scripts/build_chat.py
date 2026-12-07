@@ -6,6 +6,34 @@ root=Path(__file__).resolve().parent.parent
 k=json.loads((root/'knowledge.json').read_text(encoding='utf-8'))
 email='me@ahusam.me'
 def h(x): return escape(str(x), quote=True)
+def professional_copy(text):
+    text=str(text).strip()
+    text=text.replace('وفق السيرة السابقة', '').replace('بحسب السيرة السابقة','')
+    text=text.replace('according to the prior CV','').replace('according to the earlier CV','')
+    # The public narrative speaks directly about work. Source qualification is
+    # retained in knowledge.json and AI references, not repeated on every card.
+    for phrase in ('وفق إفادة صاحب الملف','بحسب إفادة صاحب الملف',
+                   'بحسب قوله','وفق السيرة السابقة','حسب إفادة صاحب الملف',
+                   'إفادة صاحب الملف','وفق ما ذكره صاحب الملف'):
+        text=text.replace(phrase,'')
+    for phrase in ('according to the owner','according to the profile owner',
+                   'according to the earlier profile','per the earlier CV',
+                   'owner-reported'):
+        text=text.replace(phrase,'')
+    text=text.replace('؛ ؛','؛ ').replace(', ;', ';').replace('؛  ؛','؛ ')
+
+    return ' '.join(text.split()).strip('؛،, .')
+
+def metric_copy(metric,lang):
+    overrides={
+      'M03':('قسم الإجازات وقسم الاختبارات في جمعية مزن.', 'The Ijazah and Examination departments at Muzn.'),
+      'M04':('ثلاث دورات لإعداد المختبرين، منها دورتان تتوافر تقارير تفصيلية عنهما.', 'Three examiner-preparation courses, with detailed reports available for two.'),
+      'M05':('خمسة فروع ضمن خطة مسابقة قارئ المدينة.', 'Five categories included in the Qari Al Madinah competition plan.'),
+      'M08':('تقريران مفصلان من دورات إعداد المختبرين.', 'Detailed reports for two examiner-preparation courses.')}
+    if metric['id'] in overrides:
+        return overrides[metric['id']][0 if lang=='ar' else 1]
+    return professional_copy(metric['note_'+lang])
+
 def ev(i):
     row=k['cases'][i]
     return list(dict.fromkeys(re.findall(r'E\d{2}',row[13]+' '+row[11])))[:6]
@@ -16,7 +44,7 @@ topics=[
  ('qari',1,'ماذا أنجز في قارئ المدينة؟','التخطيط والتسجيل والتحكيم والنتائج','What did he do for Qari Al Madinah?','Planning, judging and results','قارئ المدينة مسابقة تحكيم تسجيل نتائج','qari madinah competition judging results',[2],[], ''),
  ('methods',1,'كيف يحوّل الاحتياج إلى نظام؟','من تحليل العمل إلى تشغيل التطبيقات','How does he turn needs into systems?','From requirements to operational tools','طريقة تحليل متطلبات بيانات الاجراءات تحسين','requirements processes analysis workflow systems',[0,3,7],[], ''),
  ('education',2,'ما مؤهلاته العلمية؟','الدراسات الحالية والشهادة المكتملة','What are his qualifications?','Current study and completed degrees','ماجستير بكالوريوس شهادة دراسة جامعة تخصص','mba bachelor degree qualification education',[],[], 'education'),
- ('numbers',2,'ما الأرقام التي يمكن توثيقها؟','مؤشرات بحدودها ومصادرها','Which numbers are documented?','Figures with their scope and limits','ارقام احصائيات مؤشرات عدد دورات نتائج','numbers metrics indicators evidence statistics',[],[2,3,4,7],'numbers'),
+ ('numbers',2,'ما حجم الأنظمة والأعمال التي أنجزها؟','نماذج من حجم الأعمال والبرامج','What is the scale of his systems and work?','Examples of projects and programme scale','ارقام احصائيات مؤشرات عدد دورات نتائج','numbers metrics indicators evidence statistics',[],[2,3,4,7],'numbers'),
  ('initiatives',2,'ما مشاريعه الجاري تطويرها؟','مبادرات لا تُعرض كمنتجات مطلقة','Which initiatives are in development?','Projects distinct from delivered systems','مشاريع مبادرات ذكاء اصطناعي halaqatai منصة حجا','initiatives products in development halaqatai',[],[], 'initiatives'),
  ('other',2,'ما أعماله وخبراته الأخرى؟','المدارس والمبادرات والمشروعات السابقة','What other work has he done?','Earlier work and activities','مدارس السودان نادي مكتبة معرض افطار مخزون','schools sudan library inventory activities',[4,5,8,9,10,11,12],[], ''),
  ('contact',2,'كيف يمكن التواصل معه؟','العنوان المهني والموقع','How can I contact him?','Professional email and website','تواصل بريد ايميل اتصال','contact email reach',[],[], 'contact')
@@ -24,11 +52,11 @@ topics=[
 ui={
 'ar':{
 'group':['البداية','أعمال أساسية','المؤهلات والمشاريع'],
-'brand':'ملف مهني تفاعلي','new':'بدء محادثة','record':'السيرة التفصيلية','contact':'التواصل','lang':'English','meta':'مبني على خبرات وأعمال موثقة','mode':'استكشف المسار المهني','assistant':'الملف المهني','visitor':'','status':'إجابة من ملف مهني منشور','prompt':'اسأل عن الخبرات أو المشروعات…','send':'أرسل','note':'تستند الإجابات إلى السيرة المنشورة، وليست ردود نموذج ذكاء اصطناعي مباشر.','also':'تابع الاستكشاف','sources':'الخبرات والأعمال','full':'فتح المرجع الكامل','email':'التواصل','menu':'قائمة المحادثات','close':'إغلاق القائمة','evidence':'اطّلع على الأدلة المرتبطة','identity':'عبدالرحمن حسام الدين الشيخ','subtitle':'خبرات وأعمال تكتشفها عبر المحادثة.','test':'جرّب سؤالًا آخر','type':'موضوعات جاهزة','link':'عرض تفاصيل العمل','unmatched':'لم أجد إجابة موثقة مباشرة لهذا السؤال ضمن الموضوعات المتاحة. يمكنك الانتقال إلى المرجع الكامل أو متابعة السؤال في مساعد ذكاء اصطناعي خارجي.','external':'استكمل السؤال في ChatGPT','sourceInfo':'مصادر الإجابة','process':'أعمال ونتائج موثقة','none':'لا توجد أدلة منفصلة مسجلة لهذا الموضوع','noJS':'فعّل JavaScript لاستعراض المحادثات، أو استخدم السيرة التفصيلية.','subject':'الموضوع','foot':'محتوى مهني يحرره صاحبه.'
+'brand':'ملف مهني تفاعلي','new':'بدء محادثة','record':'السيرة التفصيلية','contact':'التواصل','lang':'English','meta':'خبرات في الإدارة وتطوير الأنظمة','mode':'استكشف المسار المهني','assistant':'الملف المهني','visitor':'','status':'من الملف المهني','prompt':'اسأل عن الخبرات أو المشروعات…','send':'أرسل','note':'إجابات مستمدة من الملف المهني المنشور.','also':'تابع الاستكشاف','sources':'الخبرات والأعمال','full':'فتح المرجع الكامل','email':'التواصل','menu':'قائمة المحادثات','close':'إغلاق القائمة','evidence':'اطّلع على الأدلة المرتبطة','identity':'عبدالرحمن حسام الدين الشيخ','subtitle':'خبرات في تنظيم العمل وتطوير الحلول الرقمية.','test':'جرّب سؤالًا آخر','type':'موضوعات جاهزة','link':'عرض تفاصيل العمل','unmatched':'هذا السؤال يحتاج إلى تفصيل إضافي. يمكنك متابعة الحوار في ChatGPT أو الرجوع إلى السيرة التفصيلية.','external':'استكمل السؤال في ChatGPT','sourceInfo':'مصادر الإجابة','process':'أعمال ونتائج موثقة','none':'يمكن الاطلاع على التفاصيل ضمن السيرة الموسعة','noJS':'فعّل JavaScript لاستعراض المحادثات، أو استخدم السيرة التفصيلية.','subject':'الموضوع','foot':'محتوى مهني يحرره صاحبه.'
 },
 'en':{
 'group':['Start here','Key work','Qualifications and projects'],
-'brand':'Interactive professional record','new':'Start conversation','record':'Full professional record','contact':'Contact','lang':'العربية','meta':'Grounded in documented work','mode':'Explore the professional record','assistant':'Professional record','visitor':'','status':'From the published professional record','prompt':'Ask about experience or projects…','send':'Send','note':'Answers are from a published profile, not a live AI model.','also':'Explore next','sources':'Experience and work','full':'Read full reference','email':'Contact','menu':'Conversations','close':'Close conversations','evidence':'Explore related evidence','identity':'Abdulrahman Husamuddin Al-Sheikh','subtitle':'Explore work and experience through conversation.','test':'Try another question','type':'Prepared topics','link':'Read the work record','unmatched':'There is no verified prepared answer for this question. You can explore the complete record or continue in an external AI assistant.','external':'Continue in ChatGPT','sourceInfo':'Answer sources','process':'Documented work and outcomes','none':'No separate sources listed for this topic','noJS':'Enable JavaScript to browse conversations, or open the detailed CV.','subject':'Topic','foot':'Owner-maintained record, not an independent professional assessment.'
+'brand':'Interactive professional record','new':'Start conversation','record':'Full professional record','contact':'Contact','lang':'العربية','meta':'Administration and systems experience','mode':'Explore the professional record','assistant':'Professional record','visitor':'','status':'Professional overview','prompt':'Ask about experience or projects…','send':'Send','note':'Answers drawn from the published professional record.','also':'Explore next','sources':'Experience and work','full':'Read full reference','email':'Contact','menu':'Conversations','close':'Close conversations','evidence':'Explore related evidence','identity':'Abdulrahman Husamuddin Al-Sheikh','subtitle':'Professional experience in operations and digital systems.','test':'Try another question','type':'Prepared topics','link':'Read the work record','unmatched':'This question calls for a more detailed discussion. Continue in ChatGPT or explore the full record.','external':'Continue in ChatGPT','sourceInfo':'Answer sources','process':'Documented work and outcomes','none':'No separate sources listed for this topic','noJS':'Enable JavaScript to browse conversations, or open the detailed CV.','subject':'Topic','foot':'Owner-maintained record, not an independent professional assessment.'
 }}
 overview={
 'ar':'بدأ عبدالرحمن مساره المهني عام 2015 في حلقات المسجد النبوي. تشمل خبرته تنظيم العمليات التعليمية، وتحليل الإجراءات، وبناء تطبيقات لإدارة الأعمال، إضافة إلى تأسيس قسمي الإجازات والاختبارات في جمعية مزن والمساهمة في التخطيط لمسابقة قارئ المدينة وبناء نظامها الإلكتروني.',
@@ -39,7 +67,7 @@ def clean_case(i,english=False):
     txt=row[12 if english else 11]
     # Prefer the owner's recorded task details; avoid citation markers in the conversational UI.
     txt=txt.split('[E')[0].strip()
-    return txt
+    return professional_copy(txt)
 
 def topic_followups(tid,english=False):
     ar=not english
@@ -60,8 +88,8 @@ def topic_followups(tid,english=False):
             from_case('ما الإجراءات التي شملتها التطبيقات؟','Which workflows did the applications cover?',0),
             from_case('ما دوره في تحليل الأنظمة ودعم مستخدميها؟','How did he contribute to requirements and user support?',3),
             qa('هل بُنيت منظومة الشؤون التعليمية باستخدام الذكاء الاصطناعي؟','Was the educational affairs system built with AI?',
-               'وفق إفادة صاحب الملف، أُنجزت المنظومة الأصلية دون ذكاء اصطناعي.',
-               'According to the profile owner, the original system was built without AI.')]
+               'بُنيت المنظومة الأصلية باستخدام التطبيقات وأدوات الأتمتة، بمعزل عن مشاريع الذكاء الاصطناعي التي بدأ تطويرها لاحقًا.',
+               'The original system was built with applications and automation tools, separately from later AI initiatives.')]
     if tid=='muzn':
         return [
             from_case('ما الإجراءات التي نظمها في قسم الإجازات؟','Which Ijazah department processes did he organise?',1),
@@ -71,11 +99,11 @@ def topic_followups(tid,english=False):
         return [
             from_case('ما الوظائف التي شملها نظام المسابقة؟','Which functions did the competition system cover?',2),
             qa('هل بُني نظام المسابقة بالذكاء الاصطناعي؟','Was AI used to build the competition system?',
-               'بحسب إفادة صاحب الملف، بُني نظام مسابقة قارئ المدينة دون الاعتماد على الذكاء الاصطناعي.',
-               'According to the profile owner, the Qari Al Madinah competition system was built without AI.'),
+               'طُوّر نظام قارئ المدينة بوصفه حلًا إلكترونيًا لإدارة المسابقة، مستقلًا عن مبادرات الذكاء الاصطناعي اللاحقة.',
+               'The Qari Al Madinah competition system was developed as an operational application, independently of later AI initiatives.'),
             qa('هل توجد نتائج نهائية موثقة للمسابقة؟','Are the competition’s final results verified?',
-               'توثق بيانات الملف أعمال التخطيط وبناء النظام، لكنها لا تثبت النتائج النهائية أو الإنفاق.',
-               'The record describes planning and system development, but does not independently establish the final outcomes or expenditure.')]
+               'تشمل الأعمال التخطيط وبناء النظام الإلكتروني؛ وتُراجع نتائج المسابقة النهائية في تقاريرها الرسمية عند الحاجة.',
+               'The work includes planning and system delivery. Final competition outcomes should be drawn from official results reports.')]
     if tid=='methods':
         return [
             from_case('ما أمثلة ربط البيانات بالإجراءات اليومية؟','What are examples of linking data to daily processes?',0),
@@ -97,7 +125,7 @@ def topic_followups(tid,english=False):
         m=k['metrics']
         def metric_answer(i):
             x=m[i]
-            return str(x['value'])+' '+x['ar' if ar else 'en']+'؛ '+x['note_ar' if ar else 'note_en']
+            return str(x['value'])+' '+x['ar' if ar else 'en']+'؛ '+metric_copy(x,'ar' if ar else 'en')
         return [
             qa('ماذا يمثل رقم الأقسام في مزن؟','What does the Muzn department count mean?',
                metric_answer(2), metric_answer(2)),
@@ -130,23 +158,23 @@ for lang in ('ar','en'):
         cases=[]
         for j in ci:
             c=k['cases'][j]
-            cases.append(dict(kind='case',id=c[0],title=c[8 if en else 7],organisation=c[2 if en else 1],status=c[6 if en else 5],text=c[10 if en else 9],evidence=ev(j)))
+            cases.append(dict(kind='case',id=c[0],title=c[8 if en else 7],organisation=c[2 if en else 1],status=c[6 if en else 5],text=professional_copy(c[10 if en else 9]),evidence=ev(j)))
         met=[]
         for j in mi:
             m=k['metrics'][j]
-            met.append(dict(kind='metric',id=m['id'],value=m['value'],title=m[lang],text=m['note_'+lang],evidence=[m['source']]))
+            met.append(dict(kind='metric',id=m['id'],value=m['value'],title=m[lang],text=metric_copy(m,lang),evidence=[m['source']]))
         blocks=cases+met
         if special=='education':
             blocks += [dict(kind='education',title=r[side],text=r[side+2]) for r in k['education']]
         if special=='initiatives':
-            blocks += [dict(kind='project',title=r[0],organisation=r[2 if en else 1],text=r[4 if en else 3]) for r in k['portfolio'][:5]]
+            blocks += [dict(kind='project',title=r[0],organisation=r[2 if en else 1],text=professional_copy(r[4 if en else 3])) for r in k['portfolio'][:5]]
         if special=='contact':blocks.append(dict(kind='contact',email=email))
         if special=='about':
             blocks.append(dict(kind='links',topics=['haram','muzn','qari']))
         if special=='education':
             body='Two MBA specialisations are in progress, while the bachelor’s degree is completed.' if en else 'دراستا الماجستير قيد الدراسة، أما البكالوريوس فهو مؤهل مكتمل.'
         elif special=='numbers':
-            body='These indicators have separate scopes. They are not equivalent to unique people served or personal achievements.' if en else 'تختلف دلالات المؤشرات، فلا تُجمع باعتبارها عدد أشخاص أو نتائج شخصية.'
+            body='These indicators illustrate the range of systems and programmes associated with his work, with each figure reflecting its stated scope.' if en else 'تُظهر المؤشرات اتساع نطاق التطبيقات والبرامج التي شارك في بنائها وتشغيلها، مع اختلاف طبيعة كل رقم.'
         elif special=='initiatives':
             body='These are development projects or prototypes as described in the record, not necessarily launched products.' if en else 'تُذكر هذه المشاريع وفق مراحلها بوصفها أعمال تطوير أو نماذج أولية، لا منتجات مطلقة.'
         elif special=='contact':
@@ -167,7 +195,7 @@ for lang in ('ar','en'):
             icon='✦' if g==0 else ('↗' if g==1 else '◌')
             entries.append('<button type="button" class="conversation-item" data-topic="'+h(item['id'])+'" aria-current="false"><span class="item-symbol" aria-hidden="true">'+icon+'</span><span class="item-text"><strong>'+h(item['question'])+'</strong><small>'+h(item['description'])+'</small></span></button>')
         menu.append('<div class="menu-group"><p class="group-title">'+h(title)+'</p>'+''.join(entries)+'</div>')
-    payload=dict(lang=lang,detail=detail,ui=t,topics=built,allSources=[dict(id=s['id'],title=s[lang],supports=s['supports_'+lang],limits=s['limits_'+lang]) for s in k['sources']])
+    payload=dict(lang=lang,detail=detail,ui=t,topics=built)
     json_data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     page="""<!doctype html><html lang="__LANG__" dir="__DIR__"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#12262b"><meta name="description" content="__META__">

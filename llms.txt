@@ -1,12 +1,12 @@
 # AHUSAM
-> Public professional profile of Abdulrahman Husamuddin Al-Sheikh. Owner-maintained knowledge, bilingual, with evidence and explicit scope.
+> Public professional profile of Abdulrahman Husamuddin Al-Sheikh. Professional work in institutional operations, educational systems and process development. Available in Arabic and English.
 
 ## Start an interview
-- [Session initializer](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/connect.txt): Retrieve the relevant profile, then invite the visitor's questions.
+- [Session initializer](https://ahusam.me/connect.txt): Retrieve the relevant profile, then invite the visitor's questions.
 
 ## Knowledge
-- [Arabic profile](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/ai/interview-ar.md)
-- [English profile](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/ai/interview-en.md)
-- [Structured data](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/knowledge.json)
-- [Complete text bundle](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/llms-full.txt)
-- [Protocol manifest](https://raw.githubusercontent.com/ahusamsh/professional-profile/main/ai/manifest.json)
+- [Arabic profile](https://ahusam.me/ai/interview-ar.md)
+- [English profile](https://ahusam.me/ai/interview-en.md)
+- [Structured data](https://ahusam.me/knowledge.json)
+- [Complete text bundle](https://ahusam.me/llms-full.txt)
+- [Protocol manifest](https://ahusam.me/ai/manifest.json)

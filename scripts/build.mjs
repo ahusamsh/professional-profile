@@ -12,12 +12,12 @@ const outputs = [[false,false],[false,true],[true,false],[true,true]];
 const file = (en, detailed) => (detailed ? 'details' : 'index') + (en ? '-en' : '') + '.html';
 const button = (url, text, cls='button') => `<a class="${cls}" href="${escape(url)}">${escape(text)}</a>`;
 const providers = [['ChatGPT','https://chatgpt.com/?q='],['Claude','https://claude.ai/new?q='],['Perplexity','https://www.perplexity.ai/search?q='],['Grok','https://grok.com/?q=']];
-const raw = 'https://raw.githubusercontent.com/ahusamsh/professional-profile/main/';
-const prefix = 'https://github.com/ahusamsh/professional-profile/blob/main/ai/interview-';
+const raw = 'https://ahusam.me/';
+const prefix = 'https://ahusam.me/ai/interview-';
 function build(en, detailed) {
   const tr = (a,b) => en ? b : a;
   const lang = tr('ar','en'), dir = tr('rtl','ltr');
-  const pick = (row,i=0) => escape(row[i+Number(en)]);
+  const pick = (row,i=0) => escape(String(row[i+Number(en)]).replace(/وفق السيرة السابقة|بحسب السيرة السابقة/g, '').replace(/according to the earlier CV|according to the previous CV/g,'').trim());
   const home=file(en,false), full=file(en,true);
   const name=tr('عبدالرحمن حسام الدين الشيخ','Abdulrahman Husamuddin Al-Sheikh');
   const fields=tr('الإدارة والتخطيط وتطوير الأنظمة','Administration, planning and systems development');
@@ -28,7 +28,7 @@ function build(en, detailed) {
   const caseLink=(i,label) => button((detailed?'':full)+'#case-'+K.cases[i][0],label,'ink-link');
   const kicker=tr('المدينة المنورة','Madinah, Saudi Arabia');
   const contactEmail='me@ahusam.me';
-  const contactLabel=tr('التواصل المهني','Professional contact');
+  const contactLabel=tr('التواصل','Contact');
   const contactLink=button('#contact',contactLabel,'contact-link');
   const lead=tr('خبرة في أعمال التعليم، وتنظيم الإجراءات، وبناء التطبيقات الإلكترونية.','Experience in educational administration, organising procedures and building applications.');
   const contact=sect('contact',contactLabel,`<div class="contact-content"><p>${tr('للتواصل بشأن الفرص المهنية والمشاريع والاستشارات والتعاون المؤسسي.','For professional opportunities, projects, advisory enquiries and institutional collaboration.')}</p><a class="contact-email" href="mailto:${contactEmail}" dir="ltr">${contactEmail}</a></div>`,'contact-section');
@@ -81,11 +81,20 @@ function build(en, detailed) {
   const portfolioEN=['HalaqatAI','Institutional management core','Quran Platform','Noor Al Qalam Centre','Talking Al-Qaida Al-Madaniyah','Product development governance','Midad','Areef','Meal distribution records','Inventory and invoicing','Educational transport reports','Assessment and research tools','PATH'];
   function projects() {
     const filter=`<div class="project-filter js-only"><label for="project-search">${tr('بحث المشاريع','Search projects')}</label><input id="project-search" type="search"><p id="project-count" role="status"></p></div>`;
-    const items=K.portfolio.map((x,i)=>`<article class="project"><span class="org">${pick(x,1)}</span><h3>${escape(en?portfolioEN[i]:x[0])}</h3><p>${pick(x,3)}</p></article>`).join('');
+    const items=K.portfolio.map((x,i)=>`<article class="project"><span class="org">${pick(x,1)}</span><h3>${escape(en?portfolioEN[i]:x[0])}</h3><p>${escape(String(x[3+Number(en)]).split('[E')[0].replace('، لا ادعاء ملكية البحث أو اعتماد المقاييس','').replace('; research support tools, not ownership of the study or validated measures','; digital research-assessment support tools').trim())}</p></article>`).join('');
     return sect('portfolio',tr('المشاريع والمبادرات','Projects and initiatives'),filter+items,'projects');
   }
+  // The public case studies foreground work rather than the audit trail.
+  const roleSummary = row => escape(String(row[11 + Number(en)]).split('[E')[0]
+    .replace(/وفق السيرة السابقة/g,'').replace(/according to the earlier CV/g,'')
+    .replace(/وفق إفادة صاحب الملف/g,'').replace(/according to the owner/g,'').trim());
   function cases() {
-    return sect('cases',tr('ملفات الأعمال','Case records'),K.cases.map((x,i)=>fold(pick(x,7),`<p class="org">${pick(x,1)} · ${pick(x,5)}</p><h3>${tr('نطاق العمل','Scope')}</h3><p>${pick(x,9)}</p><h3>${tr('الدور والمساهمة','Role and contribution')}</h3><p>${pick(x,11)}</p><h3>${tr('التوثيق','Evidence')}</h3><p>${pick(x,13)}</p>${refs(graph.claims[i].evidence)}`,'case-'+x[0])).join(''));
+    const items=K.cases.map(x=>fold(pick(x,7),
+      '<p class="org">'+pick(x,1)+' / '+pick(x,5)+'</p>'+
+      '<h3>'+tr('العمل المنجز','Work undertaken')+'</h3><p>'+pick(x,9)+'</p>'+
+      '<h3>'+tr('الدور والمساهمة','Role and contribution')+'</h3><p>'+roleSummary(x)+'</p>',
+      'case-'+x[0])).join('');
+    return sect('cases',tr('نماذج من الأعمال','Selected case studies'),items);
   }
   function evidence() {
     const sources=K.sources.map(x=>fold(`${escape(x[lang])}`,`<p>${escape(x['supports_'+lang])}</p><p>${escape(x['limits_'+lang])}</p>${x.url?button(x.url,tr('قراءة المصدر المنشور','Read published source'),'ink-link'):''}`,x.id)).join('');
@@ -113,13 +122,13 @@ function build(en, detailed) {
   const destinations=[
     ['assistant','البحث في السيرة','Search the biography'],['journey','التسلسل الزمني','Career chronology'],
     ['capabilities','الكفاءات','Capabilities'],['portfolio','محفظة المشاريع','Project portfolio'],
-    ['training','الدورات والشهادات','Training and certificates'],['evidence','الشواهد والمؤشرات','Evidence and indicators']
+    ['training','الدورات والشهادات','Training and certificates'],['cases','نماذج من الأعمال','Case studies']
   ];
   const contents=`<nav class="record-links" aria-label="${tr('فهرس السيرة التفصيلية','Full biography contents')}">${destinations.map(([id,a,b])=>button(full+'#'+id,tr(a,b),'record-link')).join('')}</nav>`;
   const title=name+' | '+(detailed?tr('السيرة التفصيلية','Full professional record'):fields);
   const html=`<!doctype html>
 <html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${escape(heroText)}"><meta name="theme-color" content="#202a34"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","@id":"https://ahusam.me/#person","name":name,"alternateName":"AHUSAM","url":"https://ahusam.me/","knowsAbout":en?["Administration","Planning","Systems development"]:["الإدارة","التخطيط","تطوير الأنظمة"]})}</script><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(heroText)}"><meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:locale" content="${en?'en_GB':'ar_SA'}"><link rel="canonical" href="https://ahusam.me/${file(en,detailed)==='index.html'?'':file(en,detailed)}"><link rel="alternate" hreflang="ar" href="https://ahusam.me/${file(false,detailed)}"><link rel="alternate" hreflang="en" href="https://ahusam.me/${file(true,detailed)}"><link rel="describedby" href="ai/manifest.json" type="application/json"><link rel="stylesheet" href="assets/site.css?v=38"><script defer src="app.js?v=38"></script></head>
-<body data-view="${detailed?'details':'executive'}"><a class="skip" href="#main">${tr('انتقل إلى المحتوى','Skip to content')}</a><header><div class="nav"><a href="${home}" class="brand" dir="ltr">AHUSAM</a><nav aria-label="${tr('التنقل الرئيسي','Main navigation')}">${nav.map(([id,a,b])=>button('#'+id,tr(a,b),'nav-link')).join('')}</nav><a class="lang" hreflang="${tr('en','ar')}" lang="${tr('en','ar')}" href="${file(!en,detailed)}">${tr('English','العربية')}</a></div></header><main id="main" tabindex="-1">${hero()}<div class="wrap">${detailed?search+career(false)+cases()+chronology+projects()+qualifications()+skills+evidence()+interview():selected()+biography()+career(true)+qualifications()+membership+areas()+contents+interview()}${contact}</div></main><footer><div><b dir="ltr">AHUSAM</b><span>${name}</span></div><div>${button(detailed?home:full,detailed?tr('السيرة الذاتية','Biography'):tr('السيرة التفصيلية','Full profile'),'ink-link')}${print}</div></footer></body></html>\n`;
+<body data-view="${detailed?'details':'executive'}"><a class="skip" href="#main">${tr('انتقل إلى المحتوى','Skip to content')}</a><header><div class="nav"><a href="${home}" class="brand" dir="ltr">AHUSAM</a><nav aria-label="${tr('التنقل الرئيسي','Main navigation')}">${nav.map(([id,a,b])=>button('#'+id,tr(a,b),'nav-link')).join('')}</nav><a class="lang" hreflang="${tr('en','ar')}" lang="${tr('en','ar')}" href="${file(!en,detailed)}">${tr('English','العربية')}</a></div></header><main id="main" tabindex="-1">${hero()}<div class="wrap">${detailed?search+career(false)+cases()+chronology+projects()+qualifications()+skills+interview():selected()+biography()+career(true)+qualifications()+membership+areas()+contents+interview()}${contact}</div></main><footer><div><b dir="ltr">AHUSAM</b><span>${name}</span></div><div>${button(detailed?home:full,detailed?tr('السيرة الذاتية','Biography'):tr('السيرة التفصيلية','Full profile'),'ink-link')}${print}</div></footer></body></html>\n`;
   fs.writeFileSync(file(en,detailed),html);
 }
 for(const [en,detailed] of outputs) build(en,detailed);
