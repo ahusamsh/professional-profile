@@ -50,38 +50,42 @@ for lang, filename in [('ar','details.html'),('en','details-en.html')]:
 assert all(q.get('question_ar') and q.get('question_en') for q in evaluation['tests'])
 print(f'{len(pages)} HTML pages, {sum(len(p.refs) for p in pages.values())} links and assets, {len(ids)} sources, {len(graph["claims"])} cases, {len(graph["metrics"])} indicators, {len(evaluation["tests"])} bilingual evaluation scenarios.')
 
-# Protect the distinction between the two qualifications on every public surface.
+# The in-progress MBA programmes must stay distinct from the completed Bachelor's degree.
 from html import unescape
 from re import sub
-for i, lang in enumerate(('ar', 'en')):
-    suffix = '' if lang == 'ar' else '-en'
-    names = [entry[i] for entry in data['education'][:2]]
+import re
+for i, lang in enumerate(('ar','en')):
+    suffix='' if lang=='ar' else '-en'
+    names=[row[i] for row in data['education'][:2]]
     assert len(set(names)) == 2
-    for route in ['index'+suffix+'.html', 'details'+suffix+'.html', 'ai/profile-'+lang+'.html', 'ai/interview-'+lang+'.md']:
-        text = unescape(sub(r'<[^>]+>', ' ', Path(route).read_text()))
-        assert all(name in text for name in names), route
-    page = Path('index'+suffix+'.html').read_text()
-    anchors = ['portfolio','about','work','credentials','memberships','roles','ai-interview']
-    offsets = [page.index('<section id="'+label+'"') for label in anchors]
-    assert offsets == sorted(offsets)
+    for route in ['details'+suffix+'.html', 'ai/profile-'+lang+'.html', 'ai/interview-'+lang+'.md']:
+        plain=unescape(sub(r'<[^>]+>',' ',Path(route).read_text(encoding='utf-8')))
+        assert all(name in plain for name in names), route
 
-    interview = page.split('<section id="ai-interview"', 1)[1].split('</section>', 1)[0]
-    assert 'data-provider="ChatGPT"' in interview
-    assert interview.count('data-provider=') == 4
-    assert 'id="custom-question"' in interview
-    assert all('href="details'+suffix+'.html#'+key+'"' in page for key in ('assistant','journey','portfolio','training','evidence','capabilities'))
+    home='index'+suffix+'.html'
+    html=Path(home).read_text(encoding='utf-8')
+    assert 'class="site-shell"' in html and 'id="chat-data"' in html
+    assert 'id="compose-form"' in html and 'id="thread-messages"' in html
+    assert 'assets/chat-shell.js?v=1' in html and 'assets/chat-shell.css?v=1' in html
+    match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
+    assert match, ('missing topic payload', home)
+    payload=json.loads(match.group(1))
+    assert payload['lang']==lang
+    assert len(payload['topics'])>=9
+    topicids=[topic['id'] for topic in payload['topics']]
+    assert len(set(topicids))==len(topicids)
+    assert all(topic['question'] and topic['body'] for topic in payload['topics'])
+    assert all(ev in ids for topic in payload['topics'] for ev in topic['sources'])
+    assert all('case-'+b['id'] in pages[Path('details'+suffix+'.html').resolve()].ids
+               for topic in payload['topics'] for b in topic['blocks'] if b['kind']=='case')
+    assert all(term in html for term in ('me@ahusam.me','application/ld+json'))
 
-# Keep professional contact and the interview discoverable in each language.
-for filename in ('index.html', 'index-en.html', 'details.html', 'details-en.html'):
-    page = Path(filename).read_text()
-    assert 'id="contact"' in page and 'href="#contact"' in page
-    assert 'href="mailto:me@ahusam.me"' in page
-    assert page.count('data-provider=') == 4
-    assert 'application/ld+json' in page
+for filename in ('details.html','details-en.html'):
+    html=Path(filename).read_text(encoding='utf-8')
+    assert 'href="mailto:me@ahusam.me"' in html
+    assert html.count('data-provider=')==4
+    assert 'id="contact"' in html and 'application/ld+json' in html
 
-# Editorial profile layout: keep career identity separate from the interview.
-for filename in ('index.html', 'index-en.html'):
-    page = Path(filename).read_text()
-    assert 'class="cover-aside"' in page and 'class="interview-controls"' in page
-    assert page.index('class="cover-aside"') < page.index('<section id="portfolio"') < page.index('<section id="about"') < page.index('<section id="ai-interview"')
-    assert 'class="work-list"' in page and 'site.css?v=38' in page
+assert all(Path(item).is_file() for item in
+           ('scripts/build_chat.py','assets/chat-shell.js','assets/chat-shell.css'))
+print('Conversational profile: bilingual topics, evidence links, contact, and detailed record verified.')
