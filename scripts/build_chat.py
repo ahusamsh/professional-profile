@@ -1,10 +1,11 @@
-﻿from pathlib import Path
+from pathlib import Path
 from html import escape
 import json,re
 
 root=Path(__file__).resolve().parent.parent
 k=json.loads((root/'knowledge.json').read_text(encoding='utf-8'))
 email='me@ahusam.me'
+person=k['public_contact']
 def h(x): return escape(str(x), quote=True)
 def professional_copy(text):
     text=str(text).strip()
@@ -39,6 +40,7 @@ def ev(i):
     return list(dict.fromkeys(re.findall(r'E\d{2}',row[13]+' '+row[11])))[:6]
 topics=[
  ('about',0,'المسار المهني','ملخص الخبرات والأعمال','Professional journey','A concise professional introduction','نبذة تعريف شخص سيرة مهنية خبرة','who career profile biography',[],[], 'about'),
+ ('personal',0,'البيانات الأساسية','الجنسية والميلاد والتواصل والموقع','Personal details','Nationality, date of birth and contact details','الجنسية الميلاد تاريخ ميلاد الجوال الهاتف العنوان الحالة الاجتماعية المدينة','nationality birth date telephone address married personal details',[],[], 'personal'),
  ('haram',1,'كيف بنى منظومة الشؤون التعليمية؟','الحرم وحلقات القرآن والأنظمة','What did he build for Quran circles?','Educational affairs and operational systems','حرم حلقات معلمين شؤون تعليمية جوجل بيانات اتمتة','mosque circles teachers educational apps systems',[0,3],[], ''),
  ('muzn',1,'ماذا أسّس في جمعية مزن؟','الإجازات والاختبارات والتدريب','What did he establish at Muzn?','Ijazah, examinations and training','مزن اجازات اختبارات مختبرين رافد تأسيس','muzn ijazah exam department training',[1,7,6],[], ''),
  ('qari',1,'ماذا أنجز في قارئ المدينة؟','التخطيط والتسجيل والتحكيم والنتائج','What did he do for Qari Al Madinah?','Planning, judging and results','قارئ المدينة مسابقة تحكيم تسجيل نتائج','qari madinah competition judging results',[2],[], ''),
@@ -47,16 +49,16 @@ topics=[
  ('numbers',2,'ما حجم الأنظمة والأعمال التي أنجزها؟','نماذج من حجم الأعمال والبرامج','What is the scale of his systems and work?','Examples of projects and programme scale','ارقام احصائيات مؤشرات عدد دورات نتائج','numbers metrics indicators evidence statistics',[],[2,3,4,7],'numbers'),
  ('initiatives',2,'ما مشاريعه الجاري تطويرها؟','مبادرات لا تُعرض كمنتجات مطلقة','Which initiatives are in development?','Projects distinct from delivered systems','مشاريع مبادرات ذكاء اصطناعي halaqatai منصة حجا','initiatives products in development halaqatai',[],[], 'initiatives'),
  ('other',2,'ما أعماله وخبراته الأخرى؟','المدارس والمبادرات والمشروعات السابقة','What other work has he done?','Earlier work and activities','مدارس السودان نادي مكتبة معرض افطار مخزون','schools sudan library inventory activities',[4,5,8,9,10,11,12],[], ''),
- ('contact',2,'كيف يمكن التواصل معه؟','العنوان المهني والموقع','How can I contact him?','Professional email and website','تواصل بريد ايميل اتصال','contact email reach',[],[], 'contact')
+ ('contact',2,'كيف يمكن التواصل معه؟','الهاتف والبريد والموقع','How can I contact him?','Phone, email and location','تواصل بريد ايميل اتصال','contact email reach',[],[], 'contact')
 ]
 ui={
 'ar':{
 'group':['البداية','أعمال أساسية','المؤهلات والمشاريع'],
-'brand':'ملف مهني تفاعلي','new':'بدء محادثة','record':'السيرة التفصيلية','contact':'التواصل','lang':'English','meta':'خبرات في الإدارة وتطوير الأنظمة','mode':'استكشف المسار المهني','assistant':'الملف المهني','visitor':'','status':'من الملف المهني','prompt':'اسأل عن الخبرات أو المشروعات…','send':'أرسل','note':'إجابات مستمدة من الملف المهني المنشور.','also':'تابع الاستكشاف','sources':'الخبرات والأعمال','full':'فتح المرجع الكامل','email':'التواصل','menu':'قائمة المحادثات','close':'إغلاق القائمة','evidence':'اطّلع على الأدلة المرتبطة','identity':'عبدالرحمن حسام الدين الشيخ','subtitle':'خبرات في تنظيم العمل وتطوير الحلول الرقمية.','test':'جرّب سؤالًا آخر','type':'موضوعات جاهزة','link':'عرض تفاصيل العمل','unmatched':'هذا السؤال يحتاج إلى تفصيل إضافي. يمكنك متابعة الحوار في ChatGPT أو الرجوع إلى السيرة التفصيلية.','external':'استكمل السؤال في ChatGPT','sourceInfo':'مصادر الإجابة','process':'أعمال ونتائج موثقة','none':'يمكن الاطلاع على التفاصيل ضمن السيرة الموسعة','noJS':'فعّل JavaScript لاستعراض المحادثات، أو استخدم السيرة التفصيلية.','subject':'الموضوع','foot':'محتوى مهني يحرره صاحبه.'
+'brand':'ملف مهني تفاعلي','new':'بدء محادثة','record':'السيرة التفصيلية','contact':'التواصل','lang':'English','meta':'خبرات في الإدارة وتطوير الأنظمة','mode':'استكشف المسار المهني','assistant':'الملف المهني','visitor':'','status':'خلاصة','prompt':'اسأل عن الخبرات أو المشروعات…','send':'أرسل','note':'إجابات مستمدة من الملف المهني المنشور.','also':'تابع الاستكشاف','sources':'الخبرات والأعمال','full':'فتح المرجع الكامل','email':'التواصل','menu':'قائمة المحادثات','close':'إغلاق القائمة','evidence':'اطّلع على الأدلة المرتبطة','identity':'عبدالرحمن حسام الدين الشيخ','subtitle':'خبرات في تنظيم العمل وتطوير الحلول الرقمية.','test':'جرّب سؤالًا آخر','type':'موضوعات جاهزة','link':'عرض تفاصيل العمل','unmatched':'هذا السؤال يحتاج إلى تفصيل إضافي. يمكنك متابعة الحوار في ChatGPT أو الرجوع إلى السيرة التفصيلية.','external':'استكمل السؤال في ChatGPT','sourceInfo':'مصادر الإجابة','process':'أعمال ونتائج موثقة','none':'يمكن الاطلاع على التفاصيل ضمن السيرة الموسعة','noJS':'فعّل JavaScript لاستعراض المحادثات، أو استخدم السيرة التفصيلية.','subject':'الموضوع','foot':'محتوى مهني يحرره صاحبه.'
 },
 'en':{
 'group':['Start here','Key work','Qualifications and projects'],
-'brand':'Interactive professional record','new':'Start conversation','record':'Full professional record','contact':'Contact','lang':'العربية','meta':'Administration and systems experience','mode':'Explore the professional record','assistant':'Professional record','visitor':'','status':'Professional overview','prompt':'Ask about experience or projects…','send':'Send','note':'Answers drawn from the published professional record.','also':'Explore next','sources':'Experience and work','full':'Read full reference','email':'Contact','menu':'Conversations','close':'Close conversations','evidence':'Explore related evidence','identity':'Abdulrahman Husamuddin Al-Sheikh','subtitle':'Professional experience in operations and digital systems.','test':'Try another question','type':'Prepared topics','link':'Read the work record','unmatched':'This question calls for a more detailed discussion. Continue in ChatGPT or explore the full record.','external':'Continue in ChatGPT','sourceInfo':'Answer sources','process':'Documented work and outcomes','none':'No separate sources listed for this topic','noJS':'Enable JavaScript to browse conversations, or open the detailed CV.','subject':'Topic','foot':'Owner-maintained record, not an independent professional assessment.'
+'brand':'Interactive professional record','new':'Start conversation','record':'Full professional record','contact':'Contact','lang':'العربية','meta':'Administration and systems experience','mode':'Explore the professional record','assistant':'Professional record','visitor':'','status':'Overview','prompt':'Ask about experience or projects…','send':'Send','note':'Answers drawn from the published professional record.','also':'Explore next','sources':'Experience and work','full':'Read full reference','email':'Contact','menu':'Conversations','close':'Close conversations','evidence':'Explore related evidence','identity':'Abdulrahman Husamuddin Al-Sheikh','subtitle':'Professional experience in operations and digital systems.','test':'Try another question','type':'Prepared topics','link':'Read the work record','unmatched':'This question calls for a more detailed discussion. Continue in ChatGPT or explore the full record.','external':'Continue in ChatGPT','sourceInfo':'Answer sources','process':'Documented work and outcomes','none':'No separate sources listed for this topic','noJS':'Enable JavaScript to browse conversations, or open the detailed CV.','subject':'Topic','foot':'Owner-maintained record, not an independent professional assessment.'
 }}
 overview={
 'ar':'بدأ عبدالرحمن مساره المهني عام 2015 في حلقات المسجد النبوي. تشمل خبرته تنظيم العمليات التعليمية، وتحليل الإجراءات، وبناء تطبيقات لإدارة الأعمال، إضافة إلى تأسيس قسمي الإجازات والاختبارات في جمعية مزن والمساهمة في التخطيط لمسابقة قارئ المدينة وبناء نظامها الإلكتروني.',
@@ -83,6 +85,11 @@ def topic_followups(tid,english=False):
             from_case('ما طبيعة العمل الذي نفذه في حلقات المسجد النبوي؟','What did he do at the Prophet’s Mosque circles?',0),
             from_case('كيف شارك في تأسيس أعمال الإجازات؟','What was his role in establishing Ijazah operations?',1),
             from_case('ما مساهمته في مسابقة قارئ المدينة؟','What did he contribute to Qari Al Madinah?',2)]
+    if tid=='personal':
+        return [
+            qa('ما الجنسية؟','What nationalities does he hold?',person['nationality_ar'],person['nationality_en']),
+            qa('كيف يمكن التواصل معه؟','How can I contact him?',person['phone']+' | '+email,person['phone']+' | '+email),
+            qa('ما مكان إقامته؟','Where is he based?',person['location_ar'],person['location_en'])]
     if tid=='haram':
         return [
             from_case('ما الإجراءات التي شملتها التطبيقات؟','Which workflows did the applications cover?',0),
@@ -168,10 +175,26 @@ for lang in ('ar','en'):
             blocks += [dict(kind='education',title=r[side],text=r[side+2]) for r in k['education']]
         if special=='initiatives':
             blocks += [dict(kind='project',title=r[0],organisation=r[2 if en else 1],text=professional_copy(r[4 if en else 3])) for r in k['portfolio'][:5]]
-        if special=='contact':blocks.append(dict(kind='contact',email=email))
+        if special in ('about','personal'):
+            values=[('الجنسية' if not en else 'Nationality',person['nationality_en' if en else 'nationality_ar'],None),
+                    ('تاريخ الميلاد' if not en else 'Date of birth',person['birth_en' if en else 'birth_ar'],None),
+                    ('الجوال' if not en else 'Phone',person['phone'],'tel:'+person['phone']),
+                    ('الموقع' if not en else 'Location',person['location_en' if en else 'location_ar'],None)]
+            status=person['marital_status_en' if en else 'marital_status_ar']
+            if status:
+                values.append(('الحالة الاجتماعية' if not en else 'Marital status',status,None))
+            blocks.append(dict(kind='personal',items=[dict(label=x,value=y,href=z) for x,y,z in values]))
+        if special=='contact':
+            blocks.append(dict(kind='contact',email=email))
+            blocks.append(dict(kind='personal',items=[
+                dict(label='الجوال' if not en else 'Phone',value=person['phone'],href='tel:'+person['phone']),
+                dict(label='الموقع' if not en else 'Location',value=person['location_en' if en else 'location_ar'],href=None)]))
+
         if special=='about':
             blocks.append(dict(kind='links',topics=['haram','muzn','qari']))
-        if special=='education':
+        if special=='personal':
+            body='بيانات التعريف والتواصل، إلى جانب الملف المهني والخبرات.' if not en else 'Personal and contact details alongside the professional record.'
+        elif special=='education':
             body='Two MBA specialisations are in progress, while the bachelor’s degree is completed.' if en else 'دراستا الماجستير قيد الدراسة، أما البكالوريوس فهو مؤهل مكتمل.'
         elif special=='numbers':
             body='These indicators illustrate the range of systems and programmes associated with his work, with each figure reflecting its stated scope.' if en else 'تُظهر المؤشرات اتساع نطاق التطبيقات والبرامج التي شارك في بنائها وتشغيلها، مع اختلاف طبيعة كل رقم.'
@@ -198,11 +221,11 @@ for lang in ('ar','en'):
     payload=dict(lang=lang,detail=detail,ui=t,topics=built)
     json_data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     page="""<!doctype html><html lang="__LANG__" dir="__DIR__"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#12262b"><meta name="description" content="__META__">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f5ef"><meta name="description" content="__META__">
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=2"><script defer src="assets/chat-shell.js?v=3"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=5"><script defer src="assets/chat-shell.js?v=5"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
@@ -228,12 +251,12 @@ for lang in ('ar','en'):
 <script type="application/json" id="chat-data">__DATA__</script>
 <noscript><style>.site-shell{display:none}body{overflow:auto}</style><div class="no-script"><h2>__IDENTITY__</h2><p>__NOJS__</p><a href="__DETAIL__">__FULL__</a> · <a href="mailto:__EMAIL__">__EMAIL__</a>__NO_SCRIPT_CONTENT__</div></noscript>
 </body></html>"""
-    person=json.dumps({'@context':'https://schema.org','@type':'Person','name':t['identity'],'url':'https://ahusam.me/','email':email,'description':k['identity'][lang]},ensure_ascii=False).replace('<','\\u003c')
+    person_ld=json.dumps({'@context':'https://schema.org','@type':'Person','name':t['identity'],'url':'https://ahusam.me/','email':email,'telephone':person['phone'],'birthDate':person['date_of_birth'],'description':k['identity'][lang]},ensure_ascii=False).replace('<','\\u003c')
     fallback=''.join('<section><h2>'+h(i['question'])+'</h2><p>'+h(i['body'])+'</p></section>' for i in built)
     changes={
     '__LANG__':lang,'__DIR__':'ltr' if en else 'rtl','__META__':h(k['identity'][lang]),'__TITLE__':h(t['identity']+' | '+t['brand']),
     '__CANONICAL__':'https://ahusam.me/index-en.html' if en else 'https://ahusam.me/',
-    '__PERSON_JSON__':person,'__SKIP__':'Skip to conversation' if en else 'الانتقال إلى المحادثة',
+    '__PERSON_JSON__':person_ld,'__SKIP__':'Skip to conversation' if en else 'الانتقال إلى المحادثة',
     '__MENU_LABEL__':h(t['menu']),'__HOME__':'index-en.html' if en else 'index.html','__BRAND__':h(t['brand']),
     '__NEW__':h(t['new']),'__MENU__':''.join(menu),'__IDENTITY__':h(t['identity']),
     '__META_SHORT__':h(t['meta']),'__DETAIL__':detail,'__RECORD__':h(t['record']),

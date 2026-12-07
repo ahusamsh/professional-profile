@@ -47,7 +47,27 @@
   });
   const renderBlocks = (container, item) => {
     for (const block of item.blocks) {
-      if (block.kind === 'case') {
+      if (block.kind === 'personal') {
+        const section = make('section', 'profile-ledger');
+        section.append(make('h2', '', isEnglish ? 'Personal details' : 'بيانات التعريف'));
+        const grid = make('dl','profile-fields');
+        for (const fact of block.items) {
+          if (!fact.value) continue;
+          const item = make('div', 'profile-field');
+          item.append(make('dt', '', fact.label));
+          const dd = make('dd');
+          if (fact.href) {
+            const a=link(fact.value, fact.href, 'profile-field-link');
+            if (fact.href.startsWith('tel:')) a.dir='ltr';
+            dd.append(a);
+          }
+          else dd.textContent = fact.value;
+          item.append(dd);
+          grid.append(item);
+        }
+        section.append(grid);
+        container.append(section);
+      } else if (block.kind === 'case') {
         const box = make('section', 'work-card');
         const head = make('div', 'work-card-head');
         append(head, make('span', 'work-index', block.id), make('span', 'work-org', block.organisation));
@@ -137,12 +157,13 @@
       b.setAttribute('aria-current', b.dataset.topic === item.id ? 'page' : 'false');
     });
     thread.replaceChildren();
-    const user = makeBubble('visitor', originalQuestion || item.question);
-    thread.append(user);
+    if (originalQuestion && originalQuestion !== item.question) {
+      thread.append(makeBubble('visitor', originalQuestion));
+    }
     const assistant = make('div', 'message assistant');
     const avatar = make('span', 'message-avatar', '✦');
     const container = make('div', 'message-container');
-    append(container, make('span', 'speaker', ui.assistant + ' · ' + ui.status),
+    append(container, make('span', 'speaker', ui.status),
       make('p', 'assistant-intro', missed ? ui.unmatched : item.body));
     if (!missed) renderBlocks(container, item);
     const more = make('div', 'answer-footer');

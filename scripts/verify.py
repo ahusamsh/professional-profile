@@ -66,12 +66,12 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=3' in html and 'assets/chat-shell.css?v=2' in html
+    assert 'assets/chat-shell.js?v=5' in html and 'assets/chat-shell.css?v=5' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
     assert payload['lang']==lang
-    assert len(payload['topics'])>=9
+    assert len(payload['topics'])>=11
     topicids=[topic['id'] for topic in payload['topics']]
     assert len(set(topicids))==len(topicids)
     assert all(topic['question'] and topic['body'] for topic in payload['topics'])
@@ -177,4 +177,34 @@ assert 'لا تسرد أرقام المراجع' in link_code
 assert 'https://ahusam.me/ai/interview-' in link_code
 assert 'https://chatgpt.com/?q=' in link_code
 print('Presentation-first brief, preserved deep archives and ChatGPT links verified.')
+
+# Personal fields are sourced from the public CV data block. Do not publish a
+# guessed marital status or detailed household street address.
+public=data.get('public_contact',{})
+assert public['nationality_ar']=='سوداني، بريطاني'
+assert public['date_of_birth']=='1995-07-06'
+assert public['phone'].startswith('+966')
+assert public['location_ar']=='المدينة المنورة، المملكة العربية السعودية'
+assert public.get('marital_status_ar') is None and public.get('marital_status_en') is None
+for lang, file in [('ar','index.html'),('en','index-en.html')]:
+    doc=Path(file).read_text(encoding='utf8')
+    brief=doc.split('<script type="application/json" id="chat-data">',1)[1].split('</script>',1)[0]
+    content=json.loads(brief)
+    topics={topic['id']:topic for topic in content['topics']}
+    assert 'personal' in topics and 'contact' in topics
+    blocks=[block for block in topics['personal']['blocks'] if block['kind']=='personal']
+    assert len(blocks)==1 and len(blocks[0]['items'])==4
+    values=[item['value'] for item in blocks[0]['items']]
+    assert public['phone'] in values and public['nationality_'+lang] in values
+    assert public['birth_'+lang] in values and public['location_'+lang] in values
+for lang, file in [('ar','details.html'),('en','details-en.html')]:
+    doc=Path(file).read_text(encoding='utf8')
+    assert 'id="personal"' in doc and 'class="personal-grid"' in doc
+    assert public['birth_'+lang] in doc and public['phone'] in doc
+    assert public['location_'+lang] in doc
+for file in ('index.html','index-en.html','details.html','details-en.html'):
+    doc=Path(file).read_text(encoding='utf8')
+    assert 'Mufleh Ibn Ahmad' not in doc and '4460' not in doc
+    assert 'الحالة الاجتماعية: أعزب' not in doc
+print('Public personal-information fields, privacy limits and bilingual display verified.')
 

@@ -521,3 +521,82 @@ footer {border-top:1px solid var(--edge);background:#ecebe4;}
 @media(min-width:781px){
   [data-view="executive"] .cover-inner {padding-block:clamp(3.4rem,5.3vw,5.2rem);}
 }
+
+/* Human-designed editorial CV. Shared type and ink with the conversational cover. */
+[data-view="details"]{
+  --paper:#fffefa;--ink:#242925;--green:#414944;--muted:#696d66;
+  --edge:#deddd5;--accent:#874839;--pale:#f6f3ec;--metal:#874839;
+  --display:"Biography Naskh",Georgia,serif;
+  background:var(--paper);color:var(--ink);
+}
+[data-view="details"] header{background:#fffefa;border-bottom:1px solid #deddd5}
+[data-view="details"] .nav{max-width:79rem;min-height:5.1rem}
+[data-view="details"] .detail-brand{width:clamp(8rem,13vw,12rem);height:auto;display:inline-flex;position:relative;line-height:1}
+[data-view="details"] .detail-brand img{width:100%;height:auto;display:block;opacity:.92;filter:none;mix-blend-mode:multiply}
+[data-view="details"] .detail-brand::after{display:none}
+[data-view="details"] .nav-link,[data-view="details"] .lang{font-weight:400;font-size:.82rem;color:#5f635e}
+[data-view="details"] .lang{border:1px solid #cbc9c0;border-radius:0}
+[data-view="details"] .nav-link:hover,[data-view="details"] .lang:hover{color:var(--accent)}
+[data-view="details"] .detail-intro{margin:0 auto;background:#f7f5ef;border:0;border-bottom:1px solid #dddcd4;max-width:none;min-height:0;padding:clamp(2rem,4.5vw,4.2rem) max(1.3rem,calc((100vw - 69rem)/2));}
+[data-view="details"] .detail-intro .ink-link{font-size:.83rem;color:#656861;font-weight:400}
+[data-view="details"] .detail-intro h1{font:400 clamp(2.3rem,4.7vw,4.25rem)/1.36 var(--display);letter-spacing:0;color:#252b26;margin:.9rem 0 .4rem}
+[data-view="details"] .detail-intro>p{color:#6c726b;font-size:1rem;max-width:60ch;line-height:1.75}
+[data-view="details"] .detail-intro .actions{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;margin-top:1.35rem}
+[data-view="details"] .detail-intro .actions a,[data-view="details"] .detail-intro .actions button{background:transparent;color:#35413a;border:0;border-bottom:1px solid #a3a198;padding:.2rem 0;min-height:38px;border-radius:0;font-size:.85rem;box-shadow:none}
+[data-view="details"] .detail-intro .actions a:hover{color:var(--accent)}
+[data-view="details"] .wrap{max-width:69rem;margin-inline:auto;padding:0 1.7rem 5rem}
+[data-view="details"] .section{display:grid;grid-template-columns:minmax(10rem,.65fr) minmax(0,2fr);gap:1rem clamp(2rem,6vw,6rem);padding:clamp(2.4rem,4vw,4.5rem) 0;border-bottom:1px solid #deddd5;align-items:start}
+[data-view="details"] .section>h2{grid-column:1;grid-row:1 / span 16;font:400 clamp(1.6rem,2.5vw,2.35rem)/1.5 var(--display);color:#272d28;margin:0}
+[data-view="details"] .section>:not(h2){grid-column:2;min-width:0}
+[data-view="details"] .section h3{font-size:1.02rem;font-weight:700;color:#323b33}
+[data-view="details"] .section p{color:#565f57;line-height:1.98}
+[data-view="details"] .personal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.55rem 2.5rem;margin:0}
+[data-view="details"] .personal-grid div{min-width:0;border-top:1px solid #deddd5;padding-top:.9rem}
+[data-view="details"] .personal-grid dt{font-size:.75rem;color:#85847b;margin-bottom:.3rem}
+[data-view="details"] .personal-grid dd{margin:0;font-size:1rem;color:#303631;font-weight:400;overflow-wrap:anywhere}
+[data-view="details"] .personal-grid a{direction:ltr;unicode-bidi:isolate;display:inline-block;text-decoration:none;border-bottom:1px solid #aaa79f}
+[data-view="details"] .personal-grid a:hover{color:var(--accent)}
+[data-view="details"] .career-row{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:1.5rem;border-color:var(--edge);padding:1.2rem 0}
+[data-view="details"] .career-row h3,[data-view="details"] .project h3{font-family:var(--display);font-size:1.35rem;font-weight:400}
+[data-view="details"] .career-row p{font-weight:400}
+[data-view="details"] .project,[data-view="details"] .qual,[data-view="details"] .training{border-color:var(--edge);padding:1.15rem 0;box-shadow:none;background:transparent}
+[data-view="details"] .project .org{color:var(--accent);font-size:.79rem}
+[data-view="details"] .qual h3{font-size:1.1rem}
+[data-view="details"] .fold{border-color:#deddd5}
+[data-view="details"] summary{color:#35423b}
+[data-view="details"] .ink-link{color:var(--accent);text-underline-offset:.24em}
+[data-view="details"] .interview-desk{background:#f5f3eb!important;color:#283029;border:1px solid #d9d7cf;border-top:1px solid #9d8f7d;box-shadow:none;margin-block:0;grid-template-columns:1fr;gap:1.2rem}
+[data-view="details"] .interview-desk h2{font:400 1.8rem/1.6 var(--display);color:#272d28}
+[data-view="details"] .interview-kicker{color:var(--accent)}
+[data-view="details"] .interview-intro>p:not(.interview-kicker){color:#656e67;max-width:62ch}
+[data-view="details"] .interview-desk .providers a{background:#fff;border:1px solid #d2d0c8;border-radius:0;color:#272b27;box-shadow:none}
+[data-view="details"] .interview-desk .providers a:hover{background:#f0eee7}
+[data-view="details"] .interview-desk select{background:#fff;color:#262b27;border-color:#cccac1}
+[data-view="details"] .suggested label{color:#545a54}
+[data-view="details"] .interview-desk .utility button,[data-view="details"] .interview-desk .ink-link{color:#333}
+[data-view="details"] .contact-email{color:#282b26;font:400 clamp(1rem,2.1vw,1.3rem)/1.6 Georgia,serif}
+[data-view="details"] .contact-content a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block;color:#28362c;font-family:Georgia,serif}
+[data-view="details"] footer{background:#f4f2ec;border-top:1px solid #ddd9d0;color:#656a62}
+@media(max-width:780px){
+ [data-view="details"] .nav{min-height:4.2rem}
+ [data-view="details"] .detail-brand{width:9rem}
+ [data-view="details"] .detail-intro{padding:2.4rem 1.3rem}
+ [data-view="details"] .wrap{padding-inline:1.3rem}
+ [data-view="details"] .section{display:block;padding:2.1rem 0}
+ [data-view="details"] .section>h2{margin-bottom:1.1rem;font-size:2rem}
+ [data-view="details"] .personal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 1rem}
+ [data-view="details"] .career-row{display:block}
+ [data-view="details"] .career-row>div+div{margin-top:.6rem}
+ [data-view="details"] .interview-desk .providers{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:450px){
+ [data-view="details"] .detail-intro h1{font-size:2.8rem}
+ [data-view="details"] .detail-brand{width:8rem}
+ [data-view="details"] .nav-link{font-size:.8rem}
+ [data-view="details"] .personal-grid dd{font-size:.86rem}
+}
+@media print{[data-view="details"] .personal-grid{grid-template-columns:repeat(4,minmax(0,1fr))}[data-view="details"] .section{display:block}[data-view="details"] .detail-intro{background:#fff}}
+
+/* Keep the section heading alongside the first content row, without generating empty grid tracks. */
+[data-view="details"] .section>h2{grid-row:1}
+@media(max-width:780px){[data-view="details"] .section>h2{grid-row:auto}}
