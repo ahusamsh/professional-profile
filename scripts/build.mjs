@@ -26,7 +26,7 @@ function build(en, detailed) {
   const fold = (title,body,id='',cls='') => `<details ${id ? 'id="'+id+'"' : ''} class="fold ${cls}"><summary>${title}</summary><div class="fold-body">${body}</div></details>`;
   const caseLink=(i,label) => button((detailed?'':full)+'#case-'+K.cases[i][0],label,'ink-link');
   const kicker=tr('المدينة المنورة','Madinah, Saudi Arabia');
-  const contactEmail='ahusam.sh@gmail.com';
+  const contactEmail='me@ahusam.me';
   const contactLabel=tr('التواصل المهني','Professional contact');
   const contactLink=button('#contact',contactLabel,'contact-link');
   const lead=tr('خبرة في أعمال التعليم، وتنظيم الإجراءات، وبناء التطبيقات الإلكترونية.','Experience in educational administration, organising procedures and building applications.');
