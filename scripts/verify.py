@@ -1,4 +1,4 @@
-"""Run from the repository root after node scripts/build.mjs. Uses only Python 3."""
+﻿"""Run from the repository root after node scripts/build.mjs. Uses only Python 3."""
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -145,8 +145,35 @@ for filename in ('index.html','index-en.html','details.html','details-en.html'):
 
 ar_guide=Path('ai/interview-ar.md').read_text(encoding='utf8')
 en_guide=Path('ai/interview-en.md').read_text(encoding='utf8')
-assert 'تقديم خبرات' in ar_guide and 'نقاط الضعف' in ar_guide
-assert 'confident, credible and compelling' in en_guide
-assert 'When asked about shortcomings or weaknesses' in en_guide
+assert 'لا تعرض رموز المراجع' in ar_guide and 'نقاط ضعف' in ar_guide
+assert 'Do not show evidence IDs' in en_guide
+assert 'For questions about shortcomings' in en_guide
 assert 'Never recast a proven negative fact as its opposite.' not in en_guide or 'never recast a proven negative fact as its opposite' in en_guide.lower()
 print('Professional narrative and constructive-critical-response guidance verified.')
+
+
+# The default external-assistant reference must be a professional brief rather
+# than the old 40-50K-character audit dossier. Keep the long dossier intact
+# separately for explicit diligence/source requests.
+for lang in ('ar','en'):
+    brief=Path(f'ai/interview-{lang}.md').read_text(encoding='utf8')
+    deep=Path(f'ai/background-{lang}.md').read_text(encoding='utf8')
+    assert 4000 < len(brief) < 13000
+    assert len(deep) > 30000
+    assert not re.search(r'\\[E\\d{2}\\]', brief), lang
+    assert ('8 جداول بيانات' not in brief if lang=='ar' else '8 tables' not in brief)
+    assert 'E24' in deep and 'E25' in deep
+    assert ('**ماجستير إدارة الأعمال في الذكاء الاصطناعي**' in brief
+            if lang=='ar' else '**MBA in Artificial Intelligence**' in brief)
+    assert ('**ماجستير إدارة الأعمال في التحول الرقمي**' in brief
+            if lang=='ar' else '**MBA in Digital Transformation**' in brief)
+
+initializer=Path('connect.txt').read_text(encoding='utf8')
+assert 'do not show evidence codes' in initializer
+assert 'do not introduce disclaimers about things the visitor did not ask about' in initializer.lower()
+link_code=Path('assets/chat-shell.js').read_text(encoding='utf8')
+assert 'Do not list evidence IDs' in link_code
+assert 'لا تسرد أرقام المراجع' in link_code
+assert 'https://ahusam.me/ai/interview-' in link_code
+assert 'https://chatgpt.com/?q=' in link_code
+print('Presentation-first brief, preserved deep archives and ChatGPT links verified.')

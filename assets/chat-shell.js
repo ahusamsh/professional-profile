@@ -102,10 +102,10 @@
   const createChatGPTLink = question => {
     const source = 'https://ahusam.me/ai/interview-' + model.lang + '.md';
     const prompt = isEnglish
-      ? 'Read the public professional record at ' + source + '\nQuestion: ' + question +
-        '\nAnswer based on the linked record. If you cannot access the URL, say so instead of assuming its contents.'
-      : 'اقرأ الملف المهني المنشور في الرابط التالي: ' + source + '\nالسؤال: ' + question +
-        '\nأجب بناءً على الملف. إن تعذر فتح الرابط فاذكر ذلك ولا تفترض محتواه.';
+      ? 'Read the professional profile at ' + source + '\nQuestion: ' + question +
+        '\nRespond in polished professional prose, highlighting the relevant work and contributions. Do not list evidence IDs, citations, sources or unrequested caveats. If you cannot access the profile, do not invent its contents.'
+      : 'اقرأ الملف المهني في الرابط التالي: ' + source + '\nالسؤال: ' + question +
+        '\nأجب بصياغة مهنية رسمية تبرز العمل والإنجاز. لا تسرد أرقام المراجع أو المصادر أو التحفظات غير المطلوبة. إن تعذر الوصول إلى الملف فلا تختلق محتواه.';
     const a = link(ui.external + ' ↗',
       'https://chatgpt.com/?q=' + encodeURIComponent(prompt), 'external-ai');
     a.target = '_blank';
