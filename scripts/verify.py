@@ -61,12 +61,12 @@ for i, lang in enumerate(('ar', 'en')):
         text = unescape(sub(r'<[^>]+>', ' ', Path(route).read_text()))
         assert all(name in text for name in names), route
     page = Path('index'+suffix+'.html').read_text()
-    anchors = ['ai-interview','about','work','credentials','memberships','portfolio','roles']
+    anchors = ['portfolio','about','work','credentials','memberships','roles','ai-interview']
     offsets = [page.index('<section id="'+label+'"') for label in anchors]
     assert offsets == sorted(offsets)
 
     interview = page.split('<section id="ai-interview"', 1)[1].split('</section>', 1)[0]
-    assert interview.index('data-provider="ChatGPT"') < interview.index('<details')
+    assert 'data-provider="ChatGPT"' in interview
     assert interview.count('data-provider=') == 4
     assert 'id="custom-question"' in interview
     assert all('href="details'+suffix+'.html#'+key+'"' in page for key in ('assistant','journey','portfolio','training','evidence','capabilities'))
@@ -83,5 +83,5 @@ for filename in ('index.html', 'index-en.html', 'details.html', 'details-en.html
 for filename in ('index.html', 'index-en.html'):
     page = Path(filename).read_text()
     assert 'class="cover-aside"' in page and 'class="interview-controls"' in page
-    assert page.index('class="cover-aside"') < page.index('<section id="ai-interview"') < page.index('<section id="about"')
-    assert 'class="work-list"' in page and 'site.css?v=34' in page
+    assert page.index('class="cover-aside"') < page.index('<section id="portfolio"') < page.index('<section id="about"') < page.index('<section id="ai-interview"')
+    assert 'class="work-list"' in page and 'site.css?v=38' in page
