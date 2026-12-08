@@ -135,6 +135,7 @@
     const assistant = make('div', 'message assistant');
     const avatar = make('span', 'message-avatar', '✦');
     const container = make('div', 'message-container');
+    container.append(make('span', 'speaker', ui.assistant));
     container.append(make('p', 'assistant-intro', followup.answer));
     const footer = make('div', 'answer-footer');
     footer.append(createChatGPTLink(followup.question));
@@ -146,20 +147,19 @@
   const render = (item, originalQuestion, missed) => {
     active = item;
     document.title = item.question + ' | AHUSAM';
-    $('topic-heading').textContent = item.question;
-    $('topic-summary').textContent = item.id === 'about' ? '' : item.description;
-    $('topic-summary').hidden = item.id === 'about';
+    $('topic-heading').textContent = isEnglish ? 'Conversation' : 'المحادثة';
+    $('topic-summary').textContent = '';
+    $('topic-summary').hidden = true;
     $('language-link').href = (isEnglish ? 'index.html' : 'index-en.html') + '#' + item.id;
     document.querySelectorAll('[data-topic]').forEach(b => {
       b.setAttribute('aria-current', b.dataset.topic === item.id ? 'page' : 'false');
     });
     thread.replaceChildren();
-    if (originalQuestion && originalQuestion !== item.question) {
-      thread.append(makeBubble('visitor', originalQuestion));
-    }
+    thread.append(makeBubble('visitor', originalQuestion || item.question));
     const assistant = make('div', 'message assistant');
     const avatar = make('span', 'message-avatar', '✦');
     const container = make('div', 'message-container');
+    container.append(make('span', 'speaker', ui.assistant));
     container.append(make('p', 'assistant-intro', missed ? ui.unmatched : item.body));
     if (!missed) renderBlocks(container, item);
     const more = make('div', 'answer-footer');

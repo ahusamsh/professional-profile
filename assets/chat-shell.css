@@ -242,3 +242,64 @@ html,body{background:var(--paper);color:var(--ink)}
   body,.workspace{background:#fff;color:#111}
   .assistant-intro,.case-text,.work-card h3,.topic-heading h1,.profile-fields dd,.metric-info strong{color:#111}
 }
+
+/* Conversation-first layout: distinct visitor message, assistant reply and suggestions. */
+.chat-inner{max-width:930px;padding-top:27px}
+.topic-heading{margin:0 0 30px;padding:0 0 13px;border-bottom:1px solid #36393a}
+.topic-heading h1{font:600 13px/1.6 var(--font);color:#bbb8b0}
+.topic-heading>p:last-child{display:none}
+.thread-messages{gap:24px}
+.message{display:flex;align-items:flex-start;gap:14px;min-width:0}
+.message-avatar{display:flex;width:37px;height:37px;flex:0 0 37px;align-items:center;justify-content:center;
+  border-radius:11px;font:600 17px/1 var(--font);background:#3b3934;color:#e7cfb2}
+.message.assistant .message-avatar{border:1px solid #625b50}
+.message.visitor{flex-direction:row-reverse;justify-content:flex-start}
+.message.visitor .message-avatar{width:32px;height:32px;flex-basis:32px;border-radius:50%;background:#404243;color:#d0cbc2;font:600 18px/1 Arial,sans-serif}
+.message-container{flex:1;min-width:0}
+.message.visitor .message-container{flex:0 1 auto;max-width:min(82%,635px)}
+.message.visitor .bubble{
+  display:block;padding:13px 19px;background:#303233;color:#f4f0e7;border:1px solid #414444;
+  border-radius:19px 19px 5px 19px;line-height:1.85;font-size:14px;box-shadow:none
+}
+html[dir="ltr"] .message.visitor .bubble{border-radius:19px 19px 19px 5px}
+.message.assistant .message-container{padding-top:4px;max-width:100%}
+.message.assistant .speaker{display:block;color:#c6b6a3;font-size:12px;font-weight:700;margin:0 0 9px}
+.assistant-intro{font-size:15px;line-height:2.05;margin:0 0 17px;color:#e8e4dc}
+.profile-ledger{margin:14px 0 20px;padding:0 0 21px}
+.work-card{padding:16px 0 18px}
+.related-threads{margin-top:27px;padding-top:19px}
+.related-threads h2{font-size:12px;font-weight:700;color:#bab4a8;margin-bottom:11px;border:0}
+.related-list{display:flex;flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:9px}
+.related-item{
+  background:#242728;border:1px solid #4b4d4b;border-radius:999px;
+  padding:9px 14px;color:#dfd8cc;line-height:1.6;font-size:12px;text-align:start;
+  transition:background .15s ease,border-color .15s ease
+}
+.related-item:hover{background:#343433;border-color:#a38b73;color:#f0dfc6;text-decoration:none}
+.answer-footer{margin-top:20px;padding-top:12px}
+.answer-footer a{font-size:11px;color:#b3afa8}
+.compose-wrapper{padding:15px clamp(17px,4vw,56px) 13px;border-top:0}
+.compose-form{max-width:800px;min-height:62px;border:1px solid #50514f;border-radius:19px;
+  padding:9px 10px 9px 13px;background:#27292a}
+.compose-form:focus-within{border-color:#a18b72}
+.compose-form textarea{font-size:14px;padding:9px 9px 5px;color:#f2ede4}
+.compose-send{border-radius:12px;background:#d5b390}
+.sidebar .conversation-item{border-radius:7px;margin-inline:5px;width:calc(100% - 10px);padding:10px 12px}
+.sidebar .conversation-item[aria-current="page"]{border-inline-start:2px solid #c4a483}
+.sidebar .item-text strong{font-size:12.6px}
+.new-session{border:1px solid #50514d;background:#222425;border-radius:10px;padding:11px 13px;margin:18px 19px 5px}
+.new-session:hover{background:#303132}
+@media(max-width:760px){
+ .chat-inner{padding:21px 16px 54px}
+ .topic-heading{margin-bottom:24px}
+ .topic-heading h1{font-size:12px}
+ .message{gap:10px}
+ .message-avatar{width:30px;height:30px;flex-basis:30px;border-radius:9px;font-size:14px}
+ .message.visitor .message-avatar{display:none}
+ .message.visitor .message-container{max-width:91%}
+ .message.visitor .bubble{padding:11px 14px;border-radius:17px 17px 5px 17px;font-size:13.5px}
+ .assistant-intro{font-size:14px}
+ .compose-wrapper{padding:10px 13px 12px}
+ .compose-form{min-height:56px;border-radius:17px}
+ .related-item{padding:8px 11px;font-size:11.5px}
+}
