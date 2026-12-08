@@ -66,7 +66,7 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=8' in html and 'assets/chat-shell.css?v=9' in html
+    assert 'assets/chat-shell.js?v=10' in html and 'assets/chat-shell.css?v=10' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -77,7 +77,7 @@ for i, lang in enumerate(('ar','en')):
     assert all(topic['question'] and topic['body'] for topic in payload['topics'])
     assert all(ev in ids for topic in payload['topics'] for ev in topic['sources'])
     assert all(len(topic['followups']) >= 2 for topic in payload['topics'])
-    assert all(f['question'] and f['answer'] and f['answer'] != topic['body']
+    assert all(f['question'] and (f.get('answer') or f.get('topic_id')) and f.get('answer') != topic['body']
                for topic in payload['topics'] for f in topic['followups'])
     assert len({topic['id'] for topic in payload['topics']}) == len(payload['topics'])
     assert 'class="source-rail"' not in html and 'سؤال الزائر' not in html
@@ -101,7 +101,7 @@ print('Conversational profile: bilingual topics, evidence links, contact, and de
 # not a raw GitHub URL or a hard-coded unrelated question.
 action=Path('assets/chat-shell.js').read_text(encoding='utf8')
 assert 'https://ahusam.me/ai/interview-' in action
-assert 'createProviderLinks(followup.question)' in action
+assert 'createProviderLinks(promptQuestion)' in action and 'appendFollowup' in action
 assert 'https://claude.ai/new?q=' in action
 assert 'https://chatgpt.com/?q=' in action
 assert 'typeAnswer(answer' in action
@@ -141,7 +141,7 @@ for filename in ('index.html','index-en.html','details.html','details-en.html'):
         payload=json.loads(match.group(1))
         for topic in payload['topics']:
             displayed=[topic['body'],topic['question'],topic['description']]
-            displayed.extend(x['answer'] for x in topic['followups'])
+            displayed.extend(x.get('answer','') for x in topic['followups'])
             displayed.extend(x.get('text','') for x in topic['blocks'])
             assert not any(term.casefold() in item.casefold()
                            for item in displayed for term in banned_public), topic['id']
@@ -227,5 +227,4 @@ for name in ('index.html','index-en.html'):
     assert '<p>ملف مهني تفاعلي</p>' not in page
     assert '1995-07-06' not in page
 print('Graduate education, minimal introduction and birth-year privacy verified.')
-
 

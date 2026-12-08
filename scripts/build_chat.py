@@ -175,7 +175,7 @@ for lang in ('ar','en'):
             blocks += [dict(kind='education',title=r[side],text=r[side+2]) for r in [k['education'][2],k['education'][0],k['education'][1],k['education'][3]]]
         if special=='initiatives':
             blocks += [dict(kind='project',title=r[0],organisation=r[2 if en else 1],text=professional_copy(r[4 if en else 3])) for r in k['portfolio'][:5]]
-        if special in ('about','personal'):
+        if special=='personal':
             values=[('الجنسية' if not en else 'Nationality',person['nationality_en' if en else 'nationality_ar'],None),
                     ('تاريخ الميلاد' if not en else 'Date of birth',person['birth_en' if en else 'birth_ar'],None),
                     ('الجوال' if not en else 'Phone',person['phone'],'tel:'+person['phone']),
@@ -191,7 +191,7 @@ for lang in ('ar','en'):
                 dict(label='الموقع' if not en else 'Location',value=person['location_en' if en else 'location_ar'],href=None)]))
 
         if special=='about':
-            blocks.append(dict(kind='links',topics=['haram','muzn','qari']))
+            blocks=[]
         if special=='personal':
             body='بيانات التعريف والتواصل، إلى جانب الملف المهني والخبرات.' if not en else 'Personal and contact details alongside the professional record.'
         elif special=='education':
@@ -203,13 +203,21 @@ for lang in ('ar','en'):
         elif special=='contact':
             body='For professional enquiries, please use the email address below.' if en else 'للتواصل بشأن الفرص المهنية والتعاون، استخدم البريد التالي.'
         else:
-            body=overview[lang] if special=='about' else (cases[0]['text'] if cases else '')
+            body=(
+                'مرحبًا، يمكنني مساعدتك في استكشاف خبرات عبدالرحمن حسام الدين وأعماله في الشؤون التعليمية وتطوير الأنظمة وتأسيس الأقسام وتنظيم المسابقات. اختر أحد الأسئلة المقترحة أو اكتب سؤالك مباشرة.'
+                if not en else
+                'Welcome. I can help you explore Abdulrahman Husamuddin’s experience in educational operations, systems development, establishing departments and managing competitions. Choose a suggested question or type your own.'
+              ) if special=='about' else (cases[0]['text'] if cases else '')
         sources=list(dict.fromkeys(a for b in blocks for a in b.get('evidence',[])))
         if special=='about':sources=['E01','E06','E03']
         elif special=='education':sources=['E15','E35','E14']
         elif special=='initiatives':sources=['E13']
         sources=[x for x in sources if any(z['id']==x for z in k['sources'])]
-        built.append(dict(id=tid,group=group,question=question,description=desc,search=se if en else searcha,body=body,blocks=blocks,sources=sources,followups=topic_followups(tid,en)))
+        followups=topic_followups(tid,en)
+        if tid=='about':
+            followups=[dict(question=t[4] if en else t[2],topic_id=t[0])
+                       for t in topics if t[0] in ('haram','muzn','qari','education','methods')]
+        built.append(dict(id=tid,group=group,question=question,description=desc,search=se if en else searcha,body=body,blocks=blocks,sources=sources,followups=followups))
     menu=[]
     for g,title in enumerate(t['group']):
         entries=[]
@@ -225,7 +233,7 @@ for lang in ('ar','en'):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=9"><script defer src="assets/chat-shell.js?v=8"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=10"><script defer src="assets/chat-shell.js?v=10"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">

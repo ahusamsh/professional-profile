@@ -343,3 +343,50 @@ html[dir="ltr"] .message.visitor .bubble{border-radius:19px 19px 19px 5px}
   .typing-cursor{animation:none;opacity:0}
   .provider-link{transition:none}
 }
+
+/* Conversation-first presentation: a bot greeting, suggested questions, and readable turns. */
+.chat-home .chat-inner{max-width:875px;padding-top:30px}
+.chat-home .topic-heading{border:0;padding:0;margin:0 0 26px}
+.chat-home .topic-heading h1{font:600 12px/1.65 var(--font);color:#b9a48b;letter-spacing:0}
+.chat-home .message.assistant{margin-bottom:6px}
+.chat-home .assistant-intro{max-width:64ch}
+.chat-home .message.assistant .speaker{font-size:12px;color:#dad5cb}
+.chat-home .message.assistant .message-avatar{
+  background:#34302c;color:#e3c09b;border:1px solid #645446;
+  border-radius:12px;box-shadow:none;
+}
+.chat-home .message.visitor .bubble{background:#303333;border-color:#4d4f4e}
+.chat-home .answer-footer{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.chat-home .detail-toggle,.chat-home .replay-action{
+  color:#b9b7b0;background:none;border:0;padding:7px 4px;font-size:11px;
+  text-align:start;cursor:pointer;line-height:1.6
+}
+.chat-home .detail-toggle:hover,.chat-home .replay-action:hover{color:#e4c49f}
+.chat-home .response-details{border-top:1px solid #41413f;margin-top:14px;padding-top:6px}
+.chat-home .response-details[hidden]{display:none!important}
+.chat-home .related-threads{border-top:0;margin-top:27px;padding-top:0}
+.chat-home .related-threads h2{font-weight:400;font-size:12px;margin-bottom:12px;color:#aaa69f}
+.chat-home .related-item{border:1px solid #4b4c49;background:#252727;border-radius:12px;padding:12px 16px}
+.chat-home .related-item:hover{background:#333332;border-color:#a18b72}
+.chat-home[data-view-mode="welcome"] .chat-inner{padding-top:clamp(48px,10vh,106px)}
+.chat-home[data-view-mode="welcome"] .topic-heading{margin-bottom:24px}
+.chat-home[data-view-mode="welcome"] .assistant-intro{font-size:clamp(16px,1.4vw,19px);line-height:2.05}
+.chat-home[data-view-mode="welcome"] .related-list{gap:9px;max-width:760px}
+.chat-home .thinking-dots{display:inline-flex;align-items:center;gap:6px;height:29px;vertical-align:middle}
+.chat-home .thinking-dots i{display:block;width:7px;height:7px;background:#bea98e;border-radius:50%;animation:ahusam-dots 1.1s ease-in-out infinite}
+.chat-home .thinking-dots i:nth-child(2){animation-delay:.17s}
+.chat-home .thinking-dots i:nth-child(3){animation-delay:.34s}
+@keyframes ahusam-dots{0%,70%,100%{opacity:.32;transform:translateY(0)}35%{opacity:1;transform:translateY(-5px)}}
+.chat-home .message.visitor{animation:ahusam-message-in .2s ease-out both}
+@keyframes ahusam-message-in{from{opacity:.25;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){
+  .chat-home[data-view-mode="welcome"] .chat-inner{padding-top:clamp(24px,5vh,60px)}
+  .chat-home .related-list{display:flex;flex-direction:column;align-items:stretch}
+  .chat-home .related-item{width:100%;padding:10px 13px;font-size:12px}
+  .chat-home .answer-footer{gap:8px}
+  .chat-home .provider-links{gap:7px}
+  .chat-home .provider-link{padding:8px 10px}
+}
+@media(prefers-reduced-motion:reduce){
+  .chat-home .thinking-dots i,.chat-home .message.visitor{animation:none}
+}

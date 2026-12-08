@@ -17,44 +17,54 @@
   let active = null;
   let renderEpoch = 0;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const typeAnswer = (target, content, epoch) => new Promise(resolve => {
+  const typeAnswer = (target, content, epoch, force = false) => new Promise(resolve => {
     const full = String(content ?? '');
-    target.textContent = '';
-    if (reduceMotion.matches || !full) {
+    target.replaceChildren();
+    const allowed = !reduceMotion.matches || force;
+    if (!allowed || !full) {
       target.textContent = full;
       resolve(epoch === renderEpoch);
       return;
     }
     const glyphs = Array.from(full);
+    const status = make('span', 'thinking-dots');
+    status.setAttribute('aria-hidden', 'true');
+    for (let i = 0; i < 3; i++) status.append(make('i'));
+    const node = document.createTextNode('');
     const cursor = make('span', 'typing-cursor');
     cursor.setAttribute('aria-hidden', 'true');
     target.classList.add('is-typing');
     target.setAttribute('aria-hidden', 'true');
-    const textNode = document.createTextNode('');
-    target.append(textNode, cursor);
-    let index = 0;
-    let previous = 0;
-    const stride = glyphs.length > 600 ? 12 : glyphs.length > 250 ? 6 : 3;
-    const tick = now => {
-      if (epoch !== renderEpoch || !target.isConnected) {
-        target.classList.remove('is-typing');
-        target.removeAttribute('aria-hidden');
-        resolve(false);
-        return;
+    target.append(status);
+    const duration = Math.max(2150, Math.min(4700, glyphs.length * 13));
+    const settle = (complete) => {
+      target.classList.remove('is-typing');
+      target.removeAttribute('aria-hidden');
+      cursor.remove();
+      status.remove();
+      resolve(complete);
+    };
+    let begunAt = null;
+    let cursorAttached = false;
+    let lastIndex = 0;
+    const tick = time => {
+      if (epoch !== renderEpoch || !target.isConnected) return settle(false);
+      if (begunAt === null) begunAt = time;
+      const elapsed = time - begunAt;
+      if (elapsed < 450) return requestAnimationFrame(tick);
+      if (status.isConnected) {
+        status.remove();
+        target.append(node, cursor);
+        cursorAttached = true;
       }
-      if (now - previous >= 16) {
-        index = Math.min(index + stride, glyphs.length);
-        textNode.textContent = glyphs.slice(0, index).join('');
-        previous = now;
+      const progress = Math.min(1, (elapsed - 450) / duration);
+      const nextIndex = Math.max(lastIndex, Math.floor(progress * glyphs.length));
+      if (nextIndex > lastIndex) {
+        node.textContent += glyphs.slice(lastIndex, nextIndex).join('');
+        lastIndex = nextIndex;
       }
-      if (index < glyphs.length) {
-        requestAnimationFrame(tick);
-      } else {
-        cursor.remove();
-        target.classList.remove('is-typing');
-        target.removeAttribute('aria-hidden');
-        resolve(true);
-      }
+      if (progress < 1) requestAnimationFrame(tick);
+      else settle(true);
     };
     requestAnimationFrame(tick);
   });
@@ -196,76 +206,96 @@
     }
     return buttons;
   };
-  const appendFollowup = followup => {
+  const addReply = ({question, answerText, item, missed = false, userMessage = true,
+                     detailsAllowed = false, topicId = null}) => {
     const epoch = renderEpoch;
-    thread.append(makeBubble('visitor', followup.question));
-    const assistant = make('div', 'message assistant');
-    const avatar = make('span', 'message-avatar', isEnglish ? 'A' : 'ع');
-    const container = make('div', 'message-container');
-    container.append(make('span', 'speaker', ui.assistant));
-    const answer = make('p', 'assistant-intro');
-    const footer = make('div', 'answer-footer');
-    footer.hidden = true;
-    append(container, answer, footer);
-    append(assistant, avatar, container);
-    thread.append(assistant);
-    scroller.scrollTop = scroller.scrollHeight;
-    typeAnswer(answer, followup.answer, epoch).then(complete => {
-      if (!complete) return;
-      footer.append(createProviderLinks(followup.question));
-      footer.hidden = false;
-      scroller.scrollTop = scroller.scrollHeight;
-    });
-  };
-  const render = (item, originalQuestion, missed) => {
-    active = item;
-    const epoch = ++renderEpoch;
-    document.title = item.question + ' | AHUSAM';
-    $('topic-heading').textContent = isEnglish ? 'Conversation' : 'المحادثة';
-    $('topic-summary').textContent = '';
-    $('topic-summary').hidden = true;
-    $('language-link').href = (isEnglish ? 'index.html' : 'index-en.html') + '#' + item.id;
-    document.querySelectorAll('[data-topic]').forEach(b => {
-      b.setAttribute('aria-current', b.dataset.topic === item.id ? 'page' : 'false');
-    });
-    thread.replaceChildren();
-    thread.append(makeBubble('visitor', originalQuestion || item.question));
+    if (userMessage) thread.append(makeBubble('visitor', question));
     const assistant = make('div', 'message assistant');
     const avatar = make('span', 'message-avatar', '✦');
     const container = make('div', 'message-container');
     container.append(make('span', 'speaker', ui.assistant));
     const answer = make('p', 'assistant-intro');
     const details = make('div', 'response-details');
-    const more = make('div', 'answer-footer');
+    const footer = make('div', 'answer-footer');
+    footer.hidden = true;
     details.hidden = true;
-    more.hidden = true;
-    if (!missed) renderBlocks(details, item);
-    more.append(link(ui.full + ' ↗', model.detail, 'outline-link'));
-    more.append(createProviderLinks(originalQuestion || item.question));
-    append(container, answer, details, more);
+    if (detailsAllowed && item && !missed) renderBlocks(details, item);
+    const detailToggle = make('button', 'detail-toggle',
+      isEnglish ? 'Show related work' : 'عرض تفاصيل الأعمال');
+    detailToggle.type = 'button';
+    detailToggle.hidden = !details.childNodes.length;
+    detailToggle.setAttribute('aria-expanded', 'false');
+    detailToggle.addEventListener('click', () => {
+      const expanded = details.hidden;
+      details.hidden = !expanded;
+      detailToggle.setAttribute('aria-expanded', String(expanded));
+      detailToggle.textContent = expanded
+        ? (isEnglish ? 'Hide details' : 'إخفاء التفاصيل')
+        : (isEnglish ? 'Show related work' : 'عرض تفاصيل الأعمال');
+    });
+    const replay = make('button', 'replay-action', isEnglish ? '↻ Replay typing' : '↻ إعادة عرض الكتابة');
+    replay.type = 'button';
+    const promptQuestion = question || (item && item.question) || '';
+    const links = createProviderLinks(promptQuestion);
+    footer.append(detailToggle, replay, links);
+    append(container, answer, details, footer);
     append(assistant, avatar, container);
     thread.append(assistant);
+    const play = (force = false) => {
+      footer.hidden = true;
+      details.hidden = true;
+      detailToggle.setAttribute('aria-expanded', 'false');
+      typeAnswer(answer, answerText, epoch, force).then(ok => {
+        if (!ok) return;
+        footer.hidden = false;
+        if (thread.contains(assistant) && userMessage) scroller.scrollTop = Math.max(scroller.scrollTop, scroller.scrollHeight - scroller.clientHeight);
+      });
+    };
+    replay.addEventListener('click', () => play(true));
+    play();
+    return assistant;
+  };
+  const appendFollowup = followup => {
+    if (followup.topic_id) {
+      navigate(followup.topic_id);
+      return;
+    }
+    addReply({question:followup.question,answerText:followup.answer,userMessage:true});
+    scroller.scrollTop = scroller.scrollHeight;
+  };
+  const render = (item, originalQuestion, missed) => {
+    active = item;
+    ++renderEpoch;
+    document.title = item.question + ' | AHUSAM';
+    $('topic-heading').textContent = isEnglish ? 'Professional assistant' : 'مساعد الملف المهني';
+    $('topic-summary').hidden = true;
+    $('language-link').href = (isEnglish ? 'index.html' : 'index-en.html') + '#' + item.id;
+    document.querySelectorAll('[data-topic]').forEach(button => {
+      button.setAttribute('aria-current', button.dataset.topic === item.id ? 'page' : 'false');
+    });
+    thread.replaceChildren();
+    const welcome = item.id === 'about' && !originalQuestion && !missed;
+    document.body.dataset.viewMode = welcome ? 'welcome' : 'conversation';
+    addReply({
+      question:originalQuestion || item.question,
+      answerText:missed ? ui.unmatched : item.body,
+      item,missed,userMessage:!welcome,detailsAllowed:!welcome
+    });
     related.replaceChildren();
     const suggestions = document.querySelector('.related-threads');
-    suggestions.hidden = true;
+    suggestions.hidden = false;
     for (const f of (item.followups || [])) {
-      if (!f.question || !f.answer) continue;
-      const b = make('button', 'related-item', f.question + ' ↗');
-      b.type = 'button';
-      b.addEventListener('click', () => {
-        b.remove();
+      if (!f.question || (!f.answer && !f.topic_id)) continue;
+      const button = make('button', 'related-item', f.question);
+      button.type = 'button';
+      button.addEventListener('click', () => {
+        button.remove();
         appendFollowup(f);
       });
-      related.append(b);
+      related.append(button);
     }
     scroller.scrollTop = 0;
     closeSidebar();
-    typeAnswer(answer, missed ? ui.unmatched : item.body, epoch).then(complete => {
-      if (!complete) return;
-      details.hidden = Boolean(missed || !item.blocks.length);
-      more.hidden = false;
-      suggestions.hidden = false;
-    });
   };
   const navigate = (id, question, missed) => {
     const topic = byId.get(id) || topics[0];
@@ -308,7 +338,17 @@
     const result = matchTopic(value);
     input.value = '';
     input.style.height = '';
-    navigate(result ? result.id : 'about', value, !result);
+    if (!active) {
+      navigate(result ? result.id : 'about', value, !result);
+      return;
+    }
+    addReply({
+      question:value,
+      answerText:result ? result.body : ui.unmatched,
+      item:result, missed:!result, userMessage:true,
+      detailsAllowed:Boolean(result && result.id !== 'about')
+    });
+    scroller.scrollTop = scroller.scrollHeight;
   });
   input.addEventListener('input', () => {
     input.style.height = 'auto';
