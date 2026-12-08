@@ -16,12 +16,12 @@
   const menu = $('menu-toggle');
   let active = null;
   let renderEpoch = 0;
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const typeAnswer = (target, content, epoch, force = false) => new Promise(resolve => {
+  const typeAnswer = (target, content, epoch) => new Promise(resolve => {
     const full = String(content ?? '');
     target.replaceChildren();
-    const allowed = !reduceMotion.matches || force;
-    if (!allowed || !full) {
+    // This profile's requested conversational reveal runs automatically.
+    // A direct ?motion=off URL remains available for users who opt out.
+    if (new URLSearchParams(window.location.search).get('motion') === 'off' || !full) {
       target.textContent = full;
       resolve(epoch === renderEpoch);
       return;
@@ -45,7 +45,6 @@
       resolve(complete);
     };
     let begunAt = null;
-    let cursorAttached = false;
     let lastIndex = 0;
     const tick = time => {
       if (epoch !== renderEpoch || !target.isConnected) return settle(false);
@@ -55,7 +54,6 @@
       if (status.isConnected) {
         status.remove();
         target.append(node, cursor);
-        cursorAttached = true;
       }
       const progress = Math.min(1, (elapsed - 450) / duration);
       const nextIndex = Math.max(lastIndex, Math.floor(progress * glyphs.length));
@@ -233,25 +231,22 @@
         ? (isEnglish ? 'Hide details' : 'إخفاء التفاصيل')
         : (isEnglish ? 'Show related work' : 'عرض تفاصيل الأعمال');
     });
-    const replay = make('button', 'replay-action', isEnglish ? '↻ Replay typing' : '↻ إعادة عرض الكتابة');
-    replay.type = 'button';
     const promptQuestion = question || (item && item.question) || '';
     const links = createProviderLinks(promptQuestion);
-    footer.append(detailToggle, replay, links);
+    footer.append(detailToggle, links);
     append(container, answer, details, footer);
     append(assistant, avatar, container);
     thread.append(assistant);
-    const play = (force = false) => {
+    const play = () => {
       footer.hidden = true;
       details.hidden = true;
       detailToggle.setAttribute('aria-expanded', 'false');
-      typeAnswer(answer, answerText, epoch, force).then(ok => {
+      typeAnswer(answer, answerText, epoch).then(ok => {
         if (!ok) return;
         footer.hidden = false;
         if (thread.contains(assistant) && userMessage) scroller.scrollTop = Math.max(scroller.scrollTop, scroller.scrollHeight - scroller.clientHeight);
       });
     };
-    replay.addEventListener('click', () => play(true));
     play();
     return assistant;
   };

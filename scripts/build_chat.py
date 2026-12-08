@@ -204,9 +204,9 @@ for lang in ('ar','en'):
             body='For professional enquiries, please use the email address below.' if en else 'للتواصل بشأن الفرص المهنية والتعاون، استخدم البريد التالي.'
         else:
             body=(
-                'مرحبًا، يمكنني مساعدتك في استكشاف خبرات عبدالرحمن حسام الدين وأعماله في الشؤون التعليمية وتطوير الأنظمة وتأسيس الأقسام وتنظيم المسابقات. اختر أحد الأسئلة المقترحة أو اكتب سؤالك مباشرة.'
+                'مرحبًا بك. اسألني عن عبدالرحمن حسام الدين: مسيرته وخبراته، والأعمال والمشاريع التي نفذها، وطريقته في معالجة التحديات وبناء الحلول، ومؤهلاته ومبادراته. يمكنك اختيار سؤال من المقترحات أو كتابة ما تريد معرفته.'
                 if not en else
-                'Welcome. I can help you explore Abdulrahman Husamuddin’s experience in educational operations, systems development, establishing departments and managing competitions. Choose a suggested question or type your own.'
+                'Welcome. Ask me about Abdulrahman Husamuddin: his professional journey, experience, delivered work and projects, approach to challenges and building solutions, qualifications and initiatives. Choose a suggested question or ask your own.'
               ) if special=='about' else (cases[0]['text'] if cases else '')
         sources=list(dict.fromkeys(a for b in blocks for a in b.get('evidence',[])))
         if special=='about':sources=['E01','E06','E03']
@@ -233,7 +233,7 @@ for lang in ('ar','en'):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=10"><script defer src="assets/chat-shell.js?v=10"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=11"><script defer src="assets/chat-shell.js?v=11"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
