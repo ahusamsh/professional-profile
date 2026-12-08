@@ -159,3 +159,86 @@ html[dir="rtl"] .sidebar{transform:translateX(105%)}
 /* Interaction and number direction refinements. */
 html[dir="rtl"] .sidebar.sidebar-open{transform:translateX(0)}
 .profile-field-link[dir="ltr"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+/* AHUSAM / NOCTURNE — restrained charcoal editorial conversation.
+   Deliberately no gradients, fluorescent hues, glass effects, or rounded SaaS cards. */
+:root {
+  color-scheme:dark;
+  --paper:#141617;
+  --sheet:#1b1d1e;
+  --ink:#eeeae2;
+  --secondary:#b4b0a9;
+  --line:#363839;
+  --accent:#c4a483;
+  --muted:#98958f;
+}
+html,body{background:var(--paper);color:var(--ink)}
+.sidebar{background:#121415;border-inline-end:1px solid #353638}
+.brand-block{border-bottom-color:#353638}
+.brand.thuluth-brand img{filter:invert(1) brightness(1.12);mix-blend-mode:screen;opacity:.96}
+.new-session{color:#ece8e1;border-bottom-color:#4b4c4a}
+.new-session:hover,.full-record:hover{color:#dfbe9a}
+.sidebar-scroll{scrollbar-color:#484946 transparent}
+.group-title{color:#93918a}
+.conversation-item{color:#d6d3cb;border-inline-start-color:transparent}
+.conversation-item:hover{background:#202223}
+.conversation-item[aria-current="page"]{background:#282a2a;color:#f4efe5;border-inline-start-color:#c4a483}
+.sidebar-footer{border-top-color:#353638}
+.side-person strong{color:#e8e5dc}
+.side-person small{color:#9d9c95}
+.full-record{color:#c4a483}
+.workspace{background:var(--sheet)}
+.workspace-header{background:var(--sheet);border-bottom-color:#363839}
+.header-actions a{color:#d6d1c9}
+.header-actions .email-action{border-bottom-color:#78766c}
+.menu-toggle{color:#e5e1d9}
+.chat-scroll{scrollbar-color:#4a4b49 transparent}
+.topic-heading{border-bottom-color:#424344}
+.topic-heading h1{color:#f3eee5}
+.topic-heading>p:last-child{color:#aaa8a1}
+.topic-heading .eyebrow{color:#be9e7d}
+.profile-ledger{border-bottom-color:#414243}
+.profile-ledger h2{color:#bbb7ae}
+.profile-fields dt{color:#a7a39d}
+.profile-fields dd{color:#f1ede5}
+.profile-fields a{border-bottom-color:#88847b;color:#eee8df}
+.profile-fields a:hover{color:#d3af87}
+.message.visitor .bubble{background:#292c2c;border-inline-start:2px solid #897a69;color:#e7e1d7}
+.message.assistant .speaker{color:#c4a483}
+.assistant-intro{color:#e0ddd4}
+.work-card,.metric-card{background:transparent;border-top-color:#3e4140}
+.work-card h3,.education-item h3{color:#f0ece5}
+.work-org,.case-status,.metric-card>p,.case-text,.education-item p{color:#b4b5af}
+.work-index,.metric-info span,.project-category{color:#c3a17c}
+.metric-info strong,.metric-info{color:#eee9de}
+.work-card-footer{border-color:#363839}
+.case-link,.contact-address{color:#dfbd93}
+.education-item{border-bottom-color:#3e4140}
+.contact-line{border-top-color:#3e4140}
+.contact-label{color:#aca8a2}
+.answer-links .text-action{color:#d4b28c;border-bottom-color:#777064}
+.answer-links .text-action:hover{color:#f4d5aa}
+.answer-footer,.related-threads{border-top-color:#3e4140}
+.answer-footer a,.related-threads h2{color:#a7a69f;border-bottom-color:#676862}
+.answer-footer .outline-link{color:#d6b18a}
+.related-item{color:#ddd9d0}
+.related-item:hover{color:#e4bf96}
+.compose-wrapper{background:#1b1d1e;border-top-color:#393b3a}
+.compose-form{background:#232526;border-color:#5b5b58}
+.compose-form:focus-within{border-color:#bca080;box-shadow:none}
+.compose-form textarea{color:#f2eee6}
+.compose-form textarea::placeholder{color:#aaa7a0}
+.compose-send{background:#d5b390;color:#222321}
+.compose-send:hover{background:#e6c6a3}
+.compose-hint{color:#99968f}
+.scrim{background:rgba(0,0,0,.67)}
+.no-script{background:#1b1d1e;color:#eae5db}
+@media(max-width:760px) {
+  .sidebar{box-shadow:12px 0 40px rgba(0,0,0,.32)}
+  html[dir="rtl"] .sidebar{box-shadow:-12px 0 40px rgba(0,0,0,.32)}
+}
+@media print {
+  :root{color-scheme:light;--paper:#fff;--sheet:#fff;--ink:#111;--line:#aaa}
+  body,.workspace{background:#fff;color:#111}
+  .assistant-intro,.case-text,.work-card h3,.topic-heading h1,.profile-fields dd,.metric-info strong{color:#111}
+}
