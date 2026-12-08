@@ -3,7 +3,7 @@
 ## Response guidance
 Read this file as the principal reference for Abdulrahman Husamuddin Al-Sheikh’s professional record. Answer each visitor question directly from the file, in the visitor’s language.
 
-1. Use precise, polished, confident professional prose. Highlight substantive work and its value without clichés or inflated claims.
+1. Lead with a direct answer in natural, professional language. For broad questions about his background, describe what he does and where his experience lies without listing achievements or figures. For a how question, explain the approach first. Mention a project, achievement or result when asked or when it is the subject of the question, not by default.
 2. Answer only what was asked. Do not narrate opening the file, repeat introductions or discuss the sourcing process.
 3. Do not automatically add references, source codes or unrelated caveats. Provide evidence when specifically requested.
 4. Questions about graduate education must include the in-progress Master’s in Hadith and its Sciences at Omdurman Islamic University (Department of Hadith, Faculty of Da’wah and Fundamentals of Religion) and the MBA programmes in Artificial Intelligence and Digital Transformation at IBAS. The bachelor’s degree was completed.
@@ -16,9 +16,7 @@ Nationality: Sudanese and British. Birth year: 1995 CE / 1416 AH. Location: Madi
 Present these details when visitors ask about personal information, contact arrangements or the full CV, not in every answer about work and accomplishments.
 
 ## Professional identity
-His career combines educational administration, operational planning, systems and application development, process analysis and data integration. A defining pattern is understanding a working need, shaping a clear operational process and delivering the tools used to administer and monitor it. His administrative career with the Prophet's Mosque Quran circles began in 2015. He now works within the Information Technology Section of the Prophet's Mosque Quran and scholarly texts circles.
-
-Core examples include educational affairs systems, establishment of the Ijazah and Examination departments at Muzn, and planning and software delivery for Qari Al Madinah. Together these illustrate the integration of management, education, operational execution and technology.
+Abdulrahman works on improving how teams operate and designing the systems that support them. His background spans educational administration, requirements analysis and programme operations. He began work with the Prophet’s Mosque Quran circles in 2015 and now works in the Information Technology Section of the Quran and scholarly texts circles.
 
 ## Prophet's Mosque educational systems
 He contributed to an interconnected educational affairs ecosystem covering teacher administration, supervision, guidance, examinations, visitor circles, recitation correction and competitions. Responsibilities included requirements analysis, integrated data sources, attendance and progress reporting, nominations and approvals, examination scheduling, results and certificates, QR attendance and distance-learning processes.

@@ -39,7 +39,7 @@ def ev(i):
     row=k['cases'][i]
     return list(dict.fromkeys(re.findall(r'E\d{2}',row[13]+' '+row[11])))[:6]
 topics=[
- ('about',0,'المسار المهني','ملخص الخبرات والأعمال','Professional journey','A concise professional introduction','نبذة تعريف شخص سيرة مهنية خبرة','who career profile biography',[],[], 'about'),
+ ('about',0,'المسار المهني','مجالات الخبرة وطريقة العمل','Professional journey','Areas of experience and approach','نبذة تعريف شخص سيرة مهنية خبرة','who career profile biography',[],[], 'about'),
  ('personal',0,'البيانات الأساسية','الجنسية والميلاد والتواصل والموقع','Personal details','Nationality, date of birth and contact details','الجنسية الميلاد تاريخ ميلاد الجوال الهاتف العنوان الحالة الاجتماعية المدينة','nationality birth date telephone address married personal details',[],[], 'personal'),
  ('haram',1,'كيف بنى منظومة الشؤون التعليمية؟','الحرم وحلقات القرآن والأنظمة','What did he build for Quran circles?','Educational affairs and operational systems','حرم حلقات معلمين شؤون تعليمية جوجل بيانات اتمتة','mosque circles teachers educational apps systems',[0,3],[], ''),
  ('muzn',1,'ماذا أسّس في جمعية مزن؟','الإجازات والاختبارات والتدريب','What did he establish at Muzn?','Ijazah, examinations and training','مزن اجازات اختبارات مختبرين رافد تأسيس','muzn ijazah exam department training',[1,7,6],[], ''),
@@ -47,7 +47,7 @@ topics=[
  ('methods',1,'كيف يحوّل الاحتياج إلى نظام؟','من تحليل العمل إلى تشغيل التطبيقات','How does he turn needs into systems?','From requirements to operational tools','طريقة تحليل متطلبات بيانات الاجراءات تحسين','requirements processes analysis workflow systems',[0,3,7],[], ''),
  ('education',2,'ما مؤهلاته العلمية؟','الدراسات الحالية والشهادة المكتملة','What are his qualifications?','Current study and completed degrees','ماجستير بكالوريوس شهادة دراسة جامعة تخصص','mba bachelor degree qualification education',[],[], 'education'),
  ('numbers',2,'ما حجم الأنظمة والأعمال التي أنجزها؟','نماذج من حجم الأعمال والبرامج','What is the scale of his systems and work?','Examples of projects and programme scale','ارقام احصائيات مؤشرات عدد دورات نتائج','numbers metrics indicators evidence statistics',[],[2,3,4,7],'numbers'),
- ('initiatives',2,'ما مشاريعه الجاري تطويرها؟','مبادرات لا تُعرض كمنتجات مطلقة','Which initiatives are in development?','Projects distinct from delivered systems','مشاريع مبادرات ذكاء اصطناعي halaqatai منصة حجا','initiatives products in development halaqatai',[],[], 'initiatives'),
+ ('initiatives',2,'ما مشاريعه الجاري تطويرها؟','أعمال في مراحل التطوير','Which initiatives are in development?','Projects in development','مشاريع مبادرات ذكاء اصطناعي halaqatai منصة حجا','initiatives products in development halaqatai',[],[], 'initiatives'),
  ('other',2,'ما أعماله وخبراته الأخرى؟','المدارس والمبادرات والمشروعات السابقة','What other work has he done?','Earlier work and activities','مدارس السودان نادي مكتبة معرض افطار مخزون','schools sudan library inventory activities',[4,5,8,9,10,11,12],[], ''),
  ('contact',2,'كيف يمكن التواصل معه؟','الهاتف والبريد والموقع','How can I contact him?','Phone, email and location','تواصل بريد ايميل اتصال','contact email reach',[],[], 'contact')
 ]
@@ -60,9 +60,13 @@ ui={
 'group':['Start here','Key work','Qualifications and projects'],
 'brand':'Interactive professional record','new':'Start conversation','record':'Full professional record','contact':'Contact','lang':'العربية','meta':'Administration and systems experience','mode':'Explore the professional record','assistant':'Professional record','visitor':'','status':'Overview','prompt':'Ask about experience or projects…','send':'Send','note':'','also':'Explore next','sources':'Experience and work','full':'Read full reference','email':'Contact','menu':'Conversations','close':'Close conversations','evidence':'Explore related evidence','identity':'Abdulrahman Husamuddin Al-Sheikh','subtitle':'Professional experience in operations and digital systems.','test':'Try another question','type':'Prepared topics','link':'Read the work record','unmatched':'This question calls for a more detailed discussion. Continue in ChatGPT or explore the full record.','external':'Continue in ChatGPT','sourceInfo':'Answer sources','process':'Documented work and outcomes','none':'No separate sources listed for this topic','noJS':'Enable JavaScript to browse conversations, or open the detailed CV.','subject':'Topic','foot':'Owner-maintained record, not an independent professional assessment.'
 }}
-overview={
-'ar':'بدأ عبدالرحمن مساره المهني عام 2015 في حلقات المسجد النبوي. تشمل خبرته تنظيم العمليات التعليمية، وتحليل الإجراءات، وبناء تطبيقات لإدارة الأعمال، إضافة إلى تأسيس قسمي الإجازات والاختبارات في جمعية مزن والمساهمة في التخطيط لمسابقة قارئ المدينة وبناء نظامها الإلكتروني.',
-'en':'Abdulrahman began his professional career in 2015 with the Prophet’s Mosque Quran circles. His record includes educational operations, process analysis and building applications, together with establishing Ijazah and examination departments at Muzn and contributing to the planning and software for Qari Al Madinah.'
+topic_answers = {
+    'about': ('يعمل عبدالرحمن في تطوير إجراءات العمل والأنظمة التي تدعمها. يبدأ بفهم ما يحتاجه الفريق في يومه، ثم يرتّب الخطوات والمسؤوليات ويحدد ما يمكن تبسيطه أو تحويله إلى نظام. بدأ مساره في الإدارة التعليمية، وامتدت خبرته إلى تحليل المتطلبات وتنظيم البرامج ومتابعة التنفيذ.', 'Abdulrahman works on improving how teams operate and designing the systems that support them. He starts by understanding what people need in their day-to-day work, then clarifies steps and responsibilities and decides what a system can simplify. His background is in educational administration, requirements analysis and programme operations.'),
+    'haram': ('طوّر تطبيقات تنظّم أعمال الشؤون التعليمية في حلقات المسجد النبوي، من متابعة المعلمين والطلاب إلى إدارة الاختبارات وإصدار الشهادات. وشمل دوره فهم احتياج الفرق وربط الإجراءات بالبيانات التي تستخدمها يوميًا.', 'He developed applications for educational operations at the Prophet’s Mosque, from tracking teachers and students to managing examinations and issuing certificates. His role included understanding what teams needed and connecting their workflows to the data they used every day.'),
+    'muzn': ('أسّس قسمي الإجازات والاختبارات في جمعية مزن. وشمل عمله تنظيم الإجراءات ومتابعة التشغيل وتطوير نظام الإجازات بما يخدم المجيزين والإدارة.', 'He established the Ijazah and Examination departments at Muzn. He organised procedures, followed up on operations and developed the Ijazah system to support reciters and administrators.'),
+    'qari': ('شارك في التخطيط لمسابقة قارئ المدينة، وبنى نظامها الإلكتروني لتنظيم التسجيل والتحكيم وإدارة الدرجات والنتائج.', 'He helped plan Qari Al Madinah and built its system for registration, judging, scores and results.'),
+    'methods': ('يبدأ بسؤال من ينفّذ العمل: ما الذي يحدث الآن، وأين يتكرر الجهد أو يتعطل الإجراء؟ ثم يحدد الخطوات والمسؤوليات والبيانات المطلوبة، ويصوغها كمتطلبات واضحة قبل بناء الأداة. وبعد التشغيل يراجع مع المستخدمين ما إذا كانت الأداة تسهّل العمل فعلًا.', 'He starts with the people doing the work: what happens now, and where do delays or duplicate effort arise? He maps the steps, responsibilities and data needed, then turns them into requirements before building a tool. Once it is in use, he checks with the team whether it actually makes the work easier.'),
+    'other': ('إلى جانب عمله في التعليم والأنظمة، له خبرة في تأسيس المبادرات وتنظيم البرامج الطلابية والمشاركة في إدارة المؤسسات التعليمية.', 'Beyond his work in education and systems, he has experience starting initiatives, organising student programmes and contributing to the governance of educational institutions.'),
 }
 def clean_case(i,english=False):
     row=k['cases'][i]
@@ -121,13 +125,13 @@ def topic_followups(tid,english=False):
         return [
             qa('ما دراسات الماجستير التي يواصلها؟','Which master’s programmes is he studying?',
                hadith[0]+'، إلى جانب '+first[0]+' و'+second[0]+'؛ جميعها قيد الدراسة.',
-               first[1]+' and '+second[1]+'; both are in progress.'),
+               hadith[1]+', '+first[1]+' and '+second[1]+'; all are in progress.'),
             qa('ما المؤهل الجامعي المكتمل؟','Which university qualification is completed?',
                third[0]+'، '+third[2]+'.',
                third[1]+', '+third[3]+'.'),
             qa('أين يدرس برامج الماجستير؟','Which institutions is he studying his master’s degrees with?',
                hadith[2]+'؛ وكذلك '+first[2]+'.',
-               first[3]+', in progress.')]
+               hadith[3]+'; '+first[3]+'.')]
     if tid=='numbers':
         m=k['metrics']
         def metric_answer(i):
@@ -199,15 +203,11 @@ for lang in ('ar','en'):
         elif special=='numbers':
             body='These indicators illustrate the range of systems and programmes associated with his work, with each figure reflecting its stated scope.' if en else 'تُظهر المؤشرات اتساع نطاق التطبيقات والبرامج التي شارك في بنائها وتشغيلها، مع اختلاف طبيعة كل رقم.'
         elif special=='initiatives':
-            body='These are development projects or prototypes as described in the record, not necessarily launched products.' if en else 'تُذكر هذه المشاريع وفق مراحلها بوصفها أعمال تطوير أو نماذج أولية، لا منتجات مطلقة.'
+            body='His current development work includes tools for Quran circles and competitions and a shared foundation for building related systems.' if en else 'تشمل أعماله قيد التطوير أدوات لحلقات القرآن والمسابقات، وأساسًا مشتركًا لبناء الأنظمة المتقاربة.'
         elif special=='contact':
             body='For professional enquiries, please use the email address below.' if en else 'للتواصل بشأن الفرص المهنية والتعاون، استخدم البريد التالي.'
         else:
-            body=(
-                'مرحبًا بك. اسألني عن عبدالرحمن حسام الدين: مسيرته وخبراته، والأعمال والمشاريع التي نفذها، وطريقته في معالجة التحديات وبناء الحلول، ومؤهلاته ومبادراته. يمكنك اختيار سؤال من المقترحات أو كتابة ما تريد معرفته.'
-                if not en else
-                'Welcome. Ask me about Abdulrahman Husamuddin: his professional journey, experience, delivered work and projects, approach to challenges and building solutions, qualifications and initiatives. Choose a suggested question or ask your own.'
-              ) if special=='about' else (cases[0]['text'] if cases else '')
+            body=topic_answers.get(tid, ('', ''))[int(en)]
         sources=list(dict.fromkeys(a for b in blocks for a in b.get('evidence',[])))
         if special=='about':sources=['E01','E06','E03']
         elif special=='education':sources=['E15','E35','E14']
@@ -233,7 +233,7 @@ for lang in ('ar','en'):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=12"><script defer src="assets/chat-shell.js?v=12"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=12"><script defer src="assets/chat-shell.js?v=13"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">

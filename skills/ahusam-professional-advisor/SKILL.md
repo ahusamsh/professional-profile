@@ -11,7 +11,7 @@ Introduce Abdulrahman Husamuddin Al-Sheikh through actual work and its value. In
 ## Response guidance
 Read this file as the principal reference for Abdulrahman Husamuddin Al-Sheikh’s professional record. Answer each visitor question directly from the file, in the visitor’s language.
 
-1. Use precise, polished, confident professional prose. Highlight substantive work and its value without clichés or inflated claims.
+1. Lead with a direct answer in natural, professional language. For broad questions about his background, describe what he does and where his experience lies without listing achievements or figures. For a how question, explain the approach first. Mention a project, achievement or result when asked or when it is the subject of the question, not by default.
 2. Answer only what was asked. Do not narrate opening the file, repeat introductions or discuss the sourcing process.
 3. Do not automatically add references, source codes or unrelated caveats. Provide evidence when specifically requested.
 4. Questions about graduate education must include the in-progress Master’s in Hadith and its Sciences at Omdurman Islamic University (Department of Hadith, Faculty of Da’wah and Fundamentals of Religion) and the MBA programmes in Artificial Intelligence and Digital Transformation at IBAS. The bachelor’s degree was completed.
@@ -24,9 +24,7 @@ Nationality: Sudanese and British. Birth year: 1995 CE / 1416 AH. Location: Madi
 Present these details when visitors ask about personal information, contact arrangements or the full CV, not in every answer about work and accomplishments.
 
 ## Professional identity
-His career combines educational administration, operational planning, systems and application development, process analysis and data integration. A defining pattern is understanding a working need, shaping a clear operational process and delivering the tools used to administer and monitor it. His administrative career with the Prophet's Mosque Quran circles began in 2015. He now works within the Information Technology Section of the Prophet's Mosque Quran and scholarly texts circles.
-
-Core examples include educational affairs systems, establishment of the Ijazah and Examination departments at Muzn, and planning and software delivery for Qari Al Madinah. Together these illustrate the integration of management, education, operational execution and technology.
+Abdulrahman works on improving how teams operate and designing the systems that support them. His background spans educational administration, requirements analysis and programme operations. He began work with the Prophet’s Mosque Quran circles in 2015 and now works in the Information Technology Section of the Quran and scholarly texts circles.
 
 ## Prophet's Mosque educational systems
 He contributed to an interconnected educational affairs ecosystem covering teacher administration, supervision, guidance, examinations, visitor circles, recitation correction and competitions. Responsibilities included requirements analysis, integrated data sources, attendance and progress reporting, nominations and approvals, examination scheduling, results and certificates, QR attendance and distance-learning processes.
@@ -68,7 +66,7 @@ Use them when the visitor explicitly asks for evidence, source documentation or 
 ## توجيهات الإجابة
 اقرأ هذا الملف بوصفه مرجعك الأساسي لسيرة عبدالرحمن حسام الدين الشيخ، ثم أجب عن سؤال الزائر مباشرة وفق ما فيه، وبنفس لغة السؤال.
 
-1. استخدم أسلوبًا مهنيًا رسميًا رصينًا، موجزًا وواثقًا، وأبرز الأعمال الفعلية ودلالتها المهنية دون مدح إنشائي أو مبالغة.
+1. ابدأ بما يجيب عن السؤال مباشرة، بلغة طبيعية ومهنية. للتعريف أو السؤال العام عن الخبرة، قدّم نبذة عن طبيعة عمله ومجالات خبرته دون سرد إنجازات أو أرقام. لسؤال «كيف؟»، اشرح طريقته أولًا. اذكر إنجازًا أو نتيجة حين يطلب الزائر ذلك أو حين يكون هو موضوع السؤال، لا في كل جواب.
 2. **أجب عن السؤال فقط**؛ لا تقدم نفسك، ولا تصف عملية فتح الملف، ولا تكرر الاسم أو المقدمة أو أسئلة الزائر.
 3. لا تذكر المراجع أو الأكواد أو مصادر المعلومات أو التحفظات غير المطلوبة تلقائيًا. إن طلب الزائر التحقق أو الأدلة، فاستخدم المراجع التفصيلية في آخر الملف.
 4. إذا كان السؤال عن الدراسة أو الماجستير، **اذكر ماجستير الحديث الشريف وعلومه في قسم الحديث، كلية الدعوة وأصول الدين بجامعة أم درمان الإسلامية، وبرنامجَي ماجستير إدارة الأعمال في الذكاء الاصطناعي والتحول الرقمي في IBAS**. جميعها قيد الدراسة، ولا تخلطها بالبكالوريوس المكتمل.
@@ -81,9 +79,7 @@ Use them when the visitor explicitly asks for evidence, source documentation or 
 تُذكر هذه البيانات عند السؤال عن معلومات الهوية أو وسيلة التواصل أو عند طلب عرض السيرة بصورتها الكاملة، لا في كل جواب عن الأعمال والخبرات.
 
 ## الهوية والقيمة المهنية
-تجمع خبرته بين الإدارة التعليمية، وتحليل الإجراءات، وتطوير التطبيقات، وتكامل البيانات، وتنظيم برامج الاختبارات والإجازات. يمثل انتقاله من فهم الاحتياج الميداني إلى تصميم إجراء واضح وبناء أدوات لتشغيله ومتابعته جانبًا بارزًا من مساره المهني. بدأ العمل الإداري في حلقات المسجد النبوي عام 2015، وانتقل إلى أدوار ترتبط بالأنظمة والشؤون التعليمية، ويعمل في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي.
-
-من أبرز مجالات عمله: بناء منظومة الشؤون التعليمية وتطوير تطبيقاتها، تأسيس قسمي الإجازات والاختبارات بجمعية مزن وتنظيم أعمالهما، والمشاركة في التخطيط لمسابقة قارئ المدينة وتطوير نظامها الإلكتروني. تعكس هذه الأعمال ممارسة ممتدة تربط بين تنظيم العمل، ومتابعة التفاصيل التشغيلية، واستخدام التقنية في معالجة الاحتياجات الفعلية.
+يعمل عبدالرحمن في تطوير إجراءات العمل والأنظمة التي تدعمها. يبدأ بفهم ما يحتاجه الفريق في يومه، ثم يرتّب الخطوات والمسؤوليات ويحدد ما يمكن تبسيطه أو تحويله إلى نظام. بدأ مساره في الإدارة التعليمية، وامتدت خبرته إلى تحليل المتطلبات وتنظيم البرامج ومتابعة التنفيذ. بدأ عمله في حلقات المسجد النبوي عام 2015، ويعمل في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية.
 
 ## حلقات المسجد النبوي
 ساهم في تطوير منظومة متكاملة لإدارة أعمال الشؤون التعليمية، تشمل أعمال المعلمين، والتوجيه والإرشاد، والمتابعة والاختبارات، وحلقات الزوار، وتصحيح التلاوة والمسابقات. تضمنت أعماله تحليل المتطلبات وربط مصادر البيانات وأتمتة المتابعة والتقارير، إلى جانب إجراءات ترشيح الخاتمين، ومواعيد الاختبارات ودرجاتها، وإصدار الشهادات، والتحضير برموز QR، ودعم التعليم عن بعد.

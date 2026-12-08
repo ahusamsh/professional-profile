@@ -404,7 +404,17 @@
     .replace(/[^a-z0-9\u0621-\u064a ]+/g,' ').replace(/\s+/g,' ').trim();
   const stop = new Set(['ما','من','في','عن','هل','كيف','الذي','التي','على','له','لدي','بهم','هو','هي','with','the','what','does','how','where','tell','about','can','his','her','are','has']);
   const matchTopic = question => {
-    const query = norm(question).split(' ').filter(w => w.length > 2 && !stop.has(w));
+    const normalized = norm(question);
+    // Match common broad questions as whole utterances, not as keywords inside specific questions.
+    const broad = [
+      'من هو', 'من هو عبدالرحمن', 'من هو عبد الرحمن', 'من هو عبدالرحمن حسام الدين الشيخ', 'من هو عبد الرحمن حسام الدين الشيخ', 'من هو ابو حسام',
+      'عرفني عنه', 'عرفني به', 'عرفني على عبدالرحمن', 'عرفني عن عبدالرحمن', 'نبذة عنه', 'اعطني نبذة عنه', 'حدثني عنه',
+      'ما خبرته', 'ما هي خبرته', 'ما مجالات خبرته', 'ما هي مجالات خبرته', 'ما طبيعة عمله', 'ماذا يعمل', 'ما مساره المهني', 'ما خلفيته المهنية',
+      'who is he', 'who is abdulrahman', 'who is abdulrahman husamuddin al sheikh', 'tell me about him', 'tell me about abdulrahman',
+      'what does he do', 'what is his experience', 'what is his background', 'what is his professional background',
+    ].map(norm);
+    if (broad.includes(normalized)) return byId.get('about');
+    const query = normalized.split(' ').filter(w => w.length > 2 && !stop.has(w));
     let best = null, score = 0;
     for (const topic of topics) {
       const title = norm(topic.question);
