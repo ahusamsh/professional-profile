@@ -15,6 +15,49 @@
   const scrim = $('scrim');
   const menu = $('menu-toggle');
   let active = null;
+  let renderEpoch = 0;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const typeAnswer = (target, content, epoch) => new Promise(resolve => {
+    const full = String(content ?? '');
+    target.textContent = '';
+    if (reduceMotion.matches || !full) {
+      target.textContent = full;
+      resolve(epoch === renderEpoch);
+      return;
+    }
+    const glyphs = Array.from(full);
+    const cursor = make('span', 'typing-cursor');
+    cursor.setAttribute('aria-hidden', 'true');
+    target.classList.add('is-typing');
+    target.setAttribute('aria-hidden', 'true');
+    const textNode = document.createTextNode('');
+    target.append(textNode, cursor);
+    let index = 0;
+    let previous = 0;
+    const stride = glyphs.length > 600 ? 12 : glyphs.length > 250 ? 6 : 3;
+    const tick = now => {
+      if (epoch !== renderEpoch || !target.isConnected) {
+        target.classList.remove('is-typing');
+        target.removeAttribute('aria-hidden');
+        resolve(false);
+        return;
+      }
+      if (now - previous >= 16) {
+        index = Math.min(index + stride, glyphs.length);
+        textNode.textContent = glyphs.slice(0, index).join('');
+        previous = now;
+      }
+      if (index < glyphs.length) {
+        requestAnimationFrame(tick);
+      } else {
+        cursor.remove();
+        target.classList.remove('is-typing');
+        target.removeAttribute('aria-hidden');
+        resolve(true);
+      }
+    };
+    requestAnimationFrame(tick);
+  });
   const make = (tag, cls, text) => {
     const e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -119,33 +162,64 @@
     append(row, icon, bubble);
     return row;
   };
-  const createChatGPTLink = question => {
+  const createProviderLinks = question => {
     const source = 'https://ahusam.me/ai/interview-' + model.lang + '.md';
     const prompt = isEnglish
-      ? 'Read ' + source + ' and answer the following question based on it:\n' + question
+      ? 'Read ' + source + ' and answer this question based on its content:\n' + question
       : 'اقرأ ' + source + ' وأجب عن السؤال وفق محتواه:\n' + question;
-    const a = link(ui.external + ' ↗',
-      'https://chatgpt.com/?q=' + encodeURIComponent(prompt), 'external-ai');
-    a.target = '_blank';
-    a.rel = 'noopener noreferrer';
-    return a;
+    const buttons = make('div', 'provider-links');
+    const providers = [
+      {
+        name: 'ChatGPT', icon: 'assets/openai.svg',
+        href: 'https://chatgpt.com/?q=' + encodeURIComponent(prompt)
+      },
+      {
+        name: 'Claude', icon: 'assets/claude.svg',
+        href: 'https://claude.ai/new?q=' + encodeURIComponent(prompt)
+      }
+    ];
+    for (const provider of providers) {
+      const a = link((isEnglish ? 'Continue in ' : 'تابع في ') + provider.name,
+        provider.href, 'provider-link');
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      const mark = make('span', 'provider-logo');
+      const img = make('img', 'provider-icon');
+      img.src = provider.icon;
+      img.alt = '';
+      img.width = 18;
+      img.height = 18;
+      img.setAttribute('aria-hidden', 'true');
+      mark.append(img);
+      a.prepend(mark);
+      buttons.append(a);
+    }
+    return buttons;
   };
   const appendFollowup = followup => {
+    const epoch = renderEpoch;
     thread.append(makeBubble('visitor', followup.question));
     const assistant = make('div', 'message assistant');
-    const avatar = make('span', 'message-avatar', '✦');
+    const avatar = make('span', 'message-avatar', isEnglish ? 'A' : 'ع');
     const container = make('div', 'message-container');
     container.append(make('span', 'speaker', ui.assistant));
-    container.append(make('p', 'assistant-intro', followup.answer));
+    const answer = make('p', 'assistant-intro');
     const footer = make('div', 'answer-footer');
-    footer.append(createChatGPTLink(followup.question));
-    container.append(footer);
+    footer.hidden = true;
+    append(container, answer, footer);
     append(assistant, avatar, container);
     thread.append(assistant);
     scroller.scrollTop = scroller.scrollHeight;
+    typeAnswer(answer, followup.answer, epoch).then(complete => {
+      if (!complete) return;
+      footer.append(createProviderLinks(followup.question));
+      footer.hidden = false;
+      scroller.scrollTop = scroller.scrollHeight;
+    });
   };
   const render = (item, originalQuestion, missed) => {
     active = item;
+    const epoch = ++renderEpoch;
     document.title = item.question + ' | AHUSAM';
     $('topic-heading').textContent = isEnglish ? 'Conversation' : 'المحادثة';
     $('topic-summary').textContent = '';
@@ -160,15 +234,20 @@
     const avatar = make('span', 'message-avatar', '✦');
     const container = make('div', 'message-container');
     container.append(make('span', 'speaker', ui.assistant));
-    container.append(make('p', 'assistant-intro', missed ? ui.unmatched : item.body));
-    if (!missed) renderBlocks(container, item);
+    const answer = make('p', 'assistant-intro');
+    const details = make('div', 'response-details');
     const more = make('div', 'answer-footer');
+    details.hidden = true;
+    more.hidden = true;
+    if (!missed) renderBlocks(details, item);
     more.append(link(ui.full + ' ↗', model.detail, 'outline-link'));
-    more.append(createChatGPTLink(originalQuestion || item.question));
-    container.append(more);
+    more.append(createProviderLinks(originalQuestion || item.question));
+    append(container, answer, details, more);
     append(assistant, avatar, container);
     thread.append(assistant);
     related.replaceChildren();
+    const suggestions = document.querySelector('.related-threads');
+    suggestions.hidden = true;
     for (const f of (item.followups || [])) {
       if (!f.question || !f.answer) continue;
       const b = make('button', 'related-item', f.question + ' ↗');
@@ -181,6 +260,12 @@
     }
     scroller.scrollTop = 0;
     closeSidebar();
+    typeAnswer(answer, missed ? ui.unmatched : item.body, epoch).then(complete => {
+      if (!complete) return;
+      details.hidden = Boolean(missed || !item.blocks.length);
+      more.hidden = false;
+      suggestions.hidden = false;
+    });
   };
   const navigate = (id, question, missed) => {
     const topic = byId.get(id) || topics[0];

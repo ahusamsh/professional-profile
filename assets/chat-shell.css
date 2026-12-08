@@ -303,3 +303,43 @@ html[dir="ltr"] .message.visitor .bubble{border-radius:19px 19px 19px 5px}
  .compose-form{min-height:56px;border-radius:17px}
  .related-item{padding:8px 11px;font-size:11.5px}
 }
+
+/* Discreet text reveal and branded continuation. */
+.typing-cursor {
+  display:inline-block;
+  width:2px;
+  height:1.05em;
+  margin-inline-start:5px;
+  background:#d1b391;
+  vertical-align:-.17em;
+  animation:ahusam-caret-blink .85s steps(1,end) infinite;
+}
+@keyframes ahusam-caret-blink {
+  0%,48%{opacity:1}
+  49%,100%{opacity:0}
+}
+.provider-links{display:inline-flex;align-items:center;flex-wrap:wrap;gap:9px}
+.provider-link{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  min-height:37px;
+  padding:8px 12px;
+  border:1px solid #484b49!important;
+  border-radius:11px;
+  background:#252728;
+  color:#e7e0d5!important;
+  text-decoration:none!important;
+  font-size:12px;
+  line-height:1.45;
+  transition:background .15s ease,border-color .15s ease;
+}
+.provider-link:hover{background:#313432;border-color:#b4a089!important}
+.provider-icon{display:block;width:18px;height:18px;object-fit:contain;filter:invert(1) grayscale(1) brightness(1.4)}
+.provider-logo{display:inline-flex;align-items:center;justify-content:center}
+.answer-footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.answer-footer[hidden],.response-details[hidden],.related-threads[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){
+  .typing-cursor{animation:none;opacity:0}
+  .provider-link{transition:none}
+}

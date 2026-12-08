@@ -66,7 +66,7 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=7' in html and 'assets/chat-shell.css?v=8' in html
+    assert 'assets/chat-shell.js?v=8' in html and 'assets/chat-shell.css?v=9' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -101,7 +101,10 @@ print('Conversational profile: bilingual topics, evidence links, contact, and de
 # not a raw GitHub URL or a hard-coded unrelated question.
 action=Path('assets/chat-shell.js').read_text(encoding='utf8')
 assert 'https://ahusam.me/ai/interview-' in action
-assert 'createChatGPTLink(followup.question)' in action
+assert 'createProviderLinks(followup.question)' in action
+assert 'https://claude.ai/new?q=' in action
+assert 'https://chatgpt.com/?q=' in action
+assert 'typeAnswer(answer' in action
 assert 'raw.githubusercontent.com' not in action
 
 
@@ -172,7 +175,7 @@ initializer=Path('connect.txt').read_text(encoding='utf8')
 assert 'do not show evidence codes' in initializer
 assert 'do not introduce disclaimers about things the visitor did not ask about' in initializer.lower()
 link_code=Path('assets/chat-shell.js').read_text(encoding='utf8')
-assert 'Read ' in link_code and 'and answer the following question based on it' in link_code
+assert 'Read ' in link_code and 'answer this question based on its content' in link_code
 assert 'وأجب عن السؤال وفق محتواه' in link_code
 assert 'https://ahusam.me/ai/interview-' in link_code
 assert 'https://chatgpt.com/?q=' in link_code
@@ -224,3 +227,5 @@ for name in ('index.html','index-en.html'):
     assert '<p>ملف مهني تفاعلي</p>' not in page
     assert '1995-07-06' not in page
 print('Graduate education, minimal introduction and birth-year privacy verified.')
+
+
