@@ -84,6 +84,7 @@
     scrim.hidden = true;
     menu.setAttribute('aria-expanded', 'false');
     document.body.classList.remove('drawer-open');
+    if (!mobileLayout?.matches) menu?.setAttribute('aria-expanded', String(!shell?.classList.contains('sidebar-collapsed')));
   };
   const openSidebar = () => {
     sidebar.classList.add('sidebar-open');
@@ -91,10 +92,80 @@
     menu.setAttribute('aria-expanded', 'true');
     document.body.classList.add('drawer-open');
   };
-  menu.addEventListener('click', () => sidebar.classList.contains('sidebar-open') ? closeSidebar() : openSidebar());
+  const shell = document.querySelector('.site-shell');
+  const preview = $('document-preview');
+  const previewFrame = $('preview-frame');
+  const previewClose = $('preview-close');
+  const previewNewTab = $('preview-new-tab');
+  let previewReturnFocus = null;
+  const mobileLayout = window.matchMedia('(max-width:760px)');
+  const updateMenuState = () => {
+    const expanded = mobileLayout.matches
+      ? sidebar.classList.contains('sidebar-open')
+      : !shell.classList.contains('sidebar-collapsed');
+    menu.setAttribute('aria-expanded', String(expanded));
+    menu.setAttribute('aria-label', isEnglish
+      ? (expanded ? 'Hide conversations' : 'Show conversations')
+      : (expanded ? 'إخفاء المحادثات' : 'إظهار المحادثات'));
+  };
+  const toggleSidebar = () => {
+    if (mobileLayout.matches) {
+      if (sidebar.classList.contains('sidebar-open')) closeSidebar();
+      else openSidebar();
+    } else {
+      shell.classList.toggle('sidebar-collapsed');
+    }
+    updateMenuState();
+  };
+  menu.addEventListener('click', toggleSidebar);
+  mobileLayout.addEventListener('change', () => {
+    closeSidebar();
+    updateMenuState();
+  });
+  updateMenuState();
+  const previewTarget = href => {
+    const uri = new URL(href, window.location.href);
+    if (uri.origin !== window.location.origin) return null;
+    if (!['details.html','details-en.html'].includes(uri.pathname.split('/').pop())) return null;
+    return uri;
+  };
+  const openPreview = (href, invokingLink) => {
+    const uri = previewTarget(href);
+    if (!uri) return;
+    previewReturnFocus = invokingLink || document.activeElement;
+    closeSidebar();
+    previewFrame.src = uri.href;
+    previewNewTab.href = uri.href;
+    preview.hidden = false;
+    shell.classList.add('preview-open');
+    document.body.classList.add('document-open');
+    previewClose.focus();
+  };
+  const closePreview = () => {
+    if (preview.hidden) return;
+    shell.classList.remove('preview-open');
+    document.body.classList.remove('document-open');
+    preview.hidden = true;
+    previewFrame.removeAttribute('src');
+    if (previewReturnFocus && previewReturnFocus.isConnected) previewReturnFocus.focus();
+    else menu.focus();
+    previewReturnFocus = null;
+  };
+  previewClose.addEventListener('click', closePreview);
+  document.addEventListener('click', event => {
+    const anchor = event.target.closest('a[href]');
+    if (!anchor || anchor.target === '_blank' || event.defaultPrevented ||
+        event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (!previewTarget(anchor.href)) return;
+    event.preventDefault();
+    openPreview(anchor.href, anchor);
+  });
   scrim.addEventListener('click', closeSidebar);
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') closeSidebar();
+    if (e.key === 'Escape') {
+      if (!preview.hidden) closePreview();
+      else closeSidebar();
+    }
   });
   const renderBlocks = (container, item) => {
     for (const block of item.blocks) {
@@ -233,7 +304,8 @@
     });
     const promptQuestion = question || (item && item.question) || '';
     const links = createProviderLinks(promptQuestion);
-    footer.append(detailToggle, links);
+    const fullRecord = link(ui.full + ' ↗', model.detail, 'outline-link');
+    footer.append(detailToggle, fullRecord, links);
     append(container, answer, details, footer);
     append(assistant, avatar, container);
     thread.append(assistant);
@@ -258,16 +330,34 @@
     addReply({question:followup.question,answerText:followup.answer,userMessage:true});
     scroller.scrollTop = scroller.scrollHeight;
   };
-  const render = (item, originalQuestion, missed) => {
+  const setActiveTopic = item => {
     active = item;
-    ++renderEpoch;
     document.title = item.question + ' | AHUSAM';
-    $('topic-heading').textContent = isEnglish ? 'Professional assistant' : 'مساعد الملف المهني';
-    $('topic-summary').hidden = true;
     $('language-link').href = (isEnglish ? 'index.html' : 'index-en.html') + '#' + item.id;
     document.querySelectorAll('[data-topic]').forEach(button => {
       button.setAttribute('aria-current', button.dataset.topic === item.id ? 'page' : 'false');
     });
+  };
+  const renderSuggestions = item => {
+    related.replaceChildren();
+    const suggestions = document.querySelector('.related-threads');
+    suggestions.hidden = !(item.followups || []).length;
+    for (const followup of (item.followups || [])) {
+      if (!followup.question || (!followup.answer && !followup.topic_id)) continue;
+      const button = make('button', 'related-item', followup.question);
+      button.type = 'button';
+      button.addEventListener('click', () => {
+        button.remove();
+        appendFollowup(followup);
+      });
+      related.append(button);
+    }
+  };
+  const render = (item, originalQuestion, missed) => {
+    ++renderEpoch;
+    setActiveTopic(item);
+    $('topic-heading').textContent = isEnglish ? 'Professional assistant' : 'مساعد الملف المهني';
+    $('topic-summary').hidden = true;
     thread.replaceChildren();
     const welcome = item.id === 'about' && !originalQuestion && !missed;
     document.body.dataset.viewMode = welcome ? 'welcome' : 'conversation';
@@ -276,33 +366,37 @@
       answerText:missed ? ui.unmatched : item.body,
       item,missed,userMessage:!welcome,detailsAllowed:!welcome
     });
-    related.replaceChildren();
-    const suggestions = document.querySelector('.related-threads');
-    suggestions.hidden = false;
-    for (const f of (item.followups || [])) {
-      if (!f.question || (!f.answer && !f.topic_id)) continue;
-      const button = make('button', 'related-item', f.question);
-      button.type = 'button';
-      button.addEventListener('click', () => {
-        button.remove();
-        appendFollowup(f);
-      });
-      related.append(button);
-    }
+    renderSuggestions(item);
     scroller.scrollTop = 0;
     closeSidebar();
   };
   const navigate = (id, question, missed) => {
     const topic = byId.get(id) || topics[0];
-    history.pushState(null, '', '#' + topic.id);
-    render(topic, question, missed);
+    history.pushState({topic:topic.id}, '', '#' + topic.id);
+    if (!active) {
+      render(topic, question, missed);
+      return;
+    }
+    setActiveTopic(topic);
+    document.body.dataset.viewMode = 'conversation';
+    addReply({
+      question:question || topic.question,
+      answerText:missed ? ui.unmatched : topic.body,
+      item:topic, missed:Boolean(missed),
+      userMessage:true, detailsAllowed:!missed && topic.id !== 'about'
+    });
+    renderSuggestions(topic);
+    closeSidebar();
+    scroller.scrollTop = scroller.scrollHeight;
   };
-  document.querySelectorAll('[data-topic]').forEach(b => {
-    b.addEventListener('click', () => navigate(b.dataset.topic));
+  document.querySelectorAll('[data-topic]').forEach(button => {
+    button.addEventListener('click', () => navigate(button.dataset.topic));
   });
   document.querySelector('.new-session').addEventListener('click', e => {
     e.preventDefault();
-    navigate('about');
+    history.pushState({topic:'about'}, '', '#about');
+    closePreview();
+    render(byId.get('about'));
   });
   const norm = s => String(s).toLowerCase()
     .normalize('NFKD').replace(/[\u064b-\u065f\u0670]/g, '')
@@ -355,10 +449,19 @@
       form.requestSubmit();
     }
   });
-  window.addEventListener('popstate', () => render(byId.get(location.hash.slice(1)) || topics[0]));
-  window.addEventListener('hashchange', () => {
+  const followUrlTopic = () => {
     const id = location.hash.slice(1);
-    if (byId.has(id) && active?.id !== id) render(byId.get(id));
-  });
+    const topic = byId.get(id);
+    if (!topic || active?.id === id) return;
+    setActiveTopic(topic);
+    document.body.dataset.viewMode = 'conversation';
+    addReply({question:topic.question,answerText:topic.body,item:topic,
+      userMessage:true,detailsAllowed:topic.id !== 'about'});
+    renderSuggestions(topic);
+    closeSidebar();
+    scroller.scrollTop = scroller.scrollHeight;
+  };
+  window.addEventListener('popstate', followUrlTopic);
+  window.addEventListener('hashchange', followUrlTopic);
   render(byId.get(location.hash.slice(1)) || topics[0]);
 })();

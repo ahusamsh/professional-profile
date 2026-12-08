@@ -233,7 +233,7 @@ for lang in ('ar','en'):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=11"><script defer src="assets/chat-shell.js?v=11"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=12"><script defer src="assets/chat-shell.js?v=12"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
@@ -245,7 +245,7 @@ for lang in ('ar','en'):
 </aside>
 <div id="scrim" class="scrim" hidden></div>
 <main id="main" class="workspace"><header class="workspace-header">
-<div class="header-start"><button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="__MENU_LABEL__">☰</button></div>
+<div class="header-start"><button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="true" aria-controls="sidebar" aria-label="__MENU_LABEL__" title="__MENU_LABEL__"><span aria-hidden="true">☰</span></button></div>
 <div class="header-actions"><a id="language-link" href="__ALT_HOME__" lang="__ALT_LANG__">__LANG_LABEL__</a><a href="mailto:__EMAIL__" class="email-action">__CONTACT__ <span aria-hidden="true">↗</span></a></div></header>
 <section class="chat-scroll" id="chat-scroll" tabindex="-1" aria-label="__PROCESS__"><div class="chat-inner">
 
@@ -255,6 +255,16 @@ for lang in ('ar','en'):
 </div></section>
 <div class="compose-wrapper"><form id="compose-form" class="compose-form"><label class="sr-only" for="compose-input">__PROMPT__</label><textarea id="compose-input" rows="1" maxlength="900" placeholder="__PROMPT__" aria-label="__PROMPT__"></textarea><button type="submit" class="compose-send" id="compose-send" aria-label="__SEND__">↑</button></form><p class="compose-hint">__NOTE__</p></div>
 </main>
+<aside id="document-preview" class="document-preview" aria-label="__PREVIEW_LABEL__" hidden>
+  <div class="document-preview-header">
+    <span class="document-preview-label">__PREVIEW_LABEL__</span>
+    <div class="document-preview-actions">
+      <a id="preview-new-tab" href="__DETAIL__" target="_blank" rel="noopener" aria-label="__OPEN_OUTSIDE__" title="__OPEN_OUTSIDE__">↗</a>
+      <button id="preview-close" type="button" aria-label="__CLOSE_PREVIEW__" title="__CLOSE_PREVIEW__">×</button>
+    </div>
+  </div>
+  <iframe id="preview-frame" title="__PREVIEW_LABEL__" loading="lazy"></iframe>
+</aside>
 </div>
 <script type="application/json" id="chat-data">__DATA__</script>
 <noscript><style>.site-shell{display:none}body{overflow:auto}</style><div class="no-script"><h2>__IDENTITY__</h2><p>__NOJS__</p><a href="__DETAIL__">__FULL__</a> · <a href="mailto:__EMAIL__">__EMAIL__</a>__NO_SCRIPT_CONTENT__</div></noscript>
@@ -275,6 +285,9 @@ for lang in ('ar','en'):
     '__ALSO__':h(t['also']),'__PROMPT__':h(t['prompt']),'__SEND__':h(t['send']),'__NOTE__':h(t['note']),
     '__EVIDENCE__':h(t['sources']),'__SOURCE_INFO__':h(t['sourceInfo']),'__FOOT__':h(t['foot']),
     '__EMAIL_LABEL__':h(t['email']),'__FULL__':h(t['full']),'__DATA__':json_data,
+    '__PREVIEW_LABEL__':'Document preview' if en else 'معاينة السيرة الكاملة',
+    '__OPEN_OUTSIDE__':'Open in new tab' if en else 'فتح في نافذة جديدة',
+    '__CLOSE_PREVIEW__':'Close document and return to chat' if en else 'إغلاق الملف والعودة إلى المحادثة',
     '__NOJS__':h(t['noJS']),'__NO_SCRIPT_CONTENT__':fallback
     }
     for key,val in changes.items():page=page.replace(key,val)

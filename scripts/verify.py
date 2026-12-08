@@ -66,7 +66,7 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=11' in html and 'assets/chat-shell.css?v=11' in html
+    assert 'assets/chat-shell.js?v=12' in html and 'assets/chat-shell.css?v=12' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -228,3 +228,18 @@ for name in ('index.html','index-en.html'):
     assert '1995-07-06' not in page
 print('Graduate education, minimal introduction and birth-year privacy verified.')
 
+
+
+# One persistent conversation and same-page document preview on each language.
+for name in ('index.html','index-en.html'):
+    html=Path(name).read_text(encoding='utf8')
+    assert 'id="document-preview"' in html
+    assert 'id="preview-frame"' in html and 'id="preview-close"' in html
+    assert 'id="menu-toggle"' in html and 'id="sidebar"' in html
+js=Path('assets/chat-shell.js').read_text(encoding='utf8')
+assert "shell.classList.add('preview-open')" in js
+assert "shell.classList.toggle('sidebar-collapsed')" in js
+assert 'openPreview(anchor.href, anchor)' in js
+assert "thread.replaceChildren();" in js and "const navigate = (id, question, missed) =>" in js
+assert "closePreview();" in js and "const fullRecord = link(ui.full" in js
+print('Persistent topic navigation and document preview verified.')
