@@ -195,7 +195,7 @@ for lang in ('ar','en'):
         if special=='personal':
             body='بيانات التعريف والتواصل، إلى جانب الملف المهني والخبرات.' if not en else 'Personal and contact details alongside the professional record.'
         elif special=='education':
-            body='Studying Hadith and its Sciences at Omdurman Islamic University and two MBA specialisations at IBAS; bachelor’s degree completed.' if en else 'يدرس ماجستير الحديث الشريف وعلومه بجامعة أم درمان الإسلامية، وبرنامجَي ماجستير إدارة الأعمال في الذكاء الاصطناعي والتحول الرقمي لدى IBAS، إلى جانب بكالوريوس مكتمل من الجامعة الإسلامية بالمدينة المنورة.'
+            body='Studying Hadith and its Sciences at Omdurman Islamic University (Department of Hadith, Faculty of Da’wah and Fundamentals of Religion) and two MBA specialisations at IBAS; bachelor’s degree completed.' if en else 'يدرس ماجستير الحديث الشريف وعلومه في قسم الحديث، كلية الدعوة وأصول الدين بجامعة أم درمان الإسلامية، وبرنامجَي ماجستير إدارة الأعمال في الذكاء الاصطناعي والتحول الرقمي لدى IBAS، إلى جانب بكالوريوس مكتمل من الجامعة الإسلامية بالمدينة المنورة.'
         elif special=='numbers':
             body='These indicators illustrate the range of systems and programmes associated with his work, with each figure reflecting its stated scope.' if en else 'تُظهر المؤشرات اتساع نطاق التطبيقات والبرامج التي شارك في بنائها وتشغيلها، مع اختلاف طبيعة كل رقم.'
         elif special=='initiatives':
