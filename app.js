@@ -91,11 +91,11 @@ function setupSearch() {
   if (!form) return;
 
   const records = [];
-  for (const node of doc.querySelectorAll('.career-row, .project, #cases .fold, #sources .fold, .metric, .training, .qual, .skills li, #journey article, #evidence .fold-body > h3')) {
+  for (const node of doc.querySelectorAll('.decision-example, .career-row, .project, #cases .fold, #sources .fold, .metric, .training, .qual, .skills li, #journey article, #evidence .fold-body > h3')) {
     const title = node.querySelector('h3,h4,summary')?.textContent || node.textContent;
     const id = node.id || ('record-' + records.length);
     node.id = id;
-    const content=node.matches('#evidence .fold-body > h3') ? node.textContent+' '+(node.nextElementSibling?.textContent||'') : node.textContent;
+    const content = [node.id, ...Array.from(node.querySelectorAll('h3,h4,p,li,summary,strong'), el=>el.textContent), node.textContent].join(' ');
     records.push({id, title, heading:normalize(title), text:normalize(content)});
   }
   form.onsubmit = event => {

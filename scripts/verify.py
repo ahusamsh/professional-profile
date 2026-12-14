@@ -66,7 +66,7 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=13' in html and 'assets/chat-shell.css?v=12' in html
+    assert 'assets/chat-shell.js?v=15' in html and 'assets/chat-shell.css?v=13' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -97,17 +97,25 @@ assert all(Path(item).is_file() for item in
            ('scripts/build_chat.py','assets/chat-shell.js','assets/chat-shell.css'))
 print('Conversational profile: bilingual topics, evidence links, contact, and detailed record verified.')
 
-# The external AI action must use the profile's own domain and a question,
-# not a raw GitHub URL or a hard-coded unrelated question.
+# External providers live only in the optional section of the detailed CV.
 action=Path('assets/chat-shell.js').read_text(encoding='utf8')
-assert 'https://ahusam.me/ai/interview-' in action
-assert 'createProviderLinks(promptQuestion)' in action and 'appendFollowup' in action
-assert 'https://claude.ai/new?q=' in action
-assert 'https://chatgpt.com/?q=' in action
-assert 'typeAnswer(answer' in action
+assert 'appendFollowup' in action and 'typeAnswer(answer' in action
 assert 'raw.githubusercontent.com' not in action
-
-
+assert 'window.open(' not in action
+for lang,suffix in [('ar',''),('en','-en')]:
+    record=Path('details'+suffix+'.html').read_text(encoding='utf8')
+    assert 'https://ahusam.me/ai/interview-'+lang+'.md' in record
+    for url in ['https://claude.ai/new?q=','https://chatgpt.com/?q=','https://www.perplexity.ai/search?q=','https://grok.com/?q=']:
+        assert url in record
+    assert 'raw.githubusercontent.com' not in record
+    for filename in ['index'+suffix+'.html','details'+suffix+'.html','ai/interview-'+lang+'.md','ai/profile-'+lang+'.html','ai/background-'+lang+'.md']:
+        content=Path(filename).read_text(encoding='utf8')
+        plain=unescape(sub(r'<[^>]+>',' ',content))
+        assert all(row[int(lang=='en')] in plain for row in data['education']), filename
+        assert 'International Business Academy of Switzerland (IBAS)' in plain
+        assert ('سويسرا' if lang=='ar' else 'Switzerland') in plain
+        assert ('خبير ومستشار' if lang=='ar' else 'expert and consultant') in plain.lower()
+        assert not re.search(r'برنامج[يَ]* ماجستير|الأكاديمية الدولية للأعمال|two mba|both mba',plain,re.I),filename
 # Ensure the public presentation does not regress into self-attribution
 # disclaimers; detailed provenance remains available in the source catalogue.
 class VisitorText(HTMLParser):
@@ -174,11 +182,9 @@ for lang in ('ar','en'):
 initializer=Path('connect.txt').read_text(encoding='utf8')
 assert 'do not show evidence codes' in initializer
 assert 'do not introduce disclaimers about things the visitor did not ask about' in initializer.lower()
-link_code=Path('assets/chat-shell.js').read_text(encoding='utf8')
-assert 'Read ' in link_code and 'answer this question based on its content' in link_code
-assert 'وأجب عن السؤال وفق محتواه' in link_code
-assert 'https://ahusam.me/ai/interview-' in link_code
-assert 'https://chatgpt.com/?q=' in link_code
+link_code=Path('app.js').read_text(encoding='utf8')
+assert 'config.reference, questionText()' in link_code and 'encodeURIComponent(message())' in link_code
+assert 'raw.githubusercontent.com' not in link_code
 print('Presentation-first brief, preserved deep archives and ChatGPT links verified.')
 
 # Personal fields are sourced from the public CV data block. Do not publish a
@@ -241,5 +247,8 @@ assert "shell.classList.add('preview-open')" in js
 assert "shell.classList.toggle('sidebar-collapsed')" in js
 assert 'openPreview(anchor.href, anchor)' in js
 assert "thread.replaceChildren();" in js and "const navigate = (id, question, missed) =>" in js
-assert "closePreview();" in js and "const fullRecord = link(ui.full" in js
+assert "closePreview();" in js and "if (full) footer.append(link(ui.record" in js
 print('Persistent topic navigation and document preview verified.')
+
+import subprocess
+subprocess.run(['node','scripts/verify_chat.mjs'],check=True)

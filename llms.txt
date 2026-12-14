@@ -1,8 +1,8 @@
 # AHUSAM
-> Public professional profile of Abdulrahman Husamuddin Al-Sheikh. Professional work in institutional operations, educational systems and process development. Available in Arabic and English.
+> Public professional profile of Abdulrahman Husamuddin Al-Sheikh. Expert and consultant in business analysis, process improvement and systems development. Available in Arabic and English.
 
 ## Start an interview
-- [Session initializer](https://ahusam.me/connect.txt): Retrieve the relevant profile, then invite the visitor's questions.
+- [Session initializer](https://ahusam.me/connect.txt): Answer directly with a relevant example of his work.
 
 ## Knowledge
 - [Arabic profile](https://ahusam.me/ai/interview-ar.md)

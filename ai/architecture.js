@@ -10,6 +10,7 @@ async function readResource(path) {
 async function initialise() {
   const manifest=JSON.parse(await readResource('manifest.json'));
   const graph=manifest.graph;
+  const catalogue=JSON.parse(await readResource('../knowledge.json'));
   const selector=document.querySelector('#claim');
   function draw() {
     const selected=graph.claims.find(item=>item.id===selector.value);
@@ -19,10 +20,23 @@ async function initialise() {
     output.append(status);
     for(const id of selected.evidence){
       const evidence=graph.sources.find(item=>item.id===id);
-      const p=document.createElement('p'),link=document.createElement('a');
-      link.href=(lang==='ar'?'../details.html#':'../details-en.html#')+id;
-      link.textContent=id+' · '+evidence.title[lang];
-      p.append(link);output.append(p);
+      const source=catalogue.sources.find(row=>row.id===id);
+      const item=document.createElement('details');
+      const summary=document.createElement('summary');
+      summary.textContent=evidence.title[lang];
+      item.append(summary);
+      for(const key of ['supports_','limits_']){
+        const p=document.createElement('p');
+        p.textContent=source[key+lang];
+        item.append(p);
+      }
+      if(source.url){
+        const link=document.createElement('a');
+        link.href=source.url;
+        link.textContent=tr('قراءة المصدر المنشور','Read published source');
+        item.append(link);
+      }
+      output.append(item);
     }
     document.querySelector('#edges').replaceChildren(output);
   }

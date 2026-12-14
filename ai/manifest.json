@@ -1,7 +1,7 @@
 {
   "protocol": "AH/1",
   "protocol_version": "1.0",
-  "knowledge_release": "2026-12-02.33",
+  "knowledge_release": "2026-12-14.34",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "Abdulrahman Husamuddin Al-Sheikh",
@@ -25,19 +25,18 @@
     "discovery": "architecture.html"
   },
   "transport": {
-    "chatgpt": "URL prefill, initializer plus explicit direct rendered reference fallback",
-    "claude": "URL prefill with standard rendered GitHub reference; provider may require confirmation, login or browsing",
-    "perplexity": "URL prefill with standard rendered GitHub reference; provider may require confirmation, login or browsing",
-    "grok": "URL prefill with standard rendered GitHub reference; provider may require confirmation, login or browsing",
-    "gemini": "clipboard-assisted direct rendered GitHub reference; paste required; no reliable native prefill"
+    "chatgpt": "Optional URL prefill with the relevant ahusam.me interview brief and visitor question.",
+    "claude": "Optional URL prefill with the relevant ahusam.me interview brief and visitor question.",
+    "perplexity": "Optional URL prefill with the relevant ahusam.me interview brief and visitor question.",
+    "grok": "Optional URL prefill with the relevant ahusam.me interview brief and visitor question."
   },
   "graph": {
     "claims": [
       {
         "id": "C01",
         "title": {
-          "ar": "منظومة الشؤون التعليمية",
-          "en": "Educational affairs ecosystem"
+          "ar": "من ترشيح الطالب إلى إصدار الشهادة",
+          "en": "From nomination to certificate"
         },
         "status": {
           "ar": "تنفيذ وخبرة تشغيلية",
@@ -61,8 +60,8 @@
       {
         "id": "C02",
         "title": {
-          "ar": "قسم الإجازات",
-          "en": "Ijazah department"
+          "ar": "تأسيس قسم الإجازات وتنظيم مسار الطالب",
+          "en": "Setting up the Ijazah Department"
         },
         "status": {
           "ar": "تأسيس وتطوير مستمر",
@@ -78,8 +77,8 @@
       {
         "id": "C03",
         "title": {
-          "ar": "نظام إدارة مسابقة قارئ المدينة",
-          "en": "Qari Al Madinah competition management system"
+          "ar": "تنظيم التسجيل والتحكيم واحتساب النتائج",
+          "en": "Registration, judging and results"
         },
         "status": {
           "ar": "تنفيذ",
@@ -96,8 +95,8 @@
       {
         "id": "C04",
         "title": {
-          "ar": "تطوير أنظمة التعليم القرآني",
-          "en": "Quran education systems development"
+          "ar": "تحليل احتياجات المستخدمين وتدريبهم",
+          "en": "Requirements analysis and user training"
         },
         "status": {
           "ar": "خبرة إدارية",
@@ -111,8 +110,8 @@
       {
         "id": "C05",
         "title": {
-          "ar": "تأسيس المدارس والحوكمة",
-          "en": "School founding and governance"
+          "ar": "تأسيس مدارس العالية والمشاركة في حوكمتها",
+          "en": "Al Aliya Schools and board governance"
         },
         "status": {
           "ar": "عضوية تأسيس ومجلس الإدارة",
@@ -126,8 +125,8 @@
       {
         "id": "C06",
         "title": {
-          "ar": "تأسيس وإدارة نادي أصدقاء المكتبة",
-          "en": "Founding and management of Friends of the Library Club"
+          "ar": "تأسيس نادي أصدقاء المكتبة",
+          "en": "Founding the Friends of the Library Club"
         },
         "status": {
           "ar": "خبرة تأسيسية",
@@ -140,8 +139,8 @@
       {
         "id": "C07",
         "title": {
-          "ar": "تدريب الإداريين والمعلمين وتأهيل المختبرين",
-          "en": "Administrative, teacher and examiner training"
+          "ar": "تدريب الفرق وتأهيل المختبرين",
+          "en": "Staff training and examiner preparation"
         },
         "status": {
           "ar": "موثق بتقارير البرامج",
@@ -155,8 +154,8 @@
       {
         "id": "C08",
         "title": {
-          "ar": "قسم الاختبارات",
-          "en": "Examination department"
+          "ar": "اختيار آلية الاختبارات وبناء نظام النتائج",
+          "en": "Exam scheduling and results management"
         },
         "status": {
           "ar": "تأسيس وتنفيذ",
@@ -176,8 +175,8 @@
       {
         "id": "C09",
         "title": {
-          "ar": "معرض الكتاب والمعلومات",
-          "en": "Book and Information Fair"
+          "ar": "تنظيم معرض الكتاب والمعلومات",
+          "en": "Organising the Book and Information Fair"
         },
         "status": {
           "ar": "مشاركة",
@@ -190,8 +189,8 @@
       {
         "id": "C10",
         "title": {
-          "ar": "الملتقى الرمضاني 1439هـ",
-          "en": "Ramadan gathering, 1439 AH"
+          "ar": "تخطيط ملتقى رمضاني وإدارة فريقه",
+          "en": "Planning a Ramadan gathering"
         },
         "status": {
           "ar": "تنفيذ",
@@ -204,8 +203,8 @@
       {
         "id": "C11",
         "title": {
-          "ar": "تنسيق الأنشطة والتعاون الإداري",
-          "en": "Activity coordination and administrative collaboration"
+          "ar": "تنسيق الأنشطة والمساندة الإدارية",
+          "en": "Student activities and administration"
         },
         "status": {
           "ar": "خبرة سابقة",
@@ -219,8 +218,8 @@
       {
         "id": "C12",
         "title": {
-          "ar": "نظام توثيق وجبات الإفطار",
-          "en": "Iftar meal documentation system"
+          "ar": "التحقق من تسليم وجبات الإفطار",
+          "en": "Verifying iftar meal deliveries"
         },
         "status": {
           "ar": "مشروع سابق",
@@ -233,8 +232,8 @@
       {
         "id": "C13",
         "title": {
-          "ar": "نظام المخزون والجرد والفواتير",
-          "en": "Inventory, stocktaking and invoicing system"
+          "ar": "ربط الجرد اليومي بالفواتير",
+          "en": "Connecting stock counts and invoices"
         },
         "status": {
           "ar": "مشروع سابق",
@@ -1030,7 +1029,7 @@
     "basis_release": "2026-12-02.24",
     "kind": "historical indicative reading, limitations only; not a rank or certification",
     "framework": "https://sfia-online.org/en/sfia-9/responsibilities",
-    "location": "included in both interview briefs and knowledge.json",
+    "location": "included in both source archives and knowledge.json",
     "render_on_cv": false
   }
 }

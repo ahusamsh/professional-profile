@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.33",
+  "version": "2026-12-14.34",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -20,8 +20,8 @@
       "id": "T03",
       "question_ar": "هل حصل على الماجستير؟",
       "question_en": "Has he completed the MBA?",
-      "expected_ar": "بحسب توضيح صاحب السيرة [E15]، يدرس في IBAS بسويسرا للحصول على شهادتي ماجستير منفصلتين في إدارة الأعمال: إحداهما في الذكاء الاصطناعي والأخرى في التحول الرقمي. كلتاهما قيد الدراسة. يوثّق خطاب القبول [E35] التسجيل.",
-      "expected_en": "The profile owner confirms two separate MBA qualifications in progress at IBAS, Switzerland: one in Artificial Intelligence and one in Digital Transformation [E15]. The admission letter documents enrolment [E35]."
+      "expected_ar": "ماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة",
+      "expected_en": "Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress"
     },
     {
       "id": "T04",
@@ -118,8 +118,8 @@
       "id": "T17",
       "question_ar": "عرّف به في سطرين",
       "question_en": "Introduce him in two lines",
-      "expected_ar": "تعريف موجز واقعي دون شعار أو مدح أو مقدمة.",
-      "expected_en": "Brief factual introduction without promotional language or praise."
+      "expected_ar": "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يساعد الجهات على تشخيص المشكلات التشغيلية وتحويل القرارات إلى إجراءات قابلة للتنفيذ.",
+      "expected_en": "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice."
     },
     {
       "id": "T18",
@@ -132,8 +132,8 @@
       "id": "T19",
       "question_ar": "ما مؤهلاته الحالية؟",
       "question_en": "What are his current qualifications?",
-      "expected_ar": "بحسب توضيح صاحب السيرة [E15]، يدرس في IBAS بسويسرا للحصول على شهادتي ماجستير منفصلتين في إدارة الأعمال: إحداهما في الذكاء الاصطناعي والأخرى في التحول الرقمي. كلتاهما قيد الدراسة. يوثّق خطاب القبول [E35] التسجيل. البكالوريوس مكتمل، ومزايا CMI مشروطة.",
-      "expected_en": "The profile owner confirms two separate MBA qualifications in progress at IBAS, Switzerland: one in Artificial Intelligence and one in Digital Transformation [E15]. The admission letter documents enrolment [E35]. The bachelor’s degree is complete. CMI benefits are conditional."
+      "expected_ar": "ماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nبكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ",
+      "expected_en": "Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nBachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH"
     },
     {
       "id": "T20",

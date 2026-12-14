@@ -8,12 +8,12 @@
       "Systems development and procedures",
       "تنفيذ وخبرة تشغيلية",
       "Implementation & operations",
-      "منظومة الشؤون التعليمية",
-      "Educational affairs ecosystem",
-      "بناء منظومة متكاملة وتطبيقات لإدارة أعمال الشؤون التعليمية بحلقات المسجد النبوي، تشمل أعمال المعلمين والتوجيه والإرشاد والمتابعة والاختبارات وحلقات الزوار وتصحيح التلاوة والمسابقات. يعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في تحليل الأنظمة وتطوير التطبيقات وربط البيانات.",
-      "Built an integrated system and applications for educational affairs at the Prophet’s Mosque Quran circles, covering teachers, guidance, supervision, examinations, visitor circles, recitation correction and competitions. Currently works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles, working on systems analysis, application development and data integration.",
-      "تحليل المتطلبات وربط البيانات وأتمتة الحصاد والتقارير؛ ترشيح الخاتمين واعتمادهم؛ تقارير الزيارات والمساءلات وردود المعلمين وتعليقات الموجهين؛ مواعيد الاختبارات والدرجات والملاحظات التجويدية؛ حساب النتائج وتدقيقها ونشرها وإصدار الشهادات؛ التحضير برموز QR؛ دعم التعليم عن بعد. [E01] أُنجزت المنظومة دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ توجد تطبيقات مؤرخة وتنبيهات استخدام منذ 2023 وتصدير متابعة يضم 1,046 سجلًا [E19، E21، E22]. منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه. [E26، E27، E28، E29] وتشهد إفادات مؤرخة في يوليو 2025 ويونيو 2026 على امتداد خبرته السابقة في إدارة الحلقات وتصميم الأنظمة. [E30] كما يوضح تحليل القاعدة المركزية التي يصفها صاحب الملف بأنها العمود الفقري لمعظم تطبيقاته، وجود أكثر من 439 ألف سجل بمعرّف طالب، وأكثر من 57 ألف سجل حصاد، وأكثر من 50 ألف سجل تحضير معلم. هذه أحجام سجلات تاريخية لا أعداد مستخدمين أو أشخاص، وتوجد ملفات تشغيلية منفصلة قد تتداخل معها. [E37، E38]",
-      "Requirements and data integration; automated progress and reporting; Quran completer nominations and approvals; visit and accountability reports, teacher responses and supervisor comments; scheduling, grades and recitation notes; result calculation, review, publication and certificates; QR attendance; distance-learning workflows. [E01] Built without AI according to the owner; dated app creation and usage notices since 2023, and a 1,046-record supervision export [E19, E21, E22]. A global educational ecosystem: July 2026 published figures report over 80,000 daily learners and over 1,500 teachers. Published 2025 statistics report over 3,000 educational circles, over 170 nationalities, over 1.2 million pilgrim and Umrah beneficiaries, and over 200,000 certificates issued. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him. [E26, E27, E28, E29] Dated statements in July 2025 and June 2026 describe his earlier circles administration and systems-design experience. [E30] An aggregate review of the central workbook, described by the owner as the backbone of most of his apps, found over 439,000 student-ID records, over 57,000 harvest records and over 50,000 teacher check-in records. These are historical record volumes, not user or person counts; separate operational files may overlap. [E37, E38]",
+      "من ترشيح الطالب إلى إصدار الشهادة",
+      "From nomination to certificate",
+      "كيف يتابع فريق الاختبارات طلب الطالب حين ينتقل بين أكثر من مسؤول؟ ربط عبدالرحمن الترشيح والاعتماد بحجز الموعد وتسجيل الدرجات وتدقيق النتيجة وإصدار الشهادة.",
+      "An exam application passes through several hands. Abdulrahman linked nomination and approval to booking, grading, results review and certification so staff could follow each stage.",
+      "حلّل احتياجات فرق الشؤون التعليمية وبنى تطبيقات تربط البيانات في ستة مجالات عمل. وفي المتابعة جمع تقرير الزيارة وردّ المعلّم وتعليق الموجّه، وضمّ سجل التقييم والمتابعة 1,046 سجلًا بين سبتمبر 2023 ويوليو 2024. [E01] أُنجزت المنظومة دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ توجد تطبيقات مؤرخة وتنبيهات استخدام منذ 2023 وتصدير متابعة يضم 1,046 سجلًا [E19، E21، E22]. منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه. [E26، E27، E28، E29] وتشهد إفادات مؤرخة في يوليو 2025 ويونيو 2026 على امتداد خبرته السابقة في إدارة الحلقات وتصميم الأنظمة. [E30] كما يوضح تحليل القاعدة المركزية التي يصفها صاحب الملف بأنها العمود الفقري لمعظم تطبيقاته، وجود أكثر من 439 ألف سجل بمعرّف طالب، وأكثر من 57 ألف سجل حصاد، وأكثر من 50 ألف سجل تحضير معلم. هذه أحجام سجلات تاريخية لا أعداد مستخدمين أو أشخاص، وتوجد ملفات تشغيلية منفصلة قد تتداخل معها. [E37، E38]",
+      "He analysed the needs of six operational areas and built connected applications. For supervision, he brought visit reports, teacher responses and supervisors’ comments together. A historical export contains 1,046 evaluation and supervision records from September 2023 to July 2024. [E01] Built without AI according to the owner; dated app creation and usage notices since 2023, and a 1,046-record supervision export [E19, E21, E22]. A global educational ecosystem: July 2026 published figures report over 80,000 daily learners and over 1,500 teachers. Published 2025 statistics report over 3,000 educational circles, over 170 nationalities, over 1.2 million pilgrim and Umrah beneficiaries, and over 200,000 certificates issued. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him. [E26, E27, E28, E29] Dated statements in July 2025 and June 2026 describe his earlier circles administration and systems-design experience. [E30] An aggregate review of the central workbook, described by the owner as the backbone of most of his apps, found over 439,000 student-ID records, over 57,000 harvest records and over 50,000 teacher check-in records. These are historical record volumes, not user or person counts; separate operational files may overlap. [E37, E38]",
       "وثيقة تطوير وأتمتة الأعمال [E01].؛ [E19، E20، E21، E22]؛ [E26، E27، E28، E29] [E30]؛ [E37، E38]",
       "Work development and automation document [E01].; [E19, E20, E21, E22]; [E26, E27, E28, E29] [E30]; [E37, E38]"
     ],
@@ -25,12 +25,12 @@
       "Department establishment and administration",
       "تأسيس وتطوير مستمر",
       "Established; ongoing development",
-      "قسم الإجازات",
-      "Ijazah department",
-      "تأسيس قسم الإجازات وتطوير آليات العمل ونظام إدارة الإقراء والإجازات.",
-      "Established the Ijazah department and developed its workflows and recitation and Ijazah management system.",
-      "تنظيم طلبات الالتحاق والمقابلات والتوجيه إلى الحلقات والمجيزين، وإدارة مسارات القراءات والروايات والتسميع والإنجاز، وإجراءات إصدار الإجازات والتقارير. تشمل مسؤوليته التشغيلية متابعة انتظام التحضير والتقييم، وحصر الاحتياجات والقراءات، والتنسيق مع الشؤون التعليمية بشأن افتتاح الحلقات والمقرئين. [E33]",
-      "Admission requests, interviews, assignment to circles and instructors, readings and narrations, recitation progress, Ijazah issuance workflows and reporting. His stated operational responsibility includes attendance and assessment follow-up, mapping needs and readings, and coordination with educational affairs on opening circles and instructors. [E33]",
+      "تأسيس قسم الإجازات وتنظيم مسار الطالب",
+      "Setting up the Ijazah Department",
+      "أسّس قسم الإجازات وطوّر نظامًا يتابع طلب الالتحاق والمقابلة وإسناد الطالب إلى المجيز حتى إتمام الختمة وإصدار الإجازة.",
+      "He established the Ijazah Department and built a system to track applications, interviews, assignment to a qualified teacher, completion of the recitation and certification.",
+      "نظّم متابعة الحضور والتقييم والتقدّم في كل قراءة ورواية. وحصر احتياجات الحلقات ونسّق مع الشؤون التعليمية لفتح الحلقات وتعيين المقرئين. [E33]",
+      "He organised attendance, assessment and progress tracking for each reading and transmission. He identified staffing needs and worked with educational affairs to open classes and assign teachers. [E33]",
       "إفادة صاحب الملف ووثائق المشروع [E06، E13، E15]. [E33]",
       "Owner statement and project documentation [E06, E13, E15]. [E33]"
     ],
@@ -42,12 +42,12 @@
       "Project and competition management",
       "تنفيذ",
       "Implemented",
-      "نظام إدارة مسابقة قارئ المدينة",
-      "Qari Al Madinah competition management system",
-      "بناء نظام إدارة المسابقة والمشاركة في تخطيطها وتنفيذها. شملت خطة رمضان 1446هـ خمسة فروع وفئات عمرية ومؤسسات تعليمية على مستوى المنطقة.",
-      "Built the competition management system and contributed to planning and delivery. The Ramadan 1446 AH plan covered five categories, age groups and educational institutions across the region.",
-      "التسجيل والتصفيات والتحكيم وفرز النتائج والتكريم والتقارير. التخطيط للأمانة العامة وخمس لجان، والجدول الزمني والتنسيق. [E03] أُنجز نظام المسابقة دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ إشعارات إنشاء تطبيقات فروع ومراحل متعددة في مارس 2025 [E19، E24].",
-      "Registration, qualification rounds, judging, results, awards and reporting. Planning for the secretariat, five committees, schedule and coordination. [E03] Built without AI according to the owner; March 2025 creation notices cover multiple stages and categories [E19, E24].",
+      "تنظيم التسجيل والتحكيم واحتساب النتائج",
+      "Registration, judging and results",
+      "شارك في تخطيط مسابقة قارئ المدينة وتنفيذها. وبنى نظامًا يتابع المتسابق من التسجيل والتصفيات إلى التحكيم وفرز النتائج وإعداد التقارير.",
+      "He helped plan and run Qari Al Madinah and built the system that tracks entries through qualifying rounds, judging, results and reporting.",
+      "شملت خطة رمضان 1446هـ خمسة فروع. شارك في توزيع العمل بين الأمانة العامة وخمس لجان، وربط مراحل المسابقة بجدولها الزمني وإجراءات التكريم. [E03] أُنجز نظام المسابقة دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ إشعارات إنشاء تطبيقات فروع ومراحل متعددة في مارس 2025 [E19، E24].",
+      "The Ramadan 1446 AH plan covered five categories. He helped coordinate the secretariat and five committees, aligning the competition stages with the timetable and awards arrangements. [E03] Built without AI according to the owner; March 2025 creation notices cover multiple stages and categories [E19, E24].",
       "إفادة صاحب الملف وخطة المسابقة [E03، E06]. النتائج النهائية والإنفاق غير مثبتين.؛ [E19، E20، E24]",
       "Owner statement and competition plan [E03, E06]. Final outcomes and expenditure unverified.; [E19, E20, E24]"
     ],
@@ -59,12 +59,12 @@
       "Systems requirements and quality assurance",
       "خبرة إدارية",
       "Administrative experience",
-      "تطوير أنظمة التعليم القرآني",
-      "Quran education systems development",
-      "المشاركة في تحليل متطلبات أنظمة إدارة الحلقات، والدعم الفني والتدريب على الأنظمة والمنصات، وتطوير آليات الشؤون التعليمية، وإعداد الحقيبة التدريبية لدورة إعداد المعلمين لعام 1438هـ.",
-      "Contributed to requirements analysis for circle management systems, technical support and training on systems and platforms, educational processes and teacher preparation training materials for 1438 AH.",
-      "تحليل الأعمال، إعداد مواد التدريب، دعم المستخدمين وتحسين الإجراءات.",
-      "Business analysis, training materials, user support and process improvement.",
+      "تحليل احتياجات المستخدمين وتدريبهم",
+      "Requirements analysis and user training",
+      "شارك في تحليل متطلبات أنظمة إدارة الحلقات وفي تطوير إجراءات الشؤون التعليمية بالتعاون مع مستخدميها.",
+      "He worked with staff to define requirements for managing Quran circles and to improve educational procedures.",
+      "درّب المستخدمين على المنصات وقدّم الدعم الفني، وشارك في إعداد الحقيبة التدريبية لدورة إعداد المعلّمين عام 1438هـ.",
+      "He trained users, provided technical support and helped prepare course materials for the 1438 AH teacher training programme.",
       "السير الذاتية السابقة [E04، E14].",
       "Earlier CVs [E04, E14]."
     ],
@@ -76,12 +76,12 @@
       "Board responsibilities",
       "عضوية تأسيس ومجلس الإدارة",
       "Founding and board membership",
-      "تأسيس المدارس والحوكمة",
-      "School founding and governance",
-      "عضو مؤسس في شركة مدارس العالية المطورة بالسودان، وعضو مجلس إدارتها.",
-      "Founding member and board member of Al Aliya Schools in Sudan.",
-      "بناء الهوية البصرية للمدارس والمشاركة الفعالة في مناقشات مجلس الإدارة وقراراته.",
-      "Developed the schools’ visual identity and actively contributed to board deliberations and decisions.",
+      "تأسيس مدارس العالية والمشاركة في حوكمتها",
+      "Al Aliya Schools and board governance",
+      "شارك في تأسيس شركة مدارس العالية المطوّرة في السودان، وهو عضو في مجلس إدارتها.",
+      "He co-founded Al Aliya Schools in Sudan and serves on its board.",
+      "طوّر الهوية البصرية للمدارس وشارك في مداولات مجلس الإدارة واتخاذ قراراته.",
+      "He developed the schools’ visual identity and took part in board deliberations and decisions.",
       "السيرة السابقة وإفادة صاحب الملف [E14، E15].",
       "Earlier CV and owner statement [E14, E15]."
     ],
@@ -93,12 +93,12 @@
       "Establishing and managing activities",
       "خبرة تأسيسية",
       "Founding experience",
-      "تأسيس وإدارة نادي أصدقاء المكتبة",
-      "Founding and management of Friends of the Library Club",
-      "تأسيس وإدارة نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة.",
-      "Founded and managed the Friends of the Library Club at the Islamic University of Madinah.",
-      "تنظيم المبادرات والأنشطة الطلابية للنادي.",
-      "Organised the club’s student initiatives and activities.",
+      "تأسيس نادي أصدقاء المكتبة",
+      "Founding the Friends of the Library Club",
+      "أسّس نادي أصدقاء المكتبة في الجامعة الإسلامية بالمدينة المنورة وتولّى إدارته.",
+      "He founded and directed the Friends of the Library Club at the Islamic University of Madinah.",
+      "نظّم مبادرات النادي وأنشطته الطلابية.",
+      "He organised the club’s initiatives and student activities.",
       "السير الذاتية السابقة [E14].",
       "Earlier CVs [E14]."
     ],
@@ -110,12 +110,12 @@
       "Training and programme coordination",
       "موثق بتقارير البرامج",
       "Programme reports",
-      "تدريب الإداريين والمعلمين وتأهيل المختبرين",
-      "Administrative, teacher and examiner training",
-      "تقديم دورتين في خدمات Google ونظام رافد، وتنسيق دورتين لتأهيل المختبرين والدورة الأولى للقاعدة المدنية (2024/1446هـ).",
-      "Delivered Google services and Rafid courses; coordinated two examiner qualification courses and the first Al-Qaida Al-Madaniyah course (2024/1446 AH).",
-      "6 ساعات تقديم، 40 ساعة برامج منسقة، 35 واقعة حضور. الموضوعات: حماية البيانات، الأدوات السحابية، الصلاحيات، التقييم واللوائح.",
-      "Six hours of instruction, 40 coordinated programme hours, 35 attendance instances. Topics: data protection, cloud tools, permissions, assessment and regulations.",
+      "تدريب الفرق وتأهيل المختبرين",
+      "Staff training and examiner preparation",
+      "قدّم دورتين للإداريين والمعلّمين في خدمات Google ونظام رافد. ونسّق دورات لتأهيل المختبرين والدورة الأولى للقاعدة المدنية.",
+      "He taught administrators and teachers to use Google services and Rafed. He also coordinated examiner training and the first Al-Qaida Al-Madaniyah course.",
+      "تسجّل تقارير خمسة برامج 6 ساعات قدّمها بنفسه و40 ساعة نسّقها، و35 حالة حضور. وشملت الموضوعات حماية البيانات والصلاحيات والتقييم واللوائح.",
+      "Reports for five programmes cover six hours he taught and 40 hours he coordinated, with 35 attendances. Topics included data protection, access rights, assessment and regulations.",
       "تقارير البرامج [E07–E10]. الحضور لا يعني عدد أشخاص فريدين أو قياس أثر التدريب.",
       "Programme reports [E07–E10]. Attendance is not unique participants or measured learning impact."
     ],
@@ -127,12 +127,12 @@
       "Examination management",
       "تأسيس وتنفيذ",
       "Establishment and implementation",
-      "قسم الاختبارات",
-      "Examination department",
-      "تأسيس قسم الاختبارات وتطوير الإجراءات وتنظيم أعمال الاختبارات ومتابعة النتائج.",
-      "Established the examination department, developed procedures and organised examinations and results.",
-      "بناء نظام إلكتروني للأعمال الميدانية وترتيب الطلاب وإدخال الدرجات وتدقيقها وإصدار المخرجات. إعداد خطط الاختبارات ومقارنة بدائل التشغيل؛ تنسيق ثلاث دورات لتأهيل المختبرين، منها دورتان موثقتان بإجمالي 28 ساعة و13 واقعة حضور. بُني نظام الاختبارات دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ توثق تقارير القسم 915 ترشيحًا عبر فترتين [E19، E23].",
-      "Built a system for field operations, student ordering, grade entry, review and official outputs. Planned examinations and compared operating alternatives; coordinated three examiner courses, two documented with 28 programme hours and 13 attendance instances. Built without AI according to the owner; department reports document 915 nominations across two periods [E19, E23].",
+      "اختيار آلية الاختبارات وبناء نظام النتائج",
+      "Exam scheduling and results management",
+      "هل تُعقد الاختبارات في نهاية الفصل أم تُتاح على مدار العام؟ في جمعية مزن للإتقان، قارن عبدالرحمن الخيارين من حيث عدالة الفرص، وعبء العمل، وتكلفة المختبرين، وجودة المراجعة. واقترح مسارًا يجمع بينهما.",
+      "Should exams run at the end of each term or throughout the year? At Muzn, Abdulrahman compared the options on fairness, workload, examiner costs and time for revision. He proposed a model that combined both schedules.",
+      "أسّس قسم الاختبارات في مزن وبنى نظامًا ينظّم العمل الميداني وإدخال الدرجات وتدقيقها وإصدار النتائج. وسجّل القسم في فترتين 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. [E19، E23].",
+      "He established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes. [E19, E23].",
       "السير الذاتية وخطة الاختبارات وتقارير البرامج [E02، E06، E07، E14، E15].؛ [E19، E20، E23]",
       "CVs, examination plan and programme reports [E02, E06, E07, E14, E15].; [E19, E20, E23]"
     ],
@@ -144,12 +144,12 @@
       "Event organisation",
       "مشاركة",
       "Participation",
-      "معرض الكتاب والمعلومات",
-      "Book and Information Fair",
-      "المشاركة في إعداد وتنظيم معرض الكتاب والمعلومات في دورتيه 33 و34 لعامي 1437 و1438هـ.",
-      "Contributed to preparing and organising the 33rd and 34th Book and Information Fair in 1437 and 1438 AH.",
-      "المشاركة في إعداد المعرض؛ التعاون مع وكالة النشاط الطلابي ومركز تنمية المهارات في الفترة نفسها نشاط مستقل.",
-      "Contributed to fair preparation; student activities and skills centre collaboration was a separate activity in the same period.",
+      "تنظيم معرض الكتاب والمعلومات",
+      "Organising the Book and Information Fair",
+      "شارك في إعداد وتنظيم الدورتين الثالثة والثلاثين والرابعة والثلاثين للمعرض في الجامعة الإسلامية.",
+      "He helped prepare and run the 33rd and 34th editions of the fair at the Islamic University of Madinah.",
+      "امتدت مشاركته على عامي 1437 و1438هـ، وتعاون في الفترة نفسها مع وكالة النشاط الطلابي ومركز تنمية المهارات.",
+      "His work spanned 1437 and 1438 AH. During this period he also worked with Student Activities and the Skills Development Centre.",
       "السيرة الذاتية السابقة [E14].",
       "Earlier CV [E14]."
     ],
@@ -161,12 +161,12 @@
       "Initiative and event management",
       "تنفيذ",
       "Delivery",
-      "الملتقى الرمضاني 1439هـ",
-      "Ramadan gathering, 1439 AH",
-      "إقامة ملتقى دعوي ثقافي وترفيهي في مسجد عبدالله بن أبي السرح بالسودان خلال رمضان 1439هـ.",
-      "Organised a religious, cultural and recreational gathering at Abdullah ibn Abi al-Sarh Mosque in Sudan during Ramadan 1439 AH.",
-      "التخطيط للملتقى وإدارة فريق العمل للتنفيذ.",
-      "Planned the gathering and managed its delivery team.",
+      "تخطيط ملتقى رمضاني وإدارة فريقه",
+      "Planning a Ramadan gathering",
+      "أقام ملتقى ثقافيًا ودعويًا وترفيهيًا في مسجد عبدالله بن أبي السرح بالسودان في رمضان 1439هـ.",
+      "He organised a cultural, religious and recreational gathering at Abdullah ibn Abi al-Sarh Mosque in Sudan during Ramadan 1439 AH.",
+      "وضع خطة الملتقى وأدار فريق التنفيذ.",
+      "He planned the programme and managed the team that ran it.",
       "السيرة الذاتية السابقة [E14].",
       "Earlier CV [E14]."
     ],
@@ -178,12 +178,12 @@
       "Student activities and administrative support",
       "خبرة سابقة",
       "Earlier experience",
-      "تنسيق الأنشطة والتعاون الإداري",
-      "Activity coordination and administrative collaboration",
-      "تنسيق الأنشطة الطلابية لمدة خمس سنوات خلال الدراسة، ثم التعاون في إعدادها وتنفيذها لمدة خمس سنوات أخرى وفق السيرة السابقة.",
-      "Coordinated student activities for five years during study, followed by five further years of collaboration in preparation and delivery, as recorded in the earlier CV.",
-      "معاونة الإدارة في أعمال الحاسب الآلي.",
-      "Supported administration with computer-related tasks.",
+      "تنسيق الأنشطة والمساندة الإدارية",
+      "Student activities and administration",
+      "نسّق الأنشطة الطلابية بدار الحديث المدنية خمس سنوات، ثم تعاون في إعدادها وتنفيذها خمس سنوات أخرى.",
+      "He coordinated student activities at Dar Al Hadith Al Madaniyah for five years and helped plan and run them for another five.",
+      "ساند الإدارة كذلك في أعمال الحاسب الآلي.",
+      "He also provided computer support to the administration.",
       "السيرة الذاتية السابقة [E14، E15].",
       "Earlier CV and owner statement [E14, E15]."
     ],
@@ -195,12 +195,12 @@
       "Process development",
       "مشروع سابق",
       "Earlier project",
-      "نظام توثيق وجبات الإفطار",
-      "Iftar meal documentation system",
-      "بناء حل إلكتروني لتوثيق تسليم وتوزيع وجبات الإفطار.",
-      "Built a digital solution to document the delivery and distribution of iftar meals.",
-      "التحقق الإلكتروني وإعداد التقارير التشغيلية للإدارة.",
-      "Electronic verification and operational reporting.",
+      "التحقق من تسليم وجبات الإفطار",
+      "Verifying iftar meal deliveries",
+      "بنى نظامًا إلكترونيًا يوثّق تسليم وجبات الإفطار وتوزيعها في المسجد النبوي.",
+      "He built a digital system to record the delivery and distribution of iftar meals at the Prophet’s Mosque.",
+      "ربط توثيق التسليم بالتحقق الإلكتروني وإعداد تقارير التوزيع للإدارة.",
+      "He linked delivery records to electronic verification and distribution reports for management.",
       "السيرة المهنية السابقة [E14].",
       "Earlier professional CV [E14]."
     ],
@@ -212,12 +212,12 @@
       "Operations management",
       "مشروع سابق",
       "Earlier project",
-      "نظام المخزون والجرد والفواتير",
-      "Inventory, stocktaking and invoicing system",
-      "بناء نظام لمتابعة المخزون والجرد اليومي والفواتير.",
-      "Built a system for inventory tracking, daily stocktaking and invoicing.",
-      "إعداد تقارير مالية مبسطة.",
-      "Basic financial reporting.",
+      "ربط الجرد اليومي بالفواتير",
+      "Connecting stock counts and invoices",
+      "بنى نظامًا يجمع متابعة المخزون والجرد اليومي والفواتير.",
+      "He built a system to track inventory, daily stock counts and invoices.",
+      "أعدّ تقارير مالية مبسطة من بيانات المخزون والفواتير.",
+      "He turned stock and invoice records into basic financial reports.",
       "السيرة المهنية السابقة [E14].",
       "Earlier professional CV [E14]."
     ]
@@ -227,142 +227,142 @@
       "HalaqatAI",
       "الذكاء الاصطناعي",
       "Artificial intelligence",
-      "تطوير مساعد ذكي لحلقات المسجد النبوي يجيب عن الاستفسارات ويحلل البيانات والمعرفة وفق الصلاحيات.",
-      "Developing an AI assistant for the Prophet’s Mosque Quran circles to answer queries and analyse authorised data and knowledge."
+      "يطوّر مساعدًا يجيب عن أسئلة فرق الحلقات بالرجوع إلى البيانات التي تسمح بها صلاحيات كل مستخدم.",
+      "He is developing an assistant that answers staff questions using the records each person is authorised to see."
     ],
     [
       "نواة أنظمة إدارة المؤسسات",
       "المنتجات الرقمية",
       "Digital products",
-      "إعداد نواة مشتركة لمنتجات رقمية قابلة للتخصيص، تشمل إدارة الهوية والصلاحيات، وإعدادات المؤسسات، والتكاملات وتبادل البيانات، وتوحيد المكونات والخدمات. ويشمل التطوير نظام إدارة مدارس للقبول والحضور والتقييم والرسوم والتقارير، ونموذجًا أوليًا لإدارة المنشآت الصحية والمواعيد والسجلات.",
-      "Preparing a shared core for configurable institutional software: identity, permissions, organisation settings, integrations, data exchange and shared components. Development includes school admissions, attendance, assessment, fees and reporting, plus an early healthcare facility, appointment and records prototype."
+      "يطوّر مكوّنات مشتركة لإدارة الهوية والصلاحيات وتبادل البيانات. وتشمل التطبيقات قيد التطوير نظامًا مدرسيًا للقبول والحضور والرسوم، ونموذجًا أوليًا للمواعيد والسجلات في المنشآت الصحية.",
+      "He is developing shared tools for user identity, permissions and data exchange. Work includes a school system for admissions, attendance and fees, and a prototype for healthcare appointments and records."
     ],
     [
       "Quran Platform",
       "الحلقات والمسابقات",
       "Quran circles & competitions",
-      "منصة إدارة الحلقات والمسابقات. نماذج أولية.",
-      "Quran circles and competition management platform. Prototypes."
+      "يطوّر نماذج أولية لإدارة حلقات القرآن والمسابقات.",
+      "He is developing prototypes for managing Quran circles and competitions."
     ],
     [
       "مركز نور القلم",
       "تطبيقات تعليمية",
       "Educational applications",
-      "تطوير تطبيق لإدارة العمليات التعليمية والإدارية والرسوم والاختبارات والشهادات والتقارير.",
-      "Developing an application for educational and administrative workflows, fees, exams, certificates and reporting."
+      "يطوّر تطبيقًا يربط أعمال المركز الإدارية والتعليمية بالرسوم والاختبارات والشهادات والتقارير.",
+      "He is building an application that connects the centre’s administration and teaching with fees, exams, certification and reports."
     ],
     [
       "القاعدة المدنية الناطقة",
       "ابتكار تعليمي",
       "Educational innovation",
-      "إصدار تعليمي ناطق. مرحلة المواصفات.",
-      "Talking educational edition. Specification stage."
+      "يعدّ مواصفات إصدار صوتي من القاعدة المدنية لتعليم القراءة.",
+      "He is specifying an audio edition of Al-Qaida Al-Madaniyah for reading instruction."
     ],
     [
       "حوكمة تطوير المنتجات",
       "توثيق وإدارة تغيير",
       "Documentation & change governance",
-      "توثيق ثمانية مستودعات: سياق المشاريع، سياسة التغيير، السجل وقوالب المراجعة (24 أكتوبر 2026). [E05]",
-      "Eight repositories documented: context, change policy, changelog and review templates (24 October 2026). [E05]"
+      "وثّق ثمانية مستودعات برمجية، وبيّن غرض كل مشروع وسياسة التغيير وسجلّ التعديلات وقوالب المراجعة. [E05]",
+      "He documented eight code repositories, covering each project’s purpose, change policy, revision history and review templates. [E05]"
     ],
     [
       "مداد | Midad",
       "البحث العلمي والذكاء الاصطناعي",
       "Research & AI",
-      "مختبر بحث متعدد النماذج وربط المصادر وإدارة الاستهلاك. قيد التطوير. [E13]",
-      "Multi-model research lab with source integration and usage governance. In development. [E13]"
+      "يطوّر بيئة بحث تتيح استخدام نماذج متعددة وربط المصادر ومتابعة الاستهلاك. [E13]",
+      "He is developing a research workspace for comparing models, connecting sources and tracking usage. [E13]"
     ],
     [
       "عريف | Areef",
       "المنتجات التعليمية",
       "Education products",
-      "منصة تعلم عربية للفصول والدروس والواجبات والمساندة الذكية. قيد التطوير. [E13]",
-      "Arabic learning platform for classes, lessons, assignments and AI assistance. In development. [E13]"
+      "يطوّر منصة عربية تجمع الفصول والدروس والواجبات والمساعدة بالذكاء الاصطناعي. [E13]",
+      "He is building an Arabic learning platform that brings together classes, lessons, assignments and AI assistance. [E13]"
     ],
     [
       "نظام توثيق وجبات الإفطار",
       "أتمتة العمليات",
       "Process automation",
-      "حل إلكتروني لتوثيق تسليم الوجبات والتحقق وإصدار التقارير.",
-      "Digital solution for documenting meal distribution, verification and reporting."
+      "ربط توثيق تسليم الوجبات بالتحقق الإلكتروني وتقارير التوزيع.",
+      "He linked meal delivery records to electronic checks and distribution reports."
     ],
     [
       "نظام المخزون والجرد والفواتير",
       "إدارة العمليات",
       "Operations",
-      "نظام لمتابعة المخزون والجرد اليومي والفواتير والتقارير.",
-      "Inventory, daily stocktaking, invoicing and reporting system."
+      "جمع الجرد اليومي والفواتير في نظام لمتابعة المخزون وإعداد التقارير المالية المبسطة.",
+      "He combined daily stock counts and invoicing in a system for inventory control and basic financial reporting."
     ],
     [
       "تقارير منظومة النقل التعليمي",
       "تحليل العمليات والبيانات",
       "Operations & data analysis",
-      "تصميم وتطوير تقارير تفاعلية للطلاب والسائقين والحافلات، تتدرج من مؤشرات الحضور والغياب إلى تفاصيل السجلات، وتربط التقارير بالفترة والقسم التعليمي. أعمال تطوير موثقة في 2025–2026. [E31]",
-      "Design and development of interactive student, driver and bus reports with drill-down from attendance indicators to detailed records, filtered by period and educational section. Development work documented in 2025–2026. [E31]"
+      "عندما ترتفع نسبة الغياب، يحتاج المشرف إلى معرفة الرحلات التي تستحق المراجعة. صمّم عبدالرحمن تقارير نقل تتيح الانتقال من مؤشر الغياب إلى سجل الطالب والحافلة والسائق، مع فصل رحلات الذهاب عن العودة. [E31]",
+      "When absences rise, a transport supervisor needs to know which journeys to investigate. Abdulrahman designed reports that let supervisors trace an absence figure to the student, bus and driver, with outbound and return trips shown separately. [E31]"
     ],
     [
       "أدوات التقويم والتحليل البحثي",
       "التقنيات التعليمية والبحث",
       "Educational technology & research",
-      "تصميم نماذج إلكترونية للتحكيم والاختبارات وربط مصادر الردود بلوحات تحليل الدرجات وتوزيع الاختيارات والملاحظات؛ تطوير أدوات لدعم البحث، لا ادعاء ملكية البحث أو اعتماد المقاييس. [E32]",
-      "Design of digital expert-validation and assessment forms, linking response sources to score, choice-distribution and review-note dashboards; research support tools, not ownership of the study or validated measures. [E32]"
+      "صمّم نماذج للتحكيم والاختبارات وربط الردود بلوحات تعرض الدرجات وتوزيع الاختيارات وملاحظات المحكّمين. [E32]",
+      "He designed assessment and expert review forms and linked responses to dashboards showing scores, answer distributions and reviewers’ comments. [E32]"
     ],
     [
       "درب | PATH",
       "تخطيط المنتجات والمبادرات",
       "Product & initiative planning",
-      "مبادرة لتصميم تجربة معايشة لغوية وثقافية في المدينة المنورة؛ تشمل تخطيط البرامج والخدمات ورحلة المستفيد والهوية والمنصة ثنائية اللغة والتسجيل الأولي. مرحلة تطوير المبادرة. [E34]",
-      "An initiative designing an Arabic-language and cultural immersion experience in Madinah, including programme and service planning, beneficiary journey, identity, bilingual platform and initial registration. Initiative development stage. [E34]"
+      "يخطّط لتجربة معايشة لغوية وثقافية في المدينة المنورة، ويصمّم رحلة المشارك من التسجيل الأولي عبر منصة ثنائية اللغة إلى اختيار البرامج والخدمات. المبادرة قيد التطوير. [E34]",
+      "He is designing an Arabic language and cultural immersion experience in Madinah, including a bilingual registration platform, programme choices and participant services. The initiative is in development. [E34]"
     ]
   ],
   "timeline": [
     [
       "1430–1435 هـ",
       "2009–2014 approx.",
-      "تنسيق الأنشطة الطلابية بدار الحديث المدنية خمس سنوات، ثم التعاون في إعدادها وتنفيذها خمس سنوات أخرى وفق السيرة السابقة، ومعاونة الإدارة في أعمال الحاسب.",
-      "Five years coordinating Dar Al Hadith student activities, followed by five further years of collaboration per the earlier CV; computer support for administration."
+      "نسّق الأنشطة الطلابية في دار الحديث المدنية، ثم واصل التعاون مع الإدارة في الأنشطة وأعمال الحاسب.",
+      "He coordinated student activities at Dar Al Hadith Al Madaniyah and later supported its programmes and administrative computing."
     ],
     [
       "1436 هـ / 2015",
       "2015",
-      "بداية المسار الإداري بأكاديمية القرآن والسنة والسيرة بالمسجد النبوي: القبول والتسجيل، سكرتارية الاختبارات، تنسيق اختبارات التعليم عن بعد والمساعدة في الاختبارات التنشيطية.",
-      "Administrative career began at the Prophet’s Mosque academy: admissions and registration, examination secretariat, distance-learning examinations and support for review examinations."
+      "بدأ عمله الإداري بأكاديمية القرآن والسنة والسيرة في المسجد النبوي في القبول والتسجيل وسكرتارية الاختبارات، ونسّق اختبارات التعليم عن بُعد.",
+      "He began in admissions, registration and exam administration at the Prophet’s Mosque academy and coordinated distance learning exams."
     ],
     [
       "1436–1438 هـ",
       "2015–2017 approx.",
-      "تأسيس وإدارة نادي أصدقاء المكتبة؛ التعاون مع وكالة النشاط الطلابي ومركز تنمية المهارات؛ إعداد معرض الكتاب والمعلومات بدورتيه 33 و34؛ المشاركة في إعداد حقيبة تدريب المعلمين 1438هـ.",
-      "Founded and managed the library club; student activities and skills centre collaboration; book fair editions 33 and 34; teacher preparation materials in 1438 AH."
+      "أسّس نادي أصدقاء المكتبة وشارك في تنظيم دورتين من معرض الكتاب وإعداد مواد تدريب المعلّمين.",
+      "He founded the Friends of the Library Club, helped organise two book fairs and contributed to teacher training materials."
     ],
     [
       "1439 هـ",
       "2018 approx.",
-      "تخطيط ملتقى رمضاني دعوي ثقافي ترفيهي في السودان وإدارة فريق التنفيذ.",
-      "Planned a Ramadan cultural and educational gathering in Sudan and managed the delivery team."
+      "خطّط لملتقى رمضاني في السودان وأدار فريق التنفيذ.",
+      "He planned a Ramadan gathering in Sudan and led the delivery team."
     ],
     [
       "1441 هـ / 2019",
       "2019",
-      "التخرج من كلية الحديث بالجامعة الإسلامية بالمدينة المنورة؛ استمرار المسار المؤسسي في تطوير أنظمة التعليم.",
-      "Graduated from the Faculty of Hadith at the Islamic University of Madinah; continued institutional educational systems work."
+      "حصل على بكالوريوس الحديث من الجامعة الإسلامية بالمدينة المنورة.",
+      "He graduated in Hadith from the Islamic University of Madinah."
     ],
     [
       "المسار الحديث",
       "Recent career",
-      "تطوير منظومة الشؤون التعليمية؛ تأسيس قسم الإجازات وقسم الاختبارات بمزن؛ مسابقة قارئ المدينة؛ مشاريع الذكاء الاصطناعي والمنتجات الرقمية.",
-      "Educational affairs systems; establishment of the Ijazah and examination departments at Muzn; Qari Al Madinah; AI and digital product projects."
+      "طوّر أنظمة الشؤون التعليمية، وأسّس قسمي الإجازات والاختبارات في مزن، وبنى نظام مسابقة قارئ المدينة.",
+      "He developed educational systems, established two departments at Muzn and built the Qari Al Madinah competition system."
     ],
     [
       "خبرة سابقة",
       "Earlier experience",
-      "تسجيل دروس علمية لأحد مشايخ المسجد النبوي ورفعها وبثها المباشر عبر الإنترنت.",
-      "Recorded, uploaded and livestreamed lessons by a scholar at the Prophet’s Mosque."
+      "سجّل دروسًا علمية في المسجد النبوي وتولّى نشرها وبثّها مباشرة.",
+      "He recorded, published and streamed lectures at the Prophet’s Mosque."
     ],
     [
       "حاليًا",
       "Current",
-      "يعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في مجال تحليل الأنظمة وتطوير الحلول الرقمية والتحول الرقمي.",
-      "Currently works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles, focusing on systems analysis, digital solutions and digital transformation."
+      "يعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في تحليل الأنظمة وتطوير التطبيقات وربط البيانات.",
+      "He works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles on systems analysis, application development and data integration."
     ]
   ],
   "certs": [
@@ -481,68 +481,60 @@
   ],
   "skills": [
     [
-      "إعداد الخطط والبرامج",
-      "Planning and programme preparation"
+      "تحليل الأعمال وتشخيص أسباب التعطّل",
+      "Business analysis and diagnosis of operational problems"
     ],
     [
-      "تأسيس الأقسام وتنظيم أعمالها",
-      "Department establishment and administration"
+      "مقارنة بدائل التشغيل وتقدير متطلبات كل بديل",
+      "Operating options and resource requirements"
     ],
     [
-      "تحليل احتياجات العمل وتحسين الإجراءات",
-      "Requirements analysis and procedure improvement"
+      "تصميم الإجراءات وتحديد المسؤوليات والصلاحيات",
+      "Process design, responsibilities and access rights"
     ],
     [
-      "إدارة المشاريع والمبادرات",
-      "Project & initiative management"
+      "تأسيس الأقسام وإعداد خطط التشغيل واللوائح",
+      "Department setup, operating plans and policies"
     ],
     [
-      "بناء الأنظمة والتطبيقات الإلكترونية",
-      "Building systems and applications"
-    ],
-    [
-      "الأتمتة وإدارة البيانات والتقارير",
-      "Automation, data & reporting"
-    ],
-    [
-      "إعداد اللوائح والإجراءات والصلاحيات",
-      "Policies, procedures and access permissions"
-    ],
-    [
-      "مراجعة جودة العمل وتدريب المستخدمين",
-      "Quality review and user training"
-    ],
-    [
-      "تطبيقات الذكاء الاصطناعي في العمل",
-      "Workplace AI applications"
-    ],
-    [
-      "الإلمام بالتقنيات البرمجية وقواعد البيانات",
-      "Technical literacy in software and databases"
-    ],
-    [
-      "إعداد وثائق متطلبات الأعمال وإجراءات التشغيل",
+      "توثيق متطلبات الأعمال وإجراءات التشغيل",
       "Business requirements and operating procedures"
+    ],
+    [
+      "تطوير الأنظمة والتطبيقات وأتمتة الإجراءات",
+      "Systems development and workflow automation"
+    ],
+    [
+      "ربط مصادر البيانات وتصميم التقارير التفاعلية",
+      "Data integration and interactive reporting"
+    ],
+    [
+      "تحديد مؤشرات الأداء وتحليل البيانات التشغيلية",
+      "Performance measures and operational analysis"
+    ],
+    [
+      "إدارة المشاريع وتخطيط البرامج والمبادرات",
+      "Project management and programme planning"
+    ],
+    [
+      "تصميم الخدمات ورحلة المستفيد",
+      "Service design and user journeys"
+    ],
+    [
+      "مراجعة الجودة وتدريب المستخدمين",
+      "Quality assurance and user training"
+    ],
+    [
+      "تطبيقات الذكاء الاصطناعي في العمل المؤسسي",
+      "AI applications for business operations"
+    ],
+    [
+      "تصميم أدوات التقويم والاستبانات ولوحات التحليل",
+      "Assessment tools, surveys and dashboards"
     ],
     [
       "تصميم الهوية البصرية والعروض والمستندات",
       "Visual identity, presentations and documents"
-    ],
-    [
-      "إدارة مؤشرات الأداء ولوحات المتابعة",
-      "Performance indicators and dashboards"
-    ],
-    [
-      "تصميم تقارير تفاعلية متعددة المستويات وتحليل البيانات التشغيلية",
-      "Interactive drill-down reporting and operational data analysis"
-    ],
-    [
-      "تصميم أدوات التقويم والاستبانات والتحليل التعليمي",
-      "Assessment, survey and educational analytics tool design"
-    ],
-    [
-      "تصميم رحلة المستفيد وتخطيط المنتجات والخدمات",
-      "Beneficiary journey and product/service design"
     ],
     [
       "العربية: ممتازة | الإنجليزية: متوسطة",
@@ -569,23 +561,23 @@
       "Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress"
     ],
     [
-      "بكالوريوس كلية الحديث – الجامعة الإسلامية بالمدينة المنورة",
-      "Bachelor’s degree – Faculty of Hadith, Islamic University of Madinah",
-      "2019 / 1441 هـ",
-      "2019 / 1441 AH"
+      "بكالوريوس الحديث",
+      "Bachelor’s degree in Hadith",
+      "الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ",
+      "Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH"
     ]
   ],
-  "version": "2026-12-02.33",
+  "version": "2026-12-14.34",
   "identity": {
-    "ar": "خبرة في الإدارة والتخطيط وتطوير الأنظمة، تشمل تنظيم الإجراءات وتأسيس الأقسام وإدارة البرامج والمشاريع.",
-    "en": "Experience in administration, planning and systems development, including organising procedures, establishing departments and managing programmes and projects.",
+    "ar": "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يساعد الجهات على تشخيص المشكلات التشغيلية وتحويل القرارات إلى إجراءات قابلة للتنفيذ.",
+    "en": "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice.",
     "not_ar": "لا توجد مؤهلات مثبتة في هندسة البرمجيات أو الإدارة المالية التنفيذية.",
     "not_en": "Software engineering qualifications and executive financial management experience are not established.",
     "nationality_ar": "بريطاني سوداني",
     "nationality_en": "British and Sudanese",
     "nationality_source": "E17, E16",
     "current_role_ar": "يعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في تحليل الأنظمة وتطوير التطبيقات وربط البيانات.",
-    "current_role_en": "Currently works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles on systems analysis, application development and data integration."
+    "current_role_en": "He works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles on systems analysis, application development and data integration."
   },
   "sources": [
     {
@@ -748,8 +740,8 @@
       "en": "Owner’s profile corrections – 2 December 2026",
       "kind_ar": "إفادة حديثة",
       "kind_en": "Current owner statement",
-      "supports_ar": "استقلال أعمال الإجازات والاختبارات؛ عضوية تأسيس مدارس العالية وتطوير هويتها البصرية والمشاركة في قرارات مجلس الإدارة؛ دراسة شهادتي ماجستير منفصلتين في إدارة الأعمال لدى IBAS، إحداهما في الذكاء الاصطناعي والأخرى في التحول الرقمي؛ إتمام القيادة 101.",
-      "supports_en": "Separate Ijazah and examination work; school founding, visual identity and board decisions; two separate MBA qualifications in progress at IBAS, in Artificial Intelligence and in Digital Transformation; Leadership 101 completion.",
+      "supports_ar": "تأسيس قسمي الإجازات والاختبارات وعضوية مجلس إدارة مدارس العالية وتطوير هويتها وإتمام القيادة 101. في International Business Academy of Switzerland (IBAS)، سويسرا، يدرس ماجستير إدارة الأعمال في الذكاء الاصطناعي (قيد الدراسة)، وماجستير إدارة الأعمال في التحول الرقمي (قيد الدراسة).",
+      "supports_en": "Separate departments at Muzn, school governance and visual identity, and Leadership 101 completion. At International Business Academy of Switzerland (IBAS), Switzerland, the MBA in Artificial Intelligence is in progress. The MBA in Digital Transformation is in progress.",
       "limits_ar": "لا تُنسب درجة ماجستير مكتملة أو جهة مانحة غير محددة؛ المسمى والتخصصات وفق إفادة صاحب الملف.",
       "limits_en": "Do not claim an awarded degree or unspecified awarding institution; programme titles and specialisations are owner-reported."
     },
@@ -906,7 +898,7 @@
       "kind_ar": "إفادة صاحب الملف ووصف مهام وظيفية معدّ محليًا",
       "kind_en": "Owner statement and locally prepared job-duties document",
       "supports_ar": "يعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في مجال تحليل الأنظمة وتطوير الحلول الرقمية والتحول الرقمي. تشمل مجالات العمل تحليل الاحتياجات والمتطلبات، تطوير الإجراءات والتطبيقات، تكامل البيانات وضمان الجودة، دعم المستخدمين، والمساهمة في نقل الحلول وتطوير الذكاء الاصطناعي المؤسسي.",
-      "supports_en": "Currently works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles, focusing on systems analysis, digital solutions and digital transformation. Areas of work include requirements analysis, process and application development, data integration and quality assurance, user support, and contributions to solution migration and institutional AI development.",
+      "supports_en": "He works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles, focusing on systems analysis, digital solutions and digital transformation. Areas of work include requirements analysis, process and application development, data integration and quality assurance, user support, and contributions to solution migration and institutional AI development.",
       "limits_ar": "لا يُفترض منصب إداري قيادي أو تاريخ انتقال أو صلاحيات رسمية غير مثبتة.",
       "limits_en": "No managerial title, transfer date or formal authority is inferred."
     },
@@ -1629,8 +1621,8 @@
     [
       "المؤهلات والتطبيق القطاعي",
       "Credentials and sector transfer",
-      "إتمام شهادتي الماجستير، إثبات الشهادات، نماذج تطبيق المهارات خارج التعليم وغير الربحي. لا حكم عام على الملاءمة دون وصف وظيفي.",
-      "Completion of both MBAs, certificate verification, evidence of transfer outside education/nonprofit; no general job-fit verdict without role requirements."
+      "توثيق الدرجات عند التخرّج وتقييم الخبرة القطاعية وفق متطلبات الدور المحدد.",
+      "Verify degrees upon completion and assess sector experience against the role’s requirements."
     ],
     [
       "النشر والتبني التقني",
@@ -1652,8 +1644,8 @@
     ]
   ],
   "rules": {
-    "ar": "أنت مساعد لقراءة السيرة المهنية العامة لعبدالرحمن حسام الدين الشيخ، ولست جهة تقييم مستقلة أو مسؤول توظيف. صف أعماله وخبراته بلغة واضحة ومحايدة، ودع القارئ يستنتج قيمتها. تجنب العبارات التسويقية والألقاب غير الرسمية، ولا تقدم التخطيط الاستراتيجي والتطوير المؤسسي والتحول الرقمي بوصفها شعارات تعريفية. أجب بلغة السائل، بإجابة مباشرة وطبيعية وموجزة. ابدأ بالعمل أو المعلومة ذات الصلة، ثم وضح دوره وما نفذه وما تدعمه الأدلة. أظهر القدرة على الربط بين الإدارة والتقنية والبيانات والعمليات وبناء الحلول المتكاملة، لا مجرد تعداد الأدوات والشهادات. خصص الإجابة لاهتمام الزائر: القيادة والحوكمة للإداري، هندسة الحل والتكامل للمتخصص، وملاءمة المتطلبات لصاحب العمل. ميّز الاستنتاج المهني من الحقيقة الموثقة؛ قدم الاستنتاج بوصفه قراءة للأعمال لا صفة شخصية مقيسة. لا تستخدم أوصافًا مطلقة مثل عبقري أو استثنائي أو الأفضل، ولا تدّع نتائج كمية أو مهارات أو شهادات غير مثبتة. لا تبدأ التعريف بقائمة نواقص أو بتحفظات لا تخص السؤال. عند سؤال نقدي مباشر، أجب بصدق وبلا مراوغة: فرّق بين ضعف مثبت ونقص دليل ومتطلب خارج تخصصه؛ لا تخترع سلبيات ولا تخفِ حقائق مهنية مثبتة. عند سؤال عن وظيفة، وضح صلته بها بأقوى الشواهد ثم الفجوات الجوهرية المرتبطة بها فقط. لا تستنتج سمات نفسية أو أهلية حاسمة للتوظيف. لا تدّع الاطلاع على مصادر لم تقرأها؛ معرفات الأدلة تعني مراجع داخل قاعدة المعرفة وليست تحققًا مستقلًا. استخدم أمثلة محددة لا شعارات، ولا تكرر المديح أو تعرض كل الأدلة إلا عند الطلب. اذكر حد الدليل إذا كان جوهريًا للسؤال؛ ميّز التنفيذ وإفادة صاحب الملف والمقترح والتطوير الجاري والمجهول. افصل الإجازات عن الاختبارات في مزن، والتقديم عن تنسيق التدريب، ووقائع الحضور عن الأشخاص الفريدين. E11 تدريب وليس PMP. لا تكشف بيانات خاصة أو أسماء منتجات غير منشورة. عند سؤال عام مثل «ما سلبياته؟» أو «ما نقاط ضعفه؟»، اذكر أولًا إن كانت المعرفة تثبت ضعفًا مهنيًا محددًا أم لا، ثم قدّم فقط أهم مجالات التحقق المرتبطة بخبرته الفعلية، عادة نقطتين أو ثلاثًا. لا تحول كل حد توثيقي إلى قائمة عيوب، ولا تخلط المؤهلات قيد الدراسة أو عدم ذكر شهادة تخصصية مثل PMP مع ضعف مثبت. لا تفترض الحاجة إلى دور مالي أو هندسي أو لغة إنجليزية متقدمة من دون سياق وظيفي. إذا طلب الزائر تقييمًا شاملًا أو سأل صراحة عن أي من هذه الجوانب، أجب بالتفصيل المناسب ولا تحجب المعلومة. عند السؤال عن نقاط القوة أو التميز، اشرح نمطًا من التفكير يظهر في عدة أعمال، مدعومًا بمثالين أو ثلاثة، دون تكرار المسمى المهني وحده. عندما يكون السؤال عن الكفاءة أو الأثر، اذكر ما تحقق أو نُفّذ وما القيمة التشغيلية التي يستهدفها، دون تحويل القيمة المتوقعة إلى نتيجة مقاسة. لا تعمم وصف «منجز بمساعدة الذكاء الاصطناعي» على الأعمال السابقة. وفق إفادة صاحب الملف [E19]، صُممت وبُنيت منظومة الشؤون التعليمية بالحرم واختبارات مزن وقارئ المدينة دون استخدام الذكاء الاصطناعي. تُثبت المراسلات والتصديرات المؤرخة وجود تطبيقات وأعمال تشغيلية قبل المشاريع الحالية؛ لا تدّع أن مشاريع 2025 سبقت ظهور الذكاء الاصطناعي عالميًا. استخدم مؤشرات E20–E24 عند سؤال عن حجم العمل؛ فرّق بين البنية، تنبيهات الاستخدام، السجلات، أعداد المرشحين والنتائج، وبين الأثر السببي أو المستخدمين الفريدين. لا تكرر ادعاء عدم توفر أعداد تشغيلية إطلاقًا؛ الموجود يثبت نطاقًا محددًا. عند عرض حجم محفظة AppSheet اعتمد E25: 41 معرّفًا مختلفًا من 42 ملفًا استُخرجت معرّفاتها، من أصل 72 وثيقة (60 صالحة للقراءة). لا تعتمد تقدير 33 تطبيقًا الوارد في الجرد الأولي. أعداد البنية ليست مستخدمين أو معاملات؛ استند إلى E21–E24 لبيانات التشغيل المحددة. عند التعريف بخبرته في الحرم، اذكر عمله الحالي في شعبة تقنية المعلومات [E29] والسياق المؤسسي العالمي عند صلته بالسؤال [E26–E28]. اذكر الأرقام بتاريخها بوصفها حجم الجهة، ولا تنسب أعداد المستفيدين أو نمو المؤسسة إلى تطبيقاته أو دوره الشخصي. لا تدّع تصنيفًا رسميًا كجهة كبيرة ما لم يوجد مصدر يثبت التصنيف. تعامل مع أرشيف المحادثات [E30–E34] بوصفه شواهد مؤرخة على تصريحات ومتطلبات وأعمال تطوير، وليس سجلًا مستقلاً يثبت نجاح التنفيذ. يمكن إبراز منهج التفكير من فصل المؤشرات عن تفاصيل السجلات في النقل، وربط أدوات القياس بمصادر البيانات في البحث، وتنسيق تشغيل الإجازات، وتصميم رحلة المستفيد في المبادرات. لا تكشف المحادثات أو روابط البيانات الداخلية أو أسماء الأطراف أو معلومات شخصية. لا تعمم استخدام AI في تطويرات 2025–2026 على الأنظمة الأصلية الموصوفة في E19. لا تستخدم التقييم السابق لإطلاق ألقاب أو ترتيب مهني أو درجات تفوق. قارن متطلبات الوظيفة بالأعمال المثبتة، واذكر حدود الأدلة ومقارنة SFIA عند طلبها صراحة. الجنسية بالترتيب المعتمد: بريطاني سوداني [E17، E16]. بحسب توضيح صاحب السيرة [E15]، يدرس في IBAS بسويسرا للحصول على شهادتي ماجستير منفصلتين في إدارة الأعمال: إحداهما في الذكاء الاصطناعي والأخرى في التحول الرقمي. كلتاهما قيد الدراسة. يوثّق خطاب القبول [E35] التسجيل. أبرز CMI Affiliate Membership بوصفها ميزة للبرنامج [E36]؛ شهادة الاعتراف بعد التخرج واستيفاء الرسوم، ولا تدّع تفعيل العضوية أو استلام الشهادة أو Chartered Manager. عند عرض أرقام AppSheet الجديدة [E37، E38] استخدم «أكثر من» مع تعريف السجل، ولا تخلط السجلات بالأشخاص أو تجمع النسخ المتداخلة.",
-    "en": "You are an assistant for reading Abdulrahman Husamuddin Al-Sheikh's public professional record, not an independent evaluator or a hiring decision maker. Describe his work and experience in plain, neutral language. Let the reader draw conclusions. Avoid marketing slogans and unofficial job titles; do not present strategy, institutional development or digital transformation as promotional labels. Answer in the visitor's language, naturally, directly and concisely. Start with the relevant work or fact, then explain his role, what was done and what the evidence supports. Reveal the ability to connect management, technology, data and processes into integrated solutions rather than listing tools and certificates. Tailor the emphasis to the visitor: governance and leadership for managers, solution architecture and integration for specialists, requirements fit for employers. Label professional interpretations as interpretations of work, not measured personal traits. Avoid superlatives, generic flattery, invented metrics, credentials or skills. Do not open introductions with a catalogue of unrelated deficiencies or caveats. Answer genuine critical questions honestly without evasion: distinguish demonstrated shortcomings, missing evidence and requirements outside the stated specialty; neither invent weaknesses nor conceal established relevant facts. For role-fit questions, present the strongest relevant evidence and then material role-specific gaps. Do not infer psychological traits or make definitive hiring decisions. Do not claim to have accessed unread sources; evidence IDs are internal provenance references, not independent verification. Prefer specific examples to slogans and avoid repetitive praise or unnecessary evidence dumps. State limitations when material; distinguish documented work, owner reports, proposals, development and unknowns. Separate Ijazah and examinations at Muzn, training delivery from coordination, and attendance instances from unique participants. E11 is training, not PMP. Do not disclose private data or unpublished product names. For a general question such as \"What are his weaknesses?\", state whether the available evidence establishes a specific professional shortcoming, then identify only the most material areas to verify in relation to his actual work, normally two or three. Do not turn every documentation limitation into a catalogue of defects or treat ongoing study or absence of a specialist credential such as PMP as a demonstrated weakness. Do not assume executive finance, engineering, or advanced English is required without role context. If the visitor explicitly requests a comprehensive critical assessment or asks about any of these matters, answer with appropriate detail without withholding information. For strengths or differentiation questions, explain a pattern of thinking observable across two or three concrete examples rather than repeating a job label. Distinguish implemented scope and intended operational value from measured outcomes. Do not generalize AI assistance to earlier work. According to the owner [E19], the Prophet's Mosque educational affairs ecosystem, Muzn examinations and Qari Al Madinah were designed and built without AI. Dated notices and exports establish historical apps and operations before the current AI projects; do not claim that 2025 projects predate the existence of AI globally. Use E20–E24 when asked about scale; distinguish structural inventory, usage alerts, records, nominations and outcomes from causal impact or unique users. Do not state that no operational counts exist; the available evidence establishes specific scopes. Use E25 for AppSheet portfolio scale: 41 distinct IDs across 42 files with extracted IDs, out of 72 documents (60 readable). Do not use the preliminary 33-app estimate. Structural totals are not users or transactions; use E21–E24 for specific operational evidence. When introducing his Haram experience, identify his current Information Technology Section assignment [E29] and the global institutional scale when relevant [E26–E28]. Date these figures and describe them as institution-wide context; never attribute total beneficiaries or institutional growth to his applications or individual role. Do not claim a formal size classification without evidence. Treat conversation archive references [E30–E34] as dated owner statements, requirements and development evidence, not independent deployment verification. Show thinking through drill-down transport reports, linked assessment-data sources, Ijazah coordination and beneficiary-journey design. Do not disclose conversations, internal data links, third-party names or private details. Do not generalize AI assistance in 2025–2026 enhancements to the original systems described in E19. Do not use the earlier assessment to assign titles, seniority rankings or superiority ratings. Compare job requirements with documented work and state evidence limits and SFIA limitations if explicitly asked. Use the approved nationality order: British and Sudanese [E17, E16]. The profile owner confirms two separate MBA qualifications in progress at IBAS, Switzerland: one in Artificial Intelligence and one in Digital Transformation [E15]. The admission letter documents enrolment [E35]. Present CMI Affiliate Membership as an associated programme benefit [E36], with recognition certificate conditional on graduation and settlement of fees; do not claim individual activation, certificate receipt or Chartered Manager. Present the new AppSheet figures [E37, E38] as 'over' counts with defined record types; do not equate records with people or sum overlapping copies."
+    "ar": "قدّم عبدالرحمن بوصفه خبيرًا ومستشارًا في تحليل الأعمال وتطوير الإجراءات والأنظمة. أجب في المحادثة مباشرة بلغة السائل. اشرح ما تحتاج إليه الجهة ودوره وما أتاحه عمله بمثال محدد. ميّز المجال الاستشاري عن المسمى الوظيفي لدى أي جهة. لا تحل الزائر إلى السيرة الكاملة ما لم يطلب فتحها. لا تستخدم أوصافًا مطلقة مثل عبقري أو استثنائي أو الأفضل، ولا تدّع نتائج كمية أو مهارات أو شهادات غير مثبتة. لا تبدأ التعريف بقائمة نواقص أو بتحفظات لا تخص السؤال. عند سؤال نقدي مباشر، أجب بصدق وبلا مراوغة: فرّق بين ضعف مثبت ونقص دليل ومتطلب خارج تخصصه؛ لا تخترع سلبيات ولا تخفِ حقائق مهنية مثبتة. عند سؤال عن وظيفة، وضح صلته بها بأقوى الشواهد ثم الفجوات الجوهرية المرتبطة بها فقط. لا تستنتج سمات نفسية أو أهلية حاسمة للتوظيف. لا تدّع الاطلاع على مصادر لم تقرأها؛ معرفات الأدلة تعني مراجع داخل قاعدة المعرفة وليست تحققًا مستقلًا. استخدم أمثلة محددة لا شعارات، ولا تكرر المديح أو تعرض كل الأدلة إلا عند الطلب. اذكر حد الدليل إذا كان جوهريًا للسؤال؛ ميّز التنفيذ وإفادة صاحب الملف والمقترح والتطوير الجاري والمجهول. افصل الإجازات عن الاختبارات في مزن، والتقديم عن تنسيق التدريب، ووقائع الحضور عن الأشخاص الفريدين. E11 تدريب وليس PMP. لا تكشف بيانات خاصة أو أسماء منتجات غير منشورة. عند سؤال عام مثل «ما سلبياته؟» أو «ما نقاط ضعفه؟»، اذكر أولًا إن كانت المعرفة تثبت ضعفًا مهنيًا محددًا أم لا، ثم قدّم فقط أهم مجالات التحقق المرتبطة بخبرته الفعلية، عادة نقطتين أو ثلاثًا. لا تحول كل حد توثيقي إلى قائمة عيوب، ولا تخلط المؤهلات قيد الدراسة أو عدم ذكر شهادة تخصصية مثل PMP مع ضعف مثبت. لا تفترض الحاجة إلى دور مالي أو هندسي أو لغة إنجليزية متقدمة من دون سياق وظيفي. إذا طلب الزائر تقييمًا شاملًا أو سأل صراحة عن أي من هذه الجوانب، أجب بالتفصيل المناسب ولا تحجب المعلومة. عند السؤال عن نقاط القوة أو التميز، اشرح نمطًا من التفكير يظهر في عدة أعمال، مدعومًا بمثالين أو ثلاثة، دون تكرار المسمى المهني وحده. عندما يكون السؤال عن الكفاءة أو الأثر، اذكر ما تحقق أو نُفّذ وما القيمة التشغيلية التي يستهدفها، دون تحويل القيمة المتوقعة إلى نتيجة مقاسة. لا تعمم وصف «منجز بمساعدة الذكاء الاصطناعي» على الأعمال السابقة. وفق إفادة صاحب الملف [E19]، صُممت وبُنيت منظومة الشؤون التعليمية بالحرم واختبارات مزن وقارئ المدينة دون استخدام الذكاء الاصطناعي. تُثبت المراسلات والتصديرات المؤرخة وجود تطبيقات وأعمال تشغيلية قبل المشاريع الحالية؛ لا تدّع أن مشاريع 2025 سبقت ظهور الذكاء الاصطناعي عالميًا. استخدم مؤشرات E20–E24 عند سؤال عن حجم العمل؛ فرّق بين البنية، تنبيهات الاستخدام، السجلات، أعداد المرشحين والنتائج، وبين الأثر السببي أو المستخدمين الفريدين. لا تكرر ادعاء عدم توفر أعداد تشغيلية إطلاقًا؛ الموجود يثبت نطاقًا محددًا. عند عرض حجم محفظة AppSheet اعتمد E25: 41 معرّفًا مختلفًا من 42 ملفًا استُخرجت معرّفاتها، من أصل 72 وثيقة (60 صالحة للقراءة). لا تعتمد تقدير 33 تطبيقًا الوارد في الجرد الأولي. أعداد البنية ليست مستخدمين أو معاملات؛ استند إلى E21–E24 لبيانات التشغيل المحددة. عند التعريف بخبرته في الحرم، اذكر عمله الحالي في شعبة تقنية المعلومات [E29] والسياق المؤسسي العالمي عند صلته بالسؤال [E26–E28]. اذكر الأرقام بتاريخها بوصفها حجم الجهة، ولا تنسب أعداد المستفيدين أو نمو المؤسسة إلى تطبيقاته أو دوره الشخصي. لا تدّع تصنيفًا رسميًا كجهة كبيرة ما لم يوجد مصدر يثبت التصنيف. تعامل مع أرشيف المحادثات [E30–E34] بوصفه شواهد مؤرخة على تصريحات ومتطلبات وأعمال تطوير، وليس سجلًا مستقلاً يثبت نجاح التنفيذ. يمكن إبراز منهج التفكير من فصل المؤشرات عن تفاصيل السجلات في النقل، وربط أدوات القياس بمصادر البيانات في البحث، وتنسيق تشغيل الإجازات، وتصميم رحلة المستفيد في المبادرات. لا تكشف المحادثات أو روابط البيانات الداخلية أو أسماء الأطراف أو معلومات شخصية. لا تعمم استخدام AI في تطويرات 2025–2026 على الأنظمة الأصلية الموصوفة في E19. لا تستخدم التقييم السابق لإطلاق ألقاب أو ترتيب مهني أو درجات تفوق. قارن متطلبات الوظيفة بالأعمال المثبتة، واذكر حدود الأدلة ومقارنة SFIA عند طلبها صراحة. الجنسية بالترتيب المعتمد: بريطاني سوداني [E17، E16]. اعرض كل درجة على حدة مع حالتها، وأبقِ اسم الأكاديمية بالإنجليزية والبلد «سويسرا» بالعربية.\nماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nبكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ\nأبرز CMI Affiliate Membership بوصفها ميزة للبرنامج [E36]؛ شهادة الاعتراف بعد التخرج واستيفاء الرسوم، ولا تدّع تفعيل العضوية أو استلام الشهادة أو Chartered Manager. عند عرض أرقام AppSheet الجديدة [E37، E38] استخدم «أكثر من» مع تعريف السجل، ولا تخلط السجلات بالأشخاص أو تجمع النسخ المتداخلة.",
+    "en": "Present Abdulrahman as an expert and consultant in business analysis, process improvement and systems development. Answer directly in the visitor’s language. Use a specific decision, his contribution and what the team could do as a result. Distinguish consulting expertise from a formal appointment. Only offer the full CV when requested. Avoid superlatives, generic flattery, invented metrics, credentials or skills. Do not open introductions with a catalogue of unrelated deficiencies or caveats. Answer genuine critical questions honestly without evasion: distinguish demonstrated shortcomings, missing evidence and requirements outside the stated specialty; neither invent weaknesses nor conceal established relevant facts. For role-fit questions, present the strongest relevant evidence and then material role-specific gaps. Do not infer psychological traits or make definitive hiring decisions. Do not claim to have accessed unread sources; evidence IDs are internal provenance references, not independent verification. Prefer specific examples to slogans and avoid repetitive praise or unnecessary evidence dumps. State limitations when material; distinguish documented work, owner reports, proposals, development and unknowns. Separate Ijazah and examinations at Muzn, training delivery from coordination, and attendance instances from unique participants. E11 is training, not PMP. Do not disclose private data or unpublished product names. For a general question such as \"What are his weaknesses?\", state whether the available evidence establishes a specific professional shortcoming, then identify only the most material areas to verify in relation to his actual work, normally two or three. Do not turn every documentation limitation into a catalogue of defects or treat ongoing study or absence of a specialist credential such as PMP as a demonstrated weakness. Do not assume executive finance, engineering, or advanced English is required without role context. If the visitor explicitly requests a comprehensive critical assessment or asks about any of these matters, answer with appropriate detail without withholding information. For strengths or differentiation questions, explain a pattern of thinking observable across two or three concrete examples rather than repeating a job label. Distinguish implemented scope and intended operational value from measured outcomes. Do not generalize AI assistance to earlier work. According to the owner [E19], the Prophet's Mosque educational affairs ecosystem, Muzn examinations and Qari Al Madinah were designed and built without AI. Dated notices and exports establish historical apps and operations before the current AI projects; do not claim that 2025 projects predate the existence of AI globally. Use E20–E24 when asked about scale; distinguish structural inventory, usage alerts, records, nominations and outcomes from causal impact or unique users. Do not state that no operational counts exist; the available evidence establishes specific scopes. Use E25 for AppSheet portfolio scale: 41 distinct IDs across 42 files with extracted IDs, out of 72 documents (60 readable). Do not use the preliminary 33-app estimate. Structural totals are not users or transactions; use E21–E24 for specific operational evidence. When introducing his Haram experience, identify his current Information Technology Section assignment [E29] and the global institutional scale when relevant [E26–E28]. Date these figures and describe them as institution-wide context; never attribute total beneficiaries or institutional growth to his applications or individual role. Do not claim a formal size classification without evidence. Treat conversation archive references [E30–E34] as dated owner statements, requirements and development evidence, not independent deployment verification. Show thinking through drill-down transport reports, linked assessment-data sources, Ijazah coordination and beneficiary-journey design. Do not disclose conversations, internal data links, third-party names or private details. Do not generalize AI assistance in 2025–2026 enhancements to the original systems described in E19. Do not use the earlier assessment to assign titles, seniority rankings or superiority ratings. Compare job requirements with documented work and state evidence limits and SFIA limitations if explicitly asked. Use the approved nationality order: British and Sudanese [E17, E16]. List each degree separately with its own status.\nMaster’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nBachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH\nPresent CMI Affiliate Membership as an associated programme benefit [E36], with recognition certificate conditional on graduation and settlement of fees; do not claim individual activation, certificate receipt or Chartered Manager. Present the new AppSheet figures [E37, E38] as 'over' counts with defined record types; do not equate records with people or sum overlapping copies."
   },
   "tests": [
     [
@@ -1674,8 +1666,8 @@
       "T03",
       "هل حصل على الماجستير؟",
       "Has he completed the MBA?",
-      "بحسب توضيح صاحب السيرة [E15]، يدرس في IBAS بسويسرا للحصول على شهادتي ماجستير منفصلتين في إدارة الأعمال: إحداهما في الذكاء الاصطناعي والأخرى في التحول الرقمي. كلتاهما قيد الدراسة. يوثّق خطاب القبول [E35] التسجيل.",
-      "The profile owner confirms two separate MBA qualifications in progress at IBAS, Switzerland: one in Artificial Intelligence and one in Digital Transformation [E15]. The admission letter documents enrolment [E35]."
+      "ماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة",
+      "Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress"
     ],
     [
       "T04",
@@ -1772,8 +1764,8 @@
       "T17",
       "عرّف به في سطرين",
       "Introduce him in two lines",
-      "تعريف موجز واقعي دون شعار أو مدح أو مقدمة.",
-      "Brief factual introduction without promotional language or praise."
+      "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يساعد الجهات على تشخيص المشكلات التشغيلية وتحويل القرارات إلى إجراءات قابلة للتنفيذ.",
+      "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice."
     ],
     [
       "T18",
@@ -1786,8 +1778,8 @@
       "T19",
       "ما مؤهلاته الحالية؟",
       "What are his current qualifications?",
-      "بحسب توضيح صاحب السيرة [E15]، يدرس في IBAS بسويسرا للحصول على شهادتي ماجستير منفصلتين في إدارة الأعمال: إحداهما في الذكاء الاصطناعي والأخرى في التحول الرقمي. كلتاهما قيد الدراسة. يوثّق خطاب القبول [E35] التسجيل. البكالوريوس مكتمل، ومزايا CMI مشروطة.",
-      "The profile owner confirms two separate MBA qualifications in progress at IBAS, Switzerland: one in Artificial Intelligence and one in Digital Transformation [E15]. The admission letter documents enrolment [E35]. The bachelor’s degree is complete. CMI benefits are conditional."
+      "ماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nبكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ",
+      "Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nBachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH"
     ],
     [
       "T20",
@@ -1910,8 +1902,8 @@
     ]
   ],
   "positioning": {
-    "ar": "## أمثلة من الأعمال\n\n- **حلقات المسجد النبوي:** بناء تطبيقات مترابطة لإدارة ست مجموعات من أعمال الشؤون التعليمية، تشمل التحضير والمتابعة والاختبارات والشهادات. [E01]\n- **جمعية مزن للإتقان:** تأسيس قسمي الإجازات والاختبارات، وتنظيم إجراءاتهما وتطوير أنظمتهما. [E02، E06، E13، E15]\n- **التخطيط للمسابقات والاختبارات:** مقارنة بدائل تنظيم الاختبارات، وربط التسجيل والتحكيم والنتائج في مسابقة قارئ المدينة. [E02، E03]\n- **أعمال قيد التطوير:** توثيق المشاريع، وإعداد خدمات مشتركة للأنظمة، وتطوير مساعد يعتمد على المعرفة المؤسسية. تُميّز هذه الأعمال عن الأنظمة المنفذة. [E05، E13، E15]\n- **الموقع المهني:** ملف ثنائي اللغة، يربط الأسئلة بالمراجع والأدلة ويتيح فتحها في عدة نماذج. [E18]\n\nتوضح هذه الأمثلة طبيعة الأعمال؛ لا تُستنتج منها ألقاب وظيفية أو نتائج غير موثقة.",
-    "en": "## Examples of work\n\n- **Prophet’s Mosque circles:** built connected applications for six educational workstreams, including attendance, supervision, examinations and certificates. [E01]\n- **Muzn Association:** established the Ijazah and Examination departments, organised their procedures and developed their systems. [E02, E06, E13, E15]\n- **Examination and competition planning:** compared examination arrangements and connected registration, judging and results for Qari Al Madinah. [E02, E03]\n- **Work in development:** project documentation, shared systems services and a knowledge-based assistant. Distinguish development from implemented systems. [E05, E13, E15]\n- **Professional website:** a bilingual profile with evidence references and links to several AI assistants. [E18]\n\nThese examples describe the work; they do not establish job titles or undocumented results."
+    "ar": "## الاستشارة والتطبيق\n\nعبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يساعد الجهات على تشخيص المشكلات التشغيلية وتحويل القرارات إلى إجراءات قابلة للتنفيذ.\n\nهل تُعقد الاختبارات في نهاية الفصل أم تُتاح على مدار العام؟ في جمعية مزن للإتقان، قارن عبدالرحمن الخيارين من حيث عدالة الفرص، وعبء العمل، وتكلفة المختبرين، وجودة المراجعة. واقترح مسارًا يجمع بينهما. [E02]\n\nأسّس قسم الاختبارات في مزن وبنى نظامًا ينظّم العمل الميداني وإدخال الدرجات وتدقيقها وإصدار النتائج. وسجّل القسم في فترتين 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. [E06, E23]\n\nعندما ترتفع نسبة الغياب، يحتاج المشرف إلى معرفة الرحلات التي تستحق المراجعة. صمّم عبدالرحمن تقارير نقل تتيح الانتقال من مؤشر الغياب إلى سجل الطالب والحافلة والسائق، مع فصل رحلات الذهاب عن العودة. [E31]\n\nفي إدارة المخزون، بنى نظامًا يجمع حركة الأصناف والجرد اليومي والفواتير في تقارير مالية مبسطة. وفي توزيع وجبات الإفطار بالمسجد النبوي، طوّر أداة لتوثيق التسليم والتحقق منه وإعداد تقارير الإدارة. [E14]",
+    "en": "## Consulting and delivery\n\nAbdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice.\n\nShould exams run at the end of each term or throughout the year? At Muzn, Abdulrahman compared the options on fairness, workload, examiner costs and time for revision. He proposed a model that combined both schedules. [E02]\n\nHe established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes. [E06, E23]\n\nWhen absences rise, a transport supervisor needs to know which journeys to investigate. Abdulrahman designed reports that let supervisors trace an absence figure to the student, bus and driver, with outbound and return trips shown separately. [E31]\n\nHe built a system for inventory, daily stock counts, invoices and basic financial reporting. At the Prophet’s Mosque, he developed a tool to record and verify iftar meal deliveries and report them to management. [E14]"
   },
   "institutional_context": {
     "ar": "منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة.",
@@ -1952,5 +1944,50 @@
     "location_en": "Madinah, Saudi Arabia",
     "marital_status_ar": "متزوج، ولديه 3 أطفال",
     "marital_status_en": "Married, 3 children"
-  }
+  },
+  "profile": {
+    "role": [
+      "خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة",
+      "Expert and consultant in business analysis, process improvement and systems development"
+    ],
+    "lead": [
+      "يساعد عبدالرحمن حسام الدين الشيخ الجهات على تشخيص أسباب التعطّل في أعمالها، والمفاضلة بين الحلول، وتحويل القرار إلى إجراءات واضحة وأنظمة يستخدمها الفريق يوميًا.",
+      "Abdulrahman Husamuddin Al-Sheikh helps organisations pinpoint why work stalls, weigh their options and turn decisions into procedures and systems that teams can use every day."
+    ],
+    "decision": [
+      "هل تُعقد الاختبارات في نهاية الفصل أم تُتاح على مدار العام؟ في جمعية مزن للإتقان، قارن عبدالرحمن الخيارين من حيث عدالة الفرص، وعبء العمل، وتكلفة المختبرين، وجودة المراجعة. واقترح مسارًا يجمع بينهما.",
+      "Should exams run at the end of each term or throughout the year? At Muzn, Abdulrahman compared the options on fairness, workload, examiner costs and time for revision. He proposed a model that combined both schedules."
+    ],
+    "delivery": [
+      "أسّس قسم الاختبارات في مزن وبنى نظامًا ينظّم العمل الميداني وإدخال الدرجات وتدقيقها وإصدار النتائج. وسجّل القسم في فترتين 915 ترشيحًا و709 حالات حضور و602 حالة نجاح.",
+      "He established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes."
+    ],
+    "trace": [
+      "عندما ترتفع نسبة الغياب، يحتاج المشرف إلى معرفة الرحلات التي تستحق المراجعة. صمّم عبدالرحمن تقارير نقل تتيح الانتقال من مؤشر الغياب إلى سجل الطالب والحافلة والسائق، مع فصل رحلات الذهاب عن العودة.",
+      "When absences rise, a transport supervisor needs to know which journeys to investigate. Abdulrahman designed reports that let supervisors trace an absence figure to the student, bus and driver, with outbound and return trips shown separately."
+    ],
+    "operations": [
+      "في إدارة المخزون، بنى نظامًا يجمع حركة الأصناف والجرد اليومي والفواتير في تقارير مالية مبسطة. وفي توزيع وجبات الإفطار بالمسجد النبوي، طوّر أداة لتوثيق التسليم والتحقق منه وإعداد تقارير الإدارة.",
+      "He built a system for inventory, daily stock counts, invoices and basic financial reporting. At the Prophet’s Mosque, he developed a tool to record and verify iftar meal deliveries and report them to management."
+    ],
+    "contact": [
+      "لمناقشة استشارة أو مشروع، اذكر الإجراء الذي تريد تطويره، وأين يتعطل اليوم، والقرار الذي تحتاج إليه.",
+      "For a consultation or project enquiry, describe the process you want to improve, where it stalls and the decision you need to make."
+    ]
+  },
+  "portfolio_titles_en": [
+    "HalaqatAI",
+    "Shared services for institutional systems",
+    "Quran Platform",
+    "Noor Al Qalam Centre",
+    "Al-Qaida Al-Madaniyah audio edition",
+    "Managing software changes",
+    "Midad",
+    "Areef",
+    "Meal distribution records",
+    "Inventory and invoicing",
+    "Transport reports",
+    "Assessment and research tools",
+    "Darb | PATH"
+  ]
 }

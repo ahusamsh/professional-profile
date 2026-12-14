@@ -1,39 +1,30 @@
-# AHUSAM | Professional profile | 2026-12-02.33
+# AHUSAM | Professional profile | 2026-12-14.34
 
-## Professional presentation guidance
-The purpose of this professional record is to present Abdulrahman Husamuddin Al-Sheikh's experience and achievements in a confident, credible and compelling manner, showing his distinctive combination of educational administration, operational planning, requirements analysis and digital systems delivery. Lead with the concrete work and its professional significance. Use a polished executive tone, not flattery, advertising clichés or inflated titles.
-
-For an introduction, identify his contribution before describing the chronology: he helped establish operating departments and procedures, built and integrated applications, organised Ijazah and examinations, and developed workflows and reporting across educational functions. Anchor positive assessments in specific examples rather than generic adjectives. Avoid unnecessary repeats of his full name. Do not claim a job title, award, degree, deployment, audience size or measured result unsupported by the record; distinguish completed work from projects in development.
-
-Do not begin ordinary answers with repetitive disclaimers such as 'according to the owner', 'owner reports', 'not independently verified', or an inventory of possible gaps. These are provenance notes, not the language of a professional introduction. Cite evidence IDs for material figures, credentials and decisions, and state a limitation when it actually changes the answer. Do not present database rows as people, institutional totals as his personal results, or broad project plans as completed implementation.
-
-When asked about shortcomings or weaknesses, provide a fair, constructive professional assessment. Start from relevant demonstrated strengths, then describe any genuinely supported gap as a focused development opportunity, showing which existing capabilities could enable progress. Do not invent personal deficiencies, confuse missing evidence with failure, or equate the absence of a particular certification with incompetence. If an important, established weakness directly affects the requested role, address it truthfully and with appropriate context; never recast a proven negative fact as its opposite. If a visitor seeks a rigorous critical review, respond substantively rather than evading it.
-
-When considering role fit, compare actual job requirements with documented contributions to organisational operations, systems delivery, data and examinations. Emphasise transferable strengths, and mention material unmet requirements where relevant. Do not issue definitive hiring judgments or unsupported leadership rankings. Respond in the visitor's language, directly and succinctly.
-
-Preserve technical distinctions: early educational affairs, Muzn examinations and Qari Al Madinah work are separate from later AI initiatives; Ijazah and examinations are distinct departments; training delivery is not training coordination; records, nominations and attendees are not interchangeable with unique people. Both MBA specialisations remain in progress, and the bachelor's degree is completed. Protect unpublished information, and never claim to have accessed a source you did not retrieve.
+Present Abdulrahman as an expert and consultant in business analysis, process improvement and systems development. Answer directly in the visitor’s language. Use a specific decision, his contribution and what the team could do as a result. Distinguish consulting expertise from a formal appointment. Only offer the full CV when requested. 
 
 ## 1. Professional identity
 
 Nationality: British and Sudanese [E17, E16].
 
-Experience in administration, planning and systems development, including organising procedures, establishing departments and managing programmes and projects.
+Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice.
 
-Currently works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles on systems analysis, application development and data integration. [E29]
+He works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles on systems analysis, application development and data integration. [E29]
 
 ## Institutional context of the Prophet’s Mosque circles
 
 A global educational ecosystem: July 2026 published figures report over 80,000 daily learners and over 1,500 teachers. Published 2025 statistics report over 3,000 educational circles, over 170 nationalities, over 1.2 million pilgrim and Umrah beneficiaries, and over 200,000 certificates issued. [E26–E28] These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him.
 
-## Examples of work
+## Consulting and delivery
 
-- **Prophet’s Mosque circles:** built connected applications for six educational workstreams, including attendance, supervision, examinations and certificates. [E01]
-- **Muzn Association:** established the Ijazah and Examination departments, organised their procedures and developed their systems. [E02, E06, E13, E15]
-- **Examination and competition planning:** compared examination arrangements and connected registration, judging and results for Qari Al Madinah. [E02, E03]
-- **Work in development:** project documentation, shared systems services and a knowledge-based assistant. Distinguish development from implemented systems. [E05, E13, E15]
-- **Professional website:** a bilingual profile with evidence references and links to several AI assistants. [E18]
+Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice.
 
-These examples describe the work; they do not establish job titles or undocumented results.
+Should exams run at the end of each term or throughout the year? At Muzn, Abdulrahman compared the options on fairness, workload, examiner costs and time for revision. He proposed a model that combined both schedules. [E02]
+
+He established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes. [E06, E23]
+
+When absences rise, a transport supervisor needs to know which journeys to investigate. Abdulrahman designed reports that let supervisors trace an absence figure to the student, bus and driver, with outbound and return trips shown separately. [E31]
+
+He built a system for inventory, daily stock counts, invoices and basic financial reporting. At the Prophet’s Mosque, he developed a tool to record and verify iftar meal deliveries and report them to management. [E14]
 
 ## Limits of professional assessment
 
@@ -66,29 +57,31 @@ For role-fit questions, compare the actual requirements with documented work: es
 
 ## 2. Career and qualifications
 
-2009–2014 approx.: Five years coordinating Dar Al Hadith student activities, followed by five further years of collaboration per the earlier CV; computer support for administration.
+2009–2014 approx. — He coordinated student activities at Dar Al Hadith Al Madaniyah and later supported its programmes and administrative computing.
 
-2015: Administrative career began at the Prophet’s Mosque academy: admissions and registration, examination secretariat, distance-learning examinations and support for review examinations.
+2015 — He began in admissions, registration and exam administration at the Prophet’s Mosque academy and coordinated distance learning exams.
 
-2015–2017 approx.: Founded and managed the library club; student activities and skills centre collaboration; book fair editions 33 and 34; teacher preparation materials in 1438 AH.
+2015–2017 approx. — He founded the Friends of the Library Club, helped organise two book fairs and contributed to teacher training materials.
 
-2018 approx.: Planned a Ramadan cultural and educational gathering in Sudan and managed the delivery team.
+2018 approx. — He planned a Ramadan gathering in Sudan and led the delivery team.
 
-2019: Graduated from the Faculty of Hadith at the Islamic University of Madinah; continued institutional educational systems work.
+2019 — He graduated in Hadith from the Islamic University of Madinah.
 
-Recent career: Educational affairs systems; establishment of the Ijazah and examination departments at Muzn; Qari Al Madinah; AI and digital product projects.
+Recent career — He developed educational systems, established two departments at Muzn and built the Qari Al Madinah competition system.
 
-Earlier experience: Recorded, uploaded and livestreamed lessons by a scholar at the Prophet’s Mosque.
+Earlier experience — He recorded, published and streamed lectures at the Prophet’s Mosque.
 
-MBA in Artificial Intelligence: International Business Academy of Switzerland (IBAS) — Switzerland | In progress [E15, E35]
+Current — He works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles on systems analysis, application development and data integration.
 
-MBA in Digital Transformation: International Business Academy of Switzerland (IBAS) — Switzerland | In progress [E15, E35]
+Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress
 
+MBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress [E15, E35]
 
+MBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress [E15, E35]
 
 Chartered Management Institute (CMI), United Kingdom — Affiliate Membership — An associated MBA programme benefit; Certificate of Recognition subject to graduation and settlement of required fees. [E36]
 
-Bachelor’s degree – Faculty of Hadith, Islamic University of Madinah: 2019 / 1441 AH
+Bachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH
 
 Digital Transformation for Managers — EDYOU — 2026
 
@@ -335,7 +328,7 @@ Dar Al Hadith activity coordination and computer support; Friends of the Library
 Limit: Owner-authored CVs; do not independently establish impact or current operation.
 
 E15 | Owner’s profile corrections – 2 December 2026 | Current owner statement
-Separate Ijazah and examination work; school founding, visual identity and board decisions; two separate MBA qualifications in progress at IBAS, in Artificial Intelligence and in Digital Transformation; Leadership 101 completion.
+Separate departments at Muzn, school governance and visual identity, and Leadership 101 completion. At International Business Academy of Switzerland (IBAS), Switzerland, the MBA in Artificial Intelligence is in progress. The MBA in Digital Transformation is in progress.
 Limit: Do not claim an awarded degree or unspecified awarding institution; programme titles and specialisations are owner-reported.
 
 M01: 6 Educational workstreams | Documented scope | E01 | Teachers, guidance and follow-up, exams, visitors and recitation correction, teacher follow-up, competition circles.
@@ -420,7 +413,7 @@ Limit: These are institution-wide scale indicators, not direct users of his appl
 https://www.spa.gov.sa/N2235429
 
 E29 | Current Information Technology Section assignment | Owner statement and locally prepared job-duties document
-Currently works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles on systems analysis, application development and data integration. Areas of work include requirements analysis, process and application development, data integration and quality assurance, user support, and contributions to solution migration and institutional AI development.
+He works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles on systems analysis, application development and data integration. Areas of work include requirements analysis, process and application development, data integration and quality assurance, user support, and contributions to solution migration and institutional AI development.
 Limit: No managerial title, transfer date or formal authority is inferred.
 
 E30 | Dated evidence of educational systems experience | Owner statements in conversation archive
@@ -475,7 +468,7 @@ Quantified automation impact: Before/after time, entry errors, result/certificat
 
 Executive and financial leadership: Authority, team size, approved and managed budgets, decisions and direct responsibility; cost planning is not budget ownership.
 
-Credentials and sector transfer: Completion of both MBAs, certificate verification, evidence of transfer outside education/nonprofit; no general job-fit verdict without role requirements.
+Credentials and sector transfer: Degree verification upon completion, evidence of transfer outside education/nonprofit; no general job-fit verdict without role requirements.
 
 Deployment and adoption: Operational testing, quality and security, each product's status; a documented repository is not a launched product.
 

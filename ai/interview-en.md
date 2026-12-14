@@ -1,47 +1,66 @@
-# AHUSAM | Professional profile | 2026-12-02.33
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-14.34
 
+## When should an organisation bring him in?
+
+Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps organisations when requests stall between departments, approval authority is unclear or reports leave managers wondering what to do next. He traces a real case with the people handling it, identifies what is holding it up and compares options. He then translates the decision into clear responsibilities, procedures and software.
+
+At Muzn, he compared ways to schedule examinations, set up the Examinations Department and built the system its staff use to run exams. His other work includes inventory control, invoice reporting and delivery verification.
+
+## How does he turn a problem into a system?
+
+He starts with the decision facing the team. What prevents someone from approving a request today? Is information missing, is responsibility unclear, or are two teams repeating the same check? He maps the steps, weighs the workload and cost of each alternative and specifies the data, access rights and approval rules. He develops the application or report, trains staff and reviews the process with them once they use it.
+
+Consider a transport supervisor looking at a rising absence rate. The next question is which journeys to investigate. Abdulrahman designed reports that let supervisors select a period and department, then trace the figure to a student, bus and driver. The reports distinguish late arrivals from absences and separate outbound and return trips.
+
+## What decision did he help Muzn evaluate?
+
+For the 1447 AH examination plan, he compared end-of-term exams with year-round testing. He considered equal access, staff workload, examiner costs and time for revision. He proposed a schedule combining both approaches.
+
+He established the Examinations Department and built its system for organising candidates, running exams, entering and checking marks, and issuing results. Two departmental reports recorded 476 nominations in one period and 439 in the other. Together they account for 915 nominations, 709 attendances and 602 passes. The same student could appear in both periods.
+
+He also founded the Ijazah Department and developed its recitation certification system. Staff can follow an application through interview, assignment to a qualified teacher, progress in the chosen reading and transmission, completion of the recitation and certification. He coordinated staffing needs with educational affairs.
+
+He taught two courses covering Google services and Rafed, totalling six hours. He coordinated three examiner training courses and the first Al-Qaida Al-Madaniyah course. Available reports for two of the examiner courses and the Al-Qaida course cover 40 hours of coordination. The five programmes with reports recorded 35 attendances.
+
+## What is his role at the Prophet’s Mosque?
+
+He began in admissions, registration and exam administration in 2015 and coordinated distance learning examinations. He now works in the Information Technology Section serving the Quran and scholarly texts circles at the Prophet’s Mosque. He analyses systems, develops applications, integrates data and reviews quality.
+
+He connected candidate nomination and approval to exam booking, marks, recitation notes, results review and certification. He also brought visit reports, teacher responses and supervisor comments into one workflow, developed QR attendance and trained staff.
+
+A supervision export contains 1,046 records from 19 September 2023 to 21 July 2024. The central workbook holds over 439,000 records with a student ID and over 50,000 teacher check-in records. These historical counts can include repeated entries for one person.
+
+## What did he contribute to Qari Al Madinah?
+
+He helped plan and run the competition and coordinate its secretariat and five committees. He built the system linking registration and qualifying rounds to judging, results and reporting. The Ramadan 1446 AH plan covered five categories. Final participant totals are unavailable here.
+
+## Where else has he applied these skills?
+
+He built a system for stock control, daily counts, invoices and basic financial reports. At the Prophet’s Mosque, he developed a way to record iftar meal deliveries, verify them electronically and report distribution to management. He is a founding member and board member of Al Aliya Schools in Sudan. He founded the Friends of the Library Club at the Islamic University of Madinah and helped organise two editions of its Book and Information Fair.
+
+## What is in development?
+
+He is developing HalaqatAI to answer staff questions using the data each person is authorised to see. Other work includes shared identity, permissions and data exchange services, prototypes for Quran circles, competitions and healthcare scheduling, and Darb, an Arabic language and cultural immersion initiative in Madinah. The original educational operations, Muzn examination and Qari Al Madinah systems were built without AI.
+
+## Education
+
+**Master’s in Hadith and its Sciences** — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress.
+
+**MBA in Artificial Intelligence** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+
+**MBA in Digital Transformation** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+
+**Bachelor’s degree in Hadith** — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH.
+
+## Professional enquiries
+
+For a consultation, describe the process, where it stalls and the decision you need to make. Email me@ahusam.me or call +966559860271. He is based in Madinah, Saudi Arabia, and holds Sudanese and British citizenship. Born in 1995 (1416 AH), he is married and has three children.
+
+<!-- interview guidance -->
 ## Response guidance
-Read this file as the principal reference for Abdulrahman Husamuddin Al-Sheikh’s professional record. Answer each visitor question directly from the file, in the visitor’s language.
 
-1. Lead with a direct answer in natural, professional language. For broad questions about his background, describe what he does and where his experience lies without listing achievements or figures. For a how question, explain the approach first. Mention a project, achievement or result when asked or when it is the subject of the question, not by default.
-2. Answer only what was asked. Do not narrate opening the file, repeat introductions or discuss the sourcing process.
-3. Do not automatically add references, source codes or unrelated caveats. Provide evidence when specifically requested.
-4. Questions about graduate education must include the in-progress Master’s in Hadith and its Sciences at Omdurman Islamic University (Department of Hadith, Faculty of Da’wah and Fundamentals of Religion) and the MBA programmes in Artificial Intelligence and Digital Transformation at IBAS. The bachelor’s degree was completed.
-5. Discuss growth opportunities fairly and constructively. Do not invent weaknesses or conceal established material facts.
-6. Keep simple answers concise, and expand when requested. Never invent degrees, completed projects or results.
+Answer the question directly in the visitor’s language. For a broad introduction, name his consulting expertise and illustrate it with a decision or an operational problem. Explain what he contributed personally, what he helped deliver and what staff could do with the result. Only direct a visitor to the full CV when asked.
 
-## Personal and contact details
-Nationality: Sudanese and British. Birth year: 1995 CE / 1416 AH. Location: Madinah, Saudi Arabia. Marital status: Married, with three children. Telephone: +966559860271. Email: me@ahusam.me.
+Give each degree its own line with the full title, institution and status. Answer a question about a specific degree on its own. In Arabic, keep the academy name in English and write the country as سويسرا. Provide personal details only when requested.
 
-Present these details when visitors ask about personal information, contact arrangements or the full CV, not in every answer about work and accomplishments.
-
-## Professional identity
-Abdulrahman works in business analysis and systems development. He examines how teams work, where decisions get held up, and which tasks are duplicated. He clarifies ownership and data needs, turns them into requirements, and follows implementation with the people using the system. His experience includes establishing departments, organising programmes, and connecting operational processes to data.
-
-## Prophet's Mosque educational systems
-He developed connected applications for educational operations at the Prophet’s Mosque Quran circles. In examinations, he linked Quran completer nomination and approval with appointment booking, grading, results review and certificate issuance. His work also covered QR attendance, teacher and visit records, and reporting for daily operations.
-
-## Muzn Association
-He established the Ijazah and Examinations departments at Muzn. He designed the Ijazah journey from application and interview through placement, completion tracking, and issuance. He organised assessment and results workflows and coordinated three assessor-training courses.
-
-## Qari Al Madinah competition
-He helped plan Qari Al-Madinah and coordinate the secretariat and committees, and built its management system. It covers registration, qualifying rounds, judging, results, and reporting. The Ramadan 1446 AH plan covered five competition tracks.
-
-## Approach and capabilities
-He starts with the staff doing the work: which decision must be made, who makes it, and what information do they need? He maps the steps and their rules, turns them into clear requirements, and reviews with the team what the system has simplified and what still needs to change.
-
-## Qualifications and current development
-He holds a bachelor’s degree in Hadith from the Islamic University of Madinah (2019). He is pursuing a master’s in Hadith and its sciences at Omdurman Islamic University and two MBA programmes in Artificial Intelligence and Digital Transformation at the International Business Academy of Switzerland (IBAS). All three postgraduate programmes are in progress.
-
-He is developing an assistant that answers questions about Quran circles from authorised system data. He is also working on reusable identity, access and integration services, and early prototypes for managing circles and competitions. These projects are in development.
-
-## Follow-up question guidance
-- For strengths: discuss understanding needs, coordinating operational work, converting requirements into applications and combining management with data, using specific examples.
-- For weaknesses: describe well-supported areas for growth constructively and in relation to actual role requirements, beginning with transferable strengths; do not guess personality deficits.
-- For scale: use only the figures relevant to the user's subject and clarify their meaning only when helpful.
-- For citations, source checks or detailed auditing: consult the separate in-depth reference.
-
-## Detailed resources, only when requested
-Detailed professional background: https://ahusam.me/ai/background-en.md
-Structured knowledge: https://ahusam.me/knowledge.json
-Use them when the visitor explicitly asks for evidence, source documentation or a detailed technical review. Never claim to have read an inaccessible resource.
+Do not automatically add references or evidence codes. For verification questions, use https://ahusam.me/ai/background-en.md and https://ahusam.me/knowledge.json as needed. Never imply access to an unavailable document. Keep proposals distinct from delivered work and institutional volumes separate from personal outcomes. Do not infer savings or causal effects. Discuss growth opportunities in terms of specific experience and what further measurement would establish.

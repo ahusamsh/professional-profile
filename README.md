@@ -1,6 +1,6 @@
 # AHUSAM
 
-Bilingual executive profile and evidence catalogue for Abdulrahman Husamuddin Al-Sheikh. The published site is served from this repository on GitHub Pages at https://ahusam.me.
+Bilingual consulting profile and evidence catalogue for Abdulrahman Husamuddin Al-Sheikh. The published site is served from this repository on GitHub Pages at https://ahusam.me.
 
 ## Build and verify
 
@@ -16,7 +16,7 @@ Commit the generated HTML with its sources. The home page and detailed record ar
 ## Content
 
 - `knowledge.json` contains bilingual cases, qualifications, source descriptions, indicators and their limits.
-- `scripts/experience.json` contains the bilingual career record. The build script supplies the executive selection and generates the four profile pages and four knowledge-reference pages.
+- `scripts/experience.json` contains the bilingual career record. The build script generates the detailed CV, reference pages, text bundle and professional-advisor package. It runs `scripts/build_chat.py` for both home pages. Chat answers are selected locally by `assets/chat-shell.js`.
 - `connect.txt`, the language-specific Markdown briefs, the complete text bundle and the professional-advisor reference are public interview entry points. Update them together when evidence changes. Keep private records outside the repository.
-- `ai/manifest.json` maps claims and indicators to evidence. `ai/evaluation.json` contains expected behaviour for interview questions. The consistency check validates structure. Model responses depend on the external provider.
+- `ai/manifest.json` maps claims and indicators to evidence. `ai/evaluation.json` contains expected behaviour for interview questions. The checks validate structure and exercise the local question matcher in both languages. Model responses depend on the external provider.
 - The Arabic typography uses locally hosted subsets of Noto Sans Arabic. See `assets/font-license.txt`.

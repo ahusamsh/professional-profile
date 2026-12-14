@@ -1,223 +1,142 @@
+"""Build both chat pages from the public profile and its evidence catalogue."""
 from pathlib import Path
 from html import escape
-import json,re
+import json
 
-root=Path(__file__).resolve().parent.parent
-k=json.loads((root/'knowledge.json').read_text(encoding='utf-8'))
-email='me@ahusam.me'
-person=k['public_contact']
-def h(x): return escape(str(x), quote=True)
-def professional_copy(text):
-    text=str(text).strip()
-    text=text.replace('وفق السيرة السابقة', '').replace('بحسب السيرة السابقة','')
-    text=text.replace('according to the prior CV','').replace('according to the earlier CV','')
-    # The public narrative speaks directly about work. Source qualification is
-    # retained in knowledge.json and AI references, not repeated on every card.
-    for phrase in ('وفق إفادة صاحب الملف','بحسب إفادة صاحب الملف',
-                   'بحسب قوله','وفق السيرة السابقة','حسب إفادة صاحب الملف',
-                   'إفادة صاحب الملف','وفق ما ذكره صاحب الملف'):
-        text=text.replace(phrase,'')
-    for phrase in ('according to the owner','according to the profile owner',
-                   'according to the earlier profile','per the earlier CV',
-                   'owner-reported'):
-        text=text.replace(phrase,'')
-    text=text.replace('؛ ؛','؛ ').replace(', ;', ';').replace('؛  ؛','؛ ')
+root = Path(__file__).resolve().parent.parent
+k = json.loads((root / 'knowledge.json').read_text(encoding='utf-8'))
+graph = json.loads((root / 'ai/manifest.json').read_text(encoding='utf-8'))['graph']
+email = 'me@ahusam.me'
+person = k['public_contact']
+profile = k['profile']
 
-    return ' '.join(text.split()).strip('؛،, .')
+def h(x):
+    return escape(str(x), quote=True)
 
-def metric_copy(metric,lang):
-    overrides={
-      'M03':('قسم الإجازات وقسم الاختبارات في جمعية مزن.', 'The Ijazah and Examination departments at Muzn.'),
-      'M04':('ثلاث دورات لإعداد المختبرين، منها دورتان تتوافر تقارير تفصيلية عنهما.', 'Three examiner-preparation courses, with detailed reports available for two.'),
-      'M05':('خمسة فروع ضمن خطة مسابقة قارئ المدينة.', 'Five categories included in the Qari Al Madinah competition plan.'),
-      'M08':('تقريران مفصلان من دورات إعداد المختبرين.', 'Detailed reports for two examiner-preparation courses.')}
-    if metric['id'] in overrides:
-        return overrides[metric['id']][0 if lang=='ar' else 1]
-    return professional_copy(metric['note_'+lang])
-
-def ev(i):
-    row=k['cases'][i]
-    return list(dict.fromkeys(re.findall(r'E\d{2}',row[13]+' '+row[11])))[:6]
-topics=[
- ('about',0,'المسار المهني','مجالات الخبرة وطريقة العمل','Professional journey','Areas of experience and approach','نبذة تعريف شخص سيرة مهنية خبرة','who career profile biography',[],[], 'about'),
- ('personal',0,'البيانات الأساسية','الجنسية والميلاد والتواصل والموقع','Personal details','Nationality, date of birth and contact details','الجنسية الميلاد تاريخ ميلاد الجوال الهاتف العنوان الحالة الاجتماعية المدينة','nationality birth date telephone address married personal details',[],[], 'personal'),
- ('haram',1,'كيف بنى منظومة الشؤون التعليمية؟','الحرم وحلقات القرآن والأنظمة','What did he build for Quran circles?','Educational affairs and operational systems','حرم حلقات معلمين شؤون تعليمية جوجل بيانات اتمتة','mosque circles teachers educational apps systems',[0,3],[], ''),
- ('muzn',1,'ماذا أسّس في جمعية مزن؟','الإجازات والاختبارات والتدريب','What did he establish at Muzn?','Ijazah, examinations and training','مزن اجازات اختبارات مختبرين رافد تأسيس','muzn ijazah exam department training',[1,7,6],[], ''),
- ('qari',1,'ماذا أنجز في قارئ المدينة؟','التخطيط والتسجيل والتحكيم والنتائج','What did he do for Qari Al Madinah?','Planning, judging and results','قارئ المدينة مسابقة تحكيم تسجيل نتائج','qari madinah competition judging results',[2],[], ''),
- ('methods',1,'كيف يحوّل الاحتياج إلى نظام؟','من تحليل العمل إلى تشغيل التطبيقات','How does he turn needs into systems?','From requirements to operational tools','طريقة تحليل متطلبات بيانات الاجراءات تحسين','requirements processes analysis workflow systems',[0,3,7],[], ''),
- ('education',2,'ما مؤهلاته العلمية؟','الدراسات الحالية والشهادة المكتملة','What are his qualifications?','Current study and completed degrees','ماجستير بكالوريوس شهادة دراسة جامعة تخصص','mba bachelor degree qualification education',[],[], 'education'),
- ('numbers',2,'ما حجم الأنظمة والأعمال التي أنجزها؟','نماذج من حجم الأعمال والبرامج','What is the scale of his systems and work?','Examples of projects and programme scale','ارقام احصائيات مؤشرات عدد دورات نتائج','numbers metrics indicators evidence statistics',[],[2,3,4,7],'numbers'),
- ('initiatives',2,'ما مشاريعه الجاري تطويرها؟','أعمال في مراحل التطوير','Which initiatives are in development?','Projects in development','مشاريع مبادرات ذكاء اصطناعي halaqatai منصة حجا','initiatives products in development halaqatai',[],[], 'initiatives'),
- ('other',2,'ما أعماله وخبراته الأخرى؟','المدارس والمبادرات والمشروعات السابقة','What other work has he done?','Earlier work and activities','مدارس السودان نادي مكتبة معرض افطار مخزون','schools sudan library inventory activities',[4,5,8,9,10,11,12],[], ''),
- ('contact',2,'كيف يمكن التواصل معه؟','الهاتف والبريد والموقع','How can I contact him?','Phone, email and location','تواصل بريد ايميل اتصال','contact email reach',[],[], 'contact')
-]
-ui={
-'ar':{
-'group':['البداية','أعمال أساسية','المؤهلات والمشاريع'],
-'brand':'ملف مهني تفاعلي','new':'بدء محادثة','record':'السيرة التفصيلية','contact':'التواصل','lang':'English','meta':'خبرات في الإدارة وتطوير الأنظمة','mode':'استكشف المسار المهني','assistant':'الملف المهني','visitor':'','status':'خلاصة','prompt':'اسأل عن الخبرات أو المشروعات…','send':'أرسل','note':'','also':'تابع الاستكشاف','sources':'الخبرات والأعمال','full':'فتح المرجع الكامل','email':'التواصل','menu':'قائمة المحادثات','close':'إغلاق القائمة','evidence':'اطّلع على الأدلة المرتبطة','identity':'عبدالرحمن حسام الدين الشيخ','subtitle':'خبرات في تنظيم العمل وتطوير الحلول الرقمية.','test':'جرّب سؤالًا آخر','type':'موضوعات جاهزة','link':'عرض تفاصيل العمل','unmatched':'هذا السؤال يحتاج إلى تفصيل إضافي. يمكنك متابعة الحوار في ChatGPT أو الرجوع إلى السيرة التفصيلية.','external':'استكمل السؤال في ChatGPT','sourceInfo':'مصادر الإجابة','process':'أعمال ونتائج موثقة','none':'يمكن الاطلاع على التفاصيل ضمن السيرة الموسعة','noJS':'فعّل JavaScript لاستعراض المحادثات، أو استخدم السيرة التفصيلية.','subject':'الموضوع','foot':'محتوى مهني يحرره صاحبه.'
-},
-'en':{
-'group':['Start here','Key work','Qualifications and projects'],
-'brand':'Interactive professional record','new':'Start conversation','record':'Full professional record','contact':'Contact','lang':'العربية','meta':'Administration and systems experience','mode':'Explore the professional record','assistant':'Professional record','visitor':'','status':'Overview','prompt':'Ask about experience or projects…','send':'Send','note':'','also':'Explore next','sources':'Experience and work','full':'Read full reference','email':'Contact','menu':'Conversations','close':'Close conversations','evidence':'Explore related evidence','identity':'Abdulrahman Husamuddin Al-Sheikh','subtitle':'Professional experience in operations and digital systems.','test':'Try another question','type':'Prepared topics','link':'Read the work record','unmatched':'This question calls for a more detailed discussion. Continue in ChatGPT or explore the full record.','external':'Continue in ChatGPT','sourceInfo':'Answer sources','process':'Documented work and outcomes','none':'No separate sources listed for this topic','noJS':'Enable JavaScript to browse conversations, or open the detailed CV.','subject':'Topic','foot':'Owner-maintained record, not an independent professional assessment.'
-}}
-topic_answers = {
-    'about': ('يعمل عبدالرحمن في تطوير إجراءات العمل والأنظمة التي تدعمها. يبدأ بفهم ما يحتاجه الفريق في يومه، ثم يرتّب الخطوات والمسؤوليات ويحدد ما يمكن تبسيطه أو تحويله إلى نظام. بدأ مساره في الإدارة التعليمية، وامتدت خبرته إلى تحليل المتطلبات وتنظيم البرامج ومتابعة التنفيذ.', 'Abdulrahman works on improving how teams operate and designing the systems that support them. He starts by understanding what people need in their day-to-day work, then clarifies steps and responsibilities and decides what a system can simplify. His background is in educational administration, requirements analysis and programme operations.'),
-    'haram': ('طوّر تطبيقات تنظّم أعمال الشؤون التعليمية في حلقات المسجد النبوي، من متابعة المعلمين والطلاب إلى إدارة الاختبارات وإصدار الشهادات. وشمل دوره فهم احتياج الفرق وربط الإجراءات بالبيانات التي تستخدمها يوميًا.', 'He developed applications for educational operations at the Prophet’s Mosque, from tracking teachers and students to managing examinations and issuing certificates. His role included understanding what teams needed and connecting their workflows to the data they used every day.'),
-    'muzn': ('أسّس قسمي الإجازات والاختبارات في جمعية مزن. وشمل عمله تنظيم الإجراءات ومتابعة التشغيل وتطوير نظام الإجازات بما يخدم المجيزين والإدارة.', 'He established the Ijazah and Examination departments at Muzn. He organised procedures, followed up on operations and developed the Ijazah system to support reciters and administrators.'),
-    'qari': ('شارك في التخطيط لمسابقة قارئ المدينة، وبنى نظامها الإلكتروني لتنظيم التسجيل والتحكيم وإدارة الدرجات والنتائج.', 'He helped plan Qari Al Madinah and built its system for registration, judging, scores and results.'),
-    'methods': ('يبدأ بسؤال من ينفّذ العمل: ما الذي يحدث الآن، وأين يتكرر الجهد أو يتعطل الإجراء؟ ثم يحدد الخطوات والمسؤوليات والبيانات المطلوبة، ويصوغها كمتطلبات واضحة قبل بناء الأداة. وبعد التشغيل يراجع مع المستخدمين ما إذا كانت الأداة تسهّل العمل فعلًا.', 'He starts with the people doing the work: what happens now, and where do delays or duplicate effort arise? He maps the steps, responsibilities and data needed, then turns them into requirements before building a tool. Once it is in use, he checks with the team whether it actually makes the work easier.'),
-    'other': ('إلى جانب عمله في التعليم والأنظمة، له خبرة في تأسيس المبادرات وتنظيم البرامج الطلابية والمشاركة في إدارة المؤسسات التعليمية.', 'Beyond his work in education and systems, he has experience starting initiatives, organising student programmes and contributing to the governance of educational institutions.'),
-}
-def clean_case(i,english=False):
-    row=k['cases'][i]
-    txt=row[12 if english else 11]
-    # Prefer the owner's recorded task details; avoid citation markers in the conversational UI.
-    txt=txt.split('[E')[0].strip()
-    return professional_copy(txt)
-
-def topic_followups(tid,english=False):
-    ar=not english
-    def qa(ar_question,en_question,ar_answer,en_answer):
-        return dict(question=en_question if english else ar_question,
-                    answer=en_answer if english else ar_answer)
-    def from_case(ar_question,en_question,i):
-        a=clean_case(i,False)
-        b=clean_case(i,True)
-        return qa(ar_question,en_question,a,b)
-    if tid=='about':
-        return [
-            from_case('ما طبيعة العمل الذي نفذه في حلقات المسجد النبوي؟','What did he do at the Prophet’s Mosque circles?',0),
-            from_case('كيف شارك في تأسيس أعمال الإجازات؟','What was his role in establishing Ijazah operations?',1),
-            from_case('ما مساهمته في مسابقة قارئ المدينة؟','What did he contribute to Qari Al Madinah?',2)]
-    if tid=='personal':
-        return [
-            qa('ما الجنسية؟','What nationalities does he hold?',person['nationality_ar'],person['nationality_en']),
-            qa('كيف يمكن التواصل معه؟','How can I contact him?',person['phone']+' | '+email,person['phone']+' | '+email),
-            qa('ما مكان إقامته؟','Where is he based?',person['location_ar'],person['location_en'])]
-    if tid=='haram':
-        return [
-            from_case('ما الإجراءات التي شملتها التطبيقات؟','Which workflows did the applications cover?',0),
-            from_case('ما دوره في تحليل الأنظمة ودعم مستخدميها؟','How did he contribute to requirements and user support?',3),
-            qa('هل بُنيت منظومة الشؤون التعليمية باستخدام الذكاء الاصطناعي؟','Was the educational affairs system built with AI?',
-               'بُنيت المنظومة الأصلية باستخدام التطبيقات وأدوات الأتمتة، بمعزل عن مشاريع الذكاء الاصطناعي التي بدأ تطويرها لاحقًا.',
-               'The original system was built with applications and automation tools, separately from later AI initiatives.')]
-    if tid=='muzn':
-        return [
-            from_case('ما الإجراءات التي نظمها في قسم الإجازات؟','Which Ijazah department processes did he organise?',1),
-            from_case('كيف نظم إجراءات الاختبارات والنتائج؟','How did he organise examination workflows and results?',7),
-            from_case('ما البرامج والدورات التي قدمها أو نسقها؟','Which training courses did he deliver or coordinate?',6)]
-    if tid=='qari':
-        return [
-            from_case('ما الوظائف التي شملها نظام المسابقة؟','Which functions did the competition system cover?',2),
-            qa('هل بُني نظام المسابقة بالذكاء الاصطناعي؟','Was AI used to build the competition system?',
-               'طُوّر نظام قارئ المدينة بوصفه حلًا إلكترونيًا لإدارة المسابقة، مستقلًا عن مبادرات الذكاء الاصطناعي اللاحقة.',
-               'The Qari Al Madinah competition system was developed as an operational application, independently of later AI initiatives.'),
-            qa('هل توجد نتائج نهائية موثقة للمسابقة؟','Are the competition’s final results verified?',
-               'تشمل الأعمال التخطيط وبناء النظام الإلكتروني؛ وتُراجع نتائج المسابقة النهائية في تقاريرها الرسمية عند الحاجة.',
-               'The work includes planning and system delivery. Final competition outcomes should be drawn from official results reports.')]
-    if tid=='methods':
-        return [
-            from_case('ما أمثلة ربط البيانات بالإجراءات اليومية؟','What are examples of linking data to daily processes?',0),
-            from_case('ما الذي شمله تحليل متطلبات أنظمة الحلقات؟','What did Quran circles requirements analysis include?',3),
-            from_case('كيف انتقلت إجراءات الاختبارات إلى نظام إلكتروني؟','How were examination processes digitised?',7)]
-    if tid=='education':
-        first,second,hadith,third=k['education'][:4]
-        return [
-            qa('ما دراسات الماجستير التي يواصلها؟','Which master’s programmes is he studying?',
-               hadith[0]+'، إلى جانب '+first[0]+' و'+second[0]+'؛ جميعها قيد الدراسة.',
-               hadith[1]+', '+first[1]+' and '+second[1]+'; all are in progress.'),
-            qa('ما المؤهل الجامعي المكتمل؟','Which university qualification is completed?',
-               third[0]+'، '+third[2]+'.',
-               third[1]+', '+third[3]+'.'),
-            qa('أين يدرس برامج الماجستير؟','Which institutions is he studying his master’s degrees with?',
-               hadith[2]+'؛ وكذلك '+first[2]+'.',
-               hadith[3]+'; '+first[3]+'.')]
-    if tid=='numbers':
-        m=k['metrics']
-        def metric_answer(i):
-            x=m[i]
-            return str(x['value'])+' '+x['ar' if ar else 'en']+'؛ '+metric_copy(x,'ar' if ar else 'en')
-        return [
-            qa('ماذا يمثل رقم الأقسام في مزن؟','What does the Muzn department count mean?',
-               metric_answer(2), metric_answer(2)),
-            qa('ما مدى توثيق دورات إعداد المختبرين؟','How are the examiner courses documented?',
-               metric_answer(3)+' '+metric_answer(7),
-               metric_answer(3)+' '+metric_answer(7)),
-            qa('هل فروع قارئ المدينة رقم مخطط أم منفذ؟','Were the Qari Al Madinah categories planned or completed?',
-               metric_answer(4), metric_answer(4))]
-    if tid=='initiatives':
-        return [qa('ما فكرة HalaqatAI؟','What is HalaqatAI?',k['portfolio'][0][3],k['portfolio'][0][4]),
-                qa('ما المقصود بالنواة المشتركة للأنظمة؟','What is the shared systems core?',k['portfolio'][1][3],k['portfolio'][1][4]),
-                qa('ما وضع منصة الحلقات والمسابقات؟','What is the Quran circles platform status?',k['portfolio'][2][3],k['portfolio'][2][4])]
-    if tid=='other':
-        return [from_case('ما دوره في تأسيس مدارس العالية؟','What was his role at Al Aliya Schools?',4),
-                from_case('كيف أسس نادي أصدقاء المكتبة؟','What did he do for Friends of the Library Club?',5),
-                from_case('ما أمثلة الأنظمة التشغيلية السابقة؟','What are examples of his earlier operational tools?',11)]
-    if tid=='contact':
-        return [qa('ما عنوان التواصل المباشر؟','What is the direct contact address?',
-                   'يمكن التواصل عبر me@ahusam.me.', 'The contact address is me@ahusam.me.'),
-                qa('أين أجد السيرة التفصيلية؟','Where is the detailed record?',
-                   'تتوفر السيرة التفصيلية على https://ahusam.me/details.html',
-                   'The detailed record is at https://ahusam.me/details-en.html')]
-    return []
-
-for lang in ('ar','en'):
-    en=lang=='en'; side=1 if en else 0; t=ui[lang]; detail='details-en.html' if en else 'details.html'
+def build(lang):
+    en = lang == 'en'
+    side = int(en)
+    def tr(ar,eng): return eng if en else ar
+    def copy(key): return profile[key][side]
+    def case(i, field=9): return k['cases'][i-1][field+side].split(' [E')[0]
+    def project(i): return k['portfolio'][i][3+side].split(' [E')[0]
+    def study(*ids):
+        return '\n\n'.join(k['education'][i][side]+'\n'+k['education'][i][side+2] for i in ids)
+    detail=tr('details.html','details-en.html')
+    t={
+        'group':tr(['الخبرة والاستشارة','من واقع العمل','المؤهلات والتواصل'],['Expertise and advice','Work in practice','Education and contact']),
+        'brand':copy('role'), 'new':tr('محادثة جديدة','New conversation'),
+        'record':tr('السيرة الكاملة','Full CV'), 'contact':tr('التواصل المهني','Contact'),
+        'lang':tr('English','العربية'), 'assistant':tr('السيرة المهنية','Professional profile'),
+        'prompt':tr('اسأل عن خبرته أو دوره في مشروع…','Ask about his experience or a project…'),
+        'send':tr('إرسال','Send'), 'also':tr('أسئلة مقترحة','Suggested questions'),
+        'menu':tr('موضوعات المحادثة','Conversation topics'),
+        'identity':tr('عبدالرحمن حسام الدين الشيخ','Abdulrahman Husamuddin Al-Sheikh'),
+        'link':tr('تفاصيل المشروع','Project details'),
+        'unmatched':tr('لم أجد جوابًا دقيقًا عن هذه النقطة. هل تقصد دوره في مشروع معيّن، أم كيف يمكنه مساعدة جهتك؟','I couldn’t identify that detail. Are you asking about his role in a specific project or how he could help your organisation?'),
+        'process':tr('محادثة السيرة','Profile conversation'),
+        'noJS':tr('يمكنك قراءة الإجابات أدناه أو تفعيل JavaScript لطرح سؤال.','Read the answers below or enable JavaScript to ask a question.'),
+    }
+    welcome=tr('حين يتعطّل العمل بين فريقين، هل يحتاجان إلى نظام جديد أم إلى قرار يحدّد مسؤولية كل فريق؟ أساعد الجهات على تحديد موضع الخلل، ومقارنة الحلول، ثم تحويل القرار إلى إجراء واضح ونظام يدعم تنفيذه.',
+               'When work stalls between teams, do they need a new system or a clear decision about who is responsible? I help organisations find the cause, compare options and turn the decision into a process and a system people can use.')
+    welcome+='\n\n'+tr('في جمعية مزن للإتقان، قارنتُ بين الاختبارات الفصلية والمستمرة، واقترحتُ الجمع بينهما. وأسّستُ قسم الاختبارات وبنيتُ نظامه من تنظيم العمل الميداني إلى إصدار النتائج.',
+                        'At Muzn, I compared term-based exams with year-round testing and proposed a combined schedule. I also set up the Examinations Department and built its system for running exams and publishing results.')
+    # Answers shared by typed questions and follow-up buttons.
+    answers={
+        'education':study(2,0,1,3), 'masters':study(2,0,1), 'mba':study(0,1),
+        'aiDegree':study(0), 'digitalDegree':study(1), 'hadith':study(2), 'bachelor':study(3),
+        'current':k['identity']['current_role_'+lang],
+        'decision':copy('decision'), 'exam':copy('delivery'), 'transport':copy('trace'),
+        'operations':copy('operations'), 'inventory':case(13)+' '+case(13,11), 'meals':case(12)+' '+case(12,11),
+        'ijazah':case(2)+' '+case(2,11),'schools':case(5)+' '+case(5,11), 'club':case(6)+' '+case(9),
+        'adoption':case(4)+' '+case(4,11),
+        'training':tr('قدّم بنفسه دورتين في خدمات Google ونظام رافد بإجمالي ست ساعات. ونسّق ثلاث دورات لتأهيل المختبرين والدورة الأولى للقاعدة المدنية. وتغطّي تقارير التنسيق المتاحة دورتين للمختبرين ودورة القاعدة المدنية، بإجمالي 40 ساعة.',
+                      'He taught two courses on Google services and Rafed, totalling six hours. He coordinated three examiner courses and the first Al-Qaida Al-Madaniyah course. Reports cover two of the examiner courses and the Al-Qaida course, totalling 40 coordinated hours.'),
+        'mosqueExam':tr('ربط ترشيح الطالب باعتماده وحجز موعده، ثم تسجيل الدرجات والملاحظات التجويدية وتدقيق النتيجة قبل نشرها وإصدار الشهادة. وهكذا يستطيع الفريق متابعة الطلب عبر مراحله.',
+                        'He linked nomination and approval to booking, marks and recitation notes. Staff can then review the result before publishing it and issuing a certificate.'),
+        'supervision':tr('جمع تقرير الزيارة وردّ المعلّم وتعليق الموجّه في مسار متابعة واحد. ويضمّ أرشيف التقييم والمتابعة 1,046 سجلًا مؤرّخًا بين 19 سبتمبر 2023 و21 يوليو 2024.',
+                         'He connected each visit report with the teacher’s response and the supervisor’s comments. The evaluation and supervision export contains 1,046 records dated 19 September 2023 to 21 July 2024.'),
+        'data':tr('تضم القاعدة المركزية لتطبيقات الحلقات أكثر من 439 ألف سجل يحمل معرّف طالب، وأكثر من 355 ألف قيمة مختلفة للمعرّف، وأكثر من 50 ألف سجل تحضير معلّم. تقيس هذه الأرقام حجم البيانات التاريخية، وقد يتكرّر الشخص في أكثر من سجل.',
+                  'The central workbook contains over 439,000 student records with more than 355,000 distinct ID values, plus over 50,000 teacher check-in records. These are historical records. A person can appear more than once, so these figures cannot establish a count of active users.'),
+        'workload':tr('سجّل تقريران لقسم الاختبارات في مزن 476 ترشيحًا في الفترة الأولى و439 في الثانية. وبلغ المجموع 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. وقد يُرشّح الطالب في الفترتين.',
+                      'Muzn’s two exam reports list 476 nominations in one period and 439 in the other. Together they record 915 nominations, 709 attendances and 602 passes. Students can appear in both periods.'),
+        'impact':tr('يمكن تتبّع طلب الاختبار من الترشيح إلى الشهادة، ومراجعة ملاحظات الزيارة مع ردّ المعلّم. وتبيّن السجلات حجم العمل. أمّا تقدير الوقت أو التكلفة التي وفّرها النظام فيحتاج إلى قياس قبل التطبيق وبعده، وهو غير متاح هنا.',
+                    'Staff can track an exam from nomination to certificate and review teachers’ responses alongside visit notes. The records show workload. Quantifying time or cost savings would require before-and-after measurements that are unavailable here.'),
+        'system':tr('يتولّى تحليل الإجراء وتحديد ما يلزم لتنفيذه، ويمتد دوره إلى بناء التطبيقات وربط البيانات واختبارها مع المستخدمين. في النقل مثلًا، صمّم الانتقال من مؤشر الغياب إلى سجلّ الرحلة التي تحتاج إلى مراجعة.',
+                    'He analyses workflows, defines requirements, builds applications, connects data and checks the result with users. In transport reporting, for example, he designed a way to trace an absence figure to the journey that needs review.'),
+        'competition':case(3,11),
+        'branches':tr('شملت خطة رمضان 1446هـ خمسة فروع، هي القرآن كاملًا، و15 جزءًا، و5 أجزاء، والكبار، وأجمل تلاوة.','The Ramadan 1446 AH plan listed five categories covering the full Quran, 15 parts, five parts, adults and best recitation.'),
+        'finals':tr('بنى نظام فرز النتائج والتقارير. وتوثّق الخطة خمسة فروع، أما أعداد المشاركين النهائية وأسماء الفائزين فلم تُنشر هنا.','He built the results and reporting system. The plan lists five categories. Final participant totals and winners are not available here.'),
+        'ai':tr('بنى أنظمة الشؤون التعليمية واختبارات مزن وقارئ المدينة باستخدام التطبيقات وأدوات الأتمتة من دون ذكاء اصطناعي. وفي مشروع HalaqatAI اللاحق، '+project(0),
+                'He built the educational operations, Muzn exam and Qari Al Madinah systems using applications and automation without AI. HalaqatAI is a later project. '+project(0)),
+        'assistant':project(0),'core':project(1),'platform':project(2),'path':project(12),'research':project(11),
+        'since':tr('بدأ عمله الإداري في حلقات المسجد النبوي عام 2015 في القبول والتسجيل والاختبارات. وانتقل من تنفيذ الإجراءات إلى تحليلها وتطوير أنظمتها، ويعمل اليوم في شعبة تقنية المعلومات.',
+                   'He began in admissions, registration and exams at the Prophet’s Mosque in 2015. He went on to analyse and redesign those workflows and now works in the IT Section.'),
+        'nationality':tr('يحمل الجنسيتين السودانية والبريطانية.','He holds Sudanese and British citizenship.'),
+        'location':person['location_'+lang], 'birth':person['birth_'+lang], 'family':person['marital_status_'+lang],
+        'email':email,'phone':person['phone'],
+        'request':tr('يكفي في البداية وصف مثال واحد. ما الطلب الذي يتأخر، وبين أي فريقين ينتقل، وما الذي يحتاج إليه صاحب القرار حتى يحسمه؟ أرسل وصفًا مختصرًا إلى ','Start with one example. Which request gets delayed, which teams handle it, and what does the decision maker need to resolve it? Email ')+email,
+    }
     built=[]
-    for tid,group,qa,da,qe,de,searcha,se,ci,mi,special in topics:
-        question=qe if en else qa; desc=de if en else da
-        cases=[]
-        for j in ci:
-            c=k['cases'][j]
-            cases.append(dict(kind='case',id=c[0],title=c[8 if en else 7],organisation=c[2 if en else 1],status=c[6 if en else 5],text=professional_copy(c[10 if en else 9]),evidence=ev(j)))
-        met=[]
-        for j in mi:
-            m=k['metrics'][j]
-            met.append(dict(kind='metric',id=m['id'],value=m['value'],title=m[lang],text=metric_copy(m,lang),evidence=[m['source']]))
-        blocks=cases+met
-        if special=='education':
-            blocks += [dict(kind='education',title=r[side],text=r[side+2]) for r in [k['education'][2],k['education'][0],k['education'][1],k['education'][3]]]
-        if special=='initiatives':
-            blocks += [dict(kind='project',title=r[0],organisation=r[2 if en else 1],text=professional_copy(r[4 if en else 3])) for r in k['portfolio'][:5]]
-        if special=='personal':
-            values=[('الجنسية' if not en else 'Nationality',person['nationality_en' if en else 'nationality_ar'],None),
-                    ('تاريخ الميلاد' if not en else 'Date of birth',person['birth_en' if en else 'birth_ar'],None),
-                    ('الجوال' if not en else 'Phone',person['phone'],'tel:'+person['phone']),
-                    ('الموقع' if not en else 'Location',person['location_en' if en else 'location_ar'],None)]
-            status=person['marital_status_en' if en else 'marital_status_ar']
-            if status:
-                values.append(('الحالة الاجتماعية' if not en else 'Marital status',status,None))
-            blocks.append(dict(kind='personal',items=[dict(label=x,value=y,href=z) for x,y,z in values]))
-        if special=='contact':
-            blocks.append(dict(kind='contact',email=email))
-            blocks.append(dict(kind='personal',items=[
-                dict(label='الجوال' if not en else 'Phone',value=person['phone'],href='tel:'+person['phone']),
-                dict(label='الموقع' if not en else 'Location',value=person['location_en' if en else 'location_ar'],href=None)]))
+    def add(tid,group,question,desc,body,followups,ids=(),sources=()):
+        blocks=[dict(kind='case',id=k['cases'][i-1][0],
+                     title=case(i,7),organisation=case(i,1),status=case(i,5),
+                     text=case(i),evidence=graph['claims'][i-1]['evidence']) for i in ids]
+        refs=list(dict.fromkeys([*sources,*(a for b in blocks for a in b['evidence'])]))
+        built.append(dict(id=tid,group=group,question=tr(*question),description=tr(*desc),body=body,
+                          blocks=blocks,sources=refs,followups=followups))
+        return blocks
+    def ask(key,ar,eng):
+        return dict(question=tr(ar,eng),answer=answers[key])
+    def go(key):
+        return dict(topic_id=key)
+    add('about',0,('ما خبرته وما دوره؟','What is his expertise?'),('تحليل الأعمال وتطوير الأنظمة','Business analysis and systems'),
+        k['identity'][lang]+'\n\n'+tr('بدأ مساره في حلقات المسجد النبوي عام 2015. وفي مزن أسّس قسمي الإجازات والاختبارات وبنى أنظمتهما. وتمتد خبرته إلى أنظمة الجرد والفواتير والتحقق من تسليم الوجبات.',
+        'He began working at the Prophet’s Mosque in 2015. At Muzn, he set up the Ijazah and Examinations departments and built their systems. His work also covers stock control, invoicing and delivery verification.'),
+        [go('consulting'),go('methods'),go('numbers'),go('other'),go('education')], sources=['E01','E02','E06','E14'])
+    add('consulting',0,('متى أستعين به؟','When should we bring him in?'),('تشخيص المشكلة واختيار الحل','Diagnosis and options'),
+        tr('يفيدك حين تتأخر الطلبات بين الإدارات، أو تختلف الفرق على صلاحيات الاعتماد، أو تصدر تقارير لا تكشف سبب المشكلة. يتتبّع معك طلبًا فعليًا، ويحدّد موضع التعطّل، ويقارن البدائل. والنتيجة التي تعملان عليها هي إجراء يحدّد من يقرّر، وبأي بيانات، وما الذي ينفّذه النظام.',
+           'Bring him in when requests stall between departments, approval authority is unclear or reports fail to explain a problem. He traces a real request with your team, identifies the bottleneck and compares options. Together you define who decides, what information they need and what the system should do.')+'\n\n'+copy('decision'),
+        [ask('transport','كيف يحوّل تقريرًا إلى قرار؟','How can a report guide a decision?'),go('methods'),go('contact')],[8,13],['E31'])
+    add('methods',0,('كيف يحوّل المشكلة إلى نظام؟','How does he design a system?'),('المسؤوليات والبيانات والتنفيذ','Decisions, data and delivery'),
+        tr('يبدأ بحالة حقيقية ويتتبّعها مع من ينفّذها. يحدّد أين يتوقّف الطلب، ومن يملك القرار، وما المعلومة الناقصة. ثم يختبر بدائل الإجراء ويصوغ شروط الاعتماد والصلاحيات ومتطلبات النظام، ويراجعها مع الفريق بعد التشغيل.',
+           'He follows a real case with the people handling it. Where does it stop, who can decide, and what information is missing? He compares options, specifies approval rules, permissions and system requirements, then checks the workflow with staff once it is in use.')+'\n\n'+copy('trace'),
+        [ask('decision','كيف يفاضل بين الحلول؟','How does he weigh alternatives?'),ask('adoption','كيف يهيّئ الفريق لاستخدام النظام؟','How does he prepare users?'),go('other')],[4,8],['E31'])
+    add('numbers',0,('ما أبرز النتائج الموثّقة؟','What do the records show?'),('ما بُني وحجم العمل','Delivery and workload'),
+        copy('delivery')+'\n\n'+answers['supervision'],
+        [ask('workload','كيف توزّعت ترشيحات مزن؟','How did nominations break down?'),ask('data','ما حجم البيانات التي عمل عليها؟','How large was the dataset?'),ask('impact','هل قيس التوفير في الوقت أو التكلفة؟','Were time or cost savings measured?')],[8,1])
+    add('haram',1,('ما دوره في المسجد النبوي؟','What did he build at the Prophet’s Mosque?'),('تحليل الأنظمة وربط البيانات','Systems and data integration'),
+        answers['current']+'\n\n'+tr('طوّر تطبيقات تربط أعمال المعلّمين والموجّهين والاختبارات. ومن أمثلتها مسار يجمع تقرير الزيارة وردّ المعلّم وتعليق الموجّه، ومسار يصل ترشيح الطالب بإصدار شهادته.',
+        'He developed applications for teachers, supervisors and exam staff. One workflow brings together the visit report, the teacher’s response and the supervisor’s comments. Another links a student’s nomination to the final certificate.'),
+        [ask('mosqueExam','كيف يعمل مسار الاختبارات؟','How does the exam process work?'),ask('supervision','كيف نظّم المتابعة؟','How did he organise supervision?'),ask('since','متى بدأ عمله هناك؟','When did he start there?')],[1,4])
+    add('muzn',1,('ماذا أسّس في جمعية مزن؟','What did he establish at Muzn?'),('الإجازات والاختبارات','Certification and exams'),
+        tr('أسّس في جمعية مزن للإتقان قسمي الإجازات والاختبارات. طوّر للأول نظامًا يتابع الطالب من طلب الالتحاق والمقابلة إلى اختيار المجيز وإتمام الختمة وإصدار الإجازة. وفي الثاني قارن بدائل الجدولة وبنى نظامًا لإدارة الاختبارات وتدقيق الدرجات وإعلان النتائج.',
+           'He established the Ijazah and Examinations departments at Muzn. For Ijazah, he built a system covering application, interview, teacher assignment, recitation progress and certification. For exams, he compared scheduling options and built a system for running exams, checking marks and releasing results.'),
+        [ask('decision','ما البدائل التي درسها؟','Which options did he evaluate?'),ask('workload','ما حجم عمل قسم الاختبارات؟','How busy was the exams team?'),ask('training','ما الدورات التي قدّمها ونسّقها؟','Which courses did he teach or coordinate?')],[2,8,7])
+    add('qari',1,('ما مساهمته في قارئ المدينة؟','What was his role in Qari Al Madinah?'),('التخطيط والتحكيم والنتائج','Planning, judging and results'),
+        case(3)+' '+case(3,11),[ask('branches','ما الفروع التي شملتها الخطة؟','Which categories were planned?'),ask('finals','هل تتوافر النتائج النهائية؟','Are final results available?'),go('methods')],[3])
+    add('other',1,('ماذا أنجز خارج التعليم؟','What has he built beyond education?'),('المخزون والفواتير والتوزيع','Inventory, invoicing and distribution'),
+        copy('operations'),[ask('transport','كيف صمّم تقارير النقل؟','How did he design transport reports?'),ask('schools','ما خبرته في مجالس الإدارة؟','What board experience does he have?'),ask('club','ما أبرز مبادراته الطلابية؟','What student initiatives did he lead?')],[13,12,5,6,9,10,11])
+    projects=add('initiatives',1,('ما المشاريع قيد التطوير؟','What is he developing now?'),('الذكاء الاصطناعي والمنتجات الرقمية','AI and digital products'),
+        'HalaqatAI — '+project(0)+'\n\n'+project(1),[ask('ai','هل استخدم الذكاء الاصطناعي في أنظمته الأولى؟','Did his early systems use AI?'),ask('path','ما فكرة درب؟','What is Darb?'),ask('research','كيف يدعم التحليل البحثي؟','How does he support research?')],sources=['E13','E19','E32','E34'])
+    for i in (2,3,4,6,7,12):
+        r=k['portfolio'][i]
+        projects.append(dict(kind='project',title=k['portfolio_titles_en'][i] if en else r[0],organisation=r[side+1],text=project(i)))
+    add('education',2,('ما مؤهلاته العلمية؟','What are his qualifications?'),('الدرجة المكتملة والدراسات الحالية','Degrees and current studies'),
+        study(2,0,1,3),[ask('mba','ماذا يدرس في سويسرا؟','What is he studying in Switzerland?'),ask('hadith','أين يدرس الحديث؟','Where is he studying Hadith?'),ask('bachelor','ما الدرجة التي حصل عليها؟','Which degree has he completed?')], sources=['E15','E35','E14'])
+    personal=add('personal',2,('البيانات الشخصية','Personal details'),('الإقامة والجنسية وسنة الميلاد','Location, citizenship and birth year'),
+        tr('يقيم في المدينة المنورة بالمملكة العربية السعودية. يحمل الجنسيتين السودانية والبريطانية، ومن مواليد 1995م / 1416هـ. متزوج وله ثلاثة أطفال.',
+           'He lives in Madinah, Saudi Arabia, and holds Sudanese and British citizenship. Born in 1995 (1416 AH), he is married and has three children.'),
+        [go('contact'),go('about')])
+    facts=[('الجنسية','Nationality','nationality'),('سنة الميلاد','Year of birth','birth'),('الجوال','Phone','phone'),('الإقامة','Based in','location'),('الحالة الاجتماعية','Family','marital_status')]
+    personal.append(dict(kind='personal',items=[dict(label=tr(a,b),value=person['phone'] if key=='phone' else person[key+'_'+lang],href='tel:'+person['phone'] if key=='phone' else None) for a,b,key in facts]))
+    add('contact',2,('كيف أتواصل معه؟','How can I reach him?'),('للاستشارات والمشاريع','Consultations and projects'),
+        copy('contact')+'\n\n'+email+'\n'+person['phone'],[ask('request','ماذا أكتب في طلب الاستشارة؟','What should I include in my enquiry?'),go('consulting')])
+    questions={item['id']:item['question'] for item in built}
+    for item in built:
+        for f in item['followups']:
+            if 'topic_id' in f: f['question']=questions[f['topic_id']]
 
-        if special=='about':
-            blocks=[]
-        if special=='personal':
-            body='بيانات التعريف والتواصل، إلى جانب الملف المهني والخبرات.' if not en else 'Personal and contact details alongside the professional record.'
-        elif special=='education':
-            body='Studying Hadith and its Sciences at Omdurman Islamic University (Department of Hadith, Faculty of Da’wah and Fundamentals of Religion) and two MBA specialisations at IBAS; bachelor’s degree completed.' if en else 'يدرس ماجستير الحديث الشريف وعلومه في قسم الحديث، كلية الدعوة وأصول الدين بجامعة أم درمان الإسلامية، وبرنامجَي ماجستير إدارة الأعمال في الذكاء الاصطناعي والتحول الرقمي لدى IBAS، إلى جانب بكالوريوس مكتمل من الجامعة الإسلامية بالمدينة المنورة.'
-        elif special=='numbers':
-            body='These indicators illustrate the range of systems and programmes associated with his work, with each figure reflecting its stated scope.' if en else 'تُظهر المؤشرات اتساع نطاق التطبيقات والبرامج التي شارك في بنائها وتشغيلها، مع اختلاف طبيعة كل رقم.'
-        elif special=='initiatives':
-            body='His current development work includes tools for Quran circles and competitions and a shared foundation for building related systems.' if en else 'تشمل أعماله قيد التطوير أدوات لحلقات القرآن والمسابقات، وأساسًا مشتركًا لبناء الأنظمة المتقاربة.'
-        elif special=='contact':
-            body='For professional enquiries, please use the email address below.' if en else 'للتواصل بشأن الفرص المهنية والتعاون، استخدم البريد التالي.'
-        else:
-            body=topic_answers.get(tid, ('', ''))[int(en)]
-        sources=list(dict.fromkeys(a for b in blocks for a in b.get('evidence',[])))
-        if special=='about':sources=['E01','E06','E03']
-        elif special=='education':sources=['E15','E35','E14']
-        elif special=='initiatives':sources=['E13']
-        sources=[x for x in sources if any(z['id']==x for z in k['sources'])]
-        followups=topic_followups(tid,en)
-        if tid=='about':
-            followups=[dict(question=t[4] if en else t[2],topic_id=t[0])
-                       for t in topics if t[0] in ('haram','muzn','qari','education','methods')]
-        built.append(dict(id=tid,group=group,question=question,description=desc,search=se if en else searcha,body=body,blocks=blocks,sources=sources,followups=followups))
     menu=[]
     for g,title in enumerate(t['group']):
         entries=[]
@@ -226,14 +145,14 @@ for lang in ('ar','en'):
             icon='✦' if g==0 else ('↗' if g==1 else '◌')
             entries.append('<button type="button" class="conversation-item" data-topic="'+h(item['id'])+'" aria-current="false"><span class="item-symbol" aria-hidden="true">'+icon+'</span><span class="item-text"><strong>'+h(item['question'])+'</strong><small>'+h(item['description'])+'</small></span></button>')
         menu.append('<div class="menu-group"><p class="group-title">'+h(title)+'</p>'+''.join(entries)+'</div>')
-    payload=dict(lang=lang,detail=detail,ui=t,topics=built)
+    payload=dict(lang=lang,detail=detail,ui=t,topics=built,welcome=welcome,answers=answers)
     json_data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     page="""<!doctype html><html lang="__LANG__" dir="__DIR__"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141617"><meta name="description" content="__META__">
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=12"><script defer src="assets/chat-shell.js?v=13"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=13"><script defer src="assets/chat-shell.js?v=15"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
@@ -253,7 +172,7 @@ for lang in ('ar','en'):
 <div id="thread-messages" class="thread-messages" aria-live="polite" aria-relevant="additions"></div>
 <div class="related-threads"><h2>__ALSO__</h2><div id="related-list" class="related-list"></div></div>
 </div></section>
-<div class="compose-wrapper"><form id="compose-form" class="compose-form"><label class="sr-only" for="compose-input">__PROMPT__</label><textarea id="compose-input" rows="1" maxlength="900" placeholder="__PROMPT__" aria-label="__PROMPT__"></textarea><button type="submit" class="compose-send" id="compose-send" aria-label="__SEND__">↑</button></form><p class="compose-hint">__NOTE__</p></div>
+<div class="compose-wrapper"><form id="compose-form" class="compose-form"><label class="sr-only" for="compose-input">__PROMPT__</label><textarea id="compose-input" rows="1" maxlength="900" placeholder="__PROMPT__" aria-label="__PROMPT__"></textarea><button type="submit" class="compose-send" id="compose-send" aria-label="__SEND__">↑</button></form></div>
 </main>
 <aside id="document-preview" class="document-preview" aria-label="__PREVIEW_LABEL__" hidden>
   <div class="document-preview-header">
@@ -267,24 +186,23 @@ for lang in ('ar','en'):
 </aside>
 </div>
 <script type="application/json" id="chat-data">__DATA__</script>
-<noscript><style>.site-shell{display:none}body{overflow:auto}</style><div class="no-script"><h2>__IDENTITY__</h2><p>__NOJS__</p><a href="__DETAIL__">__FULL__</a> · <a href="mailto:__EMAIL__">__EMAIL__</a>__NO_SCRIPT_CONTENT__</div></noscript>
+<noscript><style>.site-shell{display:none}body{overflow:auto}</style><div class="no-script"><h2>__IDENTITY__</h2><p>__BRAND__</p><p>__NOJS__</p><a href="__DETAIL__">__FULL__</a> · <a href="mailto:__EMAIL__">__EMAIL__</a>__NO_SCRIPT_CONTENT__</div></noscript>
 </body></html>"""
-    person_ld=json.dumps({'@context':'https://schema.org','@type':'Person','name':t['identity'],'url':'https://ahusam.me/','email':email,'telephone':person['phone'],'birthDate':person['date_of_birth'],'description':k['identity'][lang]},ensure_ascii=False).replace('<','\\u003c')
-    fallback=''.join('<section><h2>'+h(i['question'])+'</h2><p>'+h(i['body'])+'</p></section>' for i in built)
+    person_ld=json.dumps({'@context':'https://schema.org','@type':'Person','name':t['identity'],'url':'https://ahusam.me/','email':email,'telephone':person['phone'],'birthDate':person['date_of_birth'],'jobTitle':t['brand'],'description':k['identity'][lang]},ensure_ascii=False).replace('<','\\u003c')
+    fallback=''.join('<section><h2>'+h(i['question'])+'</h2><p style="white-space:pre-line">'+h(i['body'])+'</p></section>' for i in built)
     changes={
     '__LANG__':lang,'__DIR__':'ltr' if en else 'rtl','__META__':h(k['identity'][lang]),'__TITLE__':h(t['identity']+' | '+t['brand']),
     '__CANONICAL__':'https://ahusam.me/index-en.html' if en else 'https://ahusam.me/',
     '__PERSON_JSON__':person_ld,'__SKIP__':'Skip to conversation' if en else 'الانتقال إلى المحادثة',
     '__MENU_LABEL__':h(t['menu']),'__HOME__':'index-en.html' if en else 'index.html','__BRAND__':h(t['brand']),
     '__NEW__':h(t['new']),'__MENU__':''.join(menu),'__IDENTITY__':h(t['identity']),
-    '__META_SHORT__':h(t['meta']),'__DETAIL__':detail,'__RECORD__':h(t['record']),
-    '__MODE__':h(t['mode']),'__WELCOME_TOPIC__':h(built[0]['question']),
+    '__DETAIL__':detail,'__RECORD__':h(t['record']),
+    '__WELCOME_TOPIC__':h(t['identity']),
     '__ALT_HOME__':'index.html' if en else 'index-en.html','__ALT_LANG__':'ar' if en else 'en','__LANG_LABEL__':h(t['lang']),
     '__CONTACT__':h(t['contact']),'__EMAIL__':email,'__PROCESS__':h(t['process']),
-    '__SUBHEAD__':h(t['subtitle']),'__WELCOME_DESC__':h(built[0]['description']),
-    '__ALSO__':h(t['also']),'__PROMPT__':h(t['prompt']),'__SEND__':h(t['send']),'__NOTE__':h(t['note']),
-    '__EVIDENCE__':h(t['sources']),'__SOURCE_INFO__':h(t['sourceInfo']),'__FOOT__':h(t['foot']),
-    '__EMAIL_LABEL__':h(t['email']),'__FULL__':h(t['full']),'__DATA__':json_data,
+    '__WELCOME_DESC__':h(t['brand']),
+    '__ALSO__':h(t['also']),'__PROMPT__':h(t['prompt']),'__SEND__':h(t['send']),
+    '__FULL__':h(t['record']),'__DATA__':json_data,
     '__PREVIEW_LABEL__':'Document preview' if en else 'معاينة السيرة الكاملة',
     '__OPEN_OUTSIDE__':'Open in new tab' if en else 'فتح في نافذة جديدة',
     '__CLOSE_PREVIEW__':'Close document and return to chat' if en else 'إغلاق الملف والعودة إلى المحادثة',
@@ -293,5 +211,7 @@ for lang in ('ar','en'):
     for key,val in changes.items():page=page.replace(key,val)
     assert '__' not in page, 'Unreplaced placeholder'
     (root/('index-en.html' if en else 'index.html')).write_text(page,encoding='utf-8')
+for lang in ('ar','en'):
+    build(lang)
 print('Chat home built, Arabic and English; all topics derived from knowledge.json')
 

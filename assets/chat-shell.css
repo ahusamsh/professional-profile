@@ -446,3 +446,26 @@ html[dir="ltr"] .message.visitor .bubble{border-radius:19px 19px 19px 5px}
   .chat-home.document-open .workspace{visibility:hidden}
   .chat-home .menu-toggle{min-width:36px;height:36px}
 }
+/* The introductory message identifies the consultant even with the sidebar closed. */
+.chat-home .topic-heading h1{font-size:15px;color:#d1b48f}
+.chat-home .profile-role{font:700 clamp(20px,2.2vw,27px)/1.55 var(--font);color:#f4eee5;margin:0 0 16px;text-wrap:balance}
+.chat-home .assistant-intro{white-space:pre-line;overflow-wrap:anywhere;line-height:1.9}
+.chat-home[data-view-mode="welcome"] .assistant-intro{font-size:clamp(15px,1.15vw,17px);line-height:1.9}
+.chat-home[data-view-mode="welcome"] .chat-inner{padding-top:clamp(22px,5vh,58px)}
+.chat-home .degree-line,.chat-home .degree-line>*{display:block}
+.chat-home .degree-line+.degree-line{margin-top:1em}
+.chat-home .degree-line strong{color:#efd3ad}
+.chat-home .contact-part{display:block}
+.chat-home .direct-contact{color:#efd3ad;display:inline-block;text-underline-offset:4px}
+.chat-home .bubble{overflow-wrap:anywhere}
+.chat-home .outline-link{color:#e7c49b}
+.chat-home .answer-links{display:flex;flex-wrap:wrap;gap:.5em}
+.chat-home .text-action{color:#ead5b9}
+@media(max-width:760px){
+ .chat-home .topic-heading h1{font-size:14px}
+ .chat-home[data-view-mode="welcome"] .topic-heading{margin-bottom:15px}
+ .chat-home .profile-role{font-size:19px}
+ .chat-home .related-threads{margin-top:15px}
+ .chat-home .assistant-intro{font-size:15px}
+}
+@media print{.chat-home .profile-role,.chat-home .degree-line strong,.chat-home .direct-contact{color:#111}}

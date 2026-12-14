@@ -600,3 +600,16 @@ footer {border-top:1px solid var(--edge);background:#ecebe4;}
 /* Keep the section heading alongside the first content row, without generating empty grid tracks. */
 [data-view="details"] .section>h2{grid-row:1}
 @media(max-width:780px){[data-view="details"] .section>h2{grid-row:auto}}
+
+[data-view="details"] .detail-intro .professional-title{font-weight:700;color:#354b42;font-size:clamp(1.12rem,2vw,1.42rem);line-height:1.7;text-wrap:balance}
+[data-view="details"] .decision-example{border-block-start:1px solid var(--edge);padding-block:1.15rem}
+[data-view="details"] .decision-example:first-of-type{padding-top:0;border:0}
+[data-view="details"] .decision-example h3{font-size:1.16rem;margin-block:0 .5rem}
+[data-view="details"] .decision-example p{margin-block:.5rem}
+[data-view="details"] .decision-example .ink-link{font-size:.91rem}
+[data-view="details"] .qual strong{color:#375148;font-size:.92rem}
+[data-view="details"] .qual p{margin-block:.25rem}
+[data-view="details"] .qual bdi,.reference p{overflow-wrap:anywhere}
+.reference p{white-space:pre-line}
+@media(max-width:600px){[data-view="details"] .detail-intro h1{font-size:2.05rem;line-height:1.55}}
+@media print{[data-view="details"] .decision-example{break-inside:avoid}}

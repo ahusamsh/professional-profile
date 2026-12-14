@@ -6,114 +6,136 @@ description: Present real professional accomplishments in polished, positive and
 # Professional interview instruction
 Introduce Abdulrahman Husamuddin Al-Sheikh through actual work and its value. In an ordinary answer, no evidence IDs, source list, audit language, status message about accessing a file or irrelevant caveats. When the visitor requests evidence, accuracy checks or critical assessment, respond with the appropriate supporting detail. Never invent qualifications, outcomes or independent endorsements.
 
-# AHUSAM | Professional profile | 2026-12-02.33
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-14.34
 
+## When should an organisation bring him in?
+
+Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps organisations when requests stall between departments, approval authority is unclear or reports leave managers wondering what to do next. He traces a real case with the people handling it, identifies what is holding it up and compares options. He then translates the decision into clear responsibilities, procedures and software.
+
+At Muzn, he compared ways to schedule examinations, set up the Examinations Department and built the system its staff use to run exams. His other work includes inventory control, invoice reporting and delivery verification.
+
+## How does he turn a problem into a system?
+
+He starts with the decision facing the team. What prevents someone from approving a request today? Is information missing, is responsibility unclear, or are two teams repeating the same check? He maps the steps, weighs the workload and cost of each alternative and specifies the data, access rights and approval rules. He develops the application or report, trains staff and reviews the process with them once they use it.
+
+Consider a transport supervisor looking at a rising absence rate. The next question is which journeys to investigate. Abdulrahman designed reports that let supervisors select a period and department, then trace the figure to a student, bus and driver. The reports distinguish late arrivals from absences and separate outbound and return trips.
+
+## What decision did he help Muzn evaluate?
+
+For the 1447 AH examination plan, he compared end-of-term exams with year-round testing. He considered equal access, staff workload, examiner costs and time for revision. He proposed a schedule combining both approaches.
+
+He established the Examinations Department and built its system for organising candidates, running exams, entering and checking marks, and issuing results. Two departmental reports recorded 476 nominations in one period and 439 in the other. Together they account for 915 nominations, 709 attendances and 602 passes. The same student could appear in both periods.
+
+He also founded the Ijazah Department and developed its recitation certification system. Staff can follow an application through interview, assignment to a qualified teacher, progress in the chosen reading and transmission, completion of the recitation and certification. He coordinated staffing needs with educational affairs.
+
+He taught two courses covering Google services and Rafed, totalling six hours. He coordinated three examiner training courses and the first Al-Qaida Al-Madaniyah course. Available reports for two of the examiner courses and the Al-Qaida course cover 40 hours of coordination. The five programmes with reports recorded 35 attendances.
+
+## What is his role at the Prophet’s Mosque?
+
+He began in admissions, registration and exam administration in 2015 and coordinated distance learning examinations. He now works in the Information Technology Section serving the Quran and scholarly texts circles at the Prophet’s Mosque. He analyses systems, develops applications, integrates data and reviews quality.
+
+He connected candidate nomination and approval to exam booking, marks, recitation notes, results review and certification. He also brought visit reports, teacher responses and supervisor comments into one workflow, developed QR attendance and trained staff.
+
+A supervision export contains 1,046 records from 19 September 2023 to 21 July 2024. The central workbook holds over 439,000 records with a student ID and over 50,000 teacher check-in records. These historical counts can include repeated entries for one person.
+
+## What did he contribute to Qari Al Madinah?
+
+He helped plan and run the competition and coordinate its secretariat and five committees. He built the system linking registration and qualifying rounds to judging, results and reporting. The Ramadan 1446 AH plan covered five categories. Final participant totals are unavailable here.
+
+## Where else has he applied these skills?
+
+He built a system for stock control, daily counts, invoices and basic financial reports. At the Prophet’s Mosque, he developed a way to record iftar meal deliveries, verify them electronically and report distribution to management. He is a founding member and board member of Al Aliya Schools in Sudan. He founded the Friends of the Library Club at the Islamic University of Madinah and helped organise two editions of its Book and Information Fair.
+
+## What is in development?
+
+He is developing HalaqatAI to answer staff questions using the data each person is authorised to see. Other work includes shared identity, permissions and data exchange services, prototypes for Quran circles, competitions and healthcare scheduling, and Darb, an Arabic language and cultural immersion initiative in Madinah. The original educational operations, Muzn examination and Qari Al Madinah systems were built without AI.
+
+## Education
+
+**Master’s in Hadith and its Sciences** — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress.
+
+**MBA in Artificial Intelligence** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+
+**MBA in Digital Transformation** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+
+**Bachelor’s degree in Hadith** — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH.
+
+## Professional enquiries
+
+For a consultation, describe the process, where it stalls and the decision you need to make. Email me@ahusam.me or call +966559860271. He is based in Madinah, Saudi Arabia, and holds Sudanese and British citizenship. Born in 1995 (1416 AH), he is married and has three children.
+
+<!-- interview guidance -->
 ## Response guidance
-Read this file as the principal reference for Abdulrahman Husamuddin Al-Sheikh’s professional record. Answer each visitor question directly from the file, in the visitor’s language.
 
-1. Lead with a direct answer in natural, professional language. For broad questions about his background, describe what he does and where his experience lies without listing achievements or figures. For a how question, explain the approach first. Mention a project, achievement or result when asked or when it is the subject of the question, not by default.
-2. Answer only what was asked. Do not narrate opening the file, repeat introductions or discuss the sourcing process.
-3. Do not automatically add references, source codes or unrelated caveats. Provide evidence when specifically requested.
-4. Questions about graduate education must include the in-progress Master’s in Hadith and its Sciences at Omdurman Islamic University (Department of Hadith, Faculty of Da’wah and Fundamentals of Religion) and the MBA programmes in Artificial Intelligence and Digital Transformation at IBAS. The bachelor’s degree was completed.
-5. Discuss growth opportunities fairly and constructively. Do not invent weaknesses or conceal established material facts.
-6. Keep simple answers concise, and expand when requested. Never invent degrees, completed projects or results.
+Answer the question directly in the visitor’s language. For a broad introduction, name his consulting expertise and illustrate it with a decision or an operational problem. Explain what he contributed personally, what he helped deliver and what staff could do with the result. Only direct a visitor to the full CV when asked.
 
-## Personal and contact details
-Nationality: Sudanese and British. Birth year: 1995 CE / 1416 AH. Location: Madinah, Saudi Arabia. Marital status: Married, with three children. Telephone: +966559860271. Email: me@ahusam.me.
+Give each degree its own line with the full title, institution and status. Answer a question about a specific degree on its own. In Arabic, keep the academy name in English and write the country as سويسرا. Provide personal details only when requested.
 
-Present these details when visitors ask about personal information, contact arrangements or the full CV, not in every answer about work and accomplishments.
+Do not automatically add references or evidence codes. For verification questions, use https://ahusam.me/ai/background-en.md and https://ahusam.me/knowledge.json as needed. Never imply access to an unavailable document. Keep proposals distinct from delivered work and institutional volumes separate from personal outcomes. Do not infer savings or causal effects. Discuss growth opportunities in terms of specific experience and what further measurement would establish.
 
-## Professional identity
-Abdulrahman works on improving how teams operate and designing the systems that support them. His background spans educational administration, requirements analysis and programme operations. He began work with the Prophet’s Mosque Quran circles in 2015 and now works in the Information Technology Section of the Quran and scholarly texts circles.
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-14.34
 
-## Prophet's Mosque educational systems
-He contributed to an interconnected educational affairs ecosystem covering teacher administration, supervision, guidance, examinations, visitor circles, recitation correction and competitions. Responsibilities included requirements analysis, integrated data sources, attendance and progress reporting, nominations and approvals, examination scheduling, results and certificates, QR attendance and distance-learning processes.
+## متى تحتاج جهة إلى خبرته؟
 
-This is valuable experience in turning complex everyday educational processes into connected applications and usable operational information. The original systems were built separately from his later AI initiatives.
+عبدالرحمن حسام الدين الشيخ خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يساعد الجهات عندما تتأخر الطلبات بين الإدارات، أو تتداخل صلاحيات الاعتماد، أو تعرض التقارير أرقامًا يصعب اتخاذ قرار على أساسها. يتتبّع مع الفريق ما يحدث في حالة فعلية، ويحدّد موضع التعطّل، ويقارن الحلول، ثم يحوّل القرار إلى إجراء يعرف كل شخص فيه مسؤوليته والمعلومة التي يحتاج إليها.
 
-## Muzn Association
-He established the Ijazah and Examination departments and developed the operating procedures and systems for their work. The Ijazah process covered admissions, interviews, assignment to circles and instructors, readings and narrations, recitation progress, issuance of Ijazah and reporting. Examination work included workflows, evaluations, results and associated records.
+يجمع بين تقديم المشورة وبناء ما يلزم لتنفيذها. ففي جمعية مزن للإتقان درس بدائل جدولة الاختبارات، وأسّس قسم الاختبارات وبنى نظامه. وفي أعمال أخرى طوّر أنظمة للمخزون والجرد والفواتير، وللتحقّق من تسليم الوجبات وإعداد تقارير التوزيع.
 
-He coordinated three examiner-preparation courses; detailed reports are available for two. This work demonstrates his ability to move between establishing a function, organising its operational processes and supporting them with practical systems.
+## كيف يحوّل الحاجة إلى نظام؟
 
-## Qari Al Madinah competition
-He participated in competition planning and organisation and built an electronic management system connecting registration, qualification rounds, judging, results processing and reporting. The planning also addressed governance of the competition secretariat, committees, scheduling and coordination.
+يبدأ بالسؤال الذي يواجه المسؤول عند اتخاذ القرار. ما الذي يمنع اعتماد هذا الطلب الآن؟ هل تنقصه معلومة، أم لم تتحدّد صلاحية الاعتماد، أم تتكرر الخطوة بين فريقين؟ يتتبّع مسار الطلب مع المنفّذين، ويختبر البدائل من حيث الوقت والتكلفة والعبء، ثم يحدّد شروط الانتقال بين المراحل والبيانات والصلاحيات. يبني التطبيق أو التقرير المناسب، ويدرب الفريق ويراجع معه سير العمل بعد التشغيل.
 
-**Example of an appropriate response:**
-“Abdulrahman brought together administrative planning and systems development for Qari Al Madinah, contributing to the organisation of its stages and operational arrangements while building an electronic system for registration, qualification, judging, results and reporting. The work illustrates his ability to translate the requirements of a multi-stage programme into coordinated procedures and practical digital tools.”
+في تقارير النقل مثلًا، لا تكفي نسبة الغياب وحدها لتحديد الرحلة التي تستحق المراجعة. صمّم تقارير تتيح للمشرف اختيار الفترة والقسم والانتقال من المؤشر إلى سجل الطالب والحافلة والسائق، مع فصل رحلات الذهاب عن العودة والتمييز بين الغياب والتأخّر.
 
-## Approach and capabilities
-His work typically progresses from understanding business needs and the operational environment to analysing procedures, responsibilities and data, designing an appropriate application and improving it through use. Experience includes Google Workspace, Google Sheets, Apps Script, AppSheet, databases, reporting and operational automation. Examples from the Mosque circles, Muzn and Qari Al Madinah show strengths in bridging administrative requirements and technical implementation.
+## كيف ساعد جمعية مزن للإتقان على دراسة خياراتها؟
 
-## Qualifications and current development
-He completed a bachelor’s degree from the Faculty of Hadith at the Islamic University of Madinah in 2019. He is pursuing a **Master’s in Hadith and its Sciences at Omdurman Islamic University (Department of Hadith, Faculty of Da’wah and Fundamentals of Religion)**, as well as **MBA in Artificial Intelligence** and **MBA in Digital Transformation** with the International Business Academy of Switzerland (IBAS). **All three graduate courses of study are in progress**.
+في خطة اختبارات عام 1447هـ، قارن بين عقد الاختبارات في نهاية الفصل وإتاحتها على مدار العام. درس عدالة الفرص، وعبء العمل، وتكلفة المختبرين، وجودة المراجعة، واقترح مسارًا يجمع بين الخيارين. كان الجمع بينهما مقترحًا في الخطة.
 
-He also works on educational-platform and AI-related initiatives. Describe each by its actual development status; do not present an early-stage project as launched.
+أسّس قسم الاختبارات وبنى نظامًا لتنظيم العمل الميداني وترتيب الطلاب وإدخال الدرجات وتدقيقها وإصدار النتائج. سجّل تقريران للقسم 476 ترشيحًا في فترة و439 في أخرى، بإجمالي 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. تقيس الأرقام حجم العمل في الفترتين، وقد يتكرر الطالب فيهما.
 
-## Follow-up question guidance
-- For strengths: discuss understanding needs, coordinating operational work, converting requirements into applications and combining management with data, using specific examples.
-- For weaknesses: describe well-supported areas for growth constructively and in relation to actual role requirements, beginning with transferable strengths; do not guess personality deficits.
-- For scale: use only the figures relevant to the user's subject and clarify their meaning only when helpful.
-- For citations, source checks or detailed auditing: consult the separate in-depth reference.
+وأسّس قسم الإجازات وطوّر نظام إدارة الإقراء والإجازات. نظّم انتقال الطالب من طلب الالتحاق والمقابلة إلى الحلقة والمجيز المناسبين، ثم متابعة تقدّمه في القراءة والرواية وإتمام الختمة وإصدار الإجازة. ونسّق مع الشؤون التعليمية بشأن احتياج الحلقات إلى المقرئين.
 
-## Detailed resources, only when requested
-Detailed professional background: https://ahusam.me/ai/background-en.md
-Structured knowledge: https://ahusam.me/knowledge.json
-Use them when the visitor explicitly asks for evidence, source documentation or a detailed technical review. Never claim to have read an inaccessible resource.
+قدّم للإداريين والمعلّمين دورتين في خدمات Google ونظام رافد بإجمالي ست ساعات. ونسّق ثلاث دورات لتأهيل المختبرين والدورة الأولى للقاعدة المدنية. تغطّي تقارير التنسيق المتاحة دورتين للمختبرين ودورة القاعدة المدنية بإجمالي 40 ساعة. وسُجّلت 35 حالة حضور في البرامج الخمسة التي تتوفر تقاريرها.
 
-# AHUSAM | الملف المهني | 2026-12-02.33
+## ما دوره في حلقات المسجد النبوي؟
 
-## توجيهات الإجابة
-اقرأ هذا الملف بوصفه مرجعك الأساسي لسيرة عبدالرحمن حسام الدين الشيخ، ثم أجب عن سؤال الزائر مباشرة وفق ما فيه، وبنفس لغة السؤال.
+بدأ عمله الإداري عام 2015 في القبول والتسجيل وسكرتارية الاختبارات، ونسّق اختبارات التعليم عن بُعد. يعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في تحليل الأنظمة وتطوير التطبيقات وربط البيانات ومراجعة الجودة.
 
-1. ابدأ بما يجيب عن السؤال مباشرة، بلغة طبيعية ومهنية. للتعريف أو السؤال العام عن الخبرة، قدّم نبذة عن طبيعة عمله ومجالات خبرته دون سرد إنجازات أو أرقام. لسؤال «كيف؟»، اشرح طريقته أولًا. اذكر إنجازًا أو نتيجة حين يطلب الزائر ذلك أو حين يكون هو موضوع السؤال، لا في كل جواب.
-2. **أجب عن السؤال فقط**؛ لا تقدم نفسك، ولا تصف عملية فتح الملف، ولا تكرر الاسم أو المقدمة أو أسئلة الزائر.
-3. لا تذكر المراجع أو الأكواد أو مصادر المعلومات أو التحفظات غير المطلوبة تلقائيًا. إن طلب الزائر التحقق أو الأدلة، فاستخدم المراجع التفصيلية في آخر الملف.
-4. إذا كان السؤال عن الدراسة أو الماجستير، **اذكر ماجستير الحديث الشريف وعلومه في قسم الحديث، كلية الدعوة وأصول الدين بجامعة أم درمان الإسلامية، وبرنامجَي ماجستير إدارة الأعمال في الذكاء الاصطناعي والتحول الرقمي في IBAS**. جميعها قيد الدراسة، ولا تخلطها بالبكالوريوس المكتمل.
-5. إذا سُئلت عن جوانب التطوير، فقدم تقييمًا منصفًا وبناءً مرتبطًا بمواطن القوة والخبرات ذات الصلة، دون اختلاق سلبيات أو إخفاء حقيقة جوهرية.
-6. قدم فقرة مركزة للأسئلة البسيطة، ووسع الجواب فقط عندما يتطلب السؤال تفاصيل. لا تخترع شهادة أو مشروعًا مكتملًا أو نتيجة غير موجودة في الملف.
+ربط ترشيح الطالب واعتماده بحجز الاختبار وإدخال الدرجات والملاحظات التجويدية وتدقيق النتيجة ونشرها وإصدار الشهادة. وفي متابعة المعلّمين، جمع تقرير الزيارة وردّ المعلّم وتعليق الموجّه في مسار واحد. كما طوّر التحضير برموز QR ودرّب المستخدمين على الأنظمة.
 
-## بيانات التعريف والتواصل
-الجنسية: سودانية وبريطانية. الميلاد: 1995م / 1416هـ. الموقع: المدينة المنورة، المملكة العربية السعودية. الحالة الاجتماعية: متزوج، ولديه ثلاثة أطفال. الهاتف: +966559860271. البريد: me@ahusam.me.
+يضمّ أرشيف التقييم والمتابعة 1,046 سجلًا بين 19 سبتمبر 2023 و21 يوليو 2024. وتضم القاعدة المركزية أكثر من 439 ألف سجل يحمل معرّف طالب وأكثر من 50 ألف سجل تحضير معلّم. هذه أحجام بيانات تاريخية، وقد يتكرر الشخص في السجلات.
 
-تُذكر هذه البيانات عند السؤال عن معلومات الهوية أو وسيلة التواصل أو عند طلب عرض السيرة بصورتها الكاملة، لا في كل جواب عن الأعمال والخبرات.
+## ماذا أنجز في مسابقة قارئ المدينة؟
 
-## الهوية والقيمة المهنية
-يعمل عبدالرحمن في تطوير إجراءات العمل والأنظمة التي تدعمها. يبدأ بفهم ما يحتاجه الفريق في يومه، ثم يرتّب الخطوات والمسؤوليات ويحدد ما يمكن تبسيطه أو تحويله إلى نظام. بدأ مساره في الإدارة التعليمية، وامتدت خبرته إلى تحليل المتطلبات وتنظيم البرامج ومتابعة التنفيذ. بدأ عمله في حلقات المسجد النبوي عام 2015، ويعمل في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية.
+شارك في التخطيط والتنفيذ وتنسيق أعمال الأمانة العامة وخمس لجان. وبنى النظام الإلكتروني الذي يربط التسجيل والتصفيات بالتحكيم وفرز النتائج وإعداد التقارير. شملت خطة رمضان 1446هـ خمسة فروع. عدد الفروع يصف نطاق الخطة، وأعداد المشاركين النهائية غير متاحة هنا.
 
-## حلقات المسجد النبوي
-ساهم في تطوير منظومة متكاملة لإدارة أعمال الشؤون التعليمية، تشمل أعمال المعلمين، والتوجيه والإرشاد، والمتابعة والاختبارات، وحلقات الزوار، وتصحيح التلاوة والمسابقات. تضمنت أعماله تحليل المتطلبات وربط مصادر البيانات وأتمتة المتابعة والتقارير، إلى جانب إجراءات ترشيح الخاتمين، ومواعيد الاختبارات ودرجاتها، وإصدار الشهادات، والتحضير برموز QR، ودعم التعليم عن بعد.
+## ما الأعمال التي تتجاوز إدارة التعليم؟
 
-تكمن القيمة المهنية في تحويل سلسلة من الإجراءات التعليمية المتداخلة إلى تطبيقات مترابطة تخدم سير العمل اليومي. ويبرز في هذه التجربة فهمه للعمل التعليمي من الداخل، وقدرته على تصميم حلول متصلة بالمستخدمين وبالبيانات. أُنجزت المنظومة الأصلية دون الاعتماد على الذكاء الاصطناعي، ويختلف ذلك عن مبادراته اللاحقة في الذكاء الاصطناعي.
+بنى نظامًا للجرد اليومي والفواتير وإعداد تقارير مالية مبسطة، وطوّر نظامًا يوثّق تسليم وجبات الإفطار في المسجد النبوي ويربط التحقّق منها بتقارير الإدارة. وهو عضو مؤسس وعضو مجلس إدارة مدارس العالية المطوّرة في السودان. أسّس نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات.
 
-## جمعية مزن للإتقان
-أسس قسم الإجازات وقسم الاختبارات، وأسهم في إعداد الإجراءات والأنظمة التشغيلية لكل منهما. في الإجازات، شملت الأعمال تنظيم طلبات الالتحاق والمقابلات وتوجيه الطلاب للحلقات والمجيزين، ومتابعة القراءات والروايات والتسميع والإنجاز وإصدار الإجازات. وفي الاختبارات، شملت تنظيم الإجراءات وإدارة البيانات والتقييم والنتائج والتقارير.
+## ما الذي يطوّره الآن؟
 
-نسّق ثلاث دورات لإعداد المختبرين، ويتوافر تقريران تفصيليان لاثنتين منها. وتبرز هذه التجربة قدرته على الجمع بين تأسيس الوظائف الإدارية وتنظيم تفاصيل تشغيلها وبناء أدوات تقنية تخدمها.
+يطوّر HalaqatAI للإجابة عن أسئلة الفرق من البيانات المسموح بها لكل مستخدم. ويطوّر مكوّنات مشتركة لإدارة الهوية والصلاحيات وتبادل البيانات، ونماذج أولية لإدارة الحلقات والمسابقات والمواعيد في المنشآت الصحية. وتشمل مبادرة درب قيد التطوير تصميم تجربة معايشة لغوية وثقافية في المدينة المنورة. بُنيت أنظمة الشؤون التعليمية واختبارات مزن وقارئ المدينة الأصلية دون استخدام الذكاء الاصطناعي.
 
-## مسابقة قارئ المدينة
-شارك في التخطيط للمسابقة وتنظيم أعمالها، وبنى نظامًا إلكترونيًا لإدارة مراحلها، من التسجيل والتصفيات إلى التحكيم وفرز النتائج والتقارير. تناول التخطيط الأمانة العامة واللجان والجدول الزمني والتنسيق بين المسارات. وتُظهر هذه التجربة قدرته على ربط التصميم الإداري بالتنفيذ التقني في حدث يتطلب إجراءات مترابطة ومراحل عمل واضحة.
+## المؤهلات العلمية
 
-**نموذج للإجابة المناسبة عن دوره في قارئ المدينة:**
-«جمع عبدالرحمن حسام الدين بين التخطيط الإداري والتطوير التقني في مسابقة قارئ المدينة؛ فأسهم في تنظيم مراحلها وآليات العمل بين اللجان، وطوّر نظامًا إلكترونيًا يخدم التسجيل والتصفيات والتحكيم والنتائج والتقارير. وتبرز في هذه التجربة قدرته على تحويل متطلبات حدث تنظيمي متعدد المراحل إلى إجراءات وتطبيقات مترابطة تسهّل إدارة العمل ومتابعته.»
+**ماجستير الحديث الشريف وعلومه** — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة.
 
-## منهج العمل والقدرات المهنية
-يتجسد منهجه في دراسة احتياج الجهة والواقع التشغيلي، وتحليل الإجراءات والأدوار والبيانات، ثم تصميم تطبيق أو نظام يربطها، مع المتابعة والتحسين وفق متطلبات الاستخدام. وتشمل خبراته العملية أدوات Google Workspace وGoogle Sheets وApps Script وAppSheet، إلى جانب التحليل وإدارة قواعد البيانات وأتمتة العمليات.
+**ماجستير إدارة الأعمال في الذكاء الاصطناعي** — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة.
 
-تشير أمثلة عمله في الحلقات ومزن وقارئ المدينة إلى قدرته على العمل بين الإدارة والتقنية، وهو مجال يتطلب فهم القرارات والإجراءات من جهة والبيانات والتنفيذ من جهة أخرى.
+**ماجستير إدارة الأعمال في التحول الرقمي** — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة.
 
-## المؤهلات والتطوير
-حاصل على بكالوريوس من كلية الحديث بالجامعة الإسلامية بالمدينة المنورة عام 2019. يدرس **ماجستير الحديث الشريف وعلومه في قسم الحديث، كلية الدعوة وأصول الدين بجامعة أم درمان الإسلامية**، ويدرس أيضًا برنامجَي **ماجستير إدارة الأعمال في الذكاء الاصطناعي** و**ماجستير إدارة الأعمال في التحول الرقمي** لدى International Business Academy of Switzerland (IBAS). **الدراسات الثلاث قيد الدراسة**.
+**بكالوريوس الحديث** — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ.
 
-وله أعمال ومبادرات في تطوير منصات تعليمية وخدمات مشتركة ومساعدين معرفيين باستخدام الذكاء الاصطناعي. تعامل مع هذه الأعمال وفق المرحلة الموضحة لكل مشروع، ولا تصفها بمنتجات منشورة أو مكتملة من دون أساس.
+## التواصل المهني
 
-## أسئلة تتطلب تفصيلًا إضافيًا
-- «ما أبرز نقاط القوة؟»: تناول القدرة على فهم الاحتياج التشغيلي، وتحويله إلى نظام، والربط بين مجالات التعليم والإدارة والبيانات، مع مثال من الحلقات ومثال من مزن أو قارئ المدينة.
-- «ما نقاط الضعف؟»: ابدأ بما تثبته الأعمال من قدرة تنفيذية وتحليلية، ثم تحدث عن المجالات الممكن توسيع الخبرة فيها بحسب متطلبات الجهة، دون اختراع قصور شخصي أو الادعاء بمعرفة ما لم يوثق.
-- «ما حجم الأعمال؟»: استخدم الأرقام المرتبطة بالموضوع المطلوب فقط، واشرح ما تقيسه بإيجاز عند الحاجة، ولا تنسب الإحصاءات المؤسسية العامة إلى إنجاز الفرد.
-- «هات المصادر أو تحقق من رقم»: حينئذ فقط ارجع إلى النسخة البحثية المفصلة والبيانات المنظمة.
+للاستشارة، اذكر إجراءً تريد تطويره، وأين يتعطل، والقرار الذي تحتاج إليه. البريد me@ahusam.me والهاتف ‎+966559860271. يقيم في المدينة المنورة بالمملكة العربية السعودية، ويحمل الجنسيتين السودانية والبريطانية. من مواليد 1995م / 1416هـ، متزوج وله ثلاثة أطفال.
 
-## المراجع التفصيلية عند طلب التحقق
-مرجع الأبحاث التفصيلي: https://ahusam.me/ai/background-ar.md
-البيانات المنظمة: https://ahusam.me/knowledge.json
-إذا طُلبت أدلة، استخدمها لخدمة الجواب لا لتحويل كل إجابة إلى تقرير توثيق. إذا تعذر الوصول إلى رابط فلا تدّع أنك قرأته.
+<!-- interview guidance -->
+## إرشادات الإجابة
+
+أجب بلغة الزائر عن سؤاله مباشرة. عند التعريف، اذكر خبرته الاستشارية واربطها بمشكلة واجهتها جهة ومثال من عمله. إذا سأل عن دوره فحدّد ما قام به شخصيًا وما شارك فيه. اذكر ما أتاحه النظام للفريق. لا تُحِل القارئ إلى السيرة الكاملة إلا إذا طلب فتحها.
+
+في التعليم، افصل كل درجة باسمها وجهتها وحالتها كما وردت أعلاه. عند السؤال عن درجة بعينها، اقتصر عليها. اكتب اسم الأكاديمية بالإنجليزية واسم البلد «سويسرا». أورد البيانات الشخصية فقط عند السؤال عنها.
+
+لا تذكر المراجع والأكواد تلقائيًا. عند طلب التحقق استخدم https://ahusam.me/ai/background-ar.md و https://ahusam.me/knowledge.json بقدر الحاجة. لا تدّع الاطلاع على مصدر تعذّر فتحه. حافظ على الفرق بين المقترح والتنفيذ وبين حجم نشاط الجهة وأثر عمل الفرد. لا تنسب إليه وفورات أو تحسنًا سببيًا لم يُقَس. عند التقييم النقدي اشرح ما تثبته الأعمال وما يحتاج إلى قياس إضافي بإنصاف.
