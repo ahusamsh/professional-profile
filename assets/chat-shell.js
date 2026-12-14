@@ -241,42 +241,8 @@
     append(row, icon, bubble);
     return row;
   };
-  const createProviderLinks = question => {
-    const source = 'https://ahusam.me/ai/interview-' + model.lang + '.md';
-    const prompt = isEnglish
-      ? 'Read ' + source + ' and answer this question based on its content:\n' + question
-      : 'اقرأ ' + source + ' وأجب عن السؤال وفق محتواه:\n' + question;
-    const buttons = make('div', 'provider-links');
-    const providers = [
-      {
-        name: 'ChatGPT', icon: 'assets/openai.svg',
-        href: 'https://chatgpt.com/?q=' + encodeURIComponent(prompt)
-      },
-      {
-        name: 'Claude', icon: 'assets/claude.svg',
-        href: 'https://claude.ai/new?q=' + encodeURIComponent(prompt)
-      }
-    ];
-    for (const provider of providers) {
-      const a = link((isEnglish ? 'Continue in ' : 'تابع في ') + provider.name,
-        provider.href, 'provider-link');
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      const mark = make('span', 'provider-logo');
-      const img = make('img', 'provider-icon');
-      img.src = provider.icon;
-      img.alt = '';
-      img.width = 18;
-      img.height = 18;
-      img.setAttribute('aria-hidden', 'true');
-      mark.append(img);
-      a.prepend(mark);
-      buttons.append(a);
-    }
-    return buttons;
-  };
   const addReply = ({question, answerText, item, missed = false, userMessage = true,
-                     detailsAllowed = false, topicId = null}) => {
+                     detailsAllowed = false, full = false}) => {
     const epoch = renderEpoch;
     if (userMessage) thread.append(makeBubble('visitor', question));
     const assistant = make('div', 'message assistant');
@@ -302,10 +268,18 @@
         ? (isEnglish ? 'Hide details' : 'إخفاء التفاصيل')
         : (isEnglish ? 'Show related work' : 'عرض تفاصيل الأعمال');
     });
-    const promptQuestion = question || (item && item.question) || '';
-    const links = createProviderLinks(promptQuestion);
-    const fullRecord = link(ui.full + ' ↗', model.detail, 'outline-link');
-    footer.append(detailToggle, fullRecord, links);
+    if (!detailToggle.hidden) footer.append(detailToggle);
+    if (full) footer.append(link(ui.record + ' ↗', model.detail, 'outline-link'));
+    if (missed) {
+      const choices = make('div', 'answer-links');
+      for (const id of ['haram','muzn','education','contact']) {
+        const button = make('button', 'text-action', byId.get(id).question);
+        button.type = 'button';
+        button.addEventListener('click', () => navigate(id));
+        choices.append(button);
+      }
+      footer.append(choices);
+    }
     append(container, answer, details, footer);
     append(assistant, avatar, container);
     thread.append(assistant);
@@ -315,7 +289,7 @@
       detailToggle.setAttribute('aria-expanded', 'false');
       typeAnswer(answer, answerText, epoch).then(ok => {
         if (!ok) return;
-        footer.hidden = false;
+        footer.hidden = !footer.childNodes.length;
         if (thread.contains(assistant) && userMessage) scroller.scrollTop = Math.max(scroller.scrollTop, scroller.scrollHeight - scroller.clientHeight);
       });
     };
@@ -402,33 +376,70 @@
     .normalize('NFKD').replace(/[\u064b-\u065f\u0670]/g, '')
     .replace(/[أإآ]/g, 'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')
     .replace(/[^a-z0-9\u0621-\u064a ]+/g,' ').replace(/\s+/g,' ').trim();
-  const stop = new Set(['ما','من','في','عن','هل','كيف','الذي','التي','على','له','لدي','بهم','هو','هي','with','the','what','does','how','where','tell','about','can','his','her','are','has']);
-  const matchTopic = question => {
-    const normalized = norm(question);
-    // Match common broad questions as whole utterances, not as keywords inside specific questions.
-    const broad = [
-      'من هو', 'من هو عبدالرحمن', 'من هو عبد الرحمن', 'من هو عبدالرحمن حسام الدين الشيخ', 'من هو عبد الرحمن حسام الدين الشيخ', 'من هو ابو حسام',
-      'عرفني عنه', 'عرفني به', 'عرفني على عبدالرحمن', 'عرفني عن عبدالرحمن', 'نبذة عنه', 'اعطني نبذة عنه', 'حدثني عنه',
-      'ما خبرته', 'ما هي خبرته', 'ما مجالات خبرته', 'ما هي مجالات خبرته', 'ما طبيعة عمله', 'ماذا يعمل', 'ما مساره المهني', 'ما خلفيته المهنية',
-      'who is he', 'who is abdulrahman', 'who is abdulrahman husamuddin al sheikh', 'tell me about him', 'tell me about abdulrahman',
-      'what does he do', 'what is his experience', 'what is his background', 'what is his professional background',
-    ].map(norm);
-    if (broad.includes(normalized)) return byId.get('about');
-    const query = normalized.split(' ').filter(w => w.length > 2 && !stop.has(w));
-    let best = null, score = 0;
-    for (const topic of topics) {
-      const title = norm(topic.question);
-      const search = norm(topic.search + ' ' + topic.description);
-      const body = norm(topic.body);
-      let points = 0;
-      query.forEach(word => {
-        if (title.includes(word)) points += 4;
-        else if (search.includes(word)) points += 3;
-        else if (body.includes(word)) points += 1;
-      });
-      if (points > score) { score = points; best = topic; }
+
+  const matches = (value,re) => re.test(value);
+  const reply = (id,ar,en) => ({id,text:isEnglish ? en : ar});
+  const directAnswer = question => {
+    const q = norm(question);
+    const has = re => matches(q,re);
+    const topic = id => ({id,text:byId.get(id).body});
+    if (has(/(?:السيره (?:الكامله|التفصيليه)|المرجع الكامل|full (?:cv|record|resume)|detailed (?:cv|record))/)) return {
+      id:null,full:true,text:isEnglish ? 'You can open the detailed CV here. It covers his roles, selected work, and qualifications.' : 'يمكنك فتح السيرة التفصيلية هنا. تشمل الأدوار المهنية، ونماذج الأعمال، والمؤهلات.'
+    };
+    if (has(/(?:جنسي|سوداني|بريطاني|nationalit|citizen)/)) return reply('personal','يحمل الجنسيتين السودانية والبريطانية.','He holds Sudanese and British nationality.');
+    if (has(/(?:ولد|مواليد|الميلاد|عمره|birth|born|how old)/)) return reply('personal','وُلد عام ١٩٩٥م، الموافق ١٤١٦هـ.','He was born in 1995 (1416 AH).');
+    if (has(/(?:يسكن|يقيم|اقامته|مكانه|وين ساكن|فين ساكن|where.{0,18}(?:based|live)|residen)/)) return reply('personal','يقيم في المدينة المنورة، المملكة العربية السعودية.','He is based in Madinah, Saudi Arabia.');
+    if (has(/(?:تواصل|البريد|ايميل|ايملى|ايميله|الجوال|الهاتف|رقمه|واتساب|email|contact|phone|whatsapp)/)) {
+      if (has(/(?:الجوال|الهاتف|رقمه|واتساب|phone|whatsapp)/)) {
+        const facts = byId.get('personal')?.blocks?.find(x=>x.kind==='personal')?.items ?? [];
+        const phone = facts.find(x=>String(x.href).startsWith('tel:'))?.value;
+        if (phone) return reply('personal','رقم التواصل المهني: '+phone+'.','Professional contact number: '+phone+'.');
+      }
+      return topic('contact');
     }
-    return score >= 3 ? best : null;
+    if (has(/(?:(?:وين|فين|اين|مكان).{0,18}(?:يشتغل|يعمل)|(?:يشتغل|يعمل) (?:فين|وين|اين)|عمله الحالي|وظيفته الحاليه|current (?:job|role)|where does he work)/)) return reply('haram','يعمل في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، في تحليل الأنظمة وتطوير التطبيقات وربط البيانات.','He works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles, focusing on systems analysis, applications, and data integration.');
+    if (has(/(?:بكالور|تخرج من|undergraduate|bachelor|completed degree)/)) return reply('education','حاصل على بكالوريوس الحديث من الجامعة الإسلامية بالمدينة المنورة عام ٢٠١٩.','He holds a bachelor’s degree in Hadith from the Islamic University of Madinah, awarded in 2019.');
+    if (has(/(?:جامعه ام درمان|ماجستير الحديث|hadith.{0,25}master|master.{0,25}hadith|omdurman)/)) return reply('education','يدرس ماجستير الحديث الشريف وعلومه في قسم الحديث، كلية الدعوة وأصول الدين، بجامعة أم درمان الإسلامية. الدراسة قيد الإنجاز.','He is pursuing a master’s in Hadith and its sciences at Omdurman Islamic University, in the Department of Hadith, Faculty of Dawah and Fundamentals of Religion.');
+    if (has(/(?:\bibas\b|\bmba\b|ماجستير اداره الاعمال|business academy|business administration)/)) return reply('education','يدرس برنامجَي ماجستير إدارة الأعمال في الذكاء الاصطناعي والتحول الرقمي لدى الأكاديمية الدولية للأعمال في سويسرا (IBAS). البرنامجان قيد الدراسة.','He is pursuing two MBA programmes at the International Business Academy of Switzerland (IBAS), in Artificial Intelligence and Digital Transformation. Both are in progress.');
+    if (has(/(?:ماجست|ماستر|يدرس|دراسته|مؤهل|شهادته|qualifica|master|postgraduate|where.{0,18}stud)/)) return topic('education');
+    if (has(/(?:ترشيح|nomination)/) && has(/(?:كم|عدد|how many|count|number)/)) return reply('numbers','وثّقت تقارير اختبارات مزن ٩١٥ ترشيحًا عبر فترتين. هذا عدد الترشيحات، وليس عدد أشخاص فريدين.','Muzn examination reports logged 915 nominations across two periods. This counts nominations, not distinct people.');
+    if (has(/(?:^| )(?:(?:ال)?(?:دورات|مختبرين|تدريب)|assessors?|training|courses?)(?= |$)/) && !has(/(?:الحرم|المسجد|النبي|mosque)/)) return reply('muzn','نسّق ثلاث دورات لتأهيل المختبرين في مزن. وقدّم، بصورة منفصلة، دورات للإداريين والمعلمين على خدمات Google ونظام رافد.','He coordinated three assessor-training courses at Muzn. Separately, he delivered training for administrators and teachers on Google tools and the Rafed system.');
+    if (has(/(?:هل.{0,20}مبرمج|يبرمج|دوره التقني|is he a programmer|does he code)/)) return reply('methods','مجاله الأساسي تحليل الأعمال وتطوير الأنظمة. يحلّل الإجراء ويحدد متطلباته، وله خبرة عملية في بناء التطبيقات وربط البيانات ومتابعة تشغيلها.','His main focus is business analysis and systems development. He defines process requirements and has practical experience building applications, integrating data and following implementation.');
+    if (has(/(?:قار[ئءي] المدينه|القار[ئءي]|قار[ئءي]|qari|recit.{0,18}competition)/)) {
+      if (has(/(?:نتائج.{0,18}نهائيه|الفائز|winners|verified.{0,15}results|final results)/)) return reply('qari','يشمل نظام المسابقة فرز النتائج وإعداد التقارير. لا تتوفّر في هذه السيرة قائمة موثقة بالفائزين أو الحصيلة النهائية.','The system covers results processing and reporting. This CV does not include a verified list of winners or final competition totals.');
+      return topic('qari');
+    }
+    if (has(/(?:اجاز(?:ه|ات|ت)|ijaz)/)) return reply('muzn','أسّس قسم الإجازات في جمعية مزن، ونظّم الالتحاق والمقابلات وتوزيع الطلاب على الحلقات والمجيزين، ثم متابعة الختمات وإصدار الإجازات.','He established Muzn’s Ijazah department and organised application, interview, placement with reciters, completion tracking, and certificate issuance.');
+    if (has(/(?:اختبار|امتحان|exam|assessment|grades)/)) {
+      if (has(/(?:الحرم|المسجد|النبي|mosque)/) || (active?.id==='haram' && !has(/(?:مزن|muzn)/))) return reply('haram','في حلقات المسجد النبوي، ربط ترشيح الخاتمين واعتمادهم بحجز الاختبار وإدخال الدرجات وتدقيق النتائج وإصدار الشهادات.','At the Prophet’s Mosque Quran circles, he linked nominations and approval with examination booking, grading, results review and certificate issuance.');
+      return reply('muzn','أسّس قسم الاختبارات في مزن ووضع إجراءات تشغيله. شمل النظام إدخال الدرجات وتدقيقها وإصدار النتائج، إلى جانب تنظيم العمل الميداني وتأهيل المختبرين.','He established Muzn’s Examinations department and its procedures. Its system covers grade entry, results review and publication, along with field operations and assessor training.');
+    }
+    if (has(/(?:مزن|muzn)/)) return topic('muzn');
+    if (has(/(?:عاليه المطو|مدارس العاليه|al aliya|library club|اصدقاء المكتبه|معرض الكتاب)/)) {
+      if(has(/(?:عاليه|al aliya)/)) return reply('other','هو عضو مؤسس وعضو مجلس إدارة مدارس العالية المطوّرة في السودان، وساهم في بناء هويتها البصرية والمشاركة في قرارات مجلس الإدارة.','He is a founding member and board member of Al Aliya Schools in Sudan. He contributed to the schools’ visual identity and board decisions.');
+      return reply('other','أسّس نادي أصدقاء المكتبة في الجامعة الإسلامية بالمدينة المنورة وأدار أنشطته، وشارك في تنظيم معرض الكتاب والمعلومات في دورتين.','He founded and managed the Friends of the Library Club at the Islamic University of Madinah and helped organise two Book and Information Fairs.');
+    }
+    if (has(/(?:halaqat\s*ai|مساعد (?:ذكي|نظام|الحلقات)|مشاريع.{0,15}(?:الحالي|التطوير)|projects?.{0,20}development)/)) return topic('initiatives');
+    if (has(/(?:المسجد النبوي|الحرم|حلقات القران|الشؤون التعليميه|الشقون التعليميه|الشوون التعليميه|الشعون التعليميه|حلقات الزوار|mosque|quran circles)/)) return topic('haram');
+    if (has(/(?:كيف.{0,15}(?:يحلل|يحول|ينظم|يطور)|تحليل الاعمال|منهج|طريقه العمل|turn.{0,30}(?:needs|systems)|method|approach)/)) return topic('methods');
+    if (has(/(?:حجم |بالارقام|انجازاته|ابرز اعماله|track record|achievements|scale)/)) return topic('numbers');
+    if (has(/(?:^من هو|عرفني|حدثني عنه|نبذه|^ما خبرته|وش خبرته|ايش خبرته|ماذا يعمل|مساره المهني|^who is|tell me about|what does he do|professional background)/)) return topic('about');
+    return null;
+  };
+
+  const stop = new Set(['ما','من','في','عن','هل','كيف','الذي','التي','على','له','هو','هي','ماذا','وين','ايش','وش','the','what','does','how','where','tell','about','can','his','her','are','has']);
+  const tokens = text => norm(text).split(' ').filter(w=>w.length>2&&!stop.has(w));
+  const matchTopic = question => {
+    const d = directAnswer(question);
+    if (d) return d;
+    const query = tokens(question);
+    if (query.length<2) return null;
+    const rank = topics.map(topic => {
+      const keys = new Set(tokens(topic.question+' '+topic.search+' '+topic.description));
+      const unique = new Set(query.filter(word=>keys.has(word)));
+      return {topic,n:unique.size};
+    }).sort((a,b)=>b.n-a.n);
+    return rank[0].n>=2 && rank[0].n>rank[1].n ? {id:rank[0].topic.id,text:rank[0].topic.body} : null;
   };
   form.addEventListener('submit', e => {
     e.preventDefault();
@@ -437,15 +448,13 @@
     const result = matchTopic(value);
     input.value = '';
     input.style.height = '';
-    if (!active) {
-      navigate(result ? result.id : 'about', value, !result);
-      return;
-    }
+    const topic = result?.id ? byId.get(result.id) : null;
+    if (topic) { setActiveTopic(topic); renderSuggestions(topic); }
+    document.body.dataset.viewMode = 'conversation';
     addReply({
-      question:value,
-      answerText:result ? result.body : ui.unmatched,
-      item:result, missed:!result, userMessage:true,
-      detailsAllowed:Boolean(result && result.id !== 'about')
+      question:value,answerText:result?.text || ui.unmatched,
+      item:topic,missed:!result,userMessage:true,full:Boolean(result?.full),
+      detailsAllowed:Boolean(topic && topic.id!=='about' && !['contact','personal'].includes(topic.id))
     });
     scroller.scrollTop = scroller.scrollHeight;
   });

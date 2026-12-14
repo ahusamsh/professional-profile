@@ -16,31 +16,24 @@ Nationality: Sudanese and British. Birth year: 1995 CE / 1416 AH. Location: Madi
 Present these details when visitors ask about personal information, contact arrangements or the full CV, not in every answer about work and accomplishments.
 
 ## Professional identity
-Abdulrahman works on improving how teams operate and designing the systems that support them. His background spans educational administration, requirements analysis and programme operations. He began work with the Prophet’s Mosque Quran circles in 2015 and now works in the Information Technology Section of the Quran and scholarly texts circles.
+Abdulrahman works in business analysis and systems development. He examines how teams work, where decisions get held up, and which tasks are duplicated. He clarifies ownership and data needs, turns them into requirements, and follows implementation with the people using the system. His experience includes establishing departments, organising programmes, and connecting operational processes to data.
 
 ## Prophet's Mosque educational systems
-He contributed to an interconnected educational affairs ecosystem covering teacher administration, supervision, guidance, examinations, visitor circles, recitation correction and competitions. Responsibilities included requirements analysis, integrated data sources, attendance and progress reporting, nominations and approvals, examination scheduling, results and certificates, QR attendance and distance-learning processes.
-
-This is valuable experience in turning complex everyday educational processes into connected applications and usable operational information. The original systems were built separately from his later AI initiatives.
+He developed connected applications for educational operations at the Prophet’s Mosque Quran circles. In examinations, he linked Quran completer nomination and approval with appointment booking, grading, results review and certificate issuance. His work also covered QR attendance, teacher and visit records, and reporting for daily operations.
 
 ## Muzn Association
-He established the Ijazah and Examination departments and developed the operating procedures and systems for their work. The Ijazah process covered admissions, interviews, assignment to circles and instructors, readings and narrations, recitation progress, issuance of Ijazah and reporting. Examination work included workflows, evaluations, results and associated records.
-
-He coordinated three examiner-preparation courses; detailed reports are available for two. This work demonstrates his ability to move between establishing a function, organising its operational processes and supporting them with practical systems.
+He established the Ijazah and Examinations departments at Muzn. He designed the Ijazah journey from application and interview through placement, completion tracking, and issuance. He organised assessment and results workflows and coordinated three assessor-training courses.
 
 ## Qari Al Madinah competition
-He participated in competition planning and organisation and built an electronic management system connecting registration, qualification rounds, judging, results processing and reporting. The planning also addressed governance of the competition secretariat, committees, scheduling and coordination.
-
-**Example of an appropriate response:**
-“Abdulrahman brought together administrative planning and systems development for Qari Al Madinah, contributing to the organisation of its stages and operational arrangements while building an electronic system for registration, qualification, judging, results and reporting. The work illustrates his ability to translate the requirements of a multi-stage programme into coordinated procedures and practical digital tools.”
+He helped plan Qari Al-Madinah and coordinate the secretariat and committees, and built its management system. It covers registration, qualifying rounds, judging, results, and reporting. The Ramadan 1446 AH plan covered five competition tracks.
 
 ## Approach and capabilities
-His work typically progresses from understanding business needs and the operational environment to analysing procedures, responsibilities and data, designing an appropriate application and improving it through use. Experience includes Google Workspace, Google Sheets, Apps Script, AppSheet, databases, reporting and operational automation. Examples from the Mosque circles, Muzn and Qari Al Madinah show strengths in bridging administrative requirements and technical implementation.
+He starts with the staff doing the work: which decision must be made, who makes it, and what information do they need? He maps the steps and their rules, turns them into clear requirements, and reviews with the team what the system has simplified and what still needs to change.
 
 ## Qualifications and current development
-He completed a bachelor’s degree from the Faculty of Hadith at the Islamic University of Madinah in 2019. He is pursuing a **Master’s in Hadith and its Sciences at Omdurman Islamic University (Department of Hadith, Faculty of Da’wah and Fundamentals of Religion)**, as well as **MBA in Artificial Intelligence** and **MBA in Digital Transformation** with the International Business Academy of Switzerland (IBAS). **All three graduate courses of study are in progress**.
+He holds a bachelor’s degree in Hadith from the Islamic University of Madinah (2019). He is pursuing a master’s in Hadith and its sciences at Omdurman Islamic University and two MBA programmes in Artificial Intelligence and Digital Transformation at the International Business Academy of Switzerland (IBAS). All three postgraduate programmes are in progress.
 
-He also works on educational-platform and AI-related initiatives. Describe each by its actual development status; do not present an early-stage project as launched.
+He is developing an assistant that answers questions about Quran circles from authorised system data. He is also working on reusable identity, access and integration services, and early prototypes for managing circles and competitions. These projects are in development.
 
 ## Follow-up question guidance
 - For strengths: discuss understanding needs, coordinating operational work, converting requirements into applications and combining management with data, using specific examples.
