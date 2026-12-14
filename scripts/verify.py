@@ -66,7 +66,7 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=15' in html and 'assets/chat-shell.css?v=13' in html
+    assert 'assets/chat-shell.js?v=16' in html and 'assets/chat-shell.css?v=14' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -249,6 +249,17 @@ assert 'openPreview(anchor.href, anchor)' in js
 assert "thread.replaceChildren();" in js and "const navigate = (id, question, missed) =>" in js
 assert "closePreview();" in js and "if (full) footer.append(link(ui.record" in js
 print('Persistent topic navigation and document preview verified.')
+for suffix in ['', '-en']:
+    doc = Path('details'+suffix+'.html').read_text(encoding='utf8')
+    assert doc.index('id="capabilities"') < doc.index('id="work"') < doc.index('id="credentials"') < doc.index('id="record"')
+    assert '<details id="cases"' in doc and '<details id="portfolio"' in doc
+    assert doc.count('class="expertise"') == len(data['profile']['disciplines'])
+    for row in data['profile']['disciplines']:
+        assert 'id="skill-'+row[0]+'"' in doc
+        assert row[0] in data['profile']['skillAnswers']
+    assert 'class="decision-example"' not in doc
+    assert 'id="external-assistants"' in doc
+print('Skills, responsibilities and qualifications precede the optional project record.')
 
 import subprocess
 subprocess.run(['node','scripts/verify_chat.mjs'],check=True)

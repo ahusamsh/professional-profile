@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-14.34",
+  "version": "2026-12-14.35",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -118,8 +118,8 @@
       "id": "T17",
       "question_ar": "عرّف به في سطرين",
       "question_en": "Introduce him in two lines",
-      "expected_ar": "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يساعد الجهات على تشخيص المشكلات التشغيلية وتحويل القرارات إلى إجراءات قابلة للتنفيذ.",
-      "expected_en": "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice."
+      "expected_ar": "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. تشمل خبرته التخطيط والتنظيم الإداري وتحليل النظم وتقويم الأداء.",
+      "expected_en": "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. His expertise spans planning, organisational design and performance evaluation."
     },
     {
       "id": "T18",

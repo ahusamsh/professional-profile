@@ -29,7 +29,7 @@ if (['en', 'ar'].includes(requested) && requested !== doc.documentElement.lang) 
   doc.querySelectorAll('[data-print]').forEach(button => button.onclick = () => window.print());
   let openedForPrint = [];
   window.addEventListener('beforeprint', () => {
-    for (const panel of doc.querySelectorAll('#training:not([open]), #journey details:not([open])')) {
+    for (const panel of doc.querySelectorAll('#training:not([open])')) {
       panel.open = true;
       openedForPrint.push(panel);
     }
@@ -91,7 +91,7 @@ function setupSearch() {
   if (!form) return;
 
   const records = [];
-  for (const node of doc.querySelectorAll('.decision-example, .career-row, .project, #cases .fold, #sources .fold, .metric, .training, .qual, .skills li, #journey article, #evidence .fold-body > h3')) {
+  for (const node of doc.querySelectorAll('.expertise, #work > .career-row, #service .career-row, .project, #cases .fold, #sources .fold, .metric, .training, .qual, .skills li, #journey article, #evidence .fold-body > h3')) {
     const title = node.querySelector('h3,h4,summary')?.textContent || node.textContent;
     const id = node.id || ('record-' + records.length);
     node.id = id;

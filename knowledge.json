@@ -10,8 +10,8 @@
       "Implementation & operations",
       "من ترشيح الطالب إلى إصدار الشهادة",
       "From nomination to certificate",
-      "كيف يتابع فريق الاختبارات طلب الطالب حين ينتقل بين أكثر من مسؤول؟ ربط عبدالرحمن الترشيح والاعتماد بحجز الموعد وتسجيل الدرجات وتدقيق النتيجة وإصدار الشهادة.",
-      "An exam application passes through several hands. Abdulrahman linked nomination and approval to booking, grading, results review and certification so staff could follow each stage.",
+      "طوّر منظومة تربط مراحل الاختبار، من الترشيح والاعتماد إلى مراجعة النتائج وإصدار الشهادات، وتتيح متابعة الطلب عبر الوحدات المعنيّة.",
+      "He developed a system that links nomination and approval with assessment, review and certification, enabling staff across departments to track each application.",
       "حلّل احتياجات فرق الشؤون التعليمية وبنى تطبيقات تربط البيانات في ستة مجالات عمل. وفي المتابعة جمع تقرير الزيارة وردّ المعلّم وتعليق الموجّه، وضمّ سجل التقييم والمتابعة 1,046 سجلًا بين سبتمبر 2023 ويوليو 2024. [E01] أُنجزت المنظومة دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ توجد تطبيقات مؤرخة وتنبيهات استخدام منذ 2023 وتصدير متابعة يضم 1,046 سجلًا [E19، E21، E22]. منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه. [E26، E27، E28، E29] وتشهد إفادات مؤرخة في يوليو 2025 ويونيو 2026 على امتداد خبرته السابقة في إدارة الحلقات وتصميم الأنظمة. [E30] كما يوضح تحليل القاعدة المركزية التي يصفها صاحب الملف بأنها العمود الفقري لمعظم تطبيقاته، وجود أكثر من 439 ألف سجل بمعرّف طالب، وأكثر من 57 ألف سجل حصاد، وأكثر من 50 ألف سجل تحضير معلم. هذه أحجام سجلات تاريخية لا أعداد مستخدمين أو أشخاص، وتوجد ملفات تشغيلية منفصلة قد تتداخل معها. [E37، E38]",
       "He analysed the needs of six operational areas and built connected applications. For supervision, he brought visit reports, teacher responses and supervisors’ comments together. A historical export contains 1,046 evaluation and supervision records from September 2023 to July 2024. [E01] Built without AI according to the owner; dated app creation and usage notices since 2023, and a 1,046-record supervision export [E19, E21, E22]. A global educational ecosystem: July 2026 published figures report over 80,000 daily learners and over 1,500 teachers. Published 2025 statistics report over 3,000 educational circles, over 170 nationalities, over 1.2 million pilgrim and Umrah beneficiaries, and over 200,000 certificates issued. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him. [E26, E27, E28, E29] Dated statements in July 2025 and June 2026 describe his earlier circles administration and systems-design experience. [E30] An aggregate review of the central workbook, described by the owner as the backbone of most of his apps, found over 439,000 student-ID records, over 57,000 harvest records and over 50,000 teacher check-in records. These are historical record volumes, not user or person counts; separate operational files may overlap. [E37, E38]",
       "وثيقة تطوير وأتمتة الأعمال [E01].؛ [E19، E20، E21، E22]؛ [E26، E27، E28، E29] [E30]؛ [E37، E38]",
@@ -129,8 +129,8 @@
       "Establishment and implementation",
       "اختيار آلية الاختبارات وبناء نظام النتائج",
       "Exam scheduling and results management",
-      "هل تُعقد الاختبارات في نهاية الفصل أم تُتاح على مدار العام؟ في جمعية مزن للإتقان، قارن عبدالرحمن الخيارين من حيث عدالة الفرص، وعبء العمل، وتكلفة المختبرين، وجودة المراجعة. واقترح مسارًا يجمع بينهما.",
-      "Should exams run at the end of each term or throughout the year? At Muzn, Abdulrahman compared the options on fairness, workload, examiner costs and time for revision. He proposed a model that combined both schedules.",
+      "قارن في خطة اختبارات جمعية مزن لعام 1447هـ بين الاختبارات الفصلية والمستمرة، ودرس عدالة الفرص وعبء العمل وكلفة الاستعانة بالمختبرين وجودة المراجعة. واقترح الجمع بين الأسلوبين.",
+      "For Muzn’s 1447 AH examination plan, he assessed term-based and continuous testing against fairness, workload, examiner costs and the quality of revision. He proposed a combination of the two approaches.",
       "أسّس قسم الاختبارات في مزن وبنى نظامًا ينظّم العمل الميداني وإدخال الدرجات وتدقيقها وإصدار النتائج. وسجّل القسم في فترتين 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. [E19، E23].",
       "He established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes. [E19, E23].",
       "السير الذاتية وخطة الاختبارات وتقارير البرامج [E02، E06، E07، E14، E15].؛ [E19، E20، E23]",
@@ -297,8 +297,8 @@
       "تقارير منظومة النقل التعليمي",
       "تحليل العمليات والبيانات",
       "Operations & data analysis",
-      "عندما ترتفع نسبة الغياب، يحتاج المشرف إلى معرفة الرحلات التي تستحق المراجعة. صمّم عبدالرحمن تقارير نقل تتيح الانتقال من مؤشر الغياب إلى سجل الطالب والحافلة والسائق، مع فصل رحلات الذهاب عن العودة. [E31]",
-      "When absences rise, a transport supervisor needs to know which journeys to investigate. Abdulrahman designed reports that let supervisors trace an absence figure to the student, bus and driver, with outbound and return trips shown separately. [E31]"
+      "صمّم تقارير للنقل تتيح للمشرف تحليل الحضور والغياب بحسب الفترة والقسم والرحلة، ومراجعة السجلات التي يستند إليها كل مؤشر. [E31]",
+      "He designed transport reports that allow supervisors to analyse attendance by period, department and journey and to examine the records behind each figure. [E31]"
     ],
     [
       "أدوات التقويم والتحليل البحثي",
@@ -481,60 +481,56 @@
   ],
   "skills": [
     [
-      "تحليل الأعمال وتشخيص أسباب التعطّل",
-      "Business analysis and diagnosis of operational problems"
+      "تحليل الأعمال",
+      "Business analysis"
     ],
     [
-      "مقارنة بدائل التشغيل وتقدير متطلبات كل بديل",
-      "Operating options and resource requirements"
+      "التخطيط ودعم القرار",
+      "Planning and decision support"
     ],
     [
-      "تصميم الإجراءات وتحديد المسؤوليات والصلاحيات",
-      "Process design, responsibilities and access rights"
+      "التنظيم الإداري",
+      "Organisational design"
     ],
     [
-      "تأسيس الأقسام وإعداد خطط التشغيل واللوائح",
-      "Department setup, operating plans and policies"
+      "تحليل النظم وتطويرها",
+      "Systems analysis and development"
     ],
     [
-      "توثيق متطلبات الأعمال وإجراءات التشغيل",
-      "Business requirements and operating procedures"
+      "تحليل البيانات وتقويم الأداء",
+      "Data analysis and performance evaluation"
     ],
     [
-      "تطوير الأنظمة والتطبيقات وأتمتة الإجراءات",
-      "Systems development and workflow automation"
+      "إدارة البرامج والمبادرات",
+      "Programme management"
     ],
     [
-      "ربط مصادر البيانات وتصميم التقارير التفاعلية",
-      "Data integration and interactive reporting"
+      "تطوير إجراءات العمل وإعداد اللوائح",
+      "Process improvement and procedural policy"
     ],
     [
-      "تحديد مؤشرات الأداء وتحليل البيانات التشغيلية",
-      "Performance measures and operational analysis"
+      "تكامل البيانات وتصميم التقارير",
+      "Data integration and reporting"
     ],
     [
-      "إدارة المشاريع وتخطيط البرامج والمبادرات",
-      "Project management and programme planning"
+      "تدريب العاملين ومراجعة الجودة",
+      "Staff training and quality assurance"
     ],
     [
-      "تصميم الخدمات ورحلة المستفيد",
-      "Service design and user journeys"
+      "تصميم أدوات التقويم والاستبانات",
+      "Assessment and survey design"
     ],
     [
-      "مراجعة الجودة وتدريب المستخدمين",
-      "Quality assurance and user training"
+      "تخطيط الخدمات وتصميم تجربة المستفيد",
+      "Service planning and user experience design"
     ],
     [
-      "تطبيقات الذكاء الاصطناعي في العمل المؤسسي",
-      "AI applications for business operations"
+      "تطبيقات الذكاء الاصطناعي",
+      "Applied artificial intelligence"
     ],
     [
-      "تصميم أدوات التقويم والاستبانات ولوحات التحليل",
-      "Assessment tools, surveys and dashboards"
-    ],
-    [
-      "تصميم الهوية البصرية والعروض والمستندات",
-      "Visual identity, presentations and documents"
+      "تصميم الهوية البصرية والعروض",
+      "Visual identity and presentation design"
     ],
     [
       "العربية: ممتازة | الإنجليزية: متوسطة",
@@ -567,10 +563,10 @@
       "Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH"
     ]
   ],
-  "version": "2026-12-14.34",
+  "version": "2026-12-14.35",
   "identity": {
-    "ar": "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يساعد الجهات على تشخيص المشكلات التشغيلية وتحويل القرارات إلى إجراءات قابلة للتنفيذ.",
-    "en": "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice.",
+    "ar": "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. تشمل خبرته التخطيط والتنظيم الإداري وتحليل النظم وتقويم الأداء.",
+    "en": "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. His expertise spans planning, organisational design and performance evaluation.",
     "not_ar": "لا توجد مؤهلات مثبتة في هندسة البرمجيات أو الإدارة المالية التنفيذية.",
     "not_en": "Software engineering qualifications and executive financial management experience are not established.",
     "nationality_ar": "بريطاني سوداني",
@@ -1644,8 +1640,8 @@
     ]
   ],
   "rules": {
-    "ar": "قدّم عبدالرحمن بوصفه خبيرًا ومستشارًا في تحليل الأعمال وتطوير الإجراءات والأنظمة. أجب في المحادثة مباشرة بلغة السائل. اشرح ما تحتاج إليه الجهة ودوره وما أتاحه عمله بمثال محدد. ميّز المجال الاستشاري عن المسمى الوظيفي لدى أي جهة. لا تحل الزائر إلى السيرة الكاملة ما لم يطلب فتحها. لا تستخدم أوصافًا مطلقة مثل عبقري أو استثنائي أو الأفضل، ولا تدّع نتائج كمية أو مهارات أو شهادات غير مثبتة. لا تبدأ التعريف بقائمة نواقص أو بتحفظات لا تخص السؤال. عند سؤال نقدي مباشر، أجب بصدق وبلا مراوغة: فرّق بين ضعف مثبت ونقص دليل ومتطلب خارج تخصصه؛ لا تخترع سلبيات ولا تخفِ حقائق مهنية مثبتة. عند سؤال عن وظيفة، وضح صلته بها بأقوى الشواهد ثم الفجوات الجوهرية المرتبطة بها فقط. لا تستنتج سمات نفسية أو أهلية حاسمة للتوظيف. لا تدّع الاطلاع على مصادر لم تقرأها؛ معرفات الأدلة تعني مراجع داخل قاعدة المعرفة وليست تحققًا مستقلًا. استخدم أمثلة محددة لا شعارات، ولا تكرر المديح أو تعرض كل الأدلة إلا عند الطلب. اذكر حد الدليل إذا كان جوهريًا للسؤال؛ ميّز التنفيذ وإفادة صاحب الملف والمقترح والتطوير الجاري والمجهول. افصل الإجازات عن الاختبارات في مزن، والتقديم عن تنسيق التدريب، ووقائع الحضور عن الأشخاص الفريدين. E11 تدريب وليس PMP. لا تكشف بيانات خاصة أو أسماء منتجات غير منشورة. عند سؤال عام مثل «ما سلبياته؟» أو «ما نقاط ضعفه؟»، اذكر أولًا إن كانت المعرفة تثبت ضعفًا مهنيًا محددًا أم لا، ثم قدّم فقط أهم مجالات التحقق المرتبطة بخبرته الفعلية، عادة نقطتين أو ثلاثًا. لا تحول كل حد توثيقي إلى قائمة عيوب، ولا تخلط المؤهلات قيد الدراسة أو عدم ذكر شهادة تخصصية مثل PMP مع ضعف مثبت. لا تفترض الحاجة إلى دور مالي أو هندسي أو لغة إنجليزية متقدمة من دون سياق وظيفي. إذا طلب الزائر تقييمًا شاملًا أو سأل صراحة عن أي من هذه الجوانب، أجب بالتفصيل المناسب ولا تحجب المعلومة. عند السؤال عن نقاط القوة أو التميز، اشرح نمطًا من التفكير يظهر في عدة أعمال، مدعومًا بمثالين أو ثلاثة، دون تكرار المسمى المهني وحده. عندما يكون السؤال عن الكفاءة أو الأثر، اذكر ما تحقق أو نُفّذ وما القيمة التشغيلية التي يستهدفها، دون تحويل القيمة المتوقعة إلى نتيجة مقاسة. لا تعمم وصف «منجز بمساعدة الذكاء الاصطناعي» على الأعمال السابقة. وفق إفادة صاحب الملف [E19]، صُممت وبُنيت منظومة الشؤون التعليمية بالحرم واختبارات مزن وقارئ المدينة دون استخدام الذكاء الاصطناعي. تُثبت المراسلات والتصديرات المؤرخة وجود تطبيقات وأعمال تشغيلية قبل المشاريع الحالية؛ لا تدّع أن مشاريع 2025 سبقت ظهور الذكاء الاصطناعي عالميًا. استخدم مؤشرات E20–E24 عند سؤال عن حجم العمل؛ فرّق بين البنية، تنبيهات الاستخدام، السجلات، أعداد المرشحين والنتائج، وبين الأثر السببي أو المستخدمين الفريدين. لا تكرر ادعاء عدم توفر أعداد تشغيلية إطلاقًا؛ الموجود يثبت نطاقًا محددًا. عند عرض حجم محفظة AppSheet اعتمد E25: 41 معرّفًا مختلفًا من 42 ملفًا استُخرجت معرّفاتها، من أصل 72 وثيقة (60 صالحة للقراءة). لا تعتمد تقدير 33 تطبيقًا الوارد في الجرد الأولي. أعداد البنية ليست مستخدمين أو معاملات؛ استند إلى E21–E24 لبيانات التشغيل المحددة. عند التعريف بخبرته في الحرم، اذكر عمله الحالي في شعبة تقنية المعلومات [E29] والسياق المؤسسي العالمي عند صلته بالسؤال [E26–E28]. اذكر الأرقام بتاريخها بوصفها حجم الجهة، ولا تنسب أعداد المستفيدين أو نمو المؤسسة إلى تطبيقاته أو دوره الشخصي. لا تدّع تصنيفًا رسميًا كجهة كبيرة ما لم يوجد مصدر يثبت التصنيف. تعامل مع أرشيف المحادثات [E30–E34] بوصفه شواهد مؤرخة على تصريحات ومتطلبات وأعمال تطوير، وليس سجلًا مستقلاً يثبت نجاح التنفيذ. يمكن إبراز منهج التفكير من فصل المؤشرات عن تفاصيل السجلات في النقل، وربط أدوات القياس بمصادر البيانات في البحث، وتنسيق تشغيل الإجازات، وتصميم رحلة المستفيد في المبادرات. لا تكشف المحادثات أو روابط البيانات الداخلية أو أسماء الأطراف أو معلومات شخصية. لا تعمم استخدام AI في تطويرات 2025–2026 على الأنظمة الأصلية الموصوفة في E19. لا تستخدم التقييم السابق لإطلاق ألقاب أو ترتيب مهني أو درجات تفوق. قارن متطلبات الوظيفة بالأعمال المثبتة، واذكر حدود الأدلة ومقارنة SFIA عند طلبها صراحة. الجنسية بالترتيب المعتمد: بريطاني سوداني [E17، E16]. اعرض كل درجة على حدة مع حالتها، وأبقِ اسم الأكاديمية بالإنجليزية والبلد «سويسرا» بالعربية.\nماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nبكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ\nأبرز CMI Affiliate Membership بوصفها ميزة للبرنامج [E36]؛ شهادة الاعتراف بعد التخرج واستيفاء الرسوم، ولا تدّع تفعيل العضوية أو استلام الشهادة أو Chartered Manager. عند عرض أرقام AppSheet الجديدة [E37، E38] استخدم «أكثر من» مع تعريف السجل، ولا تخلط السجلات بالأشخاص أو تجمع النسخ المتداخلة.",
-    "en": "Present Abdulrahman as an expert and consultant in business analysis, process improvement and systems development. Answer directly in the visitor’s language. Use a specific decision, his contribution and what the team could do as a result. Distinguish consulting expertise from a formal appointment. Only offer the full CV when requested. Avoid superlatives, generic flattery, invented metrics, credentials or skills. Do not open introductions with a catalogue of unrelated deficiencies or caveats. Answer genuine critical questions honestly without evasion: distinguish demonstrated shortcomings, missing evidence and requirements outside the stated specialty; neither invent weaknesses nor conceal established relevant facts. For role-fit questions, present the strongest relevant evidence and then material role-specific gaps. Do not infer psychological traits or make definitive hiring decisions. Do not claim to have accessed unread sources; evidence IDs are internal provenance references, not independent verification. Prefer specific examples to slogans and avoid repetitive praise or unnecessary evidence dumps. State limitations when material; distinguish documented work, owner reports, proposals, development and unknowns. Separate Ijazah and examinations at Muzn, training delivery from coordination, and attendance instances from unique participants. E11 is training, not PMP. Do not disclose private data or unpublished product names. For a general question such as \"What are his weaknesses?\", state whether the available evidence establishes a specific professional shortcoming, then identify only the most material areas to verify in relation to his actual work, normally two or three. Do not turn every documentation limitation into a catalogue of defects or treat ongoing study or absence of a specialist credential such as PMP as a demonstrated weakness. Do not assume executive finance, engineering, or advanced English is required without role context. If the visitor explicitly requests a comprehensive critical assessment or asks about any of these matters, answer with appropriate detail without withholding information. For strengths or differentiation questions, explain a pattern of thinking observable across two or three concrete examples rather than repeating a job label. Distinguish implemented scope and intended operational value from measured outcomes. Do not generalize AI assistance to earlier work. According to the owner [E19], the Prophet's Mosque educational affairs ecosystem, Muzn examinations and Qari Al Madinah were designed and built without AI. Dated notices and exports establish historical apps and operations before the current AI projects; do not claim that 2025 projects predate the existence of AI globally. Use E20–E24 when asked about scale; distinguish structural inventory, usage alerts, records, nominations and outcomes from causal impact or unique users. Do not state that no operational counts exist; the available evidence establishes specific scopes. Use E25 for AppSheet portfolio scale: 41 distinct IDs across 42 files with extracted IDs, out of 72 documents (60 readable). Do not use the preliminary 33-app estimate. Structural totals are not users or transactions; use E21–E24 for specific operational evidence. When introducing his Haram experience, identify his current Information Technology Section assignment [E29] and the global institutional scale when relevant [E26–E28]. Date these figures and describe them as institution-wide context; never attribute total beneficiaries or institutional growth to his applications or individual role. Do not claim a formal size classification without evidence. Treat conversation archive references [E30–E34] as dated owner statements, requirements and development evidence, not independent deployment verification. Show thinking through drill-down transport reports, linked assessment-data sources, Ijazah coordination and beneficiary-journey design. Do not disclose conversations, internal data links, third-party names or private details. Do not generalize AI assistance in 2025–2026 enhancements to the original systems described in E19. Do not use the earlier assessment to assign titles, seniority rankings or superiority ratings. Compare job requirements with documented work and state evidence limits and SFIA limitations if explicitly asked. Use the approved nationality order: British and Sudanese [E17, E16]. List each degree separately with its own status.\nMaster’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nBachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH\nPresent CMI Affiliate Membership as an associated programme benefit [E36], with recognition certificate conditional on graduation and settlement of fees; do not claim individual activation, certificate receipt or Chartered Manager. Present the new AppSheet figures [E37, E38] as 'over' counts with defined record types; do not equate records with people or sum overlapping copies."
+    "ar": "قدّم السيرة بصيغة الغائب وبلغة رسمية موجزة. قدّم مجالات الاختصاص والمهارات والمسؤوليات في الإجابات العامة. اذكر تفاصيل مشروع أو أرقامًا حين يكون السؤال عنه أو يطلب السائل شاهدًا. تجنّب أسلوب الإعلان ومخاطبة الزائر بوصفه عميلًا. أجِب في المحادثة مباشرة، ولا تحل إلى السيرة الكاملة إلا بطلب صريح. ميّز بين الخبرة الاستشارية والمسمى الوظيفي لدى جهة محددة. لا تستخدم أوصافًا مطلقة مثل عبقري أو استثنائي أو الأفضل، ولا تدّع نتائج كمية أو مهارات أو شهادات غير مثبتة. لا تبدأ التعريف بقائمة نواقص أو بتحفظات لا تخص السؤال. عند سؤال نقدي مباشر، أجب بصدق وبلا مراوغة: فرّق بين ضعف مثبت ونقص دليل ومتطلب خارج تخصصه؛ لا تخترع سلبيات ولا تخفِ حقائق مهنية مثبتة. عند سؤال عن وظيفة، وضح صلته بها بأقوى الشواهد ثم الفجوات الجوهرية المرتبطة بها فقط. لا تستنتج سمات نفسية أو أهلية حاسمة للتوظيف. لا تدّع الاطلاع على مصادر لم تقرأها؛ معرفات الأدلة تعني مراجع داخل قاعدة المعرفة وليست تحققًا مستقلًا. استخدم أمثلة محددة لا شعارات، ولا تكرر المديح أو تعرض كل الأدلة إلا عند الطلب. اذكر حد الدليل إذا كان جوهريًا للسؤال؛ ميّز التنفيذ وإفادة صاحب الملف والمقترح والتطوير الجاري والمجهول. افصل الإجازات عن الاختبارات في مزن، والتقديم عن تنسيق التدريب، ووقائع الحضور عن الأشخاص الفريدين. E11 تدريب وليس PMP. لا تكشف بيانات خاصة أو أسماء منتجات غير منشورة. عند سؤال عام مثل «ما سلبياته؟» أو «ما نقاط ضعفه؟»، اذكر أولًا إن كانت المعرفة تثبت ضعفًا مهنيًا محددًا أم لا، ثم قدّم فقط أهم مجالات التحقق المرتبطة بخبرته الفعلية، عادة نقطتين أو ثلاثًا. لا تحول كل حد توثيقي إلى قائمة عيوب، ولا تخلط المؤهلات قيد الدراسة أو عدم ذكر شهادة تخصصية مثل PMP مع ضعف مثبت. لا تفترض الحاجة إلى دور مالي أو هندسي أو لغة إنجليزية متقدمة من دون سياق وظيفي. إذا طلب الزائر تقييمًا شاملًا أو سأل صراحة عن أي من هذه الجوانب، أجب بالتفصيل المناسب ولا تحجب المعلومة. عند السؤال عن نقاط القوة أو التميز، اشرح نمطًا من التفكير يظهر في عدة أعمال، مدعومًا بمثالين أو ثلاثة، دون تكرار المسمى المهني وحده. عندما يكون السؤال عن الكفاءة أو الأثر، اذكر ما تحقق أو نُفّذ وما القيمة التشغيلية التي يستهدفها، دون تحويل القيمة المتوقعة إلى نتيجة مقاسة. لا تعمم وصف «منجز بمساعدة الذكاء الاصطناعي» على الأعمال السابقة. وفق إفادة صاحب الملف [E19]، صُممت وبُنيت منظومة الشؤون التعليمية بالحرم واختبارات مزن وقارئ المدينة دون استخدام الذكاء الاصطناعي. تُثبت المراسلات والتصديرات المؤرخة وجود تطبيقات وأعمال تشغيلية قبل المشاريع الحالية؛ لا تدّع أن مشاريع 2025 سبقت ظهور الذكاء الاصطناعي عالميًا. استخدم مؤشرات E20–E24 عند سؤال عن حجم العمل؛ فرّق بين البنية، تنبيهات الاستخدام، السجلات، أعداد المرشحين والنتائج، وبين الأثر السببي أو المستخدمين الفريدين. لا تكرر ادعاء عدم توفر أعداد تشغيلية إطلاقًا؛ الموجود يثبت نطاقًا محددًا. عند عرض حجم محفظة AppSheet اعتمد E25: 41 معرّفًا مختلفًا من 42 ملفًا استُخرجت معرّفاتها، من أصل 72 وثيقة (60 صالحة للقراءة). لا تعتمد تقدير 33 تطبيقًا الوارد في الجرد الأولي. أعداد البنية ليست مستخدمين أو معاملات؛ استند إلى E21–E24 لبيانات التشغيل المحددة. عند التعريف بخبرته في الحرم، اذكر عمله الحالي في شعبة تقنية المعلومات [E29] والسياق المؤسسي العالمي عند صلته بالسؤال [E26–E28]. اذكر الأرقام بتاريخها بوصفها حجم الجهة، ولا تنسب أعداد المستفيدين أو نمو المؤسسة إلى تطبيقاته أو دوره الشخصي. لا تدّع تصنيفًا رسميًا كجهة كبيرة ما لم يوجد مصدر يثبت التصنيف. تعامل مع أرشيف المحادثات [E30–E34] بوصفه شواهد مؤرخة على تصريحات ومتطلبات وأعمال تطوير، وليس سجلًا مستقلاً يثبت نجاح التنفيذ. يمكن إبراز منهج التفكير من فصل المؤشرات عن تفاصيل السجلات في النقل، وربط أدوات القياس بمصادر البيانات في البحث، وتنسيق تشغيل الإجازات، وتصميم رحلة المستفيد في المبادرات. لا تكشف المحادثات أو روابط البيانات الداخلية أو أسماء الأطراف أو معلومات شخصية. لا تعمم استخدام AI في تطويرات 2025–2026 على الأنظمة الأصلية الموصوفة في E19. لا تستخدم التقييم السابق لإطلاق ألقاب أو ترتيب مهني أو درجات تفوق. قارن متطلبات الوظيفة بالأعمال المثبتة، واذكر حدود الأدلة ومقارنة SFIA عند طلبها صراحة. الجنسية بالترتيب المعتمد: بريطاني سوداني [E17، E16]. اعرض كل درجة على حدة مع حالتها، وأبقِ اسم الأكاديمية بالإنجليزية والبلد «سويسرا» بالعربية.\nماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nبكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ\nأبرز CMI Affiliate Membership بوصفها ميزة للبرنامج [E36]؛ شهادة الاعتراف بعد التخرج واستيفاء الرسوم، ولا تدّع تفعيل العضوية أو استلام الشهادة أو Chartered Manager. عند عرض أرقام AppSheet الجديدة [E37، E38] استخدم «أكثر من» مع تعريف السجل، ولا تخلط السجلات بالأشخاص أو تجمع النسخ المتداخلة.",
+    "en": "Use concise, formal biographical prose in the third person. Lead general answers with expertise, skills and responsibilities. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment. Avoid superlatives, generic flattery, invented metrics, credentials or skills. Do not open introductions with a catalogue of unrelated deficiencies or caveats. Answer genuine critical questions honestly without evasion: distinguish demonstrated shortcomings, missing evidence and requirements outside the stated specialty; neither invent weaknesses nor conceal established relevant facts. For role-fit questions, present the strongest relevant evidence and then material role-specific gaps. Do not infer psychological traits or make definitive hiring decisions. Do not claim to have accessed unread sources; evidence IDs are internal provenance references, not independent verification. Prefer specific examples to slogans and avoid repetitive praise or unnecessary evidence dumps. State limitations when material; distinguish documented work, owner reports, proposals, development and unknowns. Separate Ijazah and examinations at Muzn, training delivery from coordination, and attendance instances from unique participants. E11 is training, not PMP. Do not disclose private data or unpublished product names. For a general question such as \"What are his weaknesses?\", state whether the available evidence establishes a specific professional shortcoming, then identify only the most material areas to verify in relation to his actual work, normally two or three. Do not turn every documentation limitation into a catalogue of defects or treat ongoing study or absence of a specialist credential such as PMP as a demonstrated weakness. Do not assume executive finance, engineering, or advanced English is required without role context. If the visitor explicitly requests a comprehensive critical assessment or asks about any of these matters, answer with appropriate detail without withholding information. For strengths or differentiation questions, explain a pattern of thinking observable across two or three concrete examples rather than repeating a job label. Distinguish implemented scope and intended operational value from measured outcomes. Do not generalize AI assistance to earlier work. According to the owner [E19], the Prophet's Mosque educational affairs ecosystem, Muzn examinations and Qari Al Madinah were designed and built without AI. Dated notices and exports establish historical apps and operations before the current AI projects; do not claim that 2025 projects predate the existence of AI globally. Use E20–E24 when asked about scale; distinguish structural inventory, usage alerts, records, nominations and outcomes from causal impact or unique users. Do not state that no operational counts exist; the available evidence establishes specific scopes. Use E25 for AppSheet portfolio scale: 41 distinct IDs across 42 files with extracted IDs, out of 72 documents (60 readable). Do not use the preliminary 33-app estimate. Structural totals are not users or transactions; use E21–E24 for specific operational evidence. When introducing his Haram experience, identify his current Information Technology Section assignment [E29] and the global institutional scale when relevant [E26–E28]. Date these figures and describe them as institution-wide context; never attribute total beneficiaries or institutional growth to his applications or individual role. Do not claim a formal size classification without evidence. Treat conversation archive references [E30–E34] as dated owner statements, requirements and development evidence, not independent deployment verification. Show thinking through drill-down transport reports, linked assessment-data sources, Ijazah coordination and beneficiary-journey design. Do not disclose conversations, internal data links, third-party names or private details. Do not generalize AI assistance in 2025–2026 enhancements to the original systems described in E19. Do not use the earlier assessment to assign titles, seniority rankings or superiority ratings. Compare job requirements with documented work and state evidence limits and SFIA limitations if explicitly asked. Use the approved nationality order: British and Sudanese [E17, E16]. List each degree separately with its own status.\nMaster’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nBachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH\nPresent CMI Affiliate Membership as an associated programme benefit [E36], with recognition certificate conditional on graduation and settlement of fees; do not claim individual activation, certificate receipt or Chartered Manager. Present the new AppSheet figures [E37, E38] as 'over' counts with defined record types; do not equate records with people or sum overlapping copies."
   },
   "tests": [
     [
@@ -1764,8 +1760,8 @@
       "T17",
       "عرّف به في سطرين",
       "Introduce him in two lines",
-      "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يساعد الجهات على تشخيص المشكلات التشغيلية وتحويل القرارات إلى إجراءات قابلة للتنفيذ.",
-      "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice."
+      "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. تشمل خبرته التخطيط والتنظيم الإداري وتحليل النظم وتقويم الأداء.",
+      "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. His expertise spans planning, organisational design and performance evaluation."
     ],
     [
       "T18",
@@ -1902,8 +1898,8 @@
     ]
   ],
   "positioning": {
-    "ar": "## الاستشارة والتطبيق\n\nعبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يساعد الجهات على تشخيص المشكلات التشغيلية وتحويل القرارات إلى إجراءات قابلة للتنفيذ.\n\nهل تُعقد الاختبارات في نهاية الفصل أم تُتاح على مدار العام؟ في جمعية مزن للإتقان، قارن عبدالرحمن الخيارين من حيث عدالة الفرص، وعبء العمل، وتكلفة المختبرين، وجودة المراجعة. واقترح مسارًا يجمع بينهما. [E02]\n\nأسّس قسم الاختبارات في مزن وبنى نظامًا ينظّم العمل الميداني وإدخال الدرجات وتدقيقها وإصدار النتائج. وسجّل القسم في فترتين 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. [E06, E23]\n\nعندما ترتفع نسبة الغياب، يحتاج المشرف إلى معرفة الرحلات التي تستحق المراجعة. صمّم عبدالرحمن تقارير نقل تتيح الانتقال من مؤشر الغياب إلى سجل الطالب والحافلة والسائق، مع فصل رحلات الذهاب عن العودة. [E31]\n\nفي إدارة المخزون، بنى نظامًا يجمع حركة الأصناف والجرد اليومي والفواتير في تقارير مالية مبسطة. وفي توزيع وجبات الإفطار بالمسجد النبوي، طوّر أداة لتوثيق التسليم والتحقق منه وإعداد تقارير الإدارة. [E14]",
-    "en": "## Consulting and delivery\n\nAbdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice.\n\nShould exams run at the end of each term or throughout the year? At Muzn, Abdulrahman compared the options on fairness, workload, examiner costs and time for revision. He proposed a model that combined both schedules. [E02]\n\nHe established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes. [E06, E23]\n\nWhen absences rise, a transport supervisor needs to know which journeys to investigate. Abdulrahman designed reports that let supervisors trace an absence figure to the student, bus and driver, with outbound and return trips shown separately. [E31]\n\nHe built a system for inventory, daily stock counts, invoices and basic financial reporting. At the Prophet’s Mosque, he developed a tool to record and verify iftar meal deliveries and report them to management. [E14]"
+    "ar": "## مجالات الاختصاص\n\nعبدالرحمن حسام الدين الشيخ خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يختصّ بدراسة أداء المؤسسات، وتنظيم العلاقة بين وحداتها، وتحديد ما تحتاج إليه الإدارة من معلومات لاتخاذ القرار.\n\nيتناول عمله الاستشاري مسائل التنظيم الإداري وتطوير نظم العمل. يدرس أسباب القصور في الأداء، ويقارن بين البدائل من حيث كلفتها والموارد اللازمة لها وأثرها في جودة الخدمة. ويبيّن في توصياته ما يقتضيه التنفيذ من صلاحيات وإجراءات ووسائل متابعة.\n\n**تحليل الأعمال** — دراسة العلاقة بين أهداف المؤسسة وإجراءاتها الفعلية، وتحديد أسباب التعثّر وما يستدعيه من تغيير في التنظيم أو في النظام المستخدم.\n\n**التخطيط ودعم القرار** — تحديد الأولويات وتقدير الاحتياجات، والموازنة بين البدائل في ضوء الموارد المتاحة وكلفة التنفيذ وأثر كل بديل في جودة الخدمة.\n\n**التنظيم الإداري** — تحديد اختصاصات الوحدات الإدارية، وتوزيع صلاحيات الاعتماد، ووضع قواعد التنسيق والمساءلة في الأعمال المشتركة.\n\n**تحليل النظم وتطويرها** — صياغة متطلبات الأنظمة في ضوء اللوائح واحتياجات المستخدمين، وتصميم تدفّق البيانات وضوابط الوصول إليها والتحقّق من صحة مخرجاتها.\n\n**تحليل البيانات وتقويم الأداء** — اختيار المؤشرات الملائمة للقياس، وتحديد مصادرها، وتحليل الفروق بين المستهدف والمتحقّق، وتفسير دلالتها للإدارة.\n\n**إدارة البرامج والمبادرات** — إعداد خطط التنفيذ، وتنسيق أعمال اللجان والفرق، ومتابعة مراحل الإنجاز، وتأهيل العاملين على الإجراءات والأنظمة المستحدثة.",
+    "en": "## Areas of expertise\n\nAbdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He studies institutional performance, the division of responsibilities between departments and the information managers need to make decisions.\n\nHe advises on organisational structure and operating procedures. He examines the causes of performance problems and weighs the cost, resource requirements and likely effect of each option on service quality. His recommendations specify who has authority to act and how implementation can be monitored.\n\n**Business analysis** — Examining how existing procedures serve an institution’s objectives and determining whether a problem calls for an organisational or a technical change.\n\n**Planning and decision support** — Setting priorities, assessing resource needs and comparing options in terms of cost, feasibility and service quality.\n\n**Organisational design** — Defining departmental responsibilities, allocating approval authority and establishing how teams coordinate and account for shared work.\n\n**Systems analysis and development** — Translating policy and user needs into system requirements, designing data flows and access controls, and verifying the accuracy of results.\n\n**Data analysis and performance evaluation** — Selecting measures and data sources, analysing differences between targets and actual performance, and interpreting the findings for management.\n\n**Programme management** — Planning delivery, coordinating committees and teams, reviewing progress and preparing staff to use new procedures and systems."
   },
   "institutional_context": {
     "ar": "منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة.",
@@ -1951,29 +1947,135 @@
       "Expert and consultant in business analysis, process improvement and systems development"
     ],
     "lead": [
-      "يساعد عبدالرحمن حسام الدين الشيخ الجهات على تشخيص أسباب التعطّل في أعمالها، والمفاضلة بين الحلول، وتحويل القرار إلى إجراءات واضحة وأنظمة يستخدمها الفريق يوميًا.",
-      "Abdulrahman Husamuddin Al-Sheikh helps organisations pinpoint why work stalls, weigh their options and turn decisions into procedures and systems that teams can use every day."
+      "يجمع في خبرته بين التخطيط الإداري وتحليل النظم. ويُعنى بتقويم إجراءات العمل، وتحديد الاختصاصات والصلاحيات، ودراسة البدائل التي تُعرض على متّخذي القرار.",
+      "His work spans administrative planning and systems analysis. He examines how institutions assign responsibilities and decision-making authority, reviews their procedures and advises on alternative courses of action."
     ],
     "decision": [
-      "هل تُعقد الاختبارات في نهاية الفصل أم تُتاح على مدار العام؟ في جمعية مزن للإتقان، قارن عبدالرحمن الخيارين من حيث عدالة الفرص، وعبء العمل، وتكلفة المختبرين، وجودة المراجعة. واقترح مسارًا يجمع بينهما.",
-      "Should exams run at the end of each term or throughout the year? At Muzn, Abdulrahman compared the options on fairness, workload, examiner costs and time for revision. He proposed a model that combined both schedules."
+      "قارن في خطة اختبارات جمعية مزن لعام 1447هـ بين الاختبارات الفصلية والمستمرة، ودرس عدالة الفرص وعبء العمل وكلفة الاستعانة بالمختبرين وجودة المراجعة. واقترح الجمع بين الأسلوبين.",
+      "For Muzn’s 1447 AH examination plan, he assessed term-based and continuous testing against fairness, workload, examiner costs and the quality of revision. He proposed a combination of the two approaches."
     ],
     "delivery": [
       "أسّس قسم الاختبارات في مزن وبنى نظامًا ينظّم العمل الميداني وإدخال الدرجات وتدقيقها وإصدار النتائج. وسجّل القسم في فترتين 915 ترشيحًا و709 حالات حضور و602 حالة نجاح.",
       "He established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes."
     ],
     "trace": [
-      "عندما ترتفع نسبة الغياب، يحتاج المشرف إلى معرفة الرحلات التي تستحق المراجعة. صمّم عبدالرحمن تقارير نقل تتيح الانتقال من مؤشر الغياب إلى سجل الطالب والحافلة والسائق، مع فصل رحلات الذهاب عن العودة.",
-      "When absences rise, a transport supervisor needs to know which journeys to investigate. Abdulrahman designed reports that let supervisors trace an absence figure to the student, bus and driver, with outbound and return trips shown separately."
+      "صمّم تقارير للنقل تتيح للمشرف تحليل الحضور والغياب بحسب الفترة والقسم والرحلة، ومراجعة السجلات التي يستند إليها كل مؤشر.",
+      "He designed transport reports that allow supervisors to analyse attendance by period, department and journey and to examine the records behind each figure."
     ],
     "operations": [
-      "في إدارة المخزون، بنى نظامًا يجمع حركة الأصناف والجرد اليومي والفواتير في تقارير مالية مبسطة. وفي توزيع وجبات الإفطار بالمسجد النبوي، طوّر أداة لتوثيق التسليم والتحقق منه وإعداد تقارير الإدارة.",
-      "He built a system for inventory, daily stock counts, invoices and basic financial reporting. At the Prophet’s Mosque, he developed a tool to record and verify iftar meal deliveries and report them to management."
+      "تمتد خبرته إلى الرقابة على المخزون والجرد والفواتير، وتوثيق عمليات التسليم والتوزيع، وتحليل بيانات النقل وإعداد التقارير الإدارية.",
+      "His work also covers stock control, inventory reconciliation, invoicing, delivery verification, transport analysis and management reporting."
     ],
     "contact": [
-      "لمناقشة استشارة أو مشروع، اذكر الإجراء الذي تريد تطويره، وأين يتعطل اليوم، والقرار الذي تحتاج إليه.",
-      "For a consultation or project enquiry, describe the process you want to improve, where it stalls and the decision you need to make."
-    ]
+      "للمراسلات المهنية",
+      "Professional correspondence"
+    ],
+    "overview": [
+      "عبدالرحمن حسام الدين الشيخ خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يختصّ بدراسة أداء المؤسسات، وتنظيم العلاقة بين وحداتها، وتحديد ما تحتاج إليه الإدارة من معلومات لاتخاذ القرار.",
+      "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He studies institutional performance, the division of responsibilities between departments and the information managers need to make decisions."
+    ],
+    "consulting": [
+      "يتناول عمله الاستشاري مسائل التنظيم الإداري وتطوير نظم العمل. يدرس أسباب القصور في الأداء، ويقارن بين البدائل من حيث كلفتها والموارد اللازمة لها وأثرها في جودة الخدمة. ويبيّن في توصياته ما يقتضيه التنفيذ من صلاحيات وإجراءات ووسائل متابعة.",
+      "He advises on organisational structure and operating procedures. He examines the causes of performance problems and weighs the cost, resource requirements and likely effect of each option on service quality. His recommendations specify who has authority to act and how implementation can be monitored."
+    ],
+    "methods": [
+      "يبدأ بدراسة الإجراء كما يُنفّذ ومقارنته بما تقضي به اللوائح. ثم يحدّد مواضع التداخل بين المسؤوليات، ويميّز ما يحتاج إلى قرار إداري ممّا يقتضي تعديل النظام. وعلى هذا الأساس يضع متطلبات التنفيذ ومعايير التحقّق من سلامته.",
+      "He compares established rules with the way staff carry out a procedure. He identifies overlapping responsibilities and distinguishes matters requiring a management decision from those requiring a change to the system. He then defines the requirements and how to verify them."
+    ],
+    "career": [
+      "بدأ عمله الإداري في حلقات المسجد النبوي عام 2015، وتدرّج من القبول والتسجيل وتنسيق الاختبارات إلى تحليل الأنظمة وتطويرها في شعبة تقنية المعلومات. وأسّس قسمي الإجازات والاختبارات في جمعية مزن للإتقان، وشارك في تأسيس مدارس العالية المطوّرة في السودان، وهو عضو في مجلس إدارتها.",
+      "He began his administrative career at the Prophet’s Mosque in 2015, moving from admissions and examination administration to systems analysis and development in the IT Section. He established the Ijazah and Examinations departments at Muzn and is a founding member of Al Aliya Schools in Sudan, where he serves on the board."
+    ],
+    "disciplines": [
+      [
+        "analysis",
+        "تحليل الأعمال",
+        "Business analysis",
+        "تحليل أهداف المؤسسة وطرائق العمل فيها، وتحديد أسباب التعثّر، والتمييز بين ما يقتضي تعديل الإجراءات وما يستلزم تطوير الأنظمة.",
+        "Examining how existing procedures serve an institution’s objectives and determining whether a problem calls for an organisational or a technical change."
+      ],
+      [
+        "planning",
+        "التخطيط ودعم القرار",
+        "Planning and decision support",
+        "تحديد الأولويات وتقدير الاحتياجات، والموازنة بين البدائل في ضوء الموارد المتاحة وكلفة التنفيذ وأثر كل بديل في جودة الخدمة.",
+        "Setting priorities, assessing resource needs and comparing options in terms of cost, feasibility and service quality."
+      ],
+      [
+        "organisation",
+        "التنظيم الإداري",
+        "Organisational design",
+        "تحديد اختصاصات الوحدات الإدارية، وتوزيع صلاحيات الاعتماد، ووضع قواعد التنسيق والمساءلة في الأعمال المشتركة.",
+        "Defining departmental responsibilities, allocating approval authority and establishing how teams coordinate and account for shared work."
+      ],
+      [
+        "systems",
+        "تحليل النظم وتطويرها",
+        "Systems analysis and development",
+        "صياغة متطلبات الأنظمة في ضوء اللوائح واحتياجات المستخدمين، وتصميم تدفّق البيانات وضوابط الوصول إليها والتحقّق من صحة مخرجاتها.",
+        "Translating policy and user needs into system requirements, designing data flows and access controls, and verifying the accuracy of results."
+      ],
+      [
+        "performance",
+        "تحليل البيانات وتقويم الأداء",
+        "Data analysis and performance evaluation",
+        "اختيار المؤشرات الملائمة للقياس، وتحديد مصادرها، وتحليل الفروق بين المستهدف والمتحقّق، وتفسير دلالتها للإدارة.",
+        "Selecting measures and data sources, analysing differences between targets and actual performance, and interpreting the findings for management."
+      ],
+      [
+        "programmes",
+        "إدارة البرامج والمبادرات",
+        "Programme management",
+        "إعداد خطط التنفيذ، وتنسيق أعمال اللجان والفرق، ومتابعة مراحل الإنجاز، وتأهيل العاملين على الإجراءات والأنظمة المستحدثة.",
+        "Planning delivery, coordinating committees and teams, reviewing progress and preparing staff to use new procedures and systems."
+      ]
+    ],
+    "skillsSummary": [
+      "تتمثّل أبرز مهاراته في تحليل الأعمال، وتخطيط البرامج، وتنظيم الاختصاصات والصلاحيات، وتصميم نظم المعلومات وتقويم الأداء. ويجمع بينها في دراسة القرارات الإدارية وتقدير ما يترتّب عليها من التزامات تنظيمية وتقنية.",
+      "His principal skills are business analysis, programme planning, organisational design, information systems design and performance evaluation. He draws on these disciplines to assess the organisational and technical implications of management decisions."
+    ],
+    "scope": [
+      "تشمل خبرته التنظيم الإداري وتطوير الأنظمة وتحليل البيانات في مجالات التعليم والنقل وإدارة المخزون والتوزيع. وتتركّز في تحديد المسؤوليات، وضبط الإجراءات، وإعداد المعلومات اللازمة للرقابة واتخاذ القرار.",
+      "His experience in organisational design, systems development and data analysis extends across education, transport, stock control and distribution. His work centres on responsibility, procedural controls and the information needed for oversight and decision-making."
+    ],
+    "board": [
+      "شارك في تأسيس شركة مدارس العالية المطوّرة في السودان، وهو عضو في مجلس إدارتها يشارك في مداولاته وقراراته.",
+      "He is a founding member of Al Aliya Schools in Sudan and serves on its board, contributing to its deliberations and decisions."
+    ],
+    "brief": [
+      "أسّس أقسامًا إدارية ووضع نظم العمل فيها، وأسهم في تخطيط البرامج والإشراف على تنفيذها.",
+      "He has established departments, defined their operating procedures, and helped plan and oversee programmes."
+    ],
+    "portfolioOverview": [
+      "تشمل أعماله تأسيس وحدات إدارية، وتطوير نظم المعلومات والمتابعة، والمشاركة في تخطيط البرامج وإدارتها. ومن أبرزها تأسيس قسمي الإجازات والاختبارات في جمعية مزن للإتقان وتطوير أنظمة الشؤون التعليمية بحلقات المسجد النبوي.",
+      "His work includes establishing departments, developing information and reporting systems, and planning and administering programmes. He established two departments at Muzn and developed systems for educational administration at the Prophet’s Mosque."
+    ],
+    "skillAnswers": {
+      "analysis": [
+        "يدرس الصلة بين أهداف المؤسسة وطريقة أداء العمل فيها. ويحدّد أسباب التعثّر وما إذا كانت معالجتها تقتضي تعديل الإجراء أو إعادة توزيع المسؤوليات أو تطوير النظام.",
+        "He examines how an institution’s working practices serve its objectives. He identifies the source of a problem and assesses whether it requires a revised procedure, a change in responsibilities or a change to the system."
+      ],
+      "planning": [
+        "يحدّد الأولويات في ضوء أهداف الجهة ومواردها، ويقدّر ما يلزم لتنفيذ كل بديل. ويعرض على الإدارة أوجه المفاضلة بين الخيارات وأثرها في مستوى الخدمة.",
+        "He assesses priorities against institutional objectives and resources, estimates what each option requires and advises management on the implications for service quality."
+      ],
+      "organisation": [
+        "يُعنى بتحديد اختصاص كل وحدة إدارية، وتوزيع صلاحيات الاعتماد، وتنظيم العلاقة بين الجهات المشتركة في العمل، بما يوضّح حدود المسؤولية والمساءلة.",
+        "He defines departmental responsibilities and approval authority. Where several units share a task, he clarifies how they coordinate and who is accountable for each decision."
+      ],
+      "systems": [
+        "يترجم اللوائح واحتياجات المستخدمين إلى متطلبات محددة للنظام، ويصمّم آليات تبادل البيانات وضوابط الاطّلاع عليها، ويراجع دقة النتائج قبل اعتمادها.",
+        "He translates policy and user needs into system requirements, designs data exchange and access controls, and checks the accuracy of results before approval."
+      ],
+      "performance": [
+        "يحدّد ما ينبغي قياسه ومصدر البيانات المعتمد، ويدرس الفروق بين النتائج الفعلية والمستهدفات. ويعدّ تقارير تبيّن للإدارة دلالة هذه الفروق وما يستدعي منها المراجعة.",
+        "He selects measures and data sources, compares actual performance with targets and reports the significance of any differences to management."
+      ],
+      "programmes": [
+        "تشمل خبرته إعداد خطط البرامج، وتحديد مسؤوليات اللجان وفرق العمل، ومتابعة التنفيذ، وتقويم النتائج في ضوء الأهداف المقرّرة.",
+        "He prepares programme plans, defines the responsibilities of committees and teams, monitors delivery and assesses results against the agreed objectives."
+      ]
+    }
   },
   "portfolio_titles_en": [
     "HalaqatAI",

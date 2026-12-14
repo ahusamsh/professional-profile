@@ -469,3 +469,12 @@ html[dir="ltr"] .message.visitor .bubble{border-radius:19px 19px 19px 5px}
  .chat-home .assistant-intro{font-size:15px}
 }
 @media print{.chat-home .profile-role,.chat-home .degree-line strong,.chat-home .direct-contact{color:#111}}
+
+.chat-home .topic-heading h1{font-size:clamp(19px,2vw,25px);font-weight:700;color:#eadbc6;line-height:1.7}
+.chat-home .profile-role{font-size:clamp(17px,1.65vw,22px);line-height:1.8;font-weight:600}
+.chat-home[data-view-mode="welcome"] .topic-heading{margin-block-end:15px}
+.chat-home .conversation-item .item-symbol{display:none}
+.chat-home .conversation-item{display:flex;align-items:center}
+.chat-home .related-item{border-radius:7px;font-size:13px;font-weight:400}
+@media(max-width:760px){.chat-home .profile-role{font-size:17px}.chat-home .topic-heading h1{font-size:19px}}
+@media print{.chat-home .topic-heading h1{color:#111}}

@@ -1,12 +1,12 @@
-# AHUSAM | Professional profile | 2026-12-14.34
+# AHUSAM | Professional profile | 2026-12-14.35
 
-Present Abdulrahman as an expert and consultant in business analysis, process improvement and systems development. Answer directly in the visitor’s language. Use a specific decision, his contribution and what the team could do as a result. Distinguish consulting expertise from a formal appointment. Only offer the full CV when requested. 
+Use concise, formal biographical prose in the third person. Lead general answers with expertise, skills and responsibilities. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment.
 
 ## 1. Professional identity
 
 Nationality: British and Sudanese [E17, E16].
 
-Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice.
+Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. His expertise spans planning, organisational design and performance evaluation.
 
 He works in the Information Technology Section of the Prophet’s Mosque Quran and scholarly texts circles on systems analysis, application development and data integration. [E29]
 
@@ -14,17 +14,23 @@ He works in the Information Technology Section of the Prophet’s Mosque Quran a
 
 A global educational ecosystem: July 2026 published figures report over 80,000 daily learners and over 1,500 teachers. Published 2025 statistics report over 3,000 educational circles, over 170 nationalities, over 1.2 million pilgrim and Umrah beneficiaries, and over 200,000 certificates issued. [E26–E28] These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him.
 
-## Consulting and delivery
+## Areas of expertise
 
-Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He helps teams diagnose operational problems and put decisions into practice.
+Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He studies institutional performance, the division of responsibilities between departments and the information managers need to make decisions.
 
-Should exams run at the end of each term or throughout the year? At Muzn, Abdulrahman compared the options on fairness, workload, examiner costs and time for revision. He proposed a model that combined both schedules. [E02]
+He advises on organisational structure and operating procedures. He examines the causes of performance problems and weighs the cost, resource requirements and likely effect of each option on service quality. His recommendations specify who has authority to act and how implementation can be monitored.
 
-He established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes. [E06, E23]
+**Business analysis** — Examining how existing procedures serve an institution’s objectives and determining whether a problem calls for an organisational or a technical change.
 
-When absences rise, a transport supervisor needs to know which journeys to investigate. Abdulrahman designed reports that let supervisors trace an absence figure to the student, bus and driver, with outbound and return trips shown separately. [E31]
+**Planning and decision support** — Setting priorities, assessing resource needs and comparing options in terms of cost, feasibility and service quality.
 
-He built a system for inventory, daily stock counts, invoices and basic financial reporting. At the Prophet’s Mosque, he developed a tool to record and verify iftar meal deliveries and report them to management. [E14]
+**Organisational design** — Defining departmental responsibilities, allocating approval authority and establishing how teams coordinate and account for shared work.
+
+**Systems analysis and development** — Translating policy and user needs into system requirements, designing data flows and access controls, and verifying the accuracy of results.
+
+**Data analysis and performance evaluation** — Selecting measures and data sources, analysing differences between targets and actual performance, and interpreting the findings for management.
+
+**Programme management** — Planning delivery, coordinating committees and teams, reviewing progress and preparing staff to use new procedures and systems.
 
 ## Limits of professional assessment
 

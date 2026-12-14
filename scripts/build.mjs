@@ -30,7 +30,7 @@ function build(en, detailed) {
   const contactLabel=tr('التواصل المهني','Contact');
   const contactLink=button('#contact',contactLabel,'contact-link');
   const contact=sect('contact',contactLabel,
-   '<div class="contact-content"><p>'+copy('contact')+'</p>'+
+   '<div class="contact-content">'+
    '<a class="contact-email" href="mailto:'+contactEmail+'" dir="ltr">'+contactEmail+'</a>'+
    '<p><a href="tel:'+publicInfo.phone+'" dir="ltr">'+publicInfo.phone+'</a> · '+publicInfo['location_'+lang]+'</p></div>','contact-section');
   const print=`<button class="quiet js-only" type="button" data-print>${tr('طباعة السيرة','Print profile')}</button>`;
@@ -38,21 +38,14 @@ function build(en, detailed) {
   function hero() {
     return `<div id="top" class="detail-intro">${button(home,tr('العودة إلى المحادثة','Back to conversation'),'ink-link')}<h1>${name}</h1>
       <p class="professional-title">${escape(fields)}</p>
-      <p>${tr('يساعد الجهات على تشخيص أسباب التعطّل، والمفاضلة بين البدائل، وتحديد مسؤولية كل فريق وبناء الأنظمة التي تترجم القرار إلى عمل يومي.','He helps organisations identify why work stalls, compare options, define who is responsible and build systems that put decisions into practice.')}</p>
-      <div class="actions">${button('#work',tr('المسار المهني','Experience'),'outline')}${button('#credentials',tr('المؤهلات','Education'),'outline')}${contactLink}${print}</div></div>`;
+      <p>${escape(copy('lead'))}</p>
+      <div class="actions">${button('#work',tr('المسار المهني','Career'),'outline')}${button('#credentials',tr('المؤهلات','Education'),'outline')}${contactLink}${print}</div></div>`;
   }
-  function selected() {
-    const examples=[
-      [7,tr('المفاضلة بين بدائل التشغيل','Weighing operating options'), 'decision','delivery'],
-      [0,tr('متابعة الطلب بين عدّة مسؤولين','Tracking a request across teams'),null,'supervision'],
-      [12,tr('التحقّق من الجرد والتسليم','Checking stock and deliveries'),'operations',null]
-    ];
-    const items=examples.map(([i,label,a,b])=>{
-      const primary=a?copy(a):tr('في حلقات المسجد النبوي، ربط ترشيح الطالب واعتماده بحجز الموعد وتسجيل الدرجات وتدقيق النتيجة وإصدار الشهادة.','At the Prophet’s Mosque, he connected student nomination and approval with booking, grading, review and certification.');
-      const secondary=b==='supervision'?tr('وفي المتابعة ربط تقرير الزيارة بردّ المعلّم وتعليق الموجّه. يضمّ أرشيف التقييم والمتابعة 1,046 سجلًا بين سبتمبر 2023 ويوليو 2024.','He also linked visit reports with teachers’ responses and supervisors’ comments. The supervision archive contains 1,046 records from September 2023 to July 2024.'):b?copy(b):'';
-      return `<article class="decision-example"><h3>${label}</h3><p>${escape(primary)}</p>${secondary?`<p>${escape(secondary)}</p>`:''}${caseLink(i,pick(K.cases[i],7))}${i===12?' · '+caseLink(11,pick(K.cases[11],7)):''}</article>`;
-    }).join('');
-    return sect('about',tr('من الاستشارة إلى التطبيق','From advice to implementation'),items);
+  function expertise() {
+    const fields=K.profile.disciplines.map(row=>
+      `<article class="expertise" id="skill-${row[0]}"><h3>${pick(row,1)}</h3><p>${pick(row,3)}</p></article>`).join('');
+    return sect('capabilities',tr('مجالات الاختصاص','Areas of expertise'),
+      '<div class="expertise-list" id="about">'+fields+'</div>');
   }
   function personalDetails() {
     const rows=[
@@ -66,11 +59,28 @@ function build(en, detailed) {
       '<dl class="personal-grid">'+rows.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('')+'</dl>','personal-section');
   }
   function career() {
-    const rows=experience.map(([ar,eng,roleAr,roleEn,dateAr,dateEn,bullets,ids],i)=>{
+    const role=(i,org,summary,details='')=>{
+      const [ar,english,roleAr,roleEn,dateAr,dateEn]=experience[i];
       const date=tr(dateAr,dateEn);
-      return `<article class="career-row" id="role-${i}"><div class="career-label"><h3>${escape(tr(ar,eng))}</h3>${date?'<small>'+escape(date)+'</small>':''}</div><div><p>${escape(tr(roleAr,roleEn))}</p><ul>${bullets.map(b=>'<li>'+pick(b)+'</li>').join('')}</ul>${ids.map(j=>caseLink(j,pick(K.cases[j],7))).join(' ')}</div></article>`;
-    }).join('');
-    return sect('work',tr('المسار المهني','Career history'),rows);
+      return `<article class="career-row" id="role-${i}"><div class="career-label"><h3>${escape(org||tr(ar,english))}</h3>${date?'<small>'+escape(date)+'</small>':''}</div><div><p>${escape(summary||tr(roleAr,roleEn))}</p>${details}</div></article>`;
+    };
+    function responsibilities(...indices) {
+      const rows=indices.map(i=>{
+        const [, ,a,b, , ,bullets,ids]=experience[i];
+        const heading=indices.length>1?'<h4 id="'+(i===indices[0]?'duties-':'role-')+i+'">'+escape(tr(a,b))+'</h4>':'';
+        return heading+'<ul>'+bullets.map(b=>'<li>'+pick(b)+'</li>').join('')+'</ul>'+ids.map(j=>caseLink(j,pick(K.cases[j],7))).join(' ');
+      });
+      return fold(tr('تفصيل المسؤوليات','Responsibilities in detail'),rows.join(''));
+    }
+    const rows=[
+      role(0,null,tr('يعمل في شعبة تقنية المعلومات في مجال تحليل النظم وتطوير التطبيقات وتكامل البيانات. وسبق له العمل في القبول والتسجيل وتنسيق الاختبارات.','He works in systems analysis, application development and data integration in the IT Section. Earlier responsibilities included admissions, registration and examination coordination.'),responsibilities(0)),
+      role(1,tr('جمعية مزن للإتقان','Muzn Association'),tr('أسّس قسمي الإجازات والاختبارات، وتولّى تنظيم أعمالهما وتطوير أنظمتهما، وإعداد الخطط والإشراف على تنفيذها.','He established the Ijazah and Examinations departments, developed their procedures and systems, and oversaw programme planning and delivery.'),responsibilities(1,2,4)),
+      role(5,null,tr('عضو مؤسّس وعضو مجلس الإدارة.','Founding member and member of the board of directors.'),responsibilities(5)),
+      role(3,null,tr('شارك في التخطيط للمسابقة وتنسيق أعمال لجانها، وتولّى تطوير نظامها الإلكتروني.','He contributed to planning and committee coordination and developed the competition management system.'),responsibilities(3))
+    ].join('');
+    const service=fold(tr('المشاركات والأنشطة الأخرى','Other appointments and activities'),
+      [6,7,8,9,10,11].map(i=>role(i,null,null,'<ul>'+experience[i][6].map(b=>'<li>'+pick(b)+'</li>').join('')+'</ul>')).join(''),'service');
+    return sect('work',tr('المسؤوليات والعضويات','Roles and board membership'),rows+service);
   }
   function qualifications() {
     const items=[2,0,1,3].map(i=>{
@@ -88,7 +98,7 @@ function build(en, detailed) {
   function projects() {
     const filter=`<div class="project-filter js-only"><label for="project-search">${tr('بحث المشاريع','Search projects')}</label><input id="project-search" type="search"><p id="project-count" role="status"></p></div>`;
     const items=K.portfolio.map((x,i)=>`<article class="project"><span class="org">${pick(x,1)}</span><h3>${escape(en?K.portfolio_titles_en[i]:x[0])}</h3><p>${escape(String(x[3+Number(en)]).split('[E')[0].trim())}</p></article>`).join('');
-    return sect('portfolio',tr('المشاريع وحالة تطويرها','Projects and development status'),filter+items,'projects');
+    return fold(tr('المشروعات وحالة تطويرها','Projects and development status'),filter+'<div class="projects">'+items+'</div>','portfolio');
   }
   // The public case studies foreground work rather than the audit trail.
   const roleSummary = row => escape(String(row[11 + Number(en)]).split('[E')[0]
@@ -100,29 +110,30 @@ function build(en, detailed) {
       '<h3>'+tr('المهمة','The task')+'</h3><p>'+pick(x,9)+'</p>'+
       '<h3>'+tr('مساهمته','His contribution')+'</h3><p>'+roleSummary(x)+'</p>',
       'case-'+x[0])).join('');
-    return sect('cases',tr('تفاصيل الأعمال','Project details'),items);
+    return fold(tr('الأعمال والمسؤوليات التفصيلية','Selected work and responsibilities'),items,'cases');
   }
   const initURL=raw+'connect.txt', briefURL=prefix+lang+'.md';
-  const prompt=tr('اقرأ الملف المهني وأجب بالعربية عن السؤال مباشرة مع مثال من عمله.','Read the professional profile and answer the question directly in English with a relevant example.');
-  const prompts=[tr('متى تحتاج جهة إلى استشارته، وكيف يساعدها على اتّخاذ القرار؟','When would you bring him in, and how does he help a team decide?'),tr('كيف قارن بين خيارات التشغيل في مزن؟','How did he compare operating options at Muzn?'),tr('كيف ربط تقارير النقل بقرارات المشرفين؟','How did he connect transport reports to supervisors’ decisions?')];
+  const prompt=tr('اقرأ السيرة وأجب بالعربية عن السؤال مباشرة بصياغة رسمية موجزة. ركّز على الاختصاص والمهارات، واذكر تفاصيل الأعمال عند السؤال عنها.','Read the biography and answer directly in formal, concise English. Focus on expertise and skills. Give project details when asked.');
+  const prompts=[tr('ما أبرز مهاراته المهنية؟','What are his principal professional skills?'),tr('ما مجالات اختصاصه الاستشاري؟','What are his areas of advisory expertise?'),tr('ما منهجه في دراسة البدائل؟','How does he assess alternative courses of action?')];
   function interview() {
-    const heading=tr('تابع الحوار مع مساعدك','Continue with your AI assistant');
+    const heading=tr('الاستفسار عن السيرة','Questions about the biography');
     const links=providers.map(([n,url])=>{
       const msg=[prompt,n==='ChatGPT'?initURL:'',briefURL,prompts[0]].filter(Boolean).join('\n');
       return `<a data-provider="${n}" data-base="${escape(url)}" href="${escape(url+encodeURIComponent(msg))}" target="_blank" rel="noopener noreferrer"><img src="assets/${n==='ChatGPT'?'openai':n.toLowerCase()}.svg" width="20" height="20" alt="">${n}</a>`;
     }).join('');
     const label=tr('سؤالك','Your question');
-    return `<section id="ai-interview" class="interview-desk"><div class="interview-intro"><p class="interview-kicker" dir="ltr">AH / INTERVIEW</p><h2>${heading}</h2><p>${tr('هذا خيار إضافي. اكتب سؤالك أو اختر سؤالًا مقترحًا، ثم اختر مساعدًا لفتح السؤال ورابط الملف المهني في نافذة جديدة.','To ask a follow-up elsewhere, enter a question or choose a suggestion. Select an assistant to open the question and profile link in a new tab.')}</p></div><div class="interview-controls"><div class="compose js-only"><label for="custom-question">${label}</label><input id="custom-question" maxlength="1200" placeholder="${tr('كيف يشخّص سبب تأخّر الطلبات؟','How does he diagnose delays?')}" type="text"></div><div class="providers">${links}</div><div data-initializer="${initURL}" data-reference="${briefURL}" data-prompt="${prompt}" id="interview-config"></div><div class="suggested"><label for="topic">${tr('أو اختر سؤالًا','Or choose a question')}</label><select id="topic" disabled>${prompts.map(x=>'<option>'+x+'</option>').join('')}</select></div><noscript><p>${tr('تفتح الروابط سؤالًا جاهزًا. يمكنك تنزيل المرجع ونسخه إلى مساعدك.','Links open a suggested question. You can download and paste the reference into your assistant.')}</p></noscript></div></section>`;
+    return `<section id="ai-interview" class="interview-desk"><div class="interview-intro"><p class="interview-kicker" dir="ltr">AH / INTERVIEW</p><h2>${heading}</h2><p>${tr('يفتح المساعد المختار السؤال ورابط السيرة في نافذة جديدة.','The selected assistant opens the question and the biography link in a new tab.')}</p></div><div class="interview-controls"><div class="compose js-only"><label for="custom-question">${label}</label><input id="custom-question" maxlength="1200" placeholder="${tr('ما أبرز مجالات اختصاصه؟','What are his areas of expertise?')}" type="text"></div><div class="providers">${links}</div><div data-initializer="${initURL}" data-reference="${briefURL}" data-prompt="${prompt}" id="interview-config"></div><div class="suggested"><label for="topic">${tr('أو اختر سؤالًا','Or choose a question')}</label><select id="topic" disabled>${prompts.map(x=>'<option>'+x+'</option>').join('')}</select></div><noscript><p>${tr('تفتح الروابط سؤالًا جاهزًا. يمكنك تنزيل المرجع ونسخه إلى مساعدك.','Links open a suggested question. You can download and paste the reference into your assistant.')}</p></noscript></div></section>`;
 
   }
   const search=sect('assistant',tr('البحث في السيرة','Search the record'),`<form id="search-form" class="js-only"><label for="question">${tr('ابحث باسم جهة أو مشروع أو مهارة','Search by organisation, project or skill')}</label><div class="input-row"><input type="search" id="question" required><button class="button">${tr('بحث','Search')}</button></div><p role="status" id="count"></p><ul id="matches"></ul></form><noscript>${tr('استخدم البحث في الصفحة من قائمة المتصفح.','Use your browser’s find-in-page command.')}</noscript>`);
-  const chronology=sect('journey',tr('التسلسل الزمني','Career chronology'),fold(tr('عرض المحطات الزمنية','View the timeline'),K.timeline.map(x=>`<article><h3>${pick(x)}</h3><p>${pick(x,2)}</p></article>`).join('')));
-  const skills=sect('capabilities',tr('مجالات الخبرة','Areas of expertise'),'<ul class="skills">'+K.skills.map(x=>`<li>${pick(x)}</li>`).join('')+'</ul>');
-  const nav=[['about','الاستشارات','Consulting'],['work','الخبرات','Experience'],['portfolio','المشاريع','Projects'],['credentials','المؤهلات','Education'],['assistant','البحث','Search'],['contact','التواصل','Contact']];
+  const chronology=fold(tr('التسلسل الزمني','Career chronology'),K.timeline.map(x=>`<article><h3>${pick(x)}</h3><p>${pick(x,2)}</p></article>`).join(''),'journey');
+  const skills=fold(tr('مهارات أخرى ولغات','Additional skills and languages'),'<ul class="skills">'+K.skills.slice(K.profile.disciplines.length).map(x=>`<li>${pick(x)}</li>`).join('')+'</ul>','other-skills');
+  const additional=sect('record',tr('السجل التفصيلي','Detailed record'),chronology+cases()+projects()+skills);
+  const nav=[['capabilities','الاختصاصات','Expertise'],['work','المسؤوليات','Roles'],['credentials','المؤهلات','Education'],['record','السجل','Record'],['assistant','البحث','Search'],['contact','التواصل','Contact']];
   const title=name+' | '+tr('السيرة المهنية الكاملة','Full professional CV');
   const html=`<!doctype html>
-<html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${escape(heroText)}"><meta name="theme-color" content="#f7f5ef"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","@id":"https://ahusam.me/#person","name":name,"alternateName":"AHUSAM","url":"https://ahusam.me/","jobTitle":fields,"description":heroText,"knowsAbout":en?["Business analysis","Process improvement","Systems development"]:["تحليل الأعمال","تطوير الإجراءات","تطوير الأنظمة"]})}</script><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(heroText)}"><meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:locale" content="${en?'en_GB':'ar_SA'}"><link rel="canonical" href="https://ahusam.me/${file(en,detailed)==='index.html'?'':file(en,detailed)}"><link rel="alternate" hreflang="ar" href="https://ahusam.me/${file(false,detailed)}"><link rel="alternate" hreflang="en" href="https://ahusam.me/${file(true,detailed)}"><link rel="describedby" href="ai/manifest.json" type="application/json"><link rel="stylesheet" href="assets/site.css?v=42"><script defer src="app.js?v=39"></script></head>
-<body data-view="${detailed?'details':'executive'}"><a class="skip" href="#main">${tr('انتقل إلى المحتوى','Skip to content')}</a><header><div class="nav"><a href="${home}" class="brand detail-brand" aria-label="${name}"><img src="assets/name-thuluth.png" width="2300" height="400" alt="${name}"></a><nav aria-label="${tr('التنقل الرئيسي','Main navigation')}">${nav.map(([id,a,b])=>button('#'+id,tr(a,b),'nav-link')).join('')}</nav><a class="lang" hreflang="${tr('en','ar')}" lang="${tr('en','ar')}" href="${file(!en,detailed)}">${tr('English','العربية')}</a></div></header><main id="main" tabindex="-1">${hero()}<div class="wrap">${selected()+search+career()+cases()+chronology+projects()+qualifications()+skills+personalDetails()+interview()}${contact}</div></main><footer><div><span>${name}</span></div><div>${button(home,tr('العودة إلى المحادثة','Back to conversation'),'ink-link')}${print}</div></footer></body></html>\n`;
+<html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${escape(heroText)}"><meta name="theme-color" content="#f7f5ef"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","@id":"https://ahusam.me/#person","name":name,"alternateName":"AHUSAM","url":"https://ahusam.me/","jobTitle":fields,"description":heroText,"knowsAbout":en?["Business analysis","Process improvement","Systems development"]:["تحليل الأعمال","تطوير الإجراءات","تطوير الأنظمة"]})}</script><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(heroText)}"><meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:locale" content="${en?'en_GB':'ar_SA'}"><link rel="canonical" href="https://ahusam.me/${file(en,detailed)==='index.html'?'':file(en,detailed)}"><link rel="alternate" hreflang="ar" href="https://ahusam.me/${file(false,detailed)}"><link rel="alternate" hreflang="en" href="https://ahusam.me/${file(true,detailed)}"><link rel="describedby" href="ai/manifest.json" type="application/json"><link rel="stylesheet" href="assets/site.css?v=43"><script defer src="app.js?v=40"></script></head>
+<body data-view="${detailed?'details':'executive'}"><a class="skip" href="#main">${tr('انتقل إلى المحتوى','Skip to content')}</a><header><div class="nav"><a href="${home}" class="brand detail-brand" aria-label="${name}"><img src="assets/name-thuluth.png" width="2300" height="400" alt="${name}"></a><nav aria-label="${tr('التنقل الرئيسي','Main navigation')}">${nav.map(([id,a,b])=>button('#'+id,tr(a,b),'nav-link')).join('')}</nav><a class="lang" hreflang="${tr('en','ar')}" lang="${tr('en','ar')}" href="${file(!en,detailed)}">${tr('English','العربية')}</a></div></header><main id="main" tabindex="-1">${hero()}<div class="wrap">${expertise()+career()+qualifications()+additional+personalDetails()+contact+search+fold(tr('الاستفسار عبر مساعد خارجي','Ask an external assistant'),interview(),'external-assistants')}</div></main><footer><div><span>${name}</span></div><div>${button(home,tr('العودة إلى المحادثة','Back to conversation'),'ink-link')}${print}</div></footer></body></html>\n`;
   fs.writeFileSync(file(en,detailed),html);
 }
 for(const [en,detailed] of outputs) build(en,detailed);
@@ -131,7 +142,7 @@ function referencePage(lang, title, body, alternate) {
   const ar=lang==='ar';
   const profile='../'+file(!ar,false);
   return `<!doctype html>
-<html lang="${lang}" dir="${ar?'rtl':'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${title} | AHUSAM</title><link rel="stylesheet" href="../assets/site.css?v=42"></head><body><main class="reference"><div class="links">${button(profile,ar?'محادثة السيرة':'Profile conversation','ink-link')}${button(alternate,ar?'English':'العربية','ink-link')}</div><h1>${title}</h1>${body}</main></body></html>\n`;
+<html lang="${lang}" dir="${ar?'rtl':'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${title} | AHUSAM</title><link rel="stylesheet" href="../assets/site.css?v=43"></head><body><main class="reference"><div class="links">${button(profile,ar?'محادثة السيرة':'Profile conversation','ink-link')}${button(alternate,ar?'English':'العربية','ink-link')}</div><h1>${title}</h1>${body}</main></body></html>\n`;
 }
 for(const lang of ['ar','en']){
   const ar=lang==='ar', tr=(a,b)=>ar?a:b;

@@ -24,23 +24,20 @@ def build(lang):
         return '\n\n'.join(k['education'][i][side]+'\n'+k['education'][i][side+2] for i in ids)
     detail=tr('details.html','details-en.html')
     t={
-        'group':tr(['الخبرة والاستشارة','من واقع العمل','المؤهلات والتواصل'],['Expertise and advice','Work in practice','Education and contact']),
+        'group':tr(['السيرة المهنية','الخبرات والأعمال','معلومات إضافية'],['Professional profile','Experience and service','Further information']),
         'brand':copy('role'), 'new':tr('محادثة جديدة','New conversation'),
         'record':tr('السيرة الكاملة','Full CV'), 'contact':tr('التواصل المهني','Contact'),
         'lang':tr('English','العربية'), 'assistant':tr('السيرة المهنية','Professional profile'),
-        'prompt':tr('اسأل عن خبرته أو دوره في مشروع…','Ask about his experience or a project…'),
-        'send':tr('إرسال','Send'), 'also':tr('أسئلة مقترحة','Suggested questions'),
+        'prompt':tr('اسأل عن مجالات اختصاصه أو مسيرته المهنية…','Ask about his expertise or career…'),
+        'send':tr('إرسال','Send'), 'also':tr('موضوعات ذات صلة','Related topics'),
         'menu':tr('موضوعات المحادثة','Conversation topics'),
         'identity':tr('عبدالرحمن حسام الدين الشيخ','Abdulrahman Husamuddin Al-Sheikh'),
         'link':tr('تفاصيل المشروع','Project details'),
-        'unmatched':tr('لم أجد جوابًا دقيقًا عن هذه النقطة. هل تقصد دوره في مشروع معيّن، أم كيف يمكنه مساعدة جهتك؟','I couldn’t identify that detail. Are you asking about his role in a specific project or how he could help your organisation?'),
+        'unmatched':tr('يرجى تحديد المهارة أو المسؤولية أو الجهة المقصودة بالسؤال.','Please specify the skill, responsibility or organisation you are asking about.'),
         'process':tr('محادثة السيرة','Profile conversation'),
         'noJS':tr('يمكنك قراءة الإجابات أدناه أو تفعيل JavaScript لطرح سؤال.','Read the answers below or enable JavaScript to ask a question.'),
     }
-    welcome=tr('حين يتعطّل العمل بين فريقين، هل يحتاجان إلى نظام جديد أم إلى قرار يحدّد مسؤولية كل فريق؟ أساعد الجهات على تحديد موضع الخلل، ومقارنة الحلول، ثم تحويل القرار إلى إجراء واضح ونظام يدعم تنفيذه.',
-               'When work stalls between teams, do they need a new system or a clear decision about who is responsible? I help organisations find the cause, compare options and turn the decision into a process and a system people can use.')
-    welcome+='\n\n'+tr('في جمعية مزن للإتقان، قارنتُ بين الاختبارات الفصلية والمستمرة، واقترحتُ الجمع بينهما. وأسّستُ قسم الاختبارات وبنيتُ نظامه من تنظيم العمل الميداني إلى إصدار النتائج.',
-                        'At Muzn, I compared term-based exams with year-round testing and proposed a combined schedule. I also set up the Examinations Department and built its system for running exams and publishing results.')
+    welcome=copy('lead')+'\n\n'+copy('brief')
     # Answers shared by typed questions and follow-up buttons.
     answers={
         'education':study(2,0,1,3), 'masters':study(2,0,1), 'mba':study(0,1),
@@ -62,8 +59,8 @@ def build(lang):
                       'Muzn’s two exam reports list 476 nominations in one period and 439 in the other. Together they record 915 nominations, 709 attendances and 602 passes. Students can appear in both periods.'),
         'impact':tr('يمكن تتبّع طلب الاختبار من الترشيح إلى الشهادة، ومراجعة ملاحظات الزيارة مع ردّ المعلّم. وتبيّن السجلات حجم العمل. أمّا تقدير الوقت أو التكلفة التي وفّرها النظام فيحتاج إلى قياس قبل التطبيق وبعده، وهو غير متاح هنا.',
                     'Staff can track an exam from nomination to certificate and review teachers’ responses alongside visit notes. The records show workload. Quantifying time or cost savings would require before-and-after measurements that are unavailable here.'),
-        'system':tr('يتولّى تحليل الإجراء وتحديد ما يلزم لتنفيذه، ويمتد دوره إلى بناء التطبيقات وربط البيانات واختبارها مع المستخدمين. في النقل مثلًا، صمّم الانتقال من مؤشر الغياب إلى سجلّ الرحلة التي تحتاج إلى مراجعة.',
-                    'He analyses workflows, defines requirements, builds applications, connects data and checks the result with users. In transport reporting, for example, he designed a way to trace an absence figure to the journey that needs review.'),
+        'system':tr('مجال اختصاصه تحليل الأعمال والنظم. وتشمل خبرته التقنية إعداد المتطلبات وتصميم التطبيقات وربط مصادر البيانات ومراجعة جودة المخرجات.',
+                    'He specialises in business and systems analysis. His technical experience covers requirements, application design, data integration and quality assurance.'),
         'competition':case(3,11),
         'branches':tr('شملت خطة رمضان 1446هـ خمسة فروع، هي القرآن كاملًا، و15 جزءًا، و5 أجزاء، والكبار، وأجمل تلاوة.','The Ramadan 1446 AH plan listed five categories covering the full Quran, 15 parts, five parts, adults and best recitation.'),
         'finals':tr('بنى نظام فرز النتائج والتقارير. وتوثّق الخطة خمسة فروع، أما أعداد المشاركين النهائية وأسماء الفائزين فلم تُنشر هنا.','He built the results and reporting system. The plan lists five categories. Final participant totals and winners are not available here.'),
@@ -75,8 +72,17 @@ def build(lang):
         'nationality':tr('يحمل الجنسيتين السودانية والبريطانية.','He holds Sudanese and British citizenship.'),
         'location':person['location_'+lang], 'birth':person['birth_'+lang], 'family':person['marital_status_'+lang],
         'email':email,'phone':person['phone'],
-        'request':tr('يكفي في البداية وصف مثال واحد. ما الطلب الذي يتأخر، وبين أي فريقين ينتقل، وما الذي يحتاج إليه صاحب القرار حتى يحسمه؟ أرسل وصفًا مختصرًا إلى ','Start with one example. Which request gets delayed, which teams handle it, and what does the decision maker need to resolve it? Email ')+email,
+        'scope':copy('scope'),'board':copy('board'),'portfolio':copy('portfolioOverview'),
+        'alternatives':tr('يحدّد معايير المفاضلة قبل دراسة الخيارات، ويقدّر ما يحتاج إليه كل بديل من موارد ووقت، وما يترتّب عليه من كلفة وأثر في جودة الخدمة. ثم يعرض أسباب الترجيح والقيود التي قد تؤثّر في التنفيذ.',
+                          'He establishes the criteria for a decision, then evaluates the resources, time, cost and service implications of each option. He sets out the reasons for his recommendation and the constraints on implementation.'),
+        'team':tr('تشمل خبرته توزيع المسؤوليات بين فرق العمل، وتنسيق أعمال اللجان، ووضع خطط التنفيذ ومتابعتها، وإعداد العاملين لتولّي مهامهم.',
+                  'His management experience covers assigning responsibilities, coordinating committees, overseeing implementation plans and preparing staff for their duties.'),
+        'requirements':tr('يحدّد الغرض من الإجراء والجهة المخوّلة باتخاذ القرار، ثم يبيّن شروط الاعتماد والبيانات اللازمة لكل مرحلة. ويصوغ هذه الأحكام في متطلبات يمكن التحقّق منها عند اختبار النظام.',
+                          'He identifies the purpose of a procedure and who has authority to decide. He defines the conditions for approval and the information required at each stage, then translates these rules into requirements that can be tested.'),
+        'intro':k['identity'][lang],
     }
+    for key, response in profile['skillAnswers'].items():
+        answers[key]=response[side]
     built=[]
     def add(tid,group,question,desc,body,followups,ids=(),sources=()):
         blocks=[dict(kind='case',id=k['cases'][i-1][0],
@@ -90,48 +96,51 @@ def build(lang):
         return dict(question=tr(ar,eng),answer=answers[key])
     def go(key):
         return dict(topic_id=key)
-    add('about',0,('ما خبرته وما دوره؟','What is his expertise?'),('تحليل الأعمال وتطوير الأنظمة','Business analysis and systems'),
-        k['identity'][lang]+'\n\n'+tr('بدأ مساره في حلقات المسجد النبوي عام 2015. وفي مزن أسّس قسمي الإجازات والاختبارات وبنى أنظمتهما. وتمتد خبرته إلى أنظمة الجرد والفواتير والتحقق من تسليم الوجبات.',
-        'He began working at the Prophet’s Mosque in 2015. At Muzn, he set up the Ijazah and Examinations departments and built their systems. His work also covers stock control, invoicing and delivery verification.'),
-        [go('consulting'),go('methods'),go('numbers'),go('other'),go('education')], sources=['E01','E02','E06','E14'])
-    add('consulting',0,('متى أستعين به؟','When should we bring him in?'),('تشخيص المشكلة واختيار الحل','Diagnosis and options'),
-        tr('يفيدك حين تتأخر الطلبات بين الإدارات، أو تختلف الفرق على صلاحيات الاعتماد، أو تصدر تقارير لا تكشف سبب المشكلة. يتتبّع معك طلبًا فعليًا، ويحدّد موضع التعطّل، ويقارن البدائل. والنتيجة التي تعملان عليها هي إجراء يحدّد من يقرّر، وبأي بيانات، وما الذي ينفّذه النظام.',
-           'Bring him in when requests stall between departments, approval authority is unclear or reports fail to explain a problem. He traces a real request with your team, identifies the bottleneck and compares options. Together you define who decides, what information they need and what the system should do.')+'\n\n'+copy('decision'),
-        [ask('transport','كيف يحوّل تقريرًا إلى قرار؟','How can a report guide a decision?'),go('methods'),go('contact')],[8,13],['E31'])
-    add('methods',0,('كيف يحوّل المشكلة إلى نظام؟','How does he design a system?'),('المسؤوليات والبيانات والتنفيذ','Decisions, data and delivery'),
-        tr('يبدأ بحالة حقيقية ويتتبّعها مع من ينفّذها. يحدّد أين يتوقّف الطلب، ومن يملك القرار، وما المعلومة الناقصة. ثم يختبر بدائل الإجراء ويصوغ شروط الاعتماد والصلاحيات ومتطلبات النظام، ويراجعها مع الفريق بعد التشغيل.',
-           'He follows a real case with the people handling it. Where does it stop, who can decide, and what information is missing? He compares options, specifies approval rules, permissions and system requirements, then checks the workflow with staff once it is in use.')+'\n\n'+copy('trace'),
-        [ask('decision','كيف يفاضل بين الحلول؟','How does he weigh alternatives?'),ask('adoption','كيف يهيّئ الفريق لاستخدام النظام؟','How does he prepare users?'),go('other')],[4,8],['E31'])
-    add('numbers',0,('ما أبرز النتائج الموثّقة؟','What do the records show?'),('ما بُني وحجم العمل','Delivery and workload'),
+    add('about',0,('نبذة مهنية','Professional biography'),('الاختصاص والمسؤوليات','Expertise and responsibilities'),
+        copy('overview')+'\n\n'+copy('brief'),
+        [go('skills'),go('consulting'),go('methods'),go('career'),go('education')],sources=['E01','E02','E06','E14'])
+    add('skills',0,('المهارات المهنية','Professional skills'),('التحليل والتخطيط والتنظيم','Analysis, planning and organisation'),
+        copy('skillsSummary'),[ask(row[0],row[1],row[2]) for row in profile['disciplines']],sources=['E01','E02','E03','E31','E33'])
+    add('consulting',0,('الاختصاص الاستشاري','Advisory work'),('التنظيم الإداري ودعم القرار','Organisation and decision support'),
+        copy('consulting'),[ask('alternatives','منهج المفاضلة بين البدائل','Appraisal of options'),ask('organisation','توزيع الاختصاصات والصلاحيات','Responsibilities and authority'),go('methods')],sources=['E02','E03','E33'])
+    add('methods',0,('منهج تحليل الأعمال','Approach to business analysis'),('دراسة الإجراءات وتطوير الأنظمة','Process review and systems design'),
+        copy('methods'),[ask('requirements','صياغة متطلبات النظام','Defining system requirements'),ask('performance','قياس الأداء','Performance measurement'),ask('transport','مثال من تحليل بيانات النقل','Example from transport analysis')],sources=['E01','E02','E31'])
+    add('career',0,('المسار المهني','Career history'),('المسؤوليات والعضويات','Appointments and board service'),
+        copy('career'),[go('haram'),go('muzn'),ask('board','عضوية مجلس الإدارة','Board membership'),go('qari')],sources=['E06','E14','E15','E29'])
+    add('education',0,('المؤهلات العلمية','Education'),('الدراسات العليا والدرجة الجامعية','Postgraduate and undergraduate studies'),
+        study(2,0,1,3),[ask('mba','الدراسة في سويسرا','Studies in Switzerland'),ask('hadith','الدراسات العليا في الحديث','Postgraduate studies in Hadith'),ask('bachelor','الدرجة الجامعية','Undergraduate degree')],sources=['E15','E35','E14'])
+    add('haram',1,('حلقات المسجد النبوي','Prophet’s Mosque'),('شعبة تقنية المعلومات','Information Technology Section'),
+        answers['current']+' '+tr('وسبق له العمل في القبول والتسجيل وتنسيق الاختبارات وإعداد مواد التدريب.',
+                                  'He previously worked in admissions, registration, examination coordination and the preparation of training materials.'),
+        [ask('mosqueExam','نظام الاختبارات','Examination system'),ask('supervision','نظام المتابعة','Supervision records'),ask('since','بداية المسار الإداري','Early career')],[1,4])
+    add('muzn',1,('جمعية مزن للإتقان','Muzn Association'),('تأسيس الأقسام وتطوير نظم العمل','Departmental and systems development'),
+        tr('أسّس قسمي الإجازات والاختبارات في جمعية مزن للإتقان، وتولّى تنظيم العمل فيهما وتطوير أنظمتهما. وشملت مسؤولياته إعداد الخطط ودراسة بدائل التنفيذ وتنسيق تأهيل المختبرين.',
+           'He established the Ijazah and Examinations departments at Muzn, defined their procedures and developed their systems. His responsibilities included planning, assessing operating options and coordinating examiner training.'),
+        [ask('decision','تخطيط الاختبارات','Examination planning'),ask('workload','إحصاءات الاختبارات','Examination statistics'),ask('training','التدريب والتأهيل','Training and staff development')],[2,8,7])
+    add('qari',1,('مسابقة قارئ المدينة','Qari Al Madinah'),('التخطيط وتنسيق أعمال اللجان','Planning and committee coordination'),
+        tr('شارك في تخطيط المسابقة وتنفيذها وتنسيق أعمال الأمانة العامة واللجان، وطوّر النظام الإلكتروني لإدارة مراحلها وإصدار نتائجها.',
+           'He helped plan and administer the competition, coordinated the work of the secretariat and committees, and developed the system for managing the competition and publishing its results.'),
+        [ask('branches','فروع المسابقة','Competition categories'),ask('competition','تنظيم اللجان','Committee structure'),go('numbers')],[3])
+    add('other',1,('مجالات التطبيق','Fields of application'),('الإدارة والنقل والمخزون والتوزيع','Administration, transport and logistics'),
+        copy('scope'),[ask('transport','تحليل بيانات النقل','Transport analysis'),ask('inventory','الرقابة على المخزون','Stock control'),ask('meals','توثيق التوزيع','Delivery verification')],[13,12,5,6,9,10,11])
+    add('numbers',1,('الأعمال والنتائج','Selected work and results'),('مؤشرات حجم الأعمال','Operational records and scope'),
         copy('delivery')+'\n\n'+answers['supervision'],
-        [ask('workload','كيف توزّعت ترشيحات مزن؟','How did nominations break down?'),ask('data','ما حجم البيانات التي عمل عليها؟','How large was the dataset?'),ask('impact','هل قيس التوفير في الوقت أو التكلفة؟','Were time or cost savings measured?')],[8,1])
-    add('haram',1,('ما دوره في المسجد النبوي؟','What did he build at the Prophet’s Mosque?'),('تحليل الأنظمة وربط البيانات','Systems and data integration'),
-        answers['current']+'\n\n'+tr('طوّر تطبيقات تربط أعمال المعلّمين والموجّهين والاختبارات. ومن أمثلتها مسار يجمع تقرير الزيارة وردّ المعلّم وتعليق الموجّه، ومسار يصل ترشيح الطالب بإصدار شهادته.',
-        'He developed applications for teachers, supervisors and exam staff. One workflow brings together the visit report, the teacher’s response and the supervisor’s comments. Another links a student’s nomination to the final certificate.'),
-        [ask('mosqueExam','كيف يعمل مسار الاختبارات؟','How does the exam process work?'),ask('supervision','كيف نظّم المتابعة؟','How did he organise supervision?'),ask('since','متى بدأ عمله هناك؟','When did he start there?')],[1,4])
-    add('muzn',1,('ماذا أسّس في جمعية مزن؟','What did he establish at Muzn?'),('الإجازات والاختبارات','Certification and exams'),
-        tr('أسّس في جمعية مزن للإتقان قسمي الإجازات والاختبارات. طوّر للأول نظامًا يتابع الطالب من طلب الالتحاق والمقابلة إلى اختيار المجيز وإتمام الختمة وإصدار الإجازة. وفي الثاني قارن بدائل الجدولة وبنى نظامًا لإدارة الاختبارات وتدقيق الدرجات وإعلان النتائج.',
-           'He established the Ijazah and Examinations departments at Muzn. For Ijazah, he built a system covering application, interview, teacher assignment, recitation progress and certification. For exams, he compared scheduling options and built a system for running exams, checking marks and releasing results.'),
-        [ask('decision','ما البدائل التي درسها؟','Which options did he evaluate?'),ask('workload','ما حجم عمل قسم الاختبارات؟','How busy was the exams team?'),ask('training','ما الدورات التي قدّمها ونسّقها؟','Which courses did he teach or coordinate?')],[2,8,7])
-    add('qari',1,('ما مساهمته في قارئ المدينة؟','What was his role in Qari Al Madinah?'),('التخطيط والتحكيم والنتائج','Planning, judging and results'),
-        case(3)+' '+case(3,11),[ask('branches','ما الفروع التي شملتها الخطة؟','Which categories were planned?'),ask('finals','هل تتوافر النتائج النهائية؟','Are final results available?'),go('methods')],[3])
-    add('other',1,('ماذا أنجز خارج التعليم؟','What has he built beyond education?'),('المخزون والفواتير والتوزيع','Inventory, invoicing and distribution'),
-        copy('operations'),[ask('transport','كيف صمّم تقارير النقل؟','How did he design transport reports?'),ask('schools','ما خبرته في مجالس الإدارة؟','What board experience does he have?'),ask('club','ما أبرز مبادراته الطلابية؟','What student initiatives did he lead?')],[13,12,5,6,9,10,11])
-    projects=add('initiatives',1,('ما المشاريع قيد التطوير؟','What is he developing now?'),('الذكاء الاصطناعي والمنتجات الرقمية','AI and digital products'),
-        'HalaqatAI — '+project(0)+'\n\n'+project(1),[ask('ai','هل استخدم الذكاء الاصطناعي في أنظمته الأولى؟','Did his early systems use AI?'),ask('path','ما فكرة درب؟','What is Darb?'),ask('research','كيف يدعم التحليل البحثي؟','How does he support research?')],sources=['E13','E19','E32','E34'])
+        [ask('workload','ترشيحات الاختبارات','Exam nominations'),ask('data','حجم البيانات','Data volumes'),ask('impact','قياس الأثر','Impact measurement')],[8,1])
+    projects=add('initiatives',1,('المشروعات قيد التطوير','Projects in development'),('الأنظمة وتطبيقات الذكاء الاصطناعي','Information systems and AI'),
+        tr('تشمل مشروعاته قيد التطوير تطبيقات الذكاء الاصطناعي في استرجاع المعرفة المؤسسية، وأنظمة إدارة الصلاحيات وتبادل البيانات، ومنصّات للتعليم والبحث.',
+           'His current development work includes AI applications for institutional knowledge retrieval, systems for access management and data exchange, and platforms for education and research.'),
+        [ask('assistant','HalaqatAI','HalaqatAI'),ask('core','الخدمات المشتركة للأنظمة','Shared system services'),ask('path','مبادرة درب','Darb'),ask('research','أدوات البحث والتقويم','Research and assessment')],sources=['E13','E19','E32','E34'])
     for i in (2,3,4,6,7,12):
         r=k['portfolio'][i]
         projects.append(dict(kind='project',title=k['portfolio_titles_en'][i] if en else r[0],organisation=r[side+1],text=project(i)))
-    add('education',2,('ما مؤهلاته العلمية؟','What are his qualifications?'),('الدرجة المكتملة والدراسات الحالية','Degrees and current studies'),
-        study(2,0,1,3),[ask('mba','ماذا يدرس في سويسرا؟','What is he studying in Switzerland?'),ask('hadith','أين يدرس الحديث؟','Where is he studying Hadith?'),ask('bachelor','ما الدرجة التي حصل عليها؟','Which degree has he completed?')], sources=['E15','E35','E14'])
     personal=add('personal',2,('البيانات الشخصية','Personal details'),('الإقامة والجنسية وسنة الميلاد','Location, citizenship and birth year'),
         tr('يقيم في المدينة المنورة بالمملكة العربية السعودية. يحمل الجنسيتين السودانية والبريطانية، ومن مواليد 1995م / 1416هـ. متزوج وله ثلاثة أطفال.',
            'He lives in Madinah, Saudi Arabia, and holds Sudanese and British citizenship. Born in 1995 (1416 AH), he is married and has three children.'),
         [go('contact'),go('about')])
     facts=[('الجنسية','Nationality','nationality'),('سنة الميلاد','Year of birth','birth'),('الجوال','Phone','phone'),('الإقامة','Based in','location'),('الحالة الاجتماعية','Family','marital_status')]
     personal.append(dict(kind='personal',items=[dict(label=tr(a,b),value=person['phone'] if key=='phone' else person[key+'_'+lang],href='tel:'+person['phone'] if key=='phone' else None) for a,b,key in facts]))
-    add('contact',2,('كيف أتواصل معه؟','How can I reach him?'),('للاستشارات والمشاريع','Consultations and projects'),
-        copy('contact')+'\n\n'+email+'\n'+person['phone'],[ask('request','ماذا أكتب في طلب الاستشارة؟','What should I include in my enquiry?'),go('consulting')])
+    add('contact',2,('التواصل المهني','Professional contact'),('بيانات المراسلة','Correspondence'),
+        copy('contact')+'\n\n'+email+'\n'+person['phone'],[go('career'),go('personal')])
     questions={item['id']:item['question'] for item in built}
     for item in built:
         for f in item['followups']:
@@ -152,7 +161,7 @@ def build(lang):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=13"><script defer src="assets/chat-shell.js?v=15"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=14"><script defer src="assets/chat-shell.js?v=16"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">

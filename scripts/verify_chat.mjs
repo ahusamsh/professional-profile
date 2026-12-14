@@ -8,6 +8,16 @@ const logic = js.slice(js.indexOf('  const norm ='),js.indexOf("  form.addEventL
 const evaluation=JSON.parse(read('ai/evaluation.json')).tests;
 const data=JSON.parse(read('knowledge.json'));
 const checks=[
+  ['skills','ما أبرز مهاراته؟','What are his main skills?'],
+  ['skills','ما مهاراته الإدارية؟','What are his administrative skills?'],
+  ['skills','ما خبرته في التخطيط؟','What is his experience in planning?'],
+  ['skills','ما مهاراته في تحليل البيانات؟','What are his data analysis skills?'],
+  ['skills','ما خبرته في إدارة المشروعات؟','What is his background in project management?'],
+  ['skills','ما مهاراته القيادية؟','What are his leadership skills?'],
+  ['skills','ما اختصاصه في تحليل النظم؟','How does he approach systems analysis?'],
+  ['consulting','كيف يفاضل بين البدائل؟','How does he compare options?'],
+  ['career','ما أبرز محطات مسيرته المهنية؟','Describe his career path'],
+  ['career','ما عضوياته؟','What board memberships does he hold?'],
   ['about','وش خبرتك؟','What is your experience?'],
   ['about','ما دورك؟','What is his role?'],
   ['about','ما طبيعة عمله؟','What does he do?'],
@@ -36,6 +46,13 @@ for (const [s,lang] of ['ar','en'].entries()) {
     return r;
   };
   for (const row of checks) assert.equal(ask(row[s+1]).id,row[0],row[s+1]);
+  // General answers describe scope and competence without falling back to a project.
+  const general = [model.welcome,...['about','skills','consulting','methods'].map(id=>byId.get(id).body)];
+  for(const [,ar,en] of checks.filter(r=>['about','skills','consulting','methods'].includes(r[0]))) general.push(ask(s?en:ar).text);
+  for(const text of general) assert.doesNotMatch(text,/مزن|اختبارات|ترشيح|المسجد النبوي|يفيدك|جهتك|Muzn|Mosque|exams|examination|bring him in|915|1,046|[؟?]/i);
+  assert.equal(ask(s?'How did he compare options at Muzn?':'ما البدائل التي درسها في مزن؟').text,model.answers.decision);
+  assert.equal(ask(s?'What is his expertise in planning?':'ما خبرته في التخطيط؟').text,model.answers.planning);
+  assert.equal(ask(s?'What are his technical skills?':'ما مهاراته التقنية؟').text,model.answers.systems);
   for (const t of evaluation) ask(t['question_'+lang]);
   for (const item of topics) {
     assert.equal(ask(item.question).id,item.id);

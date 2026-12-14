@@ -280,7 +280,7 @@
     if (full) footer.append(link(ui.record + ' ↗', model.detail, 'outline-link'));
     if (missed) {
       const choices = make('div', 'answer-links');
-      for (const id of ['consulting','methods','haram','muzn','qari']) {
+      for (const id of ['skills','consulting','methods','career','education']) {
         const button = make('button', 'text-action', byId.get(id).question);
         button.type = 'button';
         button.addEventListener('click', () => navigate(id));
@@ -448,11 +448,11 @@
     const where = muzn ? 'muzn' : qari ? 'qari' : mosque ? 'haram' : null;
     const context = where || active?.id;
     const count = has(/كم|عدد|حجم|ارقام|احصا|how many|how (?:large|big)|volum|scale|figures|numbers|statistics/);
-    if (has(/خارج.{0,20}(تعليم|اختبار)|غير التعليم|فقط في التعليم|التعليم فقط|قطاع اخر|القطاعات|ينحصر|تقتصر|مقتصر|محصور|(?:beyond|outside|other than|apart from|limited to|only in).{0,24}(?:education|teaching|exam)|other sectors|non educational/)) return answer('other','operations');
+    if (has(/خارج.{0,20}(تعليم|اختبار)|غير التعليم|فقط في التعليم|التعليم فقط|قطاع اخر|القطاعات|ينحصر|تقتصر|مقتصر|محصور|(?:beyond|outside|other than|apart from|limited to|only in).{0,24}(?:education|teaching|exam)|other sectors|non educational/)) return answer('other','scope');
     const education = has(/ماجست|ماستر|مؤهل|موهل|يدرس|تدرس|دراست|الدراسه|تعليمه|تخصصه الجامعي|درجاته العلميه|شهاداته|جامع|اكاديميه|سويسرا|^تعليم$|\b(?:mba|mbas|ibas|degrees?|education|schooling)\b|universit|master|postgrad|qualifica|stud(?:y|ies|ied)|switzerland/);
     if (has(/(?:^| )(?:السيره (?:الذاتيه )?(?:الكامله|التفصيليه)|المرجع الكامل|full (?:cv|record|resume)|detailed (?:cv|record)|(?:اريد|هات|افتح|اعرض|ورني) (?:لي )?(?:السيره|سيرته)|(?:show|open|view|read|see) (?:his |the |your )?(?:resume|cv))(?: |$)|^(?:cv|resume|السيره الذاتيه)$/)
         && !has(/خبر|دور|استشر|بدون|دون |لا (?:تفتح|تح|اريد)|without|experience|role|expertise|don t/)) {
-      return {id:null,full:true,text:tr('تضم السيرة الكاملة خبراته وأعماله ومؤهلاته. يمكنك فتحها هنا والعودة إلى المحادثة.','Open the full CV here to review his work, career and education alongside this conversation.')};
+      return {id:null,full:true,text:tr('تضم السيرة الكاملة مجالات الاختصاص والمسؤوليات والعضويات والمؤهلات والسجل التفصيلي للأعمال.','The full CV covers his areas of expertise, appointments, qualifications and selected work.')};
     }
     if (has(/جنسي|سوداني|بريطاني|nationalit|citizen/)) return answer('personal','nationality');
     if (has(/مواليد|ولد |ميلاد|عمره|عمرك|birth|born|how old/)) return answer('personal','birth');
@@ -480,10 +480,27 @@
     if (has(/(?:41|عدد|كم).{0,22}(?:معرف|تطبيق|نظام|اطلق)|appsheet|app ids|products has|how many (?:apps|systems|products)/)) return say('numbers',tr('أظهر جرد وثائق AppSheet وجود 41 معرّف تطبيق مختلفًا في 42 ملفًا. وقد تشمل الوثائق إصدارات متعددة، لذلك لا يُستنتج منها عدد المنتجات المطروحة.','The AppSheet inventory yielded 41 distinct application IDs across 42 files. Versions can overlap, so this does not establish a product launch count.'));
     if (has(/80 ?000|80 الف|٨٠ الف|٨٠ ألف/)) return say('haram',tr('يمثّل رقم 80 ألفًا عدد الدارسين يوميًا في برامج الحلقات في إحصاء يوليو 2026 على مستوى الجهة. لا يحدّد هذا الإحصاء عدد مستخدمي تطبيقاته.','The July 2026 figure of over 80,000 daily learners covers the whole institution. It does not measure users of his applications.'));
     if (has(/200 خاتم|200 quran/)) return say('muzn',tr('ورد العدد في التخطيط للاختبارات. لا يثبت ذلك أنه تولّى إدارة هذا العدد فعليًا.','The figure appears in planning. It does not establish that he personally managed that many candidates.'));
+    // Expertise questions stand on their own. Specific projects and evidence have separate answers.
+    if (!where && !has(/مثال|شواهد|تطبيق عملي|مشروع محدد|example|illustrat|case stud/)) {
+      if (has(/(?:تاريخ|مسار|مسيره|محطات).{0,15}(?:مهني|وظيف)|تدرج|مناصبه|الجهات التي|career (?:history|path|progression|timeline)|appointments|positions held/)) return topic('career');
+      if (has(/سطرين|باختصار|تعريف موجز|نبذه مختصره|two lines|brief (?:intro|bio)|in brief/)) return answer('about','intro');
+      if (has(/اداره (?:الفرق|فرق العمل)|قياد[هي]|اشراف علي الفرق|الاداريه والقياديه|قياديه|leadership|team management|leading teams/)) return answer('skills','team');
+      if (has(/مهار.{0,20}(?:اداري|تنظيم)|خبر.{0,12}التنظيم|administrative skills|organi[sz]ational skills/)) return answer('skills','organisation');
+      if (has(/تخطيط|دعم القرار|prioriti|planning|decision support/) && !has(/مقارنه البد|مفاضل|بدائل|بدايل|alternatives|options/)) return answer('skills','planning');
+      if (has(/بدايل|يفاضل|مفاضل|خيارات|يقارن|ترجيح|apprais|weigh|compar|alternatives|options|trade offs?/)) return answer('consulting','alternatives');
+      if (has(/تقويم الاداء|تقييم الاداء|قياس الاداء|مؤشرات الاداء|موشرات الاداء|تحليل البيانات|لوحات|اعداد التقارير|data analys|data analyt|performance (?:review|measure|evalua|indicat)|dashboard|reporting/)) return answer('skills','performance');
+      if (has(/التنظيم الاداري|تنظيم العمل|توزيع (?:الصلاحيات|المسووليات|الاختصاصات)|حوكمه|هياكل|هيكل تنظيمي|organisational design|organizational design|delegation|governance/)) return answer('skills','organisation');
+      if (has(/اداره (?:البرامج|المشاريع|المشروعات|المبادرات)|(?:program(?:me)?|project) management|manage (?:projects|programmes)/)) return answer('skills','programmes');
+      if (has(/صياغه المتطلبات|متطلبات (?:النظام|الانظمه)|system requirements|requirements (?:analysis|gathering)/)) return answer('methods','requirements');
+      if (has(/مهاراته التقنيه|مهاراتك التقنيه|الخبره التقنيه|تحليل النظم|تطوير الانظمه|تحليل الانظمه|technical (?:skills|expertise)|systems? (?:analysis|design|development)/)) return answer('skills','systems');
+      if (has(/تحليل الاعمال|تحليل العمليات|تحسين الاجراءات|تطوير الاجراءات|business analysis|process improvement/)) return topic('methods');
+      if (has(/مهار|كفاءات|كفايات|يجيد|يتقن|اختصاصاته|تخصصاته|مجالات (?:اختصاص|خبر|التخصص)|نقاط القوه|قدراته|skills?|competenc|good at|strengths|areas? of (?:expertise|speciali)|capabilities/)) return topic('skills');
+      if (has(/استشار|مستشار|consulting|consultant|advisory/)) return topic('consulting');
+    }
     if (has(/مخزون|جرد|فواتير|stock|inventory|invoic/)) return answer('other','inventory');
     if (has(/افطار|وجبات|توزيع الوجبات|meals?|iftar/)) return answer('other','meals');
     if (has(/النقل|حافل|سائق|تقارير تفاعليه|لوح.{0,8}مؤشر|transport|bus(es)?\b|dashboard|drill down|reporting/)) return answer('methods','transport');
-    if (has(/مدارس العاليه|مجلس ادار|حوكمه|al aliya|alaliya|board|governance/)) return answer('other','schools');
+    if (has(/مدارس العاليه|مجلس ادار|مجالس الادار|عضويات|al aliya|alaliya|board member|board service|directorship/)) return answer('career','board');
     if (has(/اصدقاء المكتبه|معرض الكتاب|book fair|library/)) return answer('other','club');
     if (has(/درب.{0,20}(?:رحلات|ايرادات)|darb.{0,25}(?:revenue|trips)/)) return say('initiatives',model.answers.path+' '+tr('لا تتوافر هنا أرقام عن رحلات منفّذة أو إيرادات محققة.','There are no confirmed trip or revenue figures here.'));
     if (has(/(?:^| )درب(?: |$)|\bdarb\b|\bpath\b/)) return answer('initiatives','path');
@@ -494,7 +511,8 @@
     }
     if (has(/halaqat ?ai|مساعد.{0,10}(?:الحلقات|ذكي)|الذكاء الاصطناعي|artificial intelligence|\bai\b/)) return answer('initiatives',has(/halaqat ?ai|مساعد/) ? 'assistant':'ai');
     if (has(/(?:مبادرات|مشاريع|مشروعات).{0,20}(?:حالي|تطوير|يعمل|جديد)|قيد التطوير|developing|in development|current projects|prototypes?/)) return topic('initiatives');
-    if (has(/بدائل|جدول[هة]|فصلي|مستمره|قارن|يفاضل|مفاضل|خيارات|قرار.{0,12}(?:فعلي|اتخذه)|compar|alternatives|schedule|options|trade offs?/)) return answer('muzn','decision');
+    if (has(/جدول[هة] الاختبار|اختبارات فصلي|term based exams|exam schedul/) ||
+        muzn && has(/بدايل|جدول[هة]|فصلي|مستمره|قارن|يفاضل|مفاضل|خيارات|قرار|compar|alternatives|schedule|options|trade offs?/)) return answer('muzn','decision');
     if (qari || context==='qari' && has(/فروع|فرع|فائز|نهائيه|winners|categories|final results/)) {
       if (has(/الفائز|نهائيه|متسابقين|مشاركين|contestants|winners|final results|how many partic/)) return answer('qari','finals');
       if (has(/فروع|فرع|categories/)) return answer('qari','branches');
@@ -507,22 +525,24 @@
       return answer('muzn',count?'workload':'exam');
     }
     if (has(/(?:اين|وين|فين).{0,15}(?:يعمل|يشتغل|تعمل|تشتغل)|(?:يعمل|يشتغل|تعمل|تشتغل) (?:فين|وين|اين)|(?:دور|وظيف|عمل|منصب|مسم).{0,8}(?:الحالي|حاليا|الان)|current (?:job|role|position|work)|where (?:does he|do you|is he|are you).{0,15}work|work now/)&&!muzn) return answer('haram','current');
-    if (has(/بداي|متي بدا|منذ متي|كم سن|سنوات|عدد سنوات|how long|years of|how many years|start(?:ed)? (?:his|your|there)|career path/)) return answer('about','since');
+    if (has(/بدايه|متي بدا|منذ متي|كم سن|سنوات|عدد سنوات|how long|years of|how many years|start(?:ed)? (?:his|your|there)|career path/)) return answer('career','since');
     if (has(/زيار|الموجهين|المتابعه|تقييم المعلم|supervision|evaluations?|visits?/)) return answer('haram','supervision');
     if (mosque && count || has(/قاعده البيانات|حجم البيانات|عدد السجلات|data volume|database|records are/)) return answer('haram','data');
     if (muzn && count) return answer('muzn','workload');
     if (where) return topic(where);
     if (has(/هناك|فيها|فيه تحديدا|في الجمعيه|المشروع ده|في هذا المشروع|that project|there\b|in that role|at the association/) && ['qari','muzn','haram','other'].includes(context)) return topic(context);
+    if (has(/مثال|مثلا|امثله|example|case study/)) {
+      if (has(/بيانات|نقل|تقرير|report|data/)) return answer('methods','transport');
+      const examples = {haram:'mosqueExam',muzn:'decision',qari:'competition',methods:'decision',other:'inventory',consulting:'decision',skills:'decision'};
+      return examples[context] ? answer(context,examples[context]) : answer('numbers','portfolio');
+    }
     if (has(/مبرمج|يبرمج|برمجه|دوره التقني|مطور|programmer|code\b|developer|software engineer|technical role/)) return answer('methods','system');
-    if (!has(/خبر|دور|استشار|expertise|role|experience/) && has(/مشاريع|مشروعات|ابرز اعمال|نماذج من|projects?|portfolio|case studies|built|delivered|examples of his work/)) return topic('numbers');
+    if (!has(/خبر|دور|استشار|expertise|role|experience/) && has(/مشاريع|مشروعات|ابرز اعمال|نماذج من|projects?|portfolio|case studies|built|delivered|examples of his work/)) return answer('numbers','portfolio');
+    if (has(/ماذا عن خبرته|حدثني عن خبر|مجال عمله|طبيعه عمله|مهامه|خبرته المهنيه|responsibilities|professional background/)) return topic('about');
     if (has(/انجاز|نتايج|نتائج|شواهد|اثبات|موثق|ارقام|حجم|مؤشرات|ادله|اثر|حقق|وايش قدم|ماذا حقق|proof|evidence|metrics|outcome|results|numbers|impact|track record|achievement|accomplish|scale/)) return topic('numbers');
     if (has(/استعين|نستعين|استشير|نستشير|استشار|اختاره|نوظف|التعاقد|اتعاقد|تحتاج|نحتاج|يفيد|تفيد|تساعد|يساعد|قيمه|قيمت|يضيف|تضيف|تقدم|يقدم|يميز|تميز|قوته|نقاط القوه|مشكله|مشكلتنا|تتعطل|تعطل|نعاني|تاخر|تتأخر|متاخر|موافقات|استفيد|نستفيد|ليش|لماذا|يستفيد|تستفيد|يستعين|تستعين|يمكنه.{0,14}(?:يفعل|فعله|عمله)|يقدر.{0,12}(?:يسوي|يعمل)|can (?:he|you) do|worth|why|hire|engage|bring.{0,10}in|help|benefit|offer|provide|bring to|value|differentiat|stand out|strength|advise|services?|consulting|bottleneck|delays?|approval/)) return topic('consulting');
     if (has(/كيف|منهج|اسلوب|طريق|تشخيص|حل مشكل|تصميم|تحويل|احتياج|يحلل|يحول|يفكر|ابداع|عمليات|خطوات|how (?:do|would)|method|approach|diagnos|creativ|workflow|turn.{0,20}into|process analysis/)) return topic('methods');
-    if (has(/مثال|مثلا|امثله|example|show me|tell me more|وضح اكثر/)) {
-      const related = {haram:'mosqueExam',muzn:'decision',qari:'competition',methods:'decision',other:'inventory',consulting:'transport'};
-      return related[context] ? answer(context,related[context]) : topic('numbers');
-    }
-    if (has(/خبر|دور|تخصص|مهن|تفعل|ماهي خدمات|طبيعه وظيف|ايش عند|ما الذي يجيد|عمل|شغل|يسوي|يفعل|يشتغل|تشتغل|تقدر|مهام|وظيف|مسار|من هو|من انت|من يكون|مين|نبذه|عرف|حدثني|كلمني|مجال|مهار|سيرته|سيرتك|تعريف|ماذا يفعل|وش يسوي|وش تسوي|ايش تسوي|مستشار|خبير|سوي|عبدالرحم|انظمه|تحليل الاعمال|الاجراءات|good at|what can|expert|experience|career|who (?:is|are)|tell me about|introduct|introduce|what (?:do|does|did)|\brole\b|background|speciali|consultant|profession|skills?|business analys|systems development|process improvement|abdulrahman|bio(graphy)?\b/)) return topic('about');
+    if (has(/خبر|دور|تخصص|اختصاص|مهن|تفعل|ماهي خدمات|طبيعه وظيف|ايش عند|ما الذي يجيد|عمل|شغل|يسوي|يفعل|يشتغل|تشتغل|تقدر|مهام|وظيف|مسار|من هو|من انت|من يكون|مين|نبذه|عرف|حدثني|كلمني|مجال|مهار|سيرته|سيرتك|تعريف|ماذا يفعل|وش يسوي|وش تسوي|ايش تسوي|مستشار|خبير|سوي|عبدالرحم|انظمه|تحليل الاعمال|الاجراءات|good at|what can|expert|experience|career|who (?:is|are)|tell me about|introduct|introduce|what (?:do|does|did)|\brole\b|background|speciali|consultant|profession|skills?|business analys|systems development|process improvement|abdulrahman|bio(graphy)?\b/)) return topic('about');
     return null;
   };
   form.addEventListener('submit', e => {
