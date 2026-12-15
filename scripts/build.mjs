@@ -27,12 +27,12 @@ function build(en, detailed) {
   const caseLink=(i,label) => button((detailed?'':full)+'#case-'+K.cases[i][0],label,'ink-link');
   const publicInfo=K.public_contact;
   const contactEmail='me@ahusam.me';
-  const contactLabel=tr('التواصل المهني','Contact');
+  const contactLabel=tr('للتواصل','Contact');
   const contactLink=button('#contact',contactLabel,'contact-link');
   const contact=sect('contact',contactLabel,
    '<div class="contact-content">'+
    '<a class="contact-email" href="mailto:'+contactEmail+'" dir="ltr">'+contactEmail+'</a>'+
-   '<p><a href="tel:'+publicInfo.phone+'" dir="ltr">'+publicInfo.phone+'</a> · '+publicInfo['location_'+lang]+'</p></div>','contact-section');
+   '<p><a href="tel:'+publicInfo.phone+'" dir="ltr">'+publicInfo.phone+'</a></p></div>','contact-section');
   const print=`<button class="quiet js-only" type="button" data-print>${tr('طباعة السيرة','Print profile')}</button>`;
   const heroText=K.identity[lang];
   function hero() {
@@ -129,7 +129,7 @@ function build(en, detailed) {
   const chronology=fold(tr('التسلسل الزمني','Career chronology'),K.timeline.map(x=>`<article><h3>${pick(x)}</h3><p>${pick(x,2)}</p></article>`).join(''),'journey');
   const skills=fold(tr('مهارات أخرى ولغات','Additional skills and languages'),'<ul class="skills">'+K.skills.slice(K.profile.disciplines.length).map(x=>`<li>${pick(x)}</li>`).join('')+'</ul>','other-skills');
   const additional=sect('record',tr('السجل التفصيلي','Detailed record'),chronology+cases()+projects()+skills);
-  const nav=[['capabilities','الاختصاصات','Expertise'],['work','المسؤوليات','Roles'],['credentials','المؤهلات','Education'],['record','السجل','Record'],['assistant','البحث','Search'],['contact','التواصل','Contact']];
+  const nav=[['capabilities','الاختصاصات','Expertise'],['work','المسؤوليات','Roles'],['credentials','المؤهلات','Education'],['record','السجل','Record'],['assistant','البحث','Search'],['contact','للتواصل','Contact']];
   const title=name+' | '+tr('السيرة المهنية الكاملة','Full professional CV');
   const html=`<!doctype html>
 <html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${escape(heroText)}"><meta name="theme-color" content="#f7f5ef"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","@id":"https://ahusam.me/#person","name":name,"alternateName":"AHUSAM","url":"https://ahusam.me/","jobTitle":fields,"description":heroText,"knowsAbout":en?["Business analysis","Process improvement","Systems development"]:["تحليل الأعمال","تطوير الإجراءات","تطوير الأنظمة"]})}</script><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(heroText)}"><meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:locale" content="${en?'en_GB':'ar_SA'}"><link rel="canonical" href="https://ahusam.me/${file(en,detailed)==='index.html'?'':file(en,detailed)}"><link rel="alternate" hreflang="ar" href="https://ahusam.me/${file(false,detailed)}"><link rel="alternate" hreflang="en" href="https://ahusam.me/${file(true,detailed)}"><link rel="describedby" href="ai/manifest.json" type="application/json"><link rel="stylesheet" href="assets/site.css?v=43"><script defer src="app.js?v=40"></script></head>

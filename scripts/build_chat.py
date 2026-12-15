@@ -26,7 +26,7 @@ def build(lang):
     t={
         'group':tr(['السيرة المهنية','الخبرات والأعمال','معلومات إضافية'],['Professional profile','Experience and service','Further information']),
         'brand':copy('role'), 'new':tr('محادثة جديدة','New conversation'),
-        'record':tr('السيرة الكاملة','Full CV'), 'contact':tr('التواصل المهني','Contact'),
+        'record':tr('السيرة الكاملة','Full CV'), 'contact':tr('للتواصل','Contact'),
         'lang':tr('English','العربية'), 'assistant':tr('السيرة المهنية','Professional profile'),
         'prompt':tr('اسأل عن مجالات اختصاصه أو مسيرته المهنية…','Ask about his expertise or career…'),
         'send':tr('إرسال','Send'), 'also':tr('موضوعات ذات صلة','Related topics'),
@@ -139,8 +139,8 @@ def build(lang):
         [go('contact'),go('about')])
     facts=[('الجنسية','Nationality','nationality'),('سنة الميلاد','Year of birth','birth'),('الجوال','Phone','phone'),('الإقامة','Based in','location'),('الحالة الاجتماعية','Family','marital_status')]
     personal.append(dict(kind='personal',items=[dict(label=tr(a,b),value=person['phone'] if key=='phone' else person[key+'_'+lang],href='tel:'+person['phone'] if key=='phone' else None) for a,b,key in facts]))
-    add('contact',2,('التواصل المهني','Professional contact'),('بيانات المراسلة','Correspondence'),
-        copy('contact')+'\n\n'+email+'\n'+person['phone'],[go('career'),go('personal')])
+    add('contact',2,('للتواصل','Contact'),('الجوال والبريد','Phone and email'),
+        email+'\n'+person['phone'],[go('career'),go('personal')])
     questions={item['id']:item['question'] for item in built}
     for item in built:
         for f in item['followups']:
@@ -174,7 +174,7 @@ def build(lang):
 <div id="scrim" class="scrim" hidden></div>
 <main id="main" class="workspace"><header class="workspace-header">
 <div class="header-start"><button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="true" aria-controls="sidebar" aria-label="__MENU_LABEL__" title="__MENU_LABEL__"><span aria-hidden="true">☰</span></button></div>
-<div class="header-actions"><a id="language-link" href="__ALT_HOME__" lang="__ALT_LANG__">__LANG_LABEL__</a><a href="mailto:__EMAIL__" class="email-action">__CONTACT__ <span aria-hidden="true">↗</span></a></div></header>
+<div class="header-actions"><a id="language-link" href="__ALT_HOME__" lang="__ALT_LANG__">__LANG_LABEL__</a><a href="__DETAIL__#contact" class="email-action">__CONTACT__</a></div></header>
 <section class="chat-scroll" id="chat-scroll" tabindex="-1" aria-label="__PROCESS__"><div class="chat-inner">
 
 <div class="topic-heading"><h1 id="topic-heading">__WELCOME_TOPIC__</h1><p id="topic-summary">__WELCOME_DESC__</p></div>
