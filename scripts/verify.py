@@ -263,3 +263,27 @@ print('Skills, responsibilities and qualifications precede the optional project 
 
 import subprocess
 subprocess.run(['node','scripts/verify_chat.mjs'],check=True)
+
+# Printed QR links must remain short, fixed, and usable without JavaScript.
+from urllib.parse import parse_qs
+for slug, provider, expected_host, expected_path in [
+    ('g', 'ChatGPT', 'chatgpt.com', '/'),
+    ('c', 'Claude', 'claude.ai', '/new'),
+]:
+    route = Path(slug, 'index.html')
+    html = route.read_text(encoding='utf-8')
+    match = re.search(r'<meta http-equiv="refresh" content="0; url=([^"]+)">', html)
+    assert match, route
+    target = unescape(match.group(1))
+    resolved = urlsplit(target)
+    assert (resolved.scheme, resolved.netloc, resolved.path) == ('https', expected_host, expected_path), route
+    question = parse_qs(resolved.query).get('q', [''])[0]
+    assert 'https://ahusam.me/ai/interview-ar.md' in question, route
+    assert 'href="' + match.group(1) + '"' in html and provider in html, route
+for suffix in ('', '-en'):
+    home = Path('index' + suffix + '.html').read_text(encoding='utf-8')
+    assert 'href="details' + suffix + '.html#contact" class="email-action"' in home
+    detail = Path('details' + suffix + '.html').read_text(encoding='utf-8')
+    assert 'href="mailto:me@ahusam.me"' in detail and 'href="tel:+966559860271"' in detail
+    assert 'التواصل المهني' not in home and 'التواصل المهني' not in detail
+print('Two fixed, accessible assistant redirects and public contact links verified.')
