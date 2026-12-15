@@ -26,7 +26,7 @@ for path, page in pages.items():
         url = urlsplit(address)
         if url.scheme or url.netloc:
             continue
-        dest = (path.parent / unquote(url.path)).resolve() if url.path else path
+        dest = Path('index.html').resolve() if url.path == '/' else ((path.parent / unquote(url.path)).resolve() if url.path else path)
         assert dest.is_file(), (path, address)
         if url.fragment and dest in pages:
             assert url.fragment in pages[dest].ids, (path, address)
@@ -81,7 +81,7 @@ for i, lang in enumerate(('ar','en')):
                for topic in payload['topics'] for f in topic['followups'])
     assert len({topic['id'] for topic in payload['topics']}) == len(payload['topics'])
     assert 'class="source-rail"' not in html and 'سؤال الزائر' not in html
-    assert 'assets/name-thuluth.png' in html
+    assert 'assets/identity-signature.jpg' in html and 'assets/identity.css?v=1' in html
 
     assert all('case-'+b['id'] in pages[Path('details'+suffix+'.html').resolve()].ids
                for topic in payload['topics'] for b in topic['blocks'] if b['kind']=='case')
@@ -280,6 +280,9 @@ for slug, provider, expected_host, expected_path in [
     question = parse_qs(resolved.query).get('q', [''])[0]
     assert 'https://ahusam.me/ai/interview-ar.md' in question, route
     assert 'href="' + match.group(1) + '"' in html and provider in html, route
+    js = re.search(r'location\.replace\(("[^"]+")\);', html)
+    assert js and json.loads(js.group(1)) == target, route
+    assert '../assets/identity.css?v=1' in html and '<a class="identity-redirect-local" href="/">' in html, route
 for suffix in ('', '-en'):
     home = Path('index' + suffix + '.html').read_text(encoding='utf-8')
     assert 'href="details' + suffix + '.html#contact" class="email-action"' in home
@@ -287,3 +290,10 @@ for suffix in ('', '-en'):
     assert 'href="mailto:me@ahusam.me"' in detail and 'href="tel:+966559860271"' in detail
     assert 'التواصل المهني' not in home and 'التواصل المهني' not in detail
 print('Two fixed, accessible assistant redirects and public contact links verified.')
+
+for web_page in ('details.html','details-en.html','ai/profile-ar.html','ai/profile-en.html','ai/architecture-ar.html','ai/architecture.html'):
+    text = Path(web_page).read_text(encoding='utf-8')
+    assert 'assets/identity.css?v=1' in text and 'assets/identity-signature.jpg' in text, web_page
+theme = Path('assets/identity.css').read_text(encoding='utf-8')
+assert all(color in theme for color in ('#F8F2E7','#243456','#A83B2C','#4E5C70','#CBC2B4','#E9EDF4'))
+print('One shared identity across both languages, all profile pages and assistant links.')
