@@ -21,13 +21,19 @@
   }
   .identity-signature,.chat-home .brand.thuluth-brand img,[data-view="details"] .detail-brand img {
     display:block;max-width:100%;width:100%;height:auto;
-    filter:url("identity-ink.svg#indigo");mix-blend-mode:normal;opacity:1;
+    filter:none;mix-blend-mode:normal;opacity:1;
+    background:transparent;border:0;box-shadow:none;
   }
   .chat-home .workspace-header,[data-view="details"] header,.reference .identity-reference-header {
     background:var(--identity-paper);color:var(--identity-ink);
     border-bottom:1px solid var(--identity-accent);box-shadow:none;
   }
-  .identity-masthead {display:none;max-width:min(28vw,11rem);min-width:0}
+  .chat-home .identity-masthead,.chat-home .brand.thuluth-brand,[data-view="details"] .detail-brand,
+  .reference .identity-reference-brand {
+    background:transparent;border:0;box-shadow:none;padding:0;
+  }
+  .identity-masthead {display:none;width:clamp(5rem,37vw,11.5rem);max-width:100%;min-width:0;flex:0 1 auto}
+  .chat-home .header-start .menu-toggle {flex:none}
   .chat-home .sidebar-collapsed .identity-masthead {display:block;}
   .reference .identity-reference-header {display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding-block:.55rem 1rem;margin-bottom:1rem}
   .reference .identity-reference-brand {display:block;width:clamp(8rem,20vw,11rem)}

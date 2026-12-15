@@ -161,19 +161,19 @@ def build(lang):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=14"><link rel="stylesheet" href="assets/identity.css?v=1"><script defer src="assets/chat-shell.js?v=16"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=14"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=16"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
 <aside class="sidebar" id="sidebar" aria-label="__MENU_LABEL__">
-<div class="brand-block"><a class="brand thuluth-brand" href="__HOME__"><img src="assets/identity-signature.jpg" alt="__IDENTITY__" width="2048" height="348"></a></div>
+<div class="brand-block"><a class="brand thuluth-brand" href="__HOME__"><img src="assets/identity-signature.png" alt="__IDENTITY__" width="2096" height="380"></a></div>
 <a href="#main" class="new-session"><span aria-hidden="true">＋</span>__NEW__</a>
 <div class="sidebar-scroll">__MENU__</div>
 <div class="sidebar-footer"><a class="full-record" href="__DETAIL__">__RECORD__ <span aria-hidden="true">↗</span></a></div>
 </aside>
 <div id="scrim" class="scrim" hidden></div>
 <main id="main" class="workspace"><header class="workspace-header">
-<div class="header-start"><button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="true" aria-controls="sidebar" aria-label="__MENU_LABEL__" title="__MENU_LABEL__"><span aria-hidden="true">☰</span></button><a class="identity-masthead" href="__HOME__"><img class="identity-signature" src="assets/identity-signature.jpg" alt="__IDENTITY__" width="2048" height="348"></a></div>
+<div class="header-start"><button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="true" aria-controls="sidebar" aria-label="__MENU_LABEL__" title="__MENU_LABEL__"><span aria-hidden="true">☰</span></button><a class="identity-masthead" href="__HOME__"><img class="identity-signature" src="assets/identity-signature.png" alt="__IDENTITY__" width="2096" height="380"></a></div>
 <div class="header-actions"><a id="language-link" href="__ALT_HOME__" lang="__ALT_LANG__">__LANG_LABEL__</a><a href="__DETAIL__#contact" class="email-action">__CONTACT__</a></div></header>
 <section class="chat-scroll" id="chat-scroll" tabindex="-1" aria-label="__PROCESS__"><div class="chat-inner">
 
