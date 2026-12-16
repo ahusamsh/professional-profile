@@ -161,7 +161,7 @@ def build(lang):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=15"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=20"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=16"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=21"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
@@ -181,7 +181,7 @@ def build(lang):
 <div id="thread-messages" class="thread-messages" aria-live="polite" aria-relevant="additions"></div>
 <div class="related-threads"><h2>__ALSO__</h2><div id="related-list" class="related-list"></div></div>
 </div></section>
-<div class="compose-wrapper"><div class="provider-controls" id="provider-controls" hidden><label for="answer-provider">__ANSWER_PROVIDER__</label><select id="answer-provider" aria-describedby="provider-note"><option value="site">__PROFILE_MODE__</option><option value="local">__LOCAL_MODE__</option><option value="openai">OpenAI</option></select><span id="provider-note" role="status"></span></div><form id="compose-form" class="compose-form"><label class="sr-only" for="compose-input">__PROMPT__</label><textarea id="compose-input" rows="1" maxlength="900" placeholder="__PROMPT__" aria-label="__PROMPT__"></textarea><button type="submit" class="compose-send" id="compose-send" aria-label="__SEND__">↑</button></form></div>
+<div class="compose-wrapper"><p class="compose-privacy" id="compose-privacy">__COMPOSE_PRIVACY__</p><form id="compose-form" class="compose-form"><label class="sr-only" for="compose-input">__PROMPT__</label><textarea id="compose-input" rows="1" maxlength="900" placeholder="__PROMPT__" aria-label="__PROMPT__" aria-describedby="compose-privacy"></textarea><button type="submit" class="compose-send" id="compose-send" aria-label="__SEND__">↑</button></form></div>
 </main>
 <aside id="document-preview" class="document-preview" aria-label="__PREVIEW_LABEL__" hidden>
   <div class="document-preview-header">
@@ -208,7 +208,7 @@ def build(lang):
     '__DETAIL__':detail,'__RECORD__':h(t['record']),
     '__WELCOME_TOPIC__':h(t['identity']),
     '__ALT_HOME__':'index.html' if en else 'index-en.html','__ALT_LANG__':'ar' if en else 'en','__LANG_LABEL__':h(t['lang']),
-    '__ANSWER_PROVIDER__':h(tr('الإجابة عبر','Answer with')),'__PROFILE_MODE__':h(tr('السيرة','Profile')),'__LOCAL_MODE__':h(tr('النموذج المحلي','Local model')),'__EXTERNAL_ASSISTANT__':h(tr('مساعد خارجي','External assistant')),'__CONTACT__':h(t['contact']),'__EMAIL__':email,'__PROCESS__':h(t['process']),
+    '__COMPOSE_PRIVACY__':h(tr('الأسئلة غير الموجودة في السيرة قد تُرسل للنموذج المحلي أو إلى OpenAI. لا تدخل بيانات خاصة.','Questions not answered by the CV may be sent to the local model or OpenAI. Do not enter private information.')),'__EXTERNAL_ASSISTANT__':h(tr('مساعد خارجي','External assistant')),'__CONTACT__':h(t['contact']),'__EMAIL__':email,'__PROCESS__':h(t['process']),
     '__WELCOME_DESC__':h(t['brand']),
     '__ALSO__':h(t['also']),'__PROMPT__':h(t['prompt']),'__SEND__':h(t['send']),
     '__FULL__':h(t['record']),'__DATA__':json_data,

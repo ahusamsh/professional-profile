@@ -478,9 +478,4 @@ html[dir="ltr"] .message.visitor .bubble{border-radius:19px 19px 19px 5px}
 .chat-home .related-item{border-radius:7px;font-size:13px;font-weight:400}
 @media(max-width:760px){.chat-home .profile-role{font-size:17px}.chat-home .topic-heading h1{font-size:19px}}
 @media print{.chat-home .topic-heading h1{color:#111}}
-
-.provider-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:760px;margin:0 auto 8px;font-size:12px;color:var(--identity-ink,#ddd)}
-.provider-controls[hidden]{display:none}
-.provider-controls select{min-height:30px;padding:2px 6px;border:1px solid var(--identity-line,#a7a59e);background:var(--identity-paper,#f8f2e7);color:var(--identity-ink,#243456);font:inherit}
-.provider-controls [role=status]{font-size:11px;line-height:1.4}
-@media(max-width:420px){.provider-controls{gap:4px 7px}.provider-controls [role=status]{width:100%}}
+.compose-privacy{max-width:760px;margin:0 auto 8px;font-size:11px;line-height:1.4;color:var(--identity-ink,#ddd)}
