@@ -1,6 +1,6 @@
 # AHUSAM
 
-Bilingual consulting profile and evidence catalogue for Abdulrahman Husamuddin Al-Sheikh. The published site is served from this repository on GitHub Pages at https://ahusam.me.
+Bilingual digital transformation and applied AI profile and evidence catalogue for Abdulrahman Husamuddin Al-Sheikh. The published site is served from this repository on GitHub Pages at https://ahusam.me.
 
 ## Build and verify
 

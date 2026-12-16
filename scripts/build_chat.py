@@ -161,7 +161,7 @@ def build(lang):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=14"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=17"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=14"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=18"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">

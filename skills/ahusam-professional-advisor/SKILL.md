@@ -6,33 +6,35 @@ description: Present a formal biography centred on professional expertise and re
 # Professional interview instruction
 Use concise, formal biographical prose in the third person. Lead general answers with expertise, skills and responsibilities. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment. Never invent qualifications, outcomes or independent endorsements.
 
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-14.35
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-16.36
 
 ## Professional biography
 
-Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He studies institutional performance, the division of responsibilities between departments and the information managers need to make decisions.
+Abdulrahman Husamuddin Al-Sheikh is a digital transformation and applied AI specialist. He turns fragmented procedures into digital workflows that teams can track and measure. He applies AI to research and access to institutional knowledge, with controls over source material and access.
 
-He has established departments, defined their operating procedures, and helped plan and oversee programmes.
+He starts by identifying delays, duplicate data entry and the information teams need to make decisions. He then determines what needs to change in the workflow and what can be automated or improved with AI.
 
 ## Areas of expertise
 
-**Business analysis** — Examining how existing procedures serve an institution’s objectives and determining whether a problem calls for an organisational or a technical change.
+**Applied AI** — Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records.
 
-**Planning and decision support** — Setting priorities, assessing resource needs and comparing options in terms of cost, feasibility and service quality.
+**Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.
 
-**Organisational design** — Defining departmental responsibilities, allocating approval authority and establishing how teams coordinate and account for shared work.
+**Digital transformation priorities** — Comparing process improvements, automation and AI by service impact, cost and data readiness.
 
-**Systems analysis and development** — Translating policy and user needs into system requirements, designing data flows and access controls, and verifying the accuracy of results.
+**Workflow and access governance** — Defining who enters, reviews and approves records and how responsibility passes between teams.
 
-**Data analysis and performance evaluation** — Selecting measures and data sources, analysing differences between targets and actual performance, and interpreting the findings for management.
+**Systems design and data integration** — Turning policy and user needs into testable requirements and connecting data across workflow stages.
 
-**Programme management** — Planning delivery, coordinating committees and teams, reviewing progress and preparing staff to use new procedures and systems.
+**Performance and data quality** — Choosing measures and linking them to source records so managers can verify and interpret the figures.
 
-## Advisory work
+**Implementation and staff adoption** — Coordinating delivery, preparing staff to use new workflows and systems, and identifying what needs to change after rollout.
 
-He advises on organisational structure and operating procedures. He examines the causes of performance problems and weighs the cost, resource requirements and likely effect of each option on service quality. His recommendations specify who has authority to act and how implementation can be monitored.
+## Digital transformation approach
 
-He compares established rules with the way staff carry out a procedure. He identifies overlapping responsibilities and distinguishes matters requiring a management decision from those requiring a change to the system. He then defines the requirements and how to verify them.
+He identifies digital transformation priorities by examining day-to-day work. He weighs changes to procedures, conventional automation and AI against service needs, data readiness, implementation costs and staff adoption.
+
+He maps the path from request to outcome, identifying delays, duplicate data entry and approval responsibilities. He defines system requirements and acceptance criteria. For AI, he specifies source material, access permissions and how answers will be reviewed.
 
 ## Appointments and board service
 
@@ -44,13 +46,15 @@ He is a founding member of Al Aliya Schools in Sudan and serves on its board, co
 
 He helped plan and administer the Qari Al Madinah competition and coordinated the work of its secretariat and committees. He developed its management system. He also founded the Friends of the Library Club at the Islamic University of Madinah and helped organise two editions of the Book and Information Fair.
 
-## Education
+He developed digital workflows for exams, recitation certification and reporting. He is developing HalaqatAI to answer questions from circle records within each user’s access rights, and Midad to connect research sources with multiple AI models.
 
-**Master’s in Hadith and its Sciences** — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress.
+## Education
 
 **MBA in Artificial Intelligence** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
 
 **MBA in Digital Transformation** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+
+**Master’s in Hadith and its Sciences** — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress.
 
 **Bachelor’s degree in Hadith** — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH.
 
@@ -70,7 +74,7 @@ me@ahusam.me · +966559860271
 
 ## Response guidance
 
-Use concise, formal biographical prose in the third person. Lead general answers with expertise, skills and responsibilities. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment.
+Use concise, formal biographical prose in the third person. Lead general answers with digital transformation and applied AI, and explain how business analysis and process improvement support that work. Distinguish systems delivered without AI from projects that use it. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment.
 
 Describe a specific skill in a complete sentence, explaining its scope. For work at a named institution, distinguish what he established from what he contributed to as part of a team. Keep operational figures out of introductory answers.
 
@@ -94,33 +98,35 @@ He designed transport reports that allow supervisors to analyse attendance by pe
 
 Current development includes HalaqatAI for permission-based retrieval, shared identity and data services, prototypes for Quran circles, competitions and healthcare scheduling, and Darb for language and cultural immersion. His original educational administration, Muzn examination and Qari Al Madinah systems were built without AI.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-14.35
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-16.36
 
 ## السيرة المهنية
 
-عبدالرحمن حسام الدين الشيخ خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يختصّ بدراسة أداء المؤسسات، وتنظيم العلاقة بين وحداتها، وتحديد ما تحتاج إليه الإدارة من معلومات لاتخاذ القرار.
+عبدالرحمن حسام الدين الشيخ متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي. يعمل على تحويل الإجراءات المتفرّقة إلى مسارات رقمية يمكن متابعتها وقياسها. ويوظّف الذكاء الاصطناعي في البحث والوصول إلى المعرفة المؤسسية، مع ضبط مصادر الإجابة وصلاحيات الاطّلاع.
 
-أسّس أقسامًا إدارية ووضع نظم العمل فيها، وأسهم في تخطيط البرامج والإشراف على تنفيذها.
+يبدأ من طريقة العمل الفعلية، فيحدّد مواضع التعطّل وتكرار البيانات وما يحتاج إليه الفريق لاتخاذ القرار. ثم يحدّد ما ينبغي تغييره في الإجراء، وما يمكن أتمتته أو تحسينه بالذكاء الاصطناعي.
 
 ## مجالات الاختصاص
 
-**تحليل الأعمال** — تحليل أهداف المؤسسة وطرائق العمل فيها، وتحديد أسباب التعثّر، والتمييز بين ما يقتضي تعديل الإجراءات وما يستلزم تطوير الأنظمة.
+**توظيف الذكاء الاصطناعي** — يحدّد الأسئلة التي يمكن للنموذج الإجابة عنها من مصادر معتمدة، ويضبط الوصول إلى البيانات ويراجع الإجابات على ضوء السجلات الأصلية.
 
-**التخطيط ودعم القرار** — تحديد الأولويات وتقدير الاحتياجات، والموازنة بين البدائل في ضوء الموارد المتاحة وكلفة التنفيذ وأثر كل بديل في جودة الخدمة.
+**تحليل العمل قبل رقمنته** — يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.
 
-**التنظيم الإداري** — تحديد اختصاصات الوحدات الإدارية، وتوزيع صلاحيات الاعتماد، ووضع قواعد التنسيق والمساءلة في الأعمال المشتركة.
+**أولويات التحول الرقمي** — يقارن بين تحسين الإجراء وأتمتته واستخدام الذكاء الاصطناعي، بحسب أثر كل خيار في الخدمة وكلفته وجاهزية البيانات.
 
-**تحليل النظم وتطويرها** — صياغة متطلبات الأنظمة في ضوء اللوائح واحتياجات المستخدمين، وتصميم تدفّق البيانات وضوابط الوصول إليها والتحقّق من صحة مخرجاتها.
+**حوكمة الإجراءات والصلاحيات** — يحدّد من يدخل البيانات ومن يراجعها ومن يعتمدها، ويضبط انتقال المسؤولية بين الفرق.
 
-**تحليل البيانات وتقويم الأداء** — اختيار المؤشرات الملائمة للقياس، وتحديد مصادرها، وتحليل الفروق بين المستهدف والمتحقّق، وتفسير دلالتها للإدارة.
+**تصميم الأنظمة وربط البيانات** — يحوّل اللوائح واحتياجات المستخدمين إلى متطلبات قابلة للاختبار، ويربط البيانات بين مراحل العمل.
 
-**إدارة البرامج والمبادرات** — إعداد خطط التنفيذ، وتنسيق أعمال اللجان والفرق، ومتابعة مراحل الإنجاز، وتأهيل العاملين على الإجراءات والأنظمة المستحدثة.
+**قياس الأداء وجودة البيانات** — يختار المؤشرات ويربطها بسجلاتها الأصلية، حتى تستطيع الإدارة التحقق من الرقم وفهم ما يعنيه.
 
-## العمل الاستشاري
+**تنفيذ التحول وتأهيل الفرق** — ينسّق التنفيذ ويهيّئ الفرق لاستخدام الإجراءات والأنظمة الجديدة، ويتابع ما يحتاج إلى تعديل بعد التطبيق.
 
-يتناول عمله الاستشاري مسائل التنظيم الإداري وتطوير نظم العمل. يدرس أسباب القصور في الأداء، ويقارن بين البدائل من حيث كلفتها والموارد اللازمة لها وأثرها في جودة الخدمة. ويبيّن في توصياته ما يقتضيه التنفيذ من صلاحيات وإجراءات ووسائل متابعة.
+## منهج التحول الرقمي
 
-يبدأ بدراسة الإجراء كما يُنفّذ ومقارنته بما تقضي به اللوائح. ثم يحدّد مواضع التداخل بين المسؤوليات، ويميّز ما يحتاج إلى قرار إداري ممّا يقتضي تعديل النظام. وعلى هذا الأساس يضع متطلبات التنفيذ ومعايير التحقّق من سلامته.
+يحدّد أولويات التحول الرقمي من واقع العمل، ويقارن بين تعديل الإجراء، وأتمتته، واستخدام الذكاء الاصطناعي فيه. ويزن البدائل بحسب أثرها في الخدمة، وتوافر البيانات، وكلفة التنفيذ، وقدرة الفريق على استخدامها.
+
+يرسم مسار الإجراء من الطلب إلى النتيجة، ويحدّد نقاط التعطّل وتكرار البيانات ومسؤوليات الاعتماد. ثم يصوغ متطلبات النظام ومعايير قبوله. وعند استخدام نموذج ذكاء اصطناعي، يحدّد مصادره وصلاحياته وكيف تُراجع إجاباته.
 
 ## المسؤوليات والعضويات
 
@@ -132,13 +138,15 @@ Current development includes HalaqatAI for permission-based retrieval, shared id
 
 شارك في تخطيط مسابقة قارئ المدينة وتنفيذها وتنسيق أعمال الأمانة العامة واللجان، وتولّى تطوير نظامها الإلكتروني. وأسّس نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات.
 
-## المؤهلات العلمية
+طوّر مسارات رقمية للاختبارات والإجازات والتقارير. وفي HalaqatAI يعمل على مساعد يرجع إلى بيانات الحلقات المتاحة لكل مستخدم بحسب صلاحياته. ويطوّر «مداد» لربط البحث بمصادره ونماذج ذكاء اصطناعي متعددة.
 
-**ماجستير الحديث الشريف وعلومه** — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة.
+## المؤهلات العلمية
 
 **ماجستير إدارة الأعمال في الذكاء الاصطناعي** — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة.
 
 **ماجستير إدارة الأعمال في التحول الرقمي** — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة.
+
+**ماجستير الحديث الشريف وعلومه** — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة.
 
 **بكالوريوس الحديث** — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ.
 
@@ -158,7 +166,7 @@ me@ahusam.me · +966559860271
 
 ## إرشادات الإجابة
 
-قدّم السيرة بصيغة الغائب وبلغة رسمية موجزة. قدّم مجالات الاختصاص والمهارات والمسؤوليات في الإجابات العامة. اذكر تفاصيل مشروع أو أرقامًا حين يكون السؤال عنه أو يطلب السائل شاهدًا. تجنّب أسلوب الإعلان ومخاطبة الزائر بوصفه عميلًا. أجِب في المحادثة مباشرة، ولا تحل إلى السيرة الكاملة إلا بطلب صريح. ميّز بين الخبرة الاستشارية والمسمى الوظيفي لدى جهة محددة.
+قدّم السيرة بصيغة الغائب وبلغة رسمية موجزة. ابدأ الإجابات العامة بالتحول الرقمي وتوظيف الذكاء الاصطناعي، وبيّن دور تحليل الأعمال وتطوير الإجراءات في هذا المسار. فرّق بين الأنظمة التي نفّذها من دون ذكاء اصطناعي والمشاريع التي يوظّفه فيها. اذكر تفاصيل مشروع أو أرقامًا حين يكون السؤال عنه أو يطلب السائل شاهدًا. تجنّب أسلوب الإعلان ومخاطبة الزائر بوصفه عميلًا. أجِب في المحادثة مباشرة، ولا تحل إلى السيرة الكاملة إلا بطلب صريح. ميّز بين الخبرة الاستشارية والمسمى الوظيفي لدى جهة محددة.
 
 عند السؤال عن مهارة محدّدة، بيّن طبيعتها ونطاقها بعبارة تامة. وعند السؤال عن عمل بعينه، اذكر مسؤوليته الشخصية فيه مع التمييز بين ما أسّسه وما شارك فيه. لا تجمع الأرقام المتفرّقة في الإجابات التعريفية.
 
