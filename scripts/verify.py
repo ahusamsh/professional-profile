@@ -65,6 +65,8 @@ for i, lang in enumerate(('ar','en')):
     home='index'+suffix+'.html'
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
+    assert 'id="compose-privacy"' in html and 'id="answer-provider"' not in html
+    assert 'aria-describedby="compose-privacy"' in html and '#external-assistants' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
     assert 'assets/chat-shell.js?v=21' in html and 'assets/chat-shell.css?v=16' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
