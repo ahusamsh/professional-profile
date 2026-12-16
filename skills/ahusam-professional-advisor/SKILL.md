@@ -16,7 +16,7 @@ He starts by identifying delays, duplicate data entry and the information teams 
 
 ## Areas of expertise
 
-**Applied AI** — Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records.
+**Applied AI** — He is developing an assistant that lets Quran circle teams consult their records and is building source-based research tools in Midad.
 
 **Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.
 
@@ -46,7 +46,7 @@ He is a founding member of Al Aliya Schools in Sudan and serves on its board, co
 
 He helped plan and administer the Qari Al Madinah competition and coordinated the work of its secretariat and committees. He developed its management system. He also founded the Friends of the Library Club at the Islamic University of Madinah and helped organise two editions of the Book and Information Fair.
 
-He developed digital workflows for exams, recitation certification and reporting. He is developing HalaqatAI to answer questions from circle records within each user’s access rights, and Midad to connect research sources with multiple AI models.
+He developed digital workflows for exams, recitation certification and reporting. He is developing HalaqatAI to answer questions from circle records within each user’s access rights, and Midad to connect research sources with multiple AI models. His commercial project Areef also uses AI.
 
 ## Education
 
@@ -108,7 +108,7 @@ Current development includes HalaqatAI for permission-based retrieval, shared id
 
 ## مجالات الاختصاص
 
-**توظيف الذكاء الاصطناعي** — يحدّد الأسئلة التي يمكن للنموذج الإجابة عنها من مصادر معتمدة، ويضبط الوصول إلى البيانات ويراجع الإجابات على ضوء السجلات الأصلية.
+**توظيف الذكاء الاصطناعي** — يطوّر مساعدًا يتيح لفرق الحلقات الرجوع إلى سجلاتها، ويعمل على أدوات للبحث بمصادر متعددة عبر «مداد».
 
 **تحليل العمل قبل رقمنته** — يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.
 
@@ -138,7 +138,7 @@ Current development includes HalaqatAI for permission-based retrieval, shared id
 
 شارك في تخطيط مسابقة قارئ المدينة وتنفيذها وتنسيق أعمال الأمانة العامة واللجان، وتولّى تطوير نظامها الإلكتروني. وأسّس نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات.
 
-طوّر مسارات رقمية للاختبارات والإجازات والتقارير. وفي HalaqatAI يعمل على مساعد يرجع إلى بيانات الحلقات المتاحة لكل مستخدم بحسب صلاحياته. ويطوّر «مداد» لربط البحث بمصادره ونماذج ذكاء اصطناعي متعددة.
+طوّر مسارات رقمية للاختبارات والإجازات والتقارير. وفي HalaqatAI يعمل على مساعد يرجع إلى بيانات الحلقات المتاحة لكل مستخدم بحسب صلاحياته. ويطوّر «مداد» لربط البحث بمصادره، ويعمل على «عريف»، مشروعه التجاري الذي يستخدم الذكاء الاصطناعي.
 
 ## المؤهلات العلمية
 

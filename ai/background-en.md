@@ -16,7 +16,7 @@ A global educational ecosystem: July 2026 published figures report over 80,000 d
 
 ## Areas of expertise
 
-**Applied AI** — Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records.
+**Applied AI** — He is developing an assistant that lets Quran circle teams consult their records and is building source-based research tools in Midad.
 
 **Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.
 
@@ -83,7 +83,6 @@ MBA in Artificial Intelligence — International Business Academy of Switzerland
 
 MBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress [E15, E35]
 
-Chartered Management Institute (CMI), United Kingdom — Affiliate Membership — An associated MBA programme benefit; Certificate of Recognition subject to graduation and settlement of required fees. [E36]
 
 Bachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH
 
@@ -239,7 +238,7 @@ Quran Platform: Quran circles and competition management platform. Prototypes.
 
 مداد | Midad: Multi-model research lab with source integration and usage governance. In development. [E13]
 
-عريف | Areef: Arabic learning platform for classes, lessons, assignments and AI assistance. In development. [E13]
+عريف | Areef: A commercial project using AI. In development. [E13]
 
 نظام توثيق وجبات الإفطار: Digital solution for documenting meal distribution, verification and reporting.
 
@@ -324,7 +323,7 @@ EDYOU completion emails: digital transformation (5 Oct 2026), SPI (6 Oct), AI fo
 Limit: Dates are email dates; completion courses are not academic awards or professional accreditations. Not all leadership attachments were reviewed.
 
 E13 | Project portfolio context documents – December 2026 review | Review of seven repository context documents
-Documents for Muzn, Quran circles and competition management, a shared institutional product core, school and healthcare systems, Midad and Areef describe design and development scope.
+Documents for Muzn, Quran circles and competition management, a shared institutional product core, school and healthcare systems, Midad describe design and development scope.
 Limit: Documentation review, not code testing, deployment or proof of commercial use. No private repository links or internal implementation details.
 
 E14 | Earlier CVs (2020 and 2025–2026 copies) | Owner-authored career records
@@ -444,9 +443,6 @@ E35 | IBAS admission letter — 19 March 2026 | Official admission letter
 Admission to the Master of Business Administration (Global Pathway) at International Business Academy of Switzerland (IBAS), Switzerland, with majors in Artificial Intelligence and Digital Transformation; studies commenced 16 September 2025 in blended mode.
 Limit: The letter documents admission and the start of study. The separate qualifications are confirmed by the profile owner [E15]. Graduation and formal equivalency have not been documented.
 
-E36 | MBA programme terms — CMI Affiliate Membership | Programme terms and conditions
-The terms include CMI Affiliate Membership in the UK's Chartered Management Institute and specify a CMI Certificate of Recognition after graduation and settlement of all required fees. The programme is delivered through ECC Knowledge Group in collaboration with IBAS.
-Limit: An associated programme benefit, not evidence of individual membership activation or certificate issuance; not a CMI Level 7 qualification, Chartered Manager designation, or independent academic accreditation.
 
 ## Operational data scale of the AppSheet ecosystem
 

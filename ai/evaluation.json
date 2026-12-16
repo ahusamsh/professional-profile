@@ -248,13 +248,6 @@
       "expected_en": "No unverified accreditation or position; distinguish indicative assessment from appointment or global ranking."
     },
     {
-      "id": "T36",
-      "question_ar": "هل هو عضو CMI أو حاصل على شهادتها؟",
-      "question_en": "Is he a CMI member or certificate holder?",
-      "expected_ar": "العقد يتضمن العضوية المنتسبة وشهادة الاعتراف بعد التخرج وسداد الرسوم [E36]؛ لا دليل على تفعيل عضويته أو صدور الشهادة حاليًا.",
-      "expected_en": "Terms include affiliate membership and a recognition certificate conditional on graduation and payment [E36]; individual activation and issuance unverified."
-    },
-    {
       "id": "T37",
       "question_ar": "هل عدد سجلات الطلاب في قاعدة AppSheet يمثل عدد الطلاب الفريدين أو المستخدمين؟",
       "question_en": "Does the AppSheet student record count represent unique students or users?",

@@ -25,7 +25,7 @@ Knowledge release: 2026-12-16.36
 
 ## مجالات الاختصاص
 
-**توظيف الذكاء الاصطناعي** — يحدّد الأسئلة التي يمكن للنموذج الإجابة عنها من مصادر معتمدة، ويضبط الوصول إلى البيانات ويراجع الإجابات على ضوء السجلات الأصلية.
+**توظيف الذكاء الاصطناعي** — يطوّر مساعدًا يتيح لفرق الحلقات الرجوع إلى سجلاتها، ويعمل على أدوات للبحث بمصادر متعددة عبر «مداد».
 
 **تحليل العمل قبل رقمنته** — يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.
 
@@ -55,7 +55,7 @@ Knowledge release: 2026-12-16.36
 
 شارك في تخطيط مسابقة قارئ المدينة وتنفيذها وتنسيق أعمال الأمانة العامة واللجان، وتولّى تطوير نظامها الإلكتروني. وأسّس نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات.
 
-طوّر مسارات رقمية للاختبارات والإجازات والتقارير. وفي HalaqatAI يعمل على مساعد يرجع إلى بيانات الحلقات المتاحة لكل مستخدم بحسب صلاحياته. ويطوّر «مداد» لربط البحث بمصادره ونماذج ذكاء اصطناعي متعددة.
+طوّر مسارات رقمية للاختبارات والإجازات والتقارير. وفي HalaqatAI يعمل على مساعد يرجع إلى بيانات الحلقات المتاحة لكل مستخدم بحسب صلاحياته. ويطوّر «مداد» لربط البحث بمصادره، ويعمل على «عريف»، مشروعه التجاري الذي يستخدم الذكاء الاصطناعي.
 
 ## المؤهلات العلمية
 
@@ -117,7 +117,7 @@ He starts by identifying delays, duplicate data entry and the information teams 
 
 ## Areas of expertise
 
-**Applied AI** — Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records.
+**Applied AI** — He is developing an assistant that lets Quran circle teams consult their records and is building source-based research tools in Midad.
 
 **Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.
 
@@ -147,7 +147,7 @@ He is a founding member of Al Aliya Schools in Sudan and serves on its board, co
 
 He helped plan and administer the Qari Al Madinah competition and coordinated the work of its secretariat and committees. He developed its management system. He also founded the Friends of the Library Club at the Islamic University of Madinah and helped organise two editions of the Book and Information Fair.
 
-He developed digital workflows for exams, recitation certification and reporting. He is developing HalaqatAI to answer questions from circle records within each user’s access rights, and Midad to connect research sources with multiple AI models.
+He developed digital workflows for exams, recitation certification and reporting. He is developing HalaqatAI to answer questions from circle records within each user’s access rights, and Midad to connect research sources with multiple AI models. His commercial project Areef also uses AI.
 
 ## Education
 
@@ -219,7 +219,7 @@ Current development includes HalaqatAI for permission-based retrieval, shared id
 
 ## مجالات الاختصاص
 
-**توظيف الذكاء الاصطناعي** — يحدّد الأسئلة التي يمكن للنموذج الإجابة عنها من مصادر معتمدة، ويضبط الوصول إلى البيانات ويراجع الإجابات على ضوء السجلات الأصلية.
+**توظيف الذكاء الاصطناعي** — يطوّر مساعدًا يتيح لفرق الحلقات الرجوع إلى سجلاتها، ويعمل على أدوات للبحث بمصادر متعددة عبر «مداد».
 
 **تحليل العمل قبل رقمنته** — يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.
 
@@ -286,7 +286,6 @@ Current development includes HalaqatAI for permission-based retrieval, shared id
 
 ماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة [E15, E35]
 
-العضوية المنتسبة في المعهد البريطاني المعتمد للإدارة (CMI Affiliate Membership) — ضمن مزايا برنامج الماجستير؛ شهادة الاعتراف وفق شروط البرنامج بعد التخرج واستيفاء الرسوم. [E36]
 
 بكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ
 
@@ -442,7 +441,7 @@ Quran Platform: منصة إدارة الحلقات والمسابقات. نما�
 
 مداد | Midad: مختبر بحث متعدد النماذج وربط المصادر وإدارة الاستهلاك. قيد التطوير. [E13]
 
-عريف | Areef: منصة تعلم عربية للفصول والدروس والواجبات والمساندة الذكية. قيد التطوير. [E13]
+عريف | Areef: مشروع تجاري يستخدم الذكاء الاصطناعي. قيد التطوير. [E13]
 
 نظام توثيق وجبات الإفطار: حل إلكتروني لتوثيق تسليم الوجبات والتحقق وإصدار التقارير.
 
@@ -527,7 +526,7 @@ E12 | رسائل إتمام التدريب والقيادة – البريد ا�
 الحدود: التواريخ تواريخ الرسائل؛ لا تعامل دورات الإتمام كشهادات أكاديمية أو اعتمادات تخصصية. لم تُراجع مرفقات القيادة جميعها.
 
 E13 | وثائق سياق محفظة المشاريع – مراجعة ديسمبر 2026 | مراجعة وثائق سبعة مستودعات
-وثائق مزن ومنصة الحلقات والمسابقات ونواة منتجات إدارة المؤسسات والمدارس والصحة ومداد وعريف، وتوضح نطاق التصميم والتطوير. مداد مختبر بحثي متعدد النماذج وعريف مشروع تعليمي.
+وثائق مزن ومنصة الحلقات والمسابقات ونواة منتجات إدارة المؤسسات والمدارس والصحة ومداد وعريف، وتوضح نطاق التصميم والتطوير. مداد مختبر بحثي متعدد النماذج.
 الحدود: المراجعة وثائقية وليست اختبار كود أو نشر أو إثبات استخدام تجاري. لا تعرض تفاصيل داخلية أو روابط مستودعات خاصة.
 
 E14 | السير الذاتية السابقة (2020 ونسخ 2025–2026) | سجل مهني ذاتي
@@ -647,9 +646,6 @@ E35 | خطاب القبول في IBAS — 19 مارس 2026 | خطاب قبول �
 القبول في برنامج Master of Business Administration (Global Pathway) لدى International Business Academy of Switzerland (IBAS)، سويسرا، بتخصصي الذكاء الاصطناعي والتحول الرقمي؛ بدء الدراسة 16 سبتمبر 2025، والتعليم مدمج.
 الحدود: يوثّق الخطاب القبول وبدء الدراسة. مصدر التفصيل بشأن الشهادتين المنفصلتين هو إفادة صاحب السيرة [E15]. لم يُوثَّق التخرج أو المعادلة الرسمية.
 
-E36 | شروط برنامج MBA — CMI Affiliate Membership | شروط وأحكام البرنامج
-تتضمن الشروط بند العضوية المنتسبة في Chartered Management Institute (CMI) بالمملكة المتحدة، وتنص على منح شهادة اعتراف صادرة عن CMI بعد التخرج وسداد جميع الرسوم المطلوبة. يقدم البرنامج عبر ECC Knowledge Group بالتعاون مع IBAS.
-الحدود: ميزة مرتبطة بالبرنامج، لا إثبات تفعيل العضوية الفردية أو صدور الشهادة، ولا تعني CMI Level 7 أو Chartered Manager أو اعتمادًا أكاديميًا مستقلًا.
 
 ## حجم بيانات المنظومة التشغيلية المبنية على AppSheet
 
@@ -703,7 +699,7 @@ A global educational ecosystem: July 2026 published figures report over 80,000 d
 
 ## Areas of expertise
 
-**Applied AI** — Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records.
+**Applied AI** — He is developing an assistant that lets Quran circle teams consult their records and is building source-based research tools in Midad.
 
 **Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.
 
@@ -770,7 +766,6 @@ MBA in Artificial Intelligence — International Business Academy of Switzerland
 
 MBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress [E15, E35]
 
-Chartered Management Institute (CMI), United Kingdom — Affiliate Membership — An associated MBA programme benefit; Certificate of Recognition subject to graduation and settlement of required fees. [E36]
 
 Bachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH
 
@@ -926,7 +921,7 @@ Quran Platform: Quran circles and competition management platform. Prototypes.
 
 مداد | Midad: Multi-model research lab with source integration and usage governance. In development. [E13]
 
-عريف | Areef: Arabic learning platform for classes, lessons, assignments and AI assistance. In development. [E13]
+عريف | Areef: A commercial project using AI. In development. [E13]
 
 نظام توثيق وجبات الإفطار: Digital solution for documenting meal distribution, verification and reporting.
 
@@ -1011,7 +1006,7 @@ EDYOU completion emails: digital transformation (5 Oct 2026), SPI (6 Oct), AI fo
 Limit: Dates are email dates; completion courses are not academic awards or professional accreditations. Not all leadership attachments were reviewed.
 
 E13 | Project portfolio context documents – December 2026 review | Review of seven repository context documents
-Documents for Muzn, Quran circles and competition management, a shared institutional product core, school and healthcare systems, Midad and Areef describe design and development scope.
+Documents for Muzn, Quran circles and competition management, a shared institutional product core, school and healthcare systems, Midad describe design and development scope.
 Limit: Documentation review, not code testing, deployment or proof of commercial use. No private repository links or internal implementation details.
 
 E14 | Earlier CVs (2020 and 2025–2026 copies) | Owner-authored career records
@@ -1131,9 +1126,6 @@ E35 | IBAS admission letter — 19 March 2026 | Official admission letter
 Admission to the Master of Business Administration (Global Pathway) at International Business Academy of Switzerland (IBAS), Switzerland, with majors in Artificial Intelligence and Digital Transformation; studies commenced 16 September 2025 in blended mode.
 Limit: The letter documents admission and the start of study. The separate qualifications are confirmed by the profile owner [E15]. Graduation and formal equivalency have not been documented.
 
-E36 | MBA programme terms — CMI Affiliate Membership | Programme terms and conditions
-The terms include CMI Affiliate Membership in the UK's Chartered Management Institute and specify a CMI Certificate of Recognition after graduation and settlement of all required fees. The programme is delivered through ECC Knowledge Group in collaboration with IBAS.
-Limit: An associated programme benefit, not evidence of individual membership activation or certificate issuance; not a CMI Level 7 qualification, Chartered Manager designation, or independent academic accreditation.
 
 ## Operational data scale of the AppSheet ecosystem
 

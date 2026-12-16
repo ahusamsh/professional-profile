@@ -90,14 +90,15 @@ function build(en, detailed) {
       const school=escape(institution).replace(academy,'<bdi dir="ltr" lang="en">'+academy+'</bdi>');
       return `<article class="qual"><div><h3>${pick(x)}</h3><p>${school}</p><strong>${escape(status)}</strong></div></article>`;
     }).join('');
-    const cmi=fold(tr('شروط العضوية المنتسبة في CMI','CMI affiliate membership terms'),
-      '<p>'+tr('تتضمن شروط الدراسة عضوية منتسبة في Chartered Management Institute بالمملكة المتحدة. وتشترط شهادة الاعتراف التخرّج وسداد الرسوم. لم يتأكّد تفعيل العضوية أو صدور الشهادة باسمه.','The terms include affiliate membership of the UK’s Chartered Management Institute. A certificate of recognition is conditional on graduation and payment of fees. Personal membership activation and certificate issuance remain unconfirmed.')+'</p>');
     const certs=K.certs.map(x=>`<article class="training"><h4>${escape(x[en?0:1])}</h4><p>${[x[2],x[en?4:3]].filter(Boolean).map(escape).join(' · ')}</p></article>`).join('');
-    return sect('credentials',tr('المؤهلات والتدريب','Education and training'),items+fold(tr('الدورات والشهادات المهنية','Professional training and certificates'),certs,'training')+cmi);
+    return sect('credentials',tr('المؤهلات والتدريب','Education and training'),items+fold(tr('الدورات والشهادات المهنية','Professional training and certificates'),certs,'training'));
   }
   function featured() {
     const ai=[0,6].map(i=>K.portfolio[i]);
     const entries=[
+      [tr('منصة تشغيلية','Operational platform'),tr('منصة إجازات مزن','Muzn Ijazat Platform'),pick(K.cases[1],9)],
+      [tr('مسار رقمي قائم','Digital workflow'),tr('نظام النقل التعليمي','Student transport system'),tr('يربط تسجيل الطلاب في خدمة النقل بالرحلات والتحضير اليومي، ويعرض تقارير الحضور والتأخر والغياب.','Connects student registration for transport with trips and daily attendance, and reports attendance, lateness and absences.')],
+      [tr('مشروع تجاري · قيد التطوير','Commercial project · in development'),tr('عريف','Areef'),tr('مشروعه التجاري قيد التطوير ويستخدم الذكاء الاصطناعي.','His commercial project in development uses AI.')],
       [tr('مسار رقمي قائم','Digital workflow'),pick(K.cases[0],7),pick(K.cases[0],9)],
       [tr('توظيف الذكاء الاصطناعي · قيد التطوير','Applied AI · in development'),en?K.portfolio_titles_en[0]:ai[0][0],pick(ai[0],3)],
       [tr('البحث بالذكاء الاصطناعي · قيد التطوير','AI-assisted research · in development'),en?K.portfolio_titles_en[6]:ai[1][0],pick(ai[1],3)],

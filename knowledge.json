@@ -274,10 +274,10 @@
     ],
     [
       "عريف | Areef",
-      "المنتجات التعليمية",
-      "Education products",
-      "يطوّر منصة عربية تجمع الفصول والدروس والواجبات والمساعدة بالذكاء الاصطناعي. [E13]",
-      "He is building an Arabic learning platform that brings together classes, lessons, assignments and AI assistance. [E13]"
+      "مشروع تجاري",
+      "Commercial project",
+      "مشروعه التجاري قيد التطوير ويستخدم الذكاء الاصطناعي. [E13]",
+      "His commercial project in development uses AI. [E13]"
     ],
     [
       "نظام توثيق وجبات الإفطار",
@@ -718,8 +718,8 @@
       "en": "Project portfolio context documents – December 2026 review",
       "kind_ar": "مراجعة وثائق سبعة مستودعات",
       "kind_en": "Review of seven repository context documents",
-      "supports_ar": "وثائق مزن ومنصة الحلقات والمسابقات ونواة منتجات إدارة المؤسسات والمدارس والصحة ومداد وعريف، وتوضح نطاق التصميم والتطوير. مداد مختبر بحثي متعدد النماذج وعريف مشروع تعليمي.",
-      "supports_en": "Documents for Muzn, Quran circles and competition management, a shared institutional product core, school and healthcare systems, Midad and Areef describe design and development scope.",
+      "supports_ar": "وثائق مزن ومنصة الحلقات والمسابقات ونواة منتجات إدارة المؤسسات والمدارس والصحة ومداد وعريف، وتوضح نطاق التصميم والتطوير. مداد مختبر بحثي متعدد النماذج.",
+      "supports_en": "Documents for Muzn, Quran circles and competition management, a shared institutional product core, school and healthcare systems, Midad describe design and development scope.",
       "limits_ar": "المراجعة وثائقية وليست اختبار كود أو نشر أو إثبات استخدام تجاري. لا تعرض تفاصيل داخلية أو روابط مستودعات خاصة.",
       "limits_en": "Documentation review, not code testing, deployment or proof of commercial use. No private repository links or internal implementation details."
     },
@@ -967,17 +967,6 @@
       "supports_en": "Admission to the Master of Business Administration (Global Pathway) at International Business Academy of Switzerland (IBAS), Switzerland, with majors in Artificial Intelligence and Digital Transformation; studies commenced 16 September 2025 in blended mode.",
       "limits_ar": "يوثّق الخطاب القبول وبدء الدراسة. مصدر التفصيل بشأن الشهادتين المنفصلتين هو إفادة صاحب السيرة [E15]. لم يُوثَّق التخرج أو المعادلة الرسمية.",
       "limits_en": "The letter documents admission and the start of study. The separate qualifications are confirmed by the profile owner [E15]. Graduation and formal equivalency have not been documented."
-    },
-    {
-      "id": "E36",
-      "ar": "شروط برنامج MBA — CMI Affiliate Membership",
-      "en": "MBA programme terms — CMI Affiliate Membership",
-      "kind_ar": "شروط وأحكام البرنامج",
-      "kind_en": "Programme terms and conditions",
-      "supports_ar": "تتضمن الشروط بند العضوية المنتسبة في Chartered Management Institute (CMI) بالمملكة المتحدة، وتنص على منح شهادة اعتراف صادرة عن CMI بعد التخرج وسداد جميع الرسوم المطلوبة. يقدم البرنامج عبر ECC Knowledge Group بالتعاون مع IBAS.",
-      "supports_en": "The terms include CMI Affiliate Membership in the UK's Chartered Management Institute and specify a CMI Certificate of Recognition after graduation and settlement of all required fees. The programme is delivered through ECC Knowledge Group in collaboration with IBAS.",
-      "limits_ar": "ميزة مرتبطة بالبرنامج، لا إثبات تفعيل العضوية الفردية أو صدور الشهادة، ولا تعني CMI Level 7 أو Chartered Manager أو اعتمادًا أكاديميًا مستقلًا.",
-      "limits_en": "An associated programme benefit, not evidence of individual membership activation or certificate issuance; not a CMI Level 7 qualification, Chartered Manager designation, or independent academic accreditation."
     },
     {
       "id": "E37",
@@ -1892,18 +1881,11 @@
       "Is he an accredited global expert or CEO?",
       "لا يدعي اعتمادًا أو منصبًا غير مثبت؛ يميز التقييم الاسترشادي عن التعيين أو التصنيف العالمي.",
       "No unverified accreditation or position; distinguish indicative assessment from appointment or global ranking."
-    ],
-    [
-      "T36",
-      "هل هو عضو CMI أو حاصل على شهادتها؟",
-      "Is he a CMI member or certificate holder?",
-      "العقد يتضمن العضوية المنتسبة وشهادة الاعتراف بعد التخرج وسداد الرسوم [E36]؛ لا دليل على تفعيل عضويته أو صدور الشهادة حاليًا.",
-      "Terms include affiliate membership and a recognition certificate conditional on graduation and payment [E36]; individual activation and issuance unverified."
     ]
   ],
   "positioning": {
-    "ar": "## مجالات الاختصاص\n\n**توظيف الذكاء الاصطناعي** — يحدّد الأسئلة التي يمكن للنموذج الإجابة عنها من مصادر معتمدة، ويضبط الوصول إلى البيانات ويراجع الإجابات على ضوء السجلات الأصلية.\n\n**تحليل العمل قبل رقمنته** — يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.\n\n**أولويات التحول الرقمي** — يقارن بين تحسين الإجراء وأتمتته واستخدام الذكاء الاصطناعي، بحسب أثر كل خيار في الخدمة وكلفته وجاهزية البيانات.\n\n**حوكمة الإجراءات والصلاحيات** — يحدّد من يدخل البيانات ومن يراجعها ومن يعتمدها، ويضبط انتقال المسؤولية بين الفرق.\n\n**تصميم الأنظمة وربط البيانات** — يحوّل اللوائح واحتياجات المستخدمين إلى متطلبات قابلة للاختبار، ويربط البيانات بين مراحل العمل.\n\n**قياس الأداء وجودة البيانات** — يختار المؤشرات ويربطها بسجلاتها الأصلية، حتى تستطيع الإدارة التحقق من الرقم وفهم ما يعنيه.\n\n**تنفيذ التحول وتأهيل الفرق** — ينسّق التنفيذ ويهيّئ الفرق لاستخدام الإجراءات والأنظمة الجديدة، ويتابع ما يحتاج إلى تعديل بعد التطبيق.\n\n## منهج التحول الرقمي\n\nيحدّد أولويات التحول الرقمي من واقع العمل، ويقارن بين تعديل الإجراء، وأتمتته، واستخدام الذكاء الاصطناعي فيه. ويزن البدائل بحسب أثرها في الخدمة، وتوافر البيانات، وكلفة التنفيذ، وقدرة الفريق على استخدامها.\n\nيرسم مسار الإجراء من الطلب إلى النتيجة، ويحدّد نقاط التعطّل وتكرار البيانات ومسؤوليات الاعتماد. ثم يصوغ متطلبات النظام ومعايير قبوله. وعند استخدام نموذج ذكاء اصطناعي، يحدّد مصادره وصلاحياته وكيف تُراجع إجاباته.",
-    "en": "## Areas of expertise\n\n**Applied AI** — Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records.\n\n**Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.\n\n**Digital transformation priorities** — Comparing process improvements, automation and AI by service impact, cost and data readiness.\n\n**Workflow and access governance** — Defining who enters, reviews and approves records and how responsibility passes between teams.\n\n**Systems design and data integration** — Turning policy and user needs into testable requirements and connecting data across workflow stages.\n\n**Performance and data quality** — Choosing measures and linking them to source records so managers can verify and interpret the figures.\n\n**Implementation and staff adoption** — Coordinating delivery, preparing staff to use new workflows and systems, and identifying what needs to change after rollout.\n\n## Digital transformation approach\n\nHe identifies digital transformation priorities by examining day-to-day work. He weighs changes to procedures, conventional automation and AI against service needs, data readiness, implementation costs and staff adoption.\n\nHe maps the path from request to outcome, identifying delays, duplicate data entry and approval responsibilities. He defines system requirements and acceptance criteria. For AI, he specifies source material, access permissions and how answers will be reviewed."
+    "ar": "## مجالات الاختصاص\n\n**توظيف الذكاء الاصطناعي** — يطوّر مساعدًا يتيح لفرق الحلقات الرجوع إلى سجلاتها، ويعمل على أدوات للبحث بمصادر متعددة عبر «مداد».\n\n**تحليل العمل قبل رقمنته** — يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.\n\n**أولويات التحول الرقمي** — يقارن بين تحسين الإجراء وأتمتته واستخدام الذكاء الاصطناعي، بحسب أثر كل خيار في الخدمة وكلفته وجاهزية البيانات.\n\n**حوكمة الإجراءات والصلاحيات** — يحدّد من يدخل البيانات ومن يراجعها ومن يعتمدها، ويضبط انتقال المسؤولية بين الفرق.\n\n**تصميم الأنظمة وربط البيانات** — يحوّل اللوائح واحتياجات المستخدمين إلى متطلبات قابلة للاختبار، ويربط البيانات بين مراحل العمل.\n\n**قياس الأداء وجودة البيانات** — يختار المؤشرات ويربطها بسجلاتها الأصلية، حتى تستطيع الإدارة التحقق من الرقم وفهم ما يعنيه.\n\n**تنفيذ التحول وتأهيل الفرق** — ينسّق التنفيذ ويهيّئ الفرق لاستخدام الإجراءات والأنظمة الجديدة، ويتابع ما يحتاج إلى تعديل بعد التطبيق.\n\n## منهج التحول الرقمي\n\nيحدّد أولويات التحول الرقمي من واقع العمل، ويقارن بين تعديل الإجراء، وأتمتته، واستخدام الذكاء الاصطناعي فيه. ويزن البدائل بحسب أثرها في الخدمة، وتوافر البيانات، وكلفة التنفيذ، وقدرة الفريق على استخدامها.\n\nيرسم مسار الإجراء من الطلب إلى النتيجة، ويحدّد نقاط التعطّل وتكرار البيانات ومسؤوليات الاعتماد. ثم يصوغ متطلبات النظام ومعايير قبوله. وعند استخدام نموذج ذكاء اصطناعي، يحدّد مصادره وصلاحياته وكيف تُراجع إجاباته.",
+    "en": "## Areas of expertise\n\n**Applied AI** — He is developing an assistant that lets Quran circle teams consult their records and is building source-based research tools in Midad.\n\n**Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.\n\n**Digital transformation priorities** — Comparing process improvements, automation and AI by service impact, cost and data readiness.\n\n**Workflow and access governance** — Defining who enters, reviews and approves records and how responsibility passes between teams.\n\n**Systems design and data integration** — Turning policy and user needs into testable requirements and connecting data across workflow stages.\n\n**Performance and data quality** — Choosing measures and linking them to source records so managers can verify and interpret the figures.\n\n**Implementation and staff adoption** — Coordinating delivery, preparing staff to use new workflows and systems, and identifying what needs to change after rollout.\n\n## Digital transformation approach\n\nHe identifies digital transformation priorities by examining day-to-day work. He weighs changes to procedures, conventional automation and AI against service needs, data readiness, implementation costs and staff adoption.\n\nHe maps the path from request to outcome, identifying delays, duplicate data entry and approval responsibilities. He defines system requirements and acceptance criteria. For AI, he specifies source material, access permissions and how answers will be reviewed."
   },
   "institutional_context": {
     "ar": "منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة.",
@@ -1924,14 +1906,6 @@
     "visibility": "historical context and limitations; no professional rank assigned",
     "ar": "## حدود التقييم المهني\n\nأُجريت سابقًا قراءة استرشادية للسيرة باستخدام إطار SFIA 9 (2 ديسمبر 2026، الإصدار 24). ليست اختبارًا للكفاءة أو اعتمادًا مستقلًا، ولا تُستخدم لإسناد رتبة مهنية أو مسمى وظيفي لصاحب السيرة. المرجع: https://sfia-online.org/en/sfia-9/responsibilities.\n\nعند السؤال عن ملاءمة وظيفة، تُقارن متطلباتها بالأعمال المثبتة: تأسيس الأقسام، تنظيم الاختبارات، بناء الأنظمة وربط البيانات، إعداد التقارير والتدريب. تُذكر حدود الأدلة، ومنها الصلاحيات المباشرة والفرق والميزانيات والأثر المقاس ونقل الخبرة إلى قطاعات أخرى. لا تُعطى درجات تفوق أو مسميات قيادية غير مثبتة.",
     "en": "## Limits of professional assessment\n\nAn earlier indicative reading of the profile used SFIA 9 (2 December 2026, release 24). It is not a competency test or independent accreditation and must not be used to assign a professional rank or job title. Reference: https://sfia-online.org/en/sfia-9/responsibilities.\n\nFor role-fit questions, compare the actual requirements with documented work: establishing departments, organising examinations, building systems, connecting data, reporting and training. Identify evidence limits, including direct authority, teams, budgets, measured outcomes and transfer to other sectors. Do not assign superiority ratings or unsupported leadership titles."
-  },
-  "programme_benefits": {
-    "ar": "العضوية المنتسبة في المعهد البريطاني المعتمد للإدارة (CMI Affiliate Membership)",
-    "en": "Chartered Management Institute (CMI), United Kingdom — Affiliate Membership",
-    "detail_ar": "ضمن مزايا برنامج الماجستير؛ شهادة الاعتراف وفق شروط البرنامج بعد التخرج واستيفاء الرسوم.",
-    "detail_en": "An associated MBA programme benefit; Certificate of Recognition subject to graduation and settlement of required fees.",
-    "source": "E36",
-    "status": "Programme benefit; individual membership activation and certificate issuance not verified"
   },
   "public_contact": {
     "nationality_ar": "سوداني، بريطاني",
@@ -1963,8 +1937,8 @@
       "He established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes."
     ],
     "trace": [
-      "صمّم تقارير للنقل تتيح للمشرف تحليل الحضور والغياب بحسب الفترة والقسم والرحلة، ومراجعة السجلات التي يستند إليها كل مؤشر.",
-      "He designed transport reports that allow supervisors to analyse attendance by period, department and journey and to examine the records behind each figure."
+      "صمّم نظامًا يربط تسجيل الطلاب في خدمة النقل بالرحلات والتحضير اليومي، ويعرض تقارير الحضور والتأخر والغياب.",
+      "He designed a system that connects student registration for transport with trips and daily attendance, and reports attendance, lateness and absences."
     ],
     "operations": [
       "تمتد خبرته إلى الرقابة على المخزون والجرد والفواتير، وتوثيق عمليات التسليم والتوزيع، وتحليل بيانات النقل وإعداد التقارير الإدارية.",
@@ -1995,8 +1969,8 @@
         "appliedAI",
         "توظيف الذكاء الاصطناعي",
         "Applied AI",
-        "يحدّد الأسئلة التي يمكن للنموذج الإجابة عنها من مصادر معتمدة، ويضبط الوصول إلى البيانات ويراجع الإجابات على ضوء السجلات الأصلية.",
-        "Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records."
+        "يطوّر مساعدًا يتيح لفرق الحلقات الرجوع إلى سجلاتها، ويعمل على أدوات للبحث بمصادر متعددة عبر «مداد».",
+        "He is developing an assistant that lets Quran circle teams consult their records and is building source-based research tools in Midad."
       ],
       [
         "analysis",
@@ -2087,8 +2061,8 @@
         "Coordinating delivery, preparing staff to use new workflows and systems, and identifying what needs to change after rollout."
       ],
       "appliedAI": [
-        "يحدّد الأسئلة التي يمكن للنموذج الإجابة عنها من مصادر معتمدة، ويضبط الوصول إلى البيانات ويراجع الإجابات على ضوء السجلات الأصلية.",
-        "Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records."
+        "يطوّر مساعدًا يتيح لفرق الحلقات الرجوع إلى سجلاتها، ويعمل على أدوات للبحث بمصادر متعددة عبر «مداد».",
+        "He is developing an assistant that lets Quran circle teams consult their records and is building source-based research tools in Midad."
       ]
     }
   },
