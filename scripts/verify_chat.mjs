@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 const read = path => fs.readFileSync(path,'utf8');
 const js = read('assets/chat-shell.js');
-const logic = js.slice(js.indexOf('  const norm ='),js.indexOf("  form.addEventListener('submit'"));
+const logic = js.slice(js.indexOf('  const norm ='),js.indexOf('  // Provider endpoints accept public CV questions only'));
 const evaluation=JSON.parse(read('ai/evaluation.json')).tests;
 const data=JSON.parse(read('knowledge.json'));
 const checks=[

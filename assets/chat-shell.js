@@ -547,10 +547,90 @@
     if (has(/خبر|دور|تخصص|اختصاص|مهن|تفعل|ماهي خدمات|طبيعه وظيف|ايش عند|ما الذي يجيد|عمل|شغل|يسوي|يفعل|يشتغل|تشتغل|تقدر|مهام|وظيف|مسار|من هو|من انت|من يكون|مين|نبذه|عرف|حدثني|كلمني|مجال|مهار|سيرته|سيرتك|تعريف|ماذا يفعل|وش يسوي|وش تسوي|ايش تسوي|مستشار|خبير|سوي|عبدالرحم|انظمه|تحليل الاعمال|الاجراءات|good at|what can|expert|experience|career|who (?:is|are)|tell me about|introduct|introduce|what (?:do|does|did)|\brole\b|background|speciali|consultant|profession|skills?|business analys|systems development|process improvement|abdulrahman|bio(graphy)?\b/)) return topic('about');
     return null;
   };
+  // Provider endpoints accept public CV questions only; no key is delivered to the browser.
+  const cvLiveURL = 'https://lpyczfbiaoyaxuhnuacn.supabase.co/functions/v1/cv-public-assistant';
+  const provider = $('answer-provider');
+  const providerNote = $('provider-note');
+  const sendButton = form.querySelector('button[type=submit]');
+  const msg = (ar,en) => isEnglish ? en : ar;
+  let providerChanged = false, liveBusy = false;
+  const notes = {
+    local: msg('يُرسل السؤال إلى النموذج المحلي. لا تكتب بيانات خاصة.','The question goes to the local model. Do not enter private data.'),
+    openai: msg('يُرسل السؤال إلى OpenAI. لا تكتب بيانات خاصة.','The question is sent to OpenAI. Do not enter private data.')
+  };
+  const liveFetch = async (payload, timeout=9000) => {
+    const response = await fetch(cvLiveURL,{method:'POST',headers:{'content-type':'application/json'},
+      credentials:'omit',cache:'no-store',body:JSON.stringify(payload),signal:AbortSignal.timeout(timeout)});
+    const result = await response.json();
+    if (!response.ok) throw Error(result?.error||'unavailable');
+    return result;
+  };
+  const syncProviderNote = () => { if(providerNote)providerNote.textContent=notes[provider.value]||''; };
+  if(provider){
+    $('provider-controls').hidden=false;
+    provider.options[1].disabled=true;
+    provider.options[2].disabled=true;
+    provider.addEventListener('change',()=>{providerChanged=true;syncProviderNote();});
+    providerNote.textContent=msg('أتحقق من اتصال النماذج…','Checking model availability…');
+    const refreshProviders=async(initial=false)=>{
+      try{
+        const hi=await liveFetch({action:'status'},5500);
+        provider.options[1].disabled=hi.local!==true;
+        provider.options[2].disabled=hi.openai!==true;
+        if(initial&&!providerChanged&&hi.local===true)provider.value='local';
+        else if(provider.selectedOptions[0]?.disabled)provider.value='site';
+        syncProviderNote();
+        if(hi.local!==true&&hi.openai!==true)providerNote.textContent=msg('الإجابات من السيرة متاحة. الاتصال بالنماذج غير متاح الآن.','Profile answers are available. Live models are not available now.');
+      }catch{
+        if(initial)providerNote.textContent=msg('الإجابات من السيرة متاحة. الاتصال بالنماذج غير متاح الآن.','Profile answers are available. Live models are not available now.');
+      }
+    };
+    refreshProviders(true);
+    provider.addEventListener('focus',()=>{if(!liveBusy) refreshProviders();});
+  }
+  const liveReply=async(question,chosen)=>{
+    if(liveBusy)return;
+    liveBusy=true;sendButton.disabled=true;
+    document.body.dataset.viewMode='conversation';
+    thread.append(makeBubble('visitor',question));
+    const pending=makeBubble('assistant',msg('بانتظار الإجابة…','Waiting for the answer…'));
+    thread.append(pending);
+    const out=pending.querySelector('.bubble');
+    scroller.scrollTop=scroller.scrollHeight;
+    try{
+      let result=await liveFetch({action:'ask',provider:chosen,lang:model.lang,question},chosen==='openai'?23000:9000);
+      if(chosen==='local'){
+        if(!result.ticket)throw Error('no_job');
+        const ticket=result.ticket, end=Date.now()+82000;
+        do{
+          await new Promise(resolve=>setTimeout(resolve,2500));
+          if(!pending.isConnected)return;
+          result=await liveFetch({action:'result',ticket});
+          if(result.state==='failed')throw Error('local_failed');
+        }while(result.state!=='done' && Date.now()<end);
+      }
+      if(!pending.isConnected)return;
+      if(typeof result.answer!=='string'||!result.answer.trim())throw Error('empty_answer');
+      const label=chosen==='openai'?'OpenAI':msg('النموذج المحلي','Local model')+
+        (typeof result.model==='string'&&result.model.length<=100?' · '+result.model:'');
+      const providerLabel=make('small','provider-reply-label',label);
+      out.parentNode.insertBefore(providerLabel,out);
+      out.textContent=result.answer;
+    }catch(e){
+      if(!pending.isConnected)return;
+      out.textContent=e.message==='quota'
+        ? msg('بلغ OpenAI الحدّ اليومي. يمكنك اختيار السيرة أو النموذج المحلي.','OpenAI reached its daily limit. You can select Profile or the local model.')
+        : msg('لم يصل رد من النموذج المختار. جرّب مرة أخرى أو اختر «السيرة».','The selected model did not answer. Try again or choose Profile.');
+    }finally{liveBusy=false;sendButton.disabled=false;}
+  };
   form.addEventListener('submit', e => {
     e.preventDefault();
     const value = input.value.trim();
-    if (!value) return;
+    if (!value || liveBusy) return;
+    const chosen=provider?.value;
+    if(chosen==='openai'||chosen==='local'){
+      input.value=''; input.style.height=''; liveReply(value,chosen); return;
+    }
     const result = matchTopic(value);
     input.value = '';
     input.style.height = '';
