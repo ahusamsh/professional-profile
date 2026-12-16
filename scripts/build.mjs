@@ -73,17 +73,17 @@ function build(en, detailed) {
       return fold(tr('تفصيل المسؤوليات','Responsibilities in detail'),rows.join(''));
     }
     const rows=[
-      role(0,null,tr('يعمل في شعبة تقنية المعلومات في مجال تحليل النظم وتطوير التطبيقات وتكامل البيانات. وسبق له العمل في القبول والتسجيل وتنسيق الاختبارات.','He works in systems analysis, application development and data integration in the IT Section. Earlier responsibilities included admissions, registration and examination coordination.'),responsibilities(0)),
-      role(1,tr('جمعية مزن للإتقان','Muzn Association'),tr('أسّس قسمي الإجازات والاختبارات، وتولّى تنظيم أعمالهما وتطوير أنظمتهما، وإعداد الخطط والإشراف على تنفيذها.','He established the Ijazah and Examinations departments, developed their procedures and systems, and oversaw programme planning and delivery.'),responsibilities(1,2,4)),
+      role(0,null,tr('في شعبة تقنية المعلومات، يحوّل إجراءات الشؤون التعليمية إلى مسارات رقمية مترابطة؛ من القبول والترشيح إلى الاختبارات والشهادات، ومن الزيارة الميدانية إلى متابعة ملاحظاتها.','In the IT Section, he connects education workflows digitally, from admissions and nominations to exams and certificates, and from site visits to follow-up on supervisors’ findings.'),responsibilities(0)),
+      role(1,tr('جمعية مزن للإتقان','Muzn Association'),tr('أسّس قسمي الإجازات والاختبارات وطوّر مسارين رقميين: الأول يتابع الطالب من طلب الالتحاق إلى إصدار الإجازة، والثاني يربط عمل المختبرين بتسجيل الدرجات ومراجعة النتائج.','He established the Ijazah and Examinations departments and developed two digital workflows: one tracks applicants through recitation certification; the other connects exam operations with marking and results review.'),responsibilities(1,2,4)),
       role(5,null,tr('عضو مؤسّس وعضو مجلس الإدارة.','Founding member and member of the board of directors.'),responsibilities(5)),
-      role(3,null,tr('شارك في التخطيط للمسابقة وتنسيق أعمال لجانها، وتولّى تطوير نظامها الإلكتروني.','He contributed to planning and committee coordination and developed the competition management system.'),responsibilities(3))
+      role(3,null,tr('طوّر نظامًا يربط التسجيل والتصفيات والتحكيم وفرز النتائج، وشارك في تخطيط عمل اللجان وتنفيذه.','He developed a system connecting registration, qualifying rounds, judging and results, and helped plan and coordinate the committees’ work.'),responsibilities(3))
     ].join('');
     const service=fold(tr('المشاركات والأنشطة الأخرى','Other appointments and activities'),
       [6,7,8,9,10,11].map(i=>role(i,null,null,'<ul>'+experience[i][6].map(b=>'<li>'+pick(b)+'</li>').join('')+'</ul>')).join(''),'service');
     return sect('work',tr('المسؤوليات والعضويات','Roles and board membership'),rows+service);
   }
   function qualifications() {
-    const items=[2,0,1,3].map(i=>{
+    const items=[0,1,2,3].map(i=>{
       const x=K.education[i];
       const [institution,status]=x[2+Number(en)].split(' | ');
       const academy='International Business Academy of Switzerland (IBAS)';
@@ -94,6 +94,15 @@ function build(en, detailed) {
       '<p>'+tr('تتضمن شروط الدراسة عضوية منتسبة في Chartered Management Institute بالمملكة المتحدة. وتشترط شهادة الاعتراف التخرّج وسداد الرسوم. لم يتأكّد تفعيل العضوية أو صدور الشهادة باسمه.','The terms include affiliate membership of the UK’s Chartered Management Institute. A certificate of recognition is conditional on graduation and payment of fees. Personal membership activation and certificate issuance remain unconfirmed.')+'</p>');
     const certs=K.certs.map(x=>`<article class="training"><h4>${escape(x[en?0:1])}</h4><p>${[x[2],x[en?4:3]].filter(Boolean).map(escape).join(' · ')}</p></article>`).join('');
     return sect('credentials',tr('المؤهلات والتدريب','Education and training'),items+fold(tr('الدورات والشهادات المهنية','Professional training and certificates'),certs,'training')+cmi);
+  }
+  function featured() {
+    const ai=[0,6].map(i=>K.portfolio[i]);
+    const entries=[
+      [tr('مسار رقمي قائم','Digital workflow'),pick(K.cases[0],7),pick(K.cases[0],9)],
+      [tr('توظيف الذكاء الاصطناعي · قيد التطوير','Applied AI · in development'),en?K.portfolio_titles_en[0]:ai[0][0],pick(ai[0],3)],
+      [tr('البحث بالذكاء الاصطناعي · قيد التطوير','AI-assisted research · in development'),en?K.portfolio_titles_en[6]:ai[1][0],pick(ai[1],3)],
+    ];
+    return sect('featured',tr('أعمال مختارة','Selected work'),'<div class="projects">'+entries.map(x=>'<article class="project"><span class="org">'+escape(x[0])+'</span><h3>'+escape(x[1])+'</h3><p>'+escape(x[2])+'</p></article>').join('')+'</div>');
   }
   function projects() {
     const filter=`<div class="project-filter js-only"><label for="project-search">${tr('بحث المشاريع','Search projects')}</label><input id="project-search" type="search"><p id="project-count" role="status"></p></div>`;
@@ -129,11 +138,11 @@ function build(en, detailed) {
   const chronology=fold(tr('التسلسل الزمني','Career chronology'),K.timeline.map(x=>`<article><h3>${pick(x)}</h3><p>${pick(x,2)}</p></article>`).join(''),'journey');
   const skills=fold(tr('مهارات أخرى ولغات','Additional skills and languages'),'<ul class="skills">'+K.skills.slice(K.profile.disciplines.length).map(x=>`<li>${pick(x)}</li>`).join('')+'</ul>','other-skills');
   const additional=sect('record',tr('السجل التفصيلي','Detailed record'),chronology+cases()+projects()+skills);
-  const nav=[['capabilities','الاختصاصات','Expertise'],['work','المسؤوليات','Roles'],['credentials','المؤهلات','Education'],['record','السجل','Record'],['assistant','البحث','Search'],['contact','للتواصل','Contact']];
+  const nav=[['capabilities','الاختصاصات','Expertise'],['featured','أعمال مختارة','Selected work'],['work','المسؤوليات','Roles'],['credentials','المؤهلات','Education'],['record','السجل','Record'],['assistant','البحث','Search'],['contact','للتواصل','Contact']];
   const title=name+' | '+tr('السيرة المهنية الكاملة','Full professional CV');
   const html=`<!doctype html>
 <html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${escape(heroText)}"><meta name="theme-color" content="#f7f5ef"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","@id":"https://ahusam.me/#person","name":name,"alternateName":"AHUSAM","url":"https://ahusam.me/","jobTitle":fields,"description":heroText,"knowsAbout":en?["Business analysis","Process improvement","Systems development"]:["تحليل الأعمال","تطوير الإجراءات","تطوير الأنظمة"]})}</script><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(heroText)}"><meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:locale" content="${en?'en_GB':'ar_SA'}"><link rel="canonical" href="https://ahusam.me/${file(en,detailed)==='index.html'?'':file(en,detailed)}"><link rel="alternate" hreflang="ar" href="https://ahusam.me/${file(false,detailed)}"><link rel="alternate" hreflang="en" href="https://ahusam.me/${file(true,detailed)}"><link rel="describedby" href="ai/manifest.json" type="application/json"><link rel="stylesheet" href="assets/site.css?v=43"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="app.js?v=40"></script></head>
-<body data-view="${detailed?'details':'executive'}"><a class="skip" href="#main">${tr('انتقل إلى المحتوى','Skip to content')}</a><header><div class="nav"><a href="${home}" class="brand detail-brand" aria-label="${name}"><img src="assets/identity-signature.png" width="2096" height="380" alt="${name}"></a><nav aria-label="${tr('التنقل الرئيسي','Main navigation')}">${nav.map(([id,a,b])=>button('#'+id,tr(a,b),'nav-link')).join('')}</nav><a class="lang" hreflang="${tr('en','ar')}" lang="${tr('en','ar')}" href="${file(!en,detailed)}">${tr('English','العربية')}</a></div></header><main id="main" tabindex="-1">${hero()}<div class="wrap">${expertise()+career()+qualifications()+additional+personalDetails()+contact+search+fold(tr('الاستفسار عبر مساعد خارجي','Ask an external assistant'),interview(),'external-assistants')}</div></main><footer><div><span>${name}</span></div><div>${button(home,tr('العودة إلى المحادثة','Back to conversation'),'ink-link')}${print}</div></footer></body></html>\n`;
+<body data-view="${detailed?'details':'executive'}"><a class="skip" href="#main">${tr('انتقل إلى المحتوى','Skip to content')}</a><header><div class="nav"><a href="${home}" class="brand detail-brand" aria-label="${name}"><img src="assets/identity-signature.png" width="2096" height="380" alt="${name}"></a><nav aria-label="${tr('التنقل الرئيسي','Main navigation')}">${nav.map(([id,a,b])=>button('#'+id,tr(a,b),'nav-link')).join('')}</nav><a class="lang" hreflang="${tr('en','ar')}" lang="${tr('en','ar')}" href="${file(!en,detailed)}">${tr('English','العربية')}</a></div></header><main id="main" tabindex="-1">${hero()}<div class="wrap">${expertise()+featured()+career()+qualifications()+additional+personalDetails()+contact+search+fold(tr('الاستفسار عبر مساعد خارجي','Ask an external assistant'),interview(),'external-assistants')}</div></main><footer><div><span>${name}</span></div><div>${button(home,tr('العودة إلى المحادثة','Back to conversation'),'ink-link')}${print}</div></footer></body></html>\n`;
   fs.writeFileSync(file(en,detailed),html);
 }
 for(const [en,detailed] of outputs) build(en,detailed);

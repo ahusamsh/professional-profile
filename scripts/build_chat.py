@@ -28,7 +28,7 @@ def build(lang):
         'brand':copy('role'), 'new':tr('محادثة جديدة','New conversation'),
         'record':tr('السيرة الكاملة','Full CV'), 'contact':tr('للتواصل','Contact'),
         'lang':tr('English','العربية'), 'assistant':tr('السيرة المهنية','Professional profile'),
-        'prompt':tr('اسأل عن مجالات اختصاصه أو مسيرته المهنية…','Ask about his expertise or career…'),
+        'prompt':tr('اسأل عن التحول الرقمي أو تطبيقات الذكاء الاصطناعي في أعماله…','Ask about digital transformation or how he applies AI…'),
         'send':tr('إرسال','Send'), 'also':tr('موضوعات ذات صلة','Related topics'),
         'menu':tr('موضوعات المحادثة','Conversation topics'),
         'identity':tr('عبدالرحمن حسام الدين الشيخ','Abdulrahman Husamuddin Al-Sheikh'),
@@ -40,7 +40,7 @@ def build(lang):
     welcome=copy('lead')+'\n\n'+copy('brief')
     # Answers shared by typed questions and follow-up buttons.
     answers={
-        'education':study(2,0,1,3), 'masters':study(2,0,1), 'mba':study(0,1),
+        'education':study(0,1,2,3), 'masters':study(0,1,2), 'mba':study(0,1),
         'aiDegree':study(0), 'digitalDegree':study(1), 'hadith':study(2), 'bachelor':study(3),
         'current':k['identity']['current_role_'+lang],
         'decision':copy('decision'), 'exam':copy('delivery'), 'transport':copy('trace'),
@@ -59,13 +59,13 @@ def build(lang):
                       'Muzn’s two exam reports list 476 nominations in one period and 439 in the other. Together they record 915 nominations, 709 attendances and 602 passes. Students can appear in both periods.'),
         'impact':tr('يمكن تتبّع طلب الاختبار من الترشيح إلى الشهادة، ومراجعة ملاحظات الزيارة مع ردّ المعلّم. وتبيّن السجلات حجم العمل. أمّا تقدير الوقت أو التكلفة التي وفّرها النظام فيحتاج إلى قياس قبل التطبيق وبعده، وهو غير متاح هنا.',
                     'Staff can track an exam from nomination to certificate and review teachers’ responses alongside visit notes. The records show workload. Quantifying time or cost savings would require before-and-after measurements that are unavailable here.'),
-        'system':tr('مجال اختصاصه تحليل الأعمال والنظم. وتشمل خبرته التقنية إعداد المتطلبات وتصميم التطبيقات وربط مصادر البيانات ومراجعة جودة المخرجات.',
-                    'He specialises in business and systems analysis. His technical experience covers requirements, application design, data integration and quality assurance.'),
+        'system':tr('مجاله التحول الرقمي وتوظيف الذكاء الاصطناعي. يحلّل الإجراءات ويصمّم مساراتها الرقمية، ويربط البيانات ويحدّد كيف تُراجع مخرجات الأنظمة والنماذج.',
+                    'He specialises in digital transformation and applied AI. He analyses procedures, designs digital workflows, connects data and defines how system and model outputs will be checked.'),
         'competition':case(3,11),
         'branches':tr('شملت خطة رمضان 1446هـ خمسة فروع، هي القرآن كاملًا، و15 جزءًا، و5 أجزاء، والكبار، وأجمل تلاوة.','The Ramadan 1446 AH plan listed five categories covering the full Quran, 15 parts, five parts, adults and best recitation.'),
         'finals':tr('بنى نظام فرز النتائج والتقارير. وتوثّق الخطة خمسة فروع، أما أعداد المشاركين النهائية وأسماء الفائزين فلم تُنشر هنا.','He built the results and reporting system. The plan lists five categories. Final participant totals and winners are not available here.'),
-        'ai':tr('بنى أنظمة الشؤون التعليمية واختبارات مزن وقارئ المدينة باستخدام التطبيقات وأدوات الأتمتة من دون ذكاء اصطناعي. وفي مشروع HalaqatAI اللاحق، '+project(0),
-                'He built the educational operations, Muzn exam and Qari Al Madinah systems using applications and automation without AI. HalaqatAI is a later project. '+project(0)),
+        'ai':tr('يوظّف الذكاء الاصطناعي في الوصول إلى المعرفة المؤسسية والبحث في المصادر. ومن أمثلة ذلك HalaqatAI: '+project(0),
+                'He applies AI to institutional knowledge and source-based research. One example is HalaqatAI: '+project(0)),
         'assistant':project(0),'core':project(1),'platform':project(2),'path':project(12),'research':project(11),
         'since':tr('بدأ عمله الإداري في حلقات المسجد النبوي عام 2015 في القبول والتسجيل والاختبارات. وانتقل من تنفيذ الإجراءات إلى تحليلها وتطوير أنظمتها، ويعمل اليوم في شعبة تقنية المعلومات.',
                    'He began in admissions, registration and exams at the Prophet’s Mosque in 2015. He went on to analyse and redesign those workflows and now works in the IT Section.'),
@@ -99,16 +99,16 @@ def build(lang):
     add('about',0,('نبذة مهنية','Professional biography'),('الاختصاص والمسؤوليات','Expertise and responsibilities'),
         copy('overview')+'\n\n'+copy('brief'),
         [go('skills'),go('consulting'),go('methods'),go('career'),go('education')],sources=['E01','E02','E06','E14'])
-    add('skills',0,('المهارات المهنية','Professional skills'),('التحليل والتخطيط والتنظيم','Analysis, planning and organisation'),
+    add('skills',0,('المهارات المهنية','Professional skills'),('تصميم المسارات الرقمية وتوظيف الذكاء الاصطناعي','Digital workflow design and applied AI'),
         copy('skillsSummary'),[ask(row[0],row[1],row[2]) for row in profile['disciplines']],sources=['E01','E02','E03','E31','E33'])
-    add('consulting',0,('الاختصاص الاستشاري','Advisory work'),('التنظيم الإداري ودعم القرار','Organisation and decision support'),
+    add('consulting',0,('الاختصاص الاستشاري','Advisory work'),('اختيار ما يستحق الرقمنة أو الأتمتة','Choosing what to digitise or automate'),
         copy('consulting'),[ask('alternatives','منهج المفاضلة بين البدائل','Appraisal of options'),ask('organisation','توزيع الاختصاصات والصلاحيات','Responsibilities and authority'),go('methods')],sources=['E02','E03','E33'])
-    add('methods',0,('منهج تحليل الأعمال','Approach to business analysis'),('دراسة الإجراءات وتطوير الأنظمة','Process review and systems design'),
+    add('methods',0,('منهج تحليل الأعمال','Approach to business analysis'),('من الإجراء إلى التطبيق وقياسه','From workflow to implementation and measurement'),
         copy('methods'),[ask('requirements','صياغة متطلبات النظام','Defining system requirements'),ask('performance','قياس الأداء','Performance measurement'),ask('transport','مثال من تحليل بيانات النقل','Example from transport analysis')],sources=['E01','E02','E31'])
     add('career',0,('المسار المهني','Career history'),('المسؤوليات والعضويات','Appointments and board service'),
         copy('career'),[go('haram'),go('muzn'),ask('board','عضوية مجلس الإدارة','Board membership'),go('qari')],sources=['E06','E14','E15','E29'])
     add('education',0,('المؤهلات العلمية','Education'),('الدراسات العليا والدرجة الجامعية','Postgraduate and undergraduate studies'),
-        study(2,0,1,3),[ask('mba','الدراسة في سويسرا','Studies in Switzerland'),ask('hadith','الدراسات العليا في الحديث','Postgraduate studies in Hadith'),ask('bachelor','الدرجة الجامعية','Undergraduate degree')],sources=['E15','E35','E14'])
+        study(0,1,2,3),[ask('mba','الدراسة في سويسرا','Studies in Switzerland'),ask('hadith','الدراسات العليا في الحديث','Postgraduate studies in Hadith'),ask('bachelor','الدرجة الجامعية','Undergraduate degree')],sources=['E15','E35','E14'])
     add('haram',1,('حلقات المسجد النبوي','Prophet’s Mosque'),('شعبة تقنية المعلومات','Information Technology Section'),
         answers['current']+' '+tr('وسبق له العمل في القبول والتسجيل وتنسيق الاختبارات وإعداد مواد التدريب.',
                                   'He previously worked in admissions, registration, examination coordination and the preparation of training materials.'),
@@ -161,7 +161,7 @@ def build(lang):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=14"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=16"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=14"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=17"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">

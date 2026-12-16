@@ -481,28 +481,32 @@
   ],
   "skills": [
     [
-      "تحليل الأعمال",
-      "Business analysis"
+      "توظيف الذكاء الاصطناعي",
+      "Applied AI"
     ],
     [
-      "التخطيط ودعم القرار",
-      "Planning and decision support"
+      "تحليل العمل قبل رقمنته",
+      "Workflow analysis"
     ],
     [
-      "التنظيم الإداري",
-      "Organisational design"
+      "أولويات التحول الرقمي",
+      "Digital transformation priorities"
     ],
     [
-      "تحليل النظم وتطويرها",
-      "Systems analysis and development"
+      "حوكمة الإجراءات والصلاحيات",
+      "Workflow and access governance"
     ],
     [
-      "تحليل البيانات وتقويم الأداء",
-      "Data analysis and performance evaluation"
+      "تصميم الأنظمة وربط البيانات",
+      "Systems design and data integration"
     ],
     [
-      "إدارة البرامج والمبادرات",
-      "Programme management"
+      "قياس الأداء وجودة البيانات",
+      "Performance and data quality"
+    ],
+    [
+      "تنفيذ التحول وتأهيل الفرق",
+      "Implementation and staff adoption"
     ],
     [
       "تطوير إجراءات العمل وإعداد اللوائح",
@@ -563,10 +567,10 @@
       "Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH"
     ]
   ],
-  "version": "2026-12-14.35",
+  "version": "2026-12-16.36",
   "identity": {
-    "ar": "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. تشمل خبرته التخطيط والتنظيم الإداري وتحليل النظم وتقويم الأداء.",
-    "en": "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. His expertise spans planning, organisational design and performance evaluation.",
+    "ar": "عبدالرحمن حسام الدين الشيخ، متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي. تشمل خبرته رقمنة الإجراءات وربط البيانات وتطبيق الذكاء الاصطناعي على المعرفة المؤسسية.",
+    "en": "Abdulrahman Husamuddin Al-Sheikh specialises in digital transformation and applied AI. His work covers digital workflows, data integration and applying AI to institutional knowledge.",
     "not_ar": "لا توجد مؤهلات مثبتة في هندسة البرمجيات أو الإدارة المالية التنفيذية.",
     "not_en": "Software engineering qualifications and executive financial management experience are not established.",
     "nationality_ar": "بريطاني سوداني",
@@ -1760,8 +1764,8 @@
       "T17",
       "عرّف به في سطرين",
       "Introduce him in two lines",
-      "عبدالرحمن حسام الدين الشيخ، خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. تشمل خبرته التخطيط والتنظيم الإداري وتحليل النظم وتقويم الأداء.",
-      "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. His expertise spans planning, organisational design and performance evaluation."
+      "عبدالرحمن حسام الدين الشيخ، متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي. تشمل خبرته رقمنة الإجراءات وربط البيانات وتطبيق الذكاء الاصطناعي على المعرفة المؤسسية.",
+      "Abdulrahman Husamuddin Al-Sheikh specialises in digital transformation and applied AI. His work covers digital workflows, data integration and applying AI to institutional knowledge."
     ],
     [
       "T18",
@@ -1898,8 +1902,8 @@
     ]
   ],
   "positioning": {
-    "ar": "## مجالات الاختصاص\n\nعبدالرحمن حسام الدين الشيخ خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يختصّ بدراسة أداء المؤسسات، وتنظيم العلاقة بين وحداتها، وتحديد ما تحتاج إليه الإدارة من معلومات لاتخاذ القرار.\n\nيتناول عمله الاستشاري مسائل التنظيم الإداري وتطوير نظم العمل. يدرس أسباب القصور في الأداء، ويقارن بين البدائل من حيث كلفتها والموارد اللازمة لها وأثرها في جودة الخدمة. ويبيّن في توصياته ما يقتضيه التنفيذ من صلاحيات وإجراءات ووسائل متابعة.\n\n**تحليل الأعمال** — دراسة العلاقة بين أهداف المؤسسة وإجراءاتها الفعلية، وتحديد أسباب التعثّر وما يستدعيه من تغيير في التنظيم أو في النظام المستخدم.\n\n**التخطيط ودعم القرار** — تحديد الأولويات وتقدير الاحتياجات، والموازنة بين البدائل في ضوء الموارد المتاحة وكلفة التنفيذ وأثر كل بديل في جودة الخدمة.\n\n**التنظيم الإداري** — تحديد اختصاصات الوحدات الإدارية، وتوزيع صلاحيات الاعتماد، ووضع قواعد التنسيق والمساءلة في الأعمال المشتركة.\n\n**تحليل النظم وتطويرها** — صياغة متطلبات الأنظمة في ضوء اللوائح واحتياجات المستخدمين، وتصميم تدفّق البيانات وضوابط الوصول إليها والتحقّق من صحة مخرجاتها.\n\n**تحليل البيانات وتقويم الأداء** — اختيار المؤشرات الملائمة للقياس، وتحديد مصادرها، وتحليل الفروق بين المستهدف والمتحقّق، وتفسير دلالتها للإدارة.\n\n**إدارة البرامج والمبادرات** — إعداد خطط التنفيذ، وتنسيق أعمال اللجان والفرق، ومتابعة مراحل الإنجاز، وتأهيل العاملين على الإجراءات والأنظمة المستحدثة.",
-    "en": "## Areas of expertise\n\nAbdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He studies institutional performance, the division of responsibilities between departments and the information managers need to make decisions.\n\nHe advises on organisational structure and operating procedures. He examines the causes of performance problems and weighs the cost, resource requirements and likely effect of each option on service quality. His recommendations specify who has authority to act and how implementation can be monitored.\n\n**Business analysis** — Examining how existing procedures serve an institution’s objectives and determining whether a problem calls for an organisational or a technical change.\n\n**Planning and decision support** — Setting priorities, assessing resource needs and comparing options in terms of cost, feasibility and service quality.\n\n**Organisational design** — Defining departmental responsibilities, allocating approval authority and establishing how teams coordinate and account for shared work.\n\n**Systems analysis and development** — Translating policy and user needs into system requirements, designing data flows and access controls, and verifying the accuracy of results.\n\n**Data analysis and performance evaluation** — Selecting measures and data sources, analysing differences between targets and actual performance, and interpreting the findings for management.\n\n**Programme management** — Planning delivery, coordinating committees and teams, reviewing progress and preparing staff to use new procedures and systems."
+    "ar": "## مجالات الاختصاص\n\n**توظيف الذكاء الاصطناعي** — يحدّد الأسئلة التي يمكن للنموذج الإجابة عنها من مصادر معتمدة، ويضبط الوصول إلى البيانات ويراجع الإجابات على ضوء السجلات الأصلية.\n\n**تحليل العمل قبل رقمنته** — يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.\n\n**أولويات التحول الرقمي** — يقارن بين تحسين الإجراء وأتمتته واستخدام الذكاء الاصطناعي، بحسب أثر كل خيار في الخدمة وكلفته وجاهزية البيانات.\n\n**حوكمة الإجراءات والصلاحيات** — يحدّد من يدخل البيانات ومن يراجعها ومن يعتمدها، ويضبط انتقال المسؤولية بين الفرق.\n\n**تصميم الأنظمة وربط البيانات** — يحوّل اللوائح واحتياجات المستخدمين إلى متطلبات قابلة للاختبار، ويربط البيانات بين مراحل العمل.\n\n**قياس الأداء وجودة البيانات** — يختار المؤشرات ويربطها بسجلاتها الأصلية، حتى تستطيع الإدارة التحقق من الرقم وفهم ما يعنيه.\n\n**تنفيذ التحول وتأهيل الفرق** — ينسّق التنفيذ ويهيّئ الفرق لاستخدام الإجراءات والأنظمة الجديدة، ويتابع ما يحتاج إلى تعديل بعد التطبيق.\n\n## منهج التحول الرقمي\n\nيحدّد أولويات التحول الرقمي من واقع العمل، ويقارن بين تعديل الإجراء، وأتمتته، واستخدام الذكاء الاصطناعي فيه. ويزن البدائل بحسب أثرها في الخدمة، وتوافر البيانات، وكلفة التنفيذ، وقدرة الفريق على استخدامها.\n\nيرسم مسار الإجراء من الطلب إلى النتيجة، ويحدّد نقاط التعطّل وتكرار البيانات ومسؤوليات الاعتماد. ثم يصوغ متطلبات النظام ومعايير قبوله. وعند استخدام نموذج ذكاء اصطناعي، يحدّد مصادره وصلاحياته وكيف تُراجع إجاباته.",
+    "en": "## Areas of expertise\n\n**Applied AI** — Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records.\n\n**Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.\n\n**Digital transformation priorities** — Comparing process improvements, automation and AI by service impact, cost and data readiness.\n\n**Workflow and access governance** — Defining who enters, reviews and approves records and how responsibility passes between teams.\n\n**Systems design and data integration** — Turning policy and user needs into testable requirements and connecting data across workflow stages.\n\n**Performance and data quality** — Choosing measures and linking them to source records so managers can verify and interpret the figures.\n\n**Implementation and staff adoption** — Coordinating delivery, preparing staff to use new workflows and systems, and identifying what needs to change after rollout.\n\n## Digital transformation approach\n\nHe identifies digital transformation priorities by examining day-to-day work. He weighs changes to procedures, conventional automation and AI against service needs, data readiness, implementation costs and staff adoption.\n\nHe maps the path from request to outcome, identifying delays, duplicate data entry and approval responsibilities. He defines system requirements and acceptance criteria. For AI, he specifies source material, access permissions and how answers will be reviewed."
   },
   "institutional_context": {
     "ar": "منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة.",
@@ -1943,12 +1947,12 @@
   },
   "profile": {
     "role": [
-      "خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة",
-      "Expert and consultant in business analysis, process improvement and systems development"
+      "متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي",
+      "Digital transformation and applied AI specialist"
     ],
     "lead": [
-      "يجمع في خبرته بين التخطيط الإداري وتحليل النظم. ويُعنى بتقويم إجراءات العمل، وتحديد الاختصاصات والصلاحيات، ودراسة البدائل التي تُعرض على متّخذي القرار.",
-      "His work spans administrative planning and systems analysis. He examines how institutions assign responsibilities and decision-making authority, reviews their procedures and advises on alternative courses of action."
+      "يعمل على تحويل الإجراءات المتفرّقة إلى مسارات رقمية يمكن متابعتها وقياسها. ويوظّف الذكاء الاصطناعي في البحث والوصول إلى المعرفة المؤسسية، مع ضبط مصادر الإجابة وصلاحيات الاطّلاع.",
+      "He turns fragmented procedures into digital workflows that teams can track and measure. He applies AI to research and access to institutional knowledge, with controls over source material and access."
     ],
     "decision": [
       "قارن في خطة اختبارات جمعية مزن لعام 1447هـ بين الاختبارات الفصلية والمستمرة، ودرس عدالة الفرص وعبء العمل وكلفة الاستعانة بالمختبرين وجودة المراجعة. واقترح الجمع بين الأسلوبين.",
@@ -1971,109 +1975,120 @@
       "Contact"
     ],
     "overview": [
-      "عبدالرحمن حسام الدين الشيخ خبير ومستشار في تحليل الأعمال وتطوير الإجراءات والأنظمة. يختصّ بدراسة أداء المؤسسات، وتنظيم العلاقة بين وحداتها، وتحديد ما تحتاج إليه الإدارة من معلومات لاتخاذ القرار.",
-      "Abdulrahman Husamuddin Al-Sheikh is an expert and consultant in business analysis, process improvement and systems development. He studies institutional performance, the division of responsibilities between departments and the information managers need to make decisions."
+      "عبدالرحمن حسام الدين الشيخ متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي. يعمل على تحويل الإجراءات المتفرّقة إلى مسارات رقمية يمكن متابعتها وقياسها. ويوظّف الذكاء الاصطناعي في البحث والوصول إلى المعرفة المؤسسية، مع ضبط مصادر الإجابة وصلاحيات الاطّلاع.",
+      "Abdulrahman Husamuddin Al-Sheikh is a digital transformation and applied AI specialist. He turns fragmented procedures into digital workflows that teams can track and measure. He applies AI to research and access to institutional knowledge, with controls over source material and access."
     ],
     "consulting": [
-      "يتناول عمله الاستشاري مسائل التنظيم الإداري وتطوير نظم العمل. يدرس أسباب القصور في الأداء، ويقارن بين البدائل من حيث كلفتها والموارد اللازمة لها وأثرها في جودة الخدمة. ويبيّن في توصياته ما يقتضيه التنفيذ من صلاحيات وإجراءات ووسائل متابعة.",
-      "He advises on organisational structure and operating procedures. He examines the causes of performance problems and weighs the cost, resource requirements and likely effect of each option on service quality. His recommendations specify who has authority to act and how implementation can be monitored."
+      "يحدّد أولويات التحول الرقمي من واقع العمل، ويقارن بين تعديل الإجراء، وأتمتته، واستخدام الذكاء الاصطناعي فيه. ويزن البدائل بحسب أثرها في الخدمة، وتوافر البيانات، وكلفة التنفيذ، وقدرة الفريق على استخدامها.",
+      "He identifies digital transformation priorities by examining day-to-day work. He weighs changes to procedures, conventional automation and AI against service needs, data readiness, implementation costs and staff adoption."
     ],
     "methods": [
-      "يبدأ بدراسة الإجراء كما يُنفّذ ومقارنته بما تقضي به اللوائح. ثم يحدّد مواضع التداخل بين المسؤوليات، ويميّز ما يحتاج إلى قرار إداري ممّا يقتضي تعديل النظام. وعلى هذا الأساس يضع متطلبات التنفيذ ومعايير التحقّق من سلامته.",
-      "He compares established rules with the way staff carry out a procedure. He identifies overlapping responsibilities and distinguishes matters requiring a management decision from those requiring a change to the system. He then defines the requirements and how to verify them."
+      "يرسم مسار الإجراء من الطلب إلى النتيجة، ويحدّد نقاط التعطّل وتكرار البيانات ومسؤوليات الاعتماد. ثم يصوغ متطلبات النظام ومعايير قبوله. وعند استخدام نموذج ذكاء اصطناعي، يحدّد مصادره وصلاحياته وكيف تُراجع إجاباته.",
+      "He maps the path from request to outcome, identifying delays, duplicate data entry and approval responsibilities. He defines system requirements and acceptance criteria. For AI, he specifies source material, access permissions and how answers will be reviewed."
     ],
     "career": [
-      "بدأ عمله الإداري في حلقات المسجد النبوي عام 2015، وتدرّج من القبول والتسجيل وتنسيق الاختبارات إلى تحليل الأنظمة وتطويرها في شعبة تقنية المعلومات. وأسّس قسمي الإجازات والاختبارات في جمعية مزن للإتقان، وشارك في تأسيس مدارس العالية المطوّرة في السودان، وهو عضو في مجلس إدارتها.",
-      "He began his administrative career at the Prophet’s Mosque in 2015, moving from admissions and examination administration to systems analysis and development in the IT Section. He established the Ijazah and Examinations departments at Muzn and is a founding member of Al Aliya Schools in Sudan, where he serves on the board."
+      "بدأ في حلقات المسجد النبوي عام 2015 في القبول والتسجيل والاختبارات، ثم انتقل إلى تحليل هذه الإجراءات وتطوير تطبيقاتها وربط بياناتها. وفي جمعية مزن للإتقان أسّس قسمي الإجازات والاختبارات وطوّر أنظمتهما من التسجيل إلى إصدار النتائج والإجازات. كما شارك في تأسيس مدارس العالية المطوّرة في السودان، وهو عضو في مجلس إدارتها.",
+      "He began in admissions, registration and examinations at the Prophet’s Mosque in 2015, then went on to redesign those workflows, develop their applications and connect their data. At Muzn, he established the Ijazah and Examinations departments and developed their systems from intake to results and certificates. He is also a founding board member of Al Aliya Schools in Sudan."
     ],
     "disciplines": [
       [
+        "appliedAI",
+        "توظيف الذكاء الاصطناعي",
+        "Applied AI",
+        "يحدّد الأسئلة التي يمكن للنموذج الإجابة عنها من مصادر معتمدة، ويضبط الوصول إلى البيانات ويراجع الإجابات على ضوء السجلات الأصلية.",
+        "Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records."
+      ],
+      [
         "analysis",
-        "تحليل الأعمال",
-        "Business analysis",
-        "تحليل أهداف المؤسسة وطرائق العمل فيها، وتحديد أسباب التعثّر، والتمييز بين ما يقتضي تعديل الإجراءات وما يستلزم تطوير الأنظمة.",
-        "Examining how existing procedures serve an institution’s objectives and determining whether a problem calls for an organisational or a technical change."
+        "تحليل العمل قبل رقمنته",
+        "Workflow analysis",
+        "يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.",
+        "Examining how work is done and identifying delays or duplicate data entry before selecting a system."
       ],
       [
         "planning",
-        "التخطيط ودعم القرار",
-        "Planning and decision support",
-        "تحديد الأولويات وتقدير الاحتياجات، والموازنة بين البدائل في ضوء الموارد المتاحة وكلفة التنفيذ وأثر كل بديل في جودة الخدمة.",
-        "Setting priorities, assessing resource needs and comparing options in terms of cost, feasibility and service quality."
+        "أولويات التحول الرقمي",
+        "Digital transformation priorities",
+        "يقارن بين تحسين الإجراء وأتمتته واستخدام الذكاء الاصطناعي، بحسب أثر كل خيار في الخدمة وكلفته وجاهزية البيانات.",
+        "Comparing process improvements, automation and AI by service impact, cost and data readiness."
       ],
       [
         "organisation",
-        "التنظيم الإداري",
-        "Organisational design",
-        "تحديد اختصاصات الوحدات الإدارية، وتوزيع صلاحيات الاعتماد، ووضع قواعد التنسيق والمساءلة في الأعمال المشتركة.",
-        "Defining departmental responsibilities, allocating approval authority and establishing how teams coordinate and account for shared work."
+        "حوكمة الإجراءات والصلاحيات",
+        "Workflow and access governance",
+        "يحدّد من يدخل البيانات ومن يراجعها ومن يعتمدها، ويضبط انتقال المسؤولية بين الفرق.",
+        "Defining who enters, reviews and approves records and how responsibility passes between teams."
       ],
       [
         "systems",
-        "تحليل النظم وتطويرها",
-        "Systems analysis and development",
-        "صياغة متطلبات الأنظمة في ضوء اللوائح واحتياجات المستخدمين، وتصميم تدفّق البيانات وضوابط الوصول إليها والتحقّق من صحة مخرجاتها.",
-        "Translating policy and user needs into system requirements, designing data flows and access controls, and verifying the accuracy of results."
+        "تصميم الأنظمة وربط البيانات",
+        "Systems design and data integration",
+        "يحوّل اللوائح واحتياجات المستخدمين إلى متطلبات قابلة للاختبار، ويربط البيانات بين مراحل العمل.",
+        "Turning policy and user needs into testable requirements and connecting data across workflow stages."
       ],
       [
         "performance",
-        "تحليل البيانات وتقويم الأداء",
-        "Data analysis and performance evaluation",
-        "اختيار المؤشرات الملائمة للقياس، وتحديد مصادرها، وتحليل الفروق بين المستهدف والمتحقّق، وتفسير دلالتها للإدارة.",
-        "Selecting measures and data sources, analysing differences between targets and actual performance, and interpreting the findings for management."
+        "قياس الأداء وجودة البيانات",
+        "Performance and data quality",
+        "يختار المؤشرات ويربطها بسجلاتها الأصلية، حتى تستطيع الإدارة التحقق من الرقم وفهم ما يعنيه.",
+        "Choosing measures and linking them to source records so managers can verify and interpret the figures."
       ],
       [
         "programmes",
-        "إدارة البرامج والمبادرات",
-        "Programme management",
-        "إعداد خطط التنفيذ، وتنسيق أعمال اللجان والفرق، ومتابعة مراحل الإنجاز، وتأهيل العاملين على الإجراءات والأنظمة المستحدثة.",
-        "Planning delivery, coordinating committees and teams, reviewing progress and preparing staff to use new procedures and systems."
+        "تنفيذ التحول وتأهيل الفرق",
+        "Implementation and staff adoption",
+        "ينسّق التنفيذ ويهيّئ الفرق لاستخدام الإجراءات والأنظمة الجديدة، ويتابع ما يحتاج إلى تعديل بعد التطبيق.",
+        "Coordinating delivery, preparing staff to use new workflows and systems, and identifying what needs to change after rollout."
       ]
     ],
     "skillsSummary": [
-      "تتمثّل أبرز مهاراته في تحليل الأعمال، وتخطيط البرامج، وتنظيم الاختصاصات والصلاحيات، وتصميم نظم المعلومات وتقويم الأداء. ويجمع بينها في دراسة القرارات الإدارية وتقدير ما يترتّب عليها من التزامات تنظيمية وتقنية.",
-      "His principal skills are business analysis, programme planning, organisational design, information systems design and performance evaluation. He draws on these disciplines to assess the organisational and technical implications of management decisions."
+      "يصمّم مسارات العمل الرقمية ويربط مصادر بياناتها، ويختار ما يصلح للأتمتة أو لتوظيف الذكاء الاصطناعي. وتشمل خبرته ضبط الصلاحيات، ومراجعة جودة المخرجات، وإعداد مؤشرات تساعد الإدارة على متابعة العمل.",
+      "He designs digital workflows, connects their data sources and identifies where automation or AI can help. His work includes access controls, checking output quality and choosing measures that help managers monitor operations."
     ],
     "scope": [
-      "تشمل خبرته التنظيم الإداري وتطوير الأنظمة وتحليل البيانات في مجالات التعليم والنقل وإدارة المخزون والتوزيع. وتتركّز في تحديد المسؤوليات، وضبط الإجراءات، وإعداد المعلومات اللازمة للرقابة واتخاذ القرار.",
-      "His experience in organisational design, systems development and data analysis extends across education, transport, stock control and distribution. His work centres on responsibility, procedural controls and the information needed for oversight and decision-making."
+      "طبّق التحول الرقمي في أعمال التعليم والاختبارات والنقل والمخزون والتوزيع. وفي مشاريع الذكاء الاصطناعي، يركّز على خدمة أغراض محددة، مثل الإجابة من سجلات المؤسسة والبحث في المصادر.",
+      "He has digitised workflows in education, examinations, transport, stock control and distribution. His AI projects focus on specific uses, such as answering questions from institutional records and working with research sources."
     ],
     "board": [
       "شارك في تأسيس شركة مدارس العالية المطوّرة في السودان، وهو عضو في مجلس إدارتها يشارك في مداولاته وقراراته.",
       "He is a founding member of Al Aliya Schools in Sudan and serves on its board, contributing to its deliberations and decisions."
     ],
     "brief": [
-      "أسّس أقسامًا إدارية ووضع نظم العمل فيها، وأسهم في تخطيط البرامج والإشراف على تنفيذها.",
-      "He has established departments, defined their operating procedures, and helped plan and oversee programmes."
+      "يبدأ من طريقة العمل الفعلية، فيحدّد مواضع التعطّل وتكرار البيانات وما يحتاج إليه الفريق لاتخاذ القرار. ثم يحدّد ما ينبغي تغييره في الإجراء، وما يمكن أتمتته أو تحسينه بالذكاء الاصطناعي.",
+      "He starts by identifying delays, duplicate data entry and the information teams need to make decisions. He then determines what needs to change in the workflow and what can be automated or improved with AI."
     ],
     "portfolioOverview": [
-      "تشمل أعماله تأسيس وحدات إدارية، وتطوير نظم المعلومات والمتابعة، والمشاركة في تخطيط البرامج وإدارتها. ومن أبرزها تأسيس قسمي الإجازات والاختبارات في جمعية مزن للإتقان وتطوير أنظمة الشؤون التعليمية بحلقات المسجد النبوي.",
-      "His work includes establishing departments, developing information and reporting systems, and planning and administering programmes. He established two departments at Muzn and developed systems for educational administration at the Prophet’s Mosque."
+      "تظهر خبرته في مسارات رقمية للاختبارات والإجازات، وفي تطبيقات تربط السجلات بالتقارير. ويطوّر كذلك HalaqatAI، وهو مساعد يستند في إجاباته إلى بيانات الحلقات المتاحة لكل مستخدم بحسب صلاحياته.",
+      "His work includes digital examination and certification workflows and applications that connect records with reporting. He is also developing HalaqatAI, an assistant that draws on the circle records each user is authorised to access."
     ],
     "skillAnswers": {
       "analysis": [
-        "يدرس الصلة بين أهداف المؤسسة وطريقة أداء العمل فيها. ويحدّد أسباب التعثّر وما إذا كانت معالجتها تقتضي تعديل الإجراء أو إعادة توزيع المسؤوليات أو تطوير النظام.",
-        "He examines how an institution’s working practices serve its objectives. He identifies the source of a problem and assesses whether it requires a revised procedure, a change in responsibilities or a change to the system."
+        "يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.",
+        "Examining how work is done and identifying delays or duplicate data entry before selecting a system."
       ],
       "planning": [
-        "يحدّد الأولويات في ضوء أهداف الجهة ومواردها، ويقدّر ما يلزم لتنفيذ كل بديل. ويعرض على الإدارة أوجه المفاضلة بين الخيارات وأثرها في مستوى الخدمة.",
-        "He assesses priorities against institutional objectives and resources, estimates what each option requires and advises management on the implications for service quality."
+        "يقارن بين تحسين الإجراء وأتمتته واستخدام الذكاء الاصطناعي، بحسب أثر كل خيار في الخدمة وكلفته وجاهزية البيانات.",
+        "Comparing process improvements, automation and AI by service impact, cost and data readiness."
       ],
       "organisation": [
-        "يُعنى بتحديد اختصاص كل وحدة إدارية، وتوزيع صلاحيات الاعتماد، وتنظيم العلاقة بين الجهات المشتركة في العمل، بما يوضّح حدود المسؤولية والمساءلة.",
-        "He defines departmental responsibilities and approval authority. Where several units share a task, he clarifies how they coordinate and who is accountable for each decision."
+        "يحدّد من يدخل البيانات ومن يراجعها ومن يعتمدها، ويضبط انتقال المسؤولية بين الفرق.",
+        "Defining who enters, reviews and approves records and how responsibility passes between teams."
       ],
       "systems": [
-        "يترجم اللوائح واحتياجات المستخدمين إلى متطلبات محددة للنظام، ويصمّم آليات تبادل البيانات وضوابط الاطّلاع عليها، ويراجع دقة النتائج قبل اعتمادها.",
-        "He translates policy and user needs into system requirements, designs data exchange and access controls, and checks the accuracy of results before approval."
+        "يحوّل اللوائح واحتياجات المستخدمين إلى متطلبات قابلة للاختبار، ويربط البيانات بين مراحل العمل.",
+        "Turning policy and user needs into testable requirements and connecting data across workflow stages."
       ],
       "performance": [
-        "يحدّد ما ينبغي قياسه ومصدر البيانات المعتمد، ويدرس الفروق بين النتائج الفعلية والمستهدفات. ويعدّ تقارير تبيّن للإدارة دلالة هذه الفروق وما يستدعي منها المراجعة.",
-        "He selects measures and data sources, compares actual performance with targets and reports the significance of any differences to management."
+        "يختار المؤشرات ويربطها بسجلاتها الأصلية، حتى تستطيع الإدارة التحقق من الرقم وفهم ما يعنيه.",
+        "Choosing measures and linking them to source records so managers can verify and interpret the figures."
       ],
       "programmes": [
-        "تشمل خبرته إعداد خطط البرامج، وتحديد مسؤوليات اللجان وفرق العمل، ومتابعة التنفيذ، وتقويم النتائج في ضوء الأهداف المقرّرة.",
-        "He prepares programme plans, defines the responsibilities of committees and teams, monitors delivery and assesses results against the agreed objectives."
+        "ينسّق التنفيذ ويهيّئ الفرق لاستخدام الإجراءات والأنظمة الجديدة، ويتابع ما يحتاج إلى تعديل بعد التطبيق.",
+        "Coordinating delivery, preparing staff to use new workflows and systems, and identifying what needs to change after rollout."
+      ],
+      "appliedAI": [
+        "يحدّد الأسئلة التي يمكن للنموذج الإجابة عنها من مصادر معتمدة، ويضبط الوصول إلى البيانات ويراجع الإجابات على ضوء السجلات الأصلية.",
+        "Defining which questions a model can answer from approved sources, controlling data access and checking answers against source records."
       ]
     }
   },

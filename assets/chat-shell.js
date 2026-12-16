@@ -509,6 +509,7 @@
       if (has(/تحسن|اثر|improve|impact/)) return say('muzn',tr('تسجّل تقارير خمسة برامج 35 حالة حضور. قياس تحسّن أداء الموظفين يحتاج إلى تقييم مستقل بعد التدريب.','The five programme reports document 35 attendances. Establishing performance improvement would require a follow-up assessment.'));
       return answer('muzn','training');
     }
+    if (!where && has(/التحول الرقمي|تحول رقمي|digital transformation/) && !has(/ذكاء|artificial intelligence|\bai\b|مثال|مشروع|example|project/)) return topic('consulting');
     if (has(/halaqat ?ai|مساعد.{0,10}(?:الحلقات|ذكي)|الذكاء الاصطناعي|artificial intelligence|\bai\b/)) return answer('initiatives',has(/halaqat ?ai|مساعد/) ? 'assistant':'ai');
     if (has(/(?:مبادرات|مشاريع|مشروعات).{0,20}(?:حالي|تطوير|يعمل|جديد)|قيد التطوير|developing|in development|current projects|prototypes?/)) return topic('initiatives');
     if (has(/جدول[هة] الاختبار|اختبارات فصلي|term based exams|exam schedul/) ||

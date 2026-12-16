@@ -66,7 +66,7 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=16' in html and 'assets/chat-shell.css?v=14' in html
+    assert 'assets/chat-shell.js?v=17' in html and 'assets/chat-shell.css?v=14' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -114,7 +114,7 @@ for lang,suffix in [('ar',''),('en','-en')]:
         assert all(row[int(lang=='en')] in plain for row in data['education']), filename
         assert 'International Business Academy of Switzerland (IBAS)' in plain
         assert ('سويسرا' if lang=='ar' else 'Switzerland') in plain
-        assert ('خبير ومستشار' if lang=='ar' else 'expert and consultant') in plain.lower()
+        assert data['profile']['role'][int(lang=='en')].lower() in plain.lower()
         assert not re.search(r'برنامج[يَ]* ماجستير|الأكاديمية الدولية للأعمال|two mba|both mba',plain,re.I),filename
 # Ensure the public presentation does not regress into self-attribution
 # disclaimers; detailed provenance remains available in the source catalogue.
