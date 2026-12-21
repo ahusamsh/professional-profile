@@ -6,7 +6,9 @@ description: Present a formal biography centred on professional expertise and re
 # Professional interview instruction
 Use concise, formal biographical prose in the third person. Lead general answers with expertise, skills and responsibilities. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment. Never invent qualifications, outcomes or independent endorsements.
 
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-21.37
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-21.38
+
+For general questions about experience or achievements, lead with work at the Prophet’s Mosque Quran circles since 2015 and its systems, then mention Muzn. For questions about a specific organisation, answer about that organisation directly.
 
 ## Professional biography
 
@@ -48,13 +50,17 @@ He helped plan and administer the Qari Al Madinah competition and coordinated th
 
 ## Selected achievements
 
+**Prophet’s Mosque examination system** — Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.
+
+**Teacher sign-in and attendance** — Developed teacher sign-in and daily QR attendance for the Prophet’s Mosque Quran circles.
+
+**Circle supervision and follow-up** — Developed tools linking visit reports, supervisors’ notes and teacher responses for the Prophet’s Mosque Quran circles.
+
 **Founding the Examinations Department** — Founded Muzn’s Examinations Department, established its operating procedures and proposed a combined term-based and continuous assessment plan for 1447 AH.
 
 **Founding the Ijazah Department** — Founded Muzn’s Ijazah Department and organised oversight of recitation circles and their staffing needs.
 
 **Muzn Ijazat Platform** — Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates.
-
-**Prophet’s Mosque examination system** — Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.
 
 **Muzn examinations system** — Built a separate system for entering and reviewing marks and publishing results.
 
@@ -123,7 +129,11 @@ He designed transport reports that allow supervisors to analyse attendance by pe
 
 Current development includes HalaqatAI for permission-based retrieval, shared identity and data services, prototypes for Quran circles, competitions and healthcare scheduling, and Darb for language and cultural immersion. His original educational administration, Muzn examination and Qari Al Madinah systems were built without AI.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-21.37
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-21.38
+
+اعرض كل إنجاز عربي بصيغة اسمية مثل «بناء» و«تطوير» و«تأسيس» بدل «بنى» و«طوّر» و«أسّس».
+
+عند سؤال عام عن الخبرة أو الإنجازات، ابدأ بالعمل في حلقات المسجد النبوي منذ 2015 وأبرز أنظمتها، ثم اذكر جمعية مزن. عند السؤال عن جهة بعينها، أجب عنها مباشرة.
 
 ## السيرة المهنية
 
@@ -165,31 +175,35 @@ Current development includes HalaqatAI for permission-based retrieval, shared id
 
 ## إنجازات مختارة
 
-**تأسيس قسم الاختبارات** — أسّس قسم الاختبارات في جمعية مزن ووضع آلية عمله، واقترح الجمع بين الاختبارات الفصلية والمستمرة في خطة 1447هـ.
+**نظام اختبارات المسجد النبوي** — بناء نظام الاختبارات المستخدم منذ 2022، ويجمع الترشيح والاعتماد وحجز المواعيد والدرجات والنتائج والشهادات. لا يزال مستخدمًا.
 
-**تأسيس قسم الإجازات** — أسّس قسم الإجازات في جمعية مزن ونظّم متابعة احتياجات الحلقات والإقراء.
+**دخول المعلم والتحضير** — تطوير تطبيق دخول المعلم والتحضير اليومي برمز QR لحلقات المسجد النبوي.
 
-**منصة إجازات مزن** — طوّر منصة تدير طلبات الالتحاق والمقابلات وإسناد الطلاب، وتتابع تقدّمهم حتى إصدار الإجازة.
+**متابعة الحلقات والإشراف** — تطوير أدوات تجمع تقارير الزيارات وملاحظات الموجّهين وردود المعلّمين في حلقات المسجد النبوي.
 
-**نظام اختبارات المسجد النبوي** — بنى نظام الاختبارات المستخدم منذ 2022، ويجمع الترشيح والاعتماد وحجز المواعيد والدرجات والنتائج والشهادات. لا يزال مستخدمًا.
+**تأسيس قسم الاختبارات** — تأسيس قسم الاختبارات في جمعية مزن ووضع آلية عمله، واقترح الجمع بين الاختبارات الفصلية والمستمرة في خطة 1447هـ.
 
-**نظام اختبارات مزن** — بنى نظامًا مستقلًا لتسجيل الدرجات وتدقيقها وإصدار النتائج.
+**تأسيس قسم الإجازات** — تأسيس قسم الإجازات في جمعية مزن ونظّم متابعة احتياجات الحلقات والإقراء.
 
-**أتمتة مسابقة قارئ المدينة** — بنى منظومة التسجيل والتصفيات والتحكيم واحتساب نتائج الفروع الخمسة.
+**منصة إجازات مزن** — تطوير منصة تدير طلبات الالتحاق والمقابلات وإسناد الطلاب، وتتابع تقدّمهم حتى إصدار الإجازة.
 
-**نظام النقل التعليمي** — بنى تطبيقَي وحدة النقل وتحضير النقل؛ ربط تسجيل الطلاب بالحافلات والتحضير اليومي، وأتاح تقارير حضور الطلاب والمشرفين.
+**نظام اختبارات مزن** — بناء نظامًا مستقلًا لتسجيل الدرجات وتدقيقها وإصدار النتائج.
+
+**أتمتة مسابقة قارئ المدينة** — بناء منظومة التسجيل والتصفيات والتحكيم واحتساب نتائج الفروع الخمسة.
+
+**نظام النقل التعليمي** — بناء تطبيقَي وحدة النقل وتحضير النقل؛ ربط تسجيل الطلاب بالحافلات والتحضير اليومي، وأتاح تقارير حضور الطلاب والمشرفين.
 
 ## أعمال أخرى
 
-**تطبيقات المسجد النبوي** — بنى تطبيقات اختبارات الحلقات المكثفة والاختبارات التجريبية وتطبيق بنك أسئلة القرآن. وطوّر تطبيق دخول المعلم والتحضير برمز QR، وجمع تقارير الزيارات وردود المعلمين، وبنى أدوات لحلقات الزوار والمراجعة وتكافل.
+**تطبيقات المسجد النبوي** — بناء تطبيقات اختبارات الحلقات المكثفة والاختبارات التجريبية وتطبيق بنك أسئلة القرآن. وطوّر تطبيق دخول المعلم والتحضير برمز QR، وجمع تقارير الزيارات وردود المعلمين، وبناء أدوات لحلقات الزوار والمراجعة وتكافل.
 
 **متابعة الحلقات والحصاد** — سلّم ملفًا يربط إدخالات حصاد حلقات المعلمات بأرقام الحلقات لفرق التعليم عن بُعد. وشارك سابقًا في إعداد الحقيبة التدريبية للمعلمين وقدم الدعم والتدريب على نظام وقار.
 
-**التشغيل والتوزيع** — بنى نظام توثيق تسليم وجبات الإفطار ونظامًا يجمع الجرد اليومي والفواتير. وتضم محفظة التصميم أعمالًا لإدارة الكتب والمستودع والتوزيع، والمواعيد والتصاريح؛ لا يُفترض استمرار تشغيل كل تطبيق موثّق.
+**التشغيل والتوزيع** — بناء نظام توثيق تسليم وجبات الإفطار ونظامًا يجمع الجرد اليومي والفواتير. وتضم محفظة التصميم أعمالًا لإدارة الكتب والمستودع والتوزيع، والمواعيد والتصاريح؛ لا يُفترض استمرار تشغيل كل تطبيق موثّق.
 
-**التأسيس والمشاركة** — شارك في تأسيس مدارس العالية المطورة ومجلس إدارتها وطوّر هويتها البصرية. أسّس نادي أصدقاء المكتبة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات، وأدار فريق ملتقى رمضاني في السودان. وقدّم لجمعية الوحيين عملًا استشاريًا في تنظيم الحلقات والتقييم والمتابعة.
+**التأسيس والمشاركة** — شارك في تأسيس مدارس العالية المطورة ومجلس إدارتها وطوّر هويتها البصرية. تأسيس نادي أصدقاء المكتبة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات، وأدار فريق ملتقى رمضاني في السودان. وقدّم لجمعية الوحيين عملًا استشاريًا في تنظيم الحلقات والتقييم والمتابعة.
 
-**الذكاء الاصطناعي ومشاريع قيد التطوير** — طوّر واختبر HalaqatAI لاسترجاع المعلومات من سجلات الحلقات وفق الصلاحيات، دون ادعاء تعميمه. يطوّر مداد للبحث، وعريف مشروعه التجاري الذي يستخدم الذكاء الاصطناعي. وتشمل مبادراته قيد التطوير مسار القرآن ودرب ومواصفات القاعدة المدنية الناطقة.
+**الذكاء الاصطناعي ومشاريع قيد التطوير** — تطوير واختبر HalaqatAI لاسترجاع المعلومات من سجلات الحلقات وفق الصلاحيات، دون ادعاء تعميمه. يطوّر مداد للبحث، وعريف مشروعه التجاري الذي يستخدم الذكاء الاصطناعي. وتشمل مبادراته قيد التطوير مسار القرآن ودرب ومواصفات القاعدة المدنية الناطقة.
 
 ## المؤهلات العلمية
 
