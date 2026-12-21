@@ -94,6 +94,10 @@ for filename in ('details.html','details-en.html'):
     assert 'href="mailto:me@ahusam.me"' in html
     assert html.count('data-provider=')==4
     assert 'id="contact"' in html and 'application/ld+json' in html
+    assert html.count('class="cv-print-qr"') == 3
+    for key, suffix in [('site',''),('chatgpt','g/'),('claude','c/')]:
+        assert f'class="cv-print-qr" href="https://ahusam.me/{suffix}"' in html
+        assert f'assets/cv-qr-{key}.svg' in html
 
 assert all(Path(item).is_file() for item in
            ('scripts/build_chat.py','assets/chat-shell.js','assets/chat-shell.css'))

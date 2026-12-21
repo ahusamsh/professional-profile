@@ -26,17 +26,28 @@ if (['en', 'ar'].includes(requested) && requested !== doc.documentElement.lang) 
     const link = event.target.closest('a[href^="#"]');
     if (link && link.hash && link.hash === location.hash) reveal();
   });
-  doc.querySelectorAll('[data-print]').forEach(button => button.onclick = () => window.print());
   let openedForPrint = [];
-  window.addEventListener('beforeprint', () => {
-    for (const panel of doc.querySelectorAll('#training:not([open])')) {
+  let titleBeforePrint;
+  const preparePrint = () => {
+    if (titleBeforePrint === undefined) titleBeforePrint = doc.title;
+    doc.title = tr('السيرة الذاتية - عبدالرحمن حسام الدين الشيخ','CV - Abdulrahman Husamuddin Al-Sheikh');
+    for (const panel of doc.querySelectorAll('main details:not([open])')) {
+      if (panel.closest('#external-assistants')) continue;
       panel.open = true;
       openedForPrint.push(panel);
     }
+  };
+  window.addEventListener('beforeprint', preparePrint);
+  doc.querySelectorAll('[data-print]').forEach(button => button.onclick = async () => {
+    await doc.fonts?.ready;
+    preparePrint();
+    window.print();
   });
   window.addEventListener('afterprint', () => {
     openedForPrint.forEach(panel => panel.open = false);
     openedForPrint = [];
+    if (titleBeforePrint !== undefined) doc.title = titleBeforePrint;
+    titleBeforePrint = undefined;
   });
   setupInterview();
   setupSearch();
