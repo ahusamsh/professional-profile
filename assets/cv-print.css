@@ -35,5 +35,12 @@
   [data-view="details"] .personal-grid div{padding-top:1mm}
   [data-view="details"] .personal-grid dd{font-size:10pt}
   [data-view="details"] .contact-content a{font-size:10pt;color:var(--identity-ink)!important}
+  /* Shorter inter-block space in Latin layouts, without shrinking type. */
+  html[lang="en"] [data-view="details"] .section{padding:2mm 0}
+  html[lang="en"] [data-view="details"] .career-row{padding:1.4mm 0}
+  html[lang="en"] [data-view="details"] .expertise,
+  html[lang="en"] [data-view="details"] .project,
+  html[lang="en"] [data-view="details"] .qual,
+  html[lang="en"] [data-view="details"] .training{padding:1mm 0}
   #external-assistants,#assistant,.project-filter,[data-view="details"] #contact{display:none!important}
 }
