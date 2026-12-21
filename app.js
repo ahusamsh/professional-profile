@@ -26,26 +26,19 @@ if (['en', 'ar'].includes(requested) && requested !== doc.documentElement.lang) 
     const link = event.target.closest('a[href^="#"]');
     if (link && link.hash && link.hash === location.hash) reveal();
   });
-  let openedForPrint = [];
   let titleBeforePrint;
   const preparePrint = () => {
     if (titleBeforePrint === undefined) titleBeforePrint = doc.title;
-    doc.title = tr('السيرة الذاتية - عبدالرحمن حسام الدين الشيخ','CV - Abdulrahman Husamuddin Al-Sheikh');
-    for (const panel of doc.querySelectorAll('main details:not([open])')) {
-      if (panel.closest('#external-assistants, #record')) continue;
-      panel.open = true;
-      openedForPrint.push(panel);
-    }
+    doc.title = tr('مختصر السيرة الذاتية - عبدالرحمن حسام الدين الشيخ','CV summary - Abdulrahman Husamuddin Al-Sheikh');
   };
   window.addEventListener('beforeprint', preparePrint);
   doc.querySelectorAll('[data-print]').forEach(button => button.onclick = async () => {
     await doc.fonts?.ready;
+    await Promise.all(Array.from(doc.querySelectorAll('.cv-print-qr img'), image => image.decode().catch(() => {})));
     preparePrint();
     window.print();
   });
   window.addEventListener('afterprint', () => {
-    openedForPrint.forEach(panel => panel.open = false);
-    openedForPrint = [];
     if (titleBeforePrint !== undefined) doc.title = titleBeforePrint;
     titleBeforePrint = undefined;
   });

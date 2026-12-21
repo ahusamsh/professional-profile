@@ -314,3 +314,15 @@ signature = Path("assets/identity-signature.png").read_bytes()
 assert signature.startswith(b"\x89PNG\r\n\x1a\n") and b"tRNS" in signature
 assert "identity-ink.svg" not in theme and "filter:none" in theme
 print("The approved header signature ships with real transparency and needs no SVG filter.")
+
+# A two-page print edition is separate from the complete interactive CV.
+for suffix in ('', '-en'):
+    doc = Path('details'+suffix+'.html').read_text(encoding='utf8')
+    assert doc.count('class="cv-print-page"') == 2
+    assert 'assets/cv-print.css?v=2' in doc
+    summary = doc.split('class="cv-print-summary"', 1)[1].split('<div class="wrap">', 1)[0]
+    assert all(text in summary for text in ('2015', '2022', '01 / 02', '02 / 02', 'ahusam.me'))
+    assert summary.count('class="cv-print-qr"') == 3
+style = Path('assets/cv-print.css').read_text(encoding='utf8')
+assert 'break-before:page' in style and '.cv-print-summary{display:none}' in style
+assert '[data-view="details"] main>:not(.cv-print-summary){display:none!important}' in style

@@ -41,6 +41,33 @@ function build(en, detailed) {
     ['claude','https://ahusam.me/c/','Claude','ahusam.me/c/']
   ];
   const printBand = `<aside class="cv-print-links" aria-label="${tr('روابط السيرة','CV links')}">${printLinks.map(([id,url,label,short])=>`<a class="cv-print-qr" href="${url}"><img src="assets/cv-qr-${id}.svg" width="76" height="76" alt=""><span><strong>${escape(label)}</strong><bdi dir="ltr">${short}</bdi></span></a>`).join('')}</aside>`;
+  const printItem = (title,description) => `<div class="cv-print-item"><h3>${escape(title)}</h3><p>${escape(description)}</p></div>`;
+  const printAchievement = i => printItem(K.achievements[i][Number(en)],K.achievements[i][2+Number(en)]);
+  const shortEducation=K.education.slice(0,3).map((row,i)=>{
+    const school=i<2?tr('International Business Academy of Switzerland (IBAS)، سويسرا','International Business Academy of Switzerland (IBAS), Switzerland'):tr('جامعة أم درمان الإسلامية','Omdurman Islamic University');
+    return printItem(row[Number(en)],school+' · '+tr('قيد الدراسة','In progress'));
+  }).join('');
+  const printName = `<div class="cv-print-name"><h2>${name}</h2><p>${escape(fields)}</p></div>`;
+  const printContact = `<div class="cv-print-contact" aria-label="${contactLabel}"><a href="https://ahusam.me/" dir="ltr">ahusam.me</a><a href="mailto:${contactEmail}" dir="ltr">${contactEmail}</a><a href="tel:${publicInfo.phone}" dir="ltr">${publicInfo.phone}</a></div>`;
+  const printSummary = `<div class="cv-print-summary" aria-label="${tr('مختصر السيرة الذاتية','CV summary')}">
+     <section class="cv-print-page">
+       ${printName}${printContact}
+       <h2 class="cv-print-section-title">${tr('حلقات المسجد النبوي','Prophet’s Mosque Quran circles')}</h2>
+       <p class="cv-print-lead">${tr('العمل في حلقات المسجد النبوي منذ 2015.','Has worked with the Prophet’s Mosque Quran circles since 2015.')}</p>
+       ${[0,1,2].map(printAchievement).join('')}
+       <div class="cv-print-end">${printBand}<div class="cv-print-folio"><span>${name}</span><span>01 / 02</span></div></div>
+     </section>
+     <section class="cv-print-page">
+       <div class="cv-print-kicker">${name}</div>
+       <h2 class="cv-print-section-title">${tr('جمعية مزن للإتقان','Muzn Association')}</h2>
+       ${printItem(tr('تأسيس قسمَي الاختبارات والإجازات','Establishment of the Examinations and Ijazah departments'),tr('وضع آلية عمل قسم الاختبارات وتنظيم متابعة احتياجات حلقات الإقراء.','Established procedures for examinations and organised oversight of recitation circles.'))}
+       ${printAchievement(5)}${printAchievement(6)}
+       <h2 class="cv-print-section-title">${tr('أعمال أخرى','Other work')}</h2>
+       ${[7,8].map(printAchievement).join('')}
+       <h2 class="cv-print-section-title">${tr('المؤهلات','Education')}</h2>${shortEducation}
+       <div class="cv-print-end"><div class="cv-print-folio"><a href="https://ahusam.me/" dir="ltr">ahusam.me</a><span>02 / 02</span></div></div>
+     </section>
+   </div>`;
   function hero() {
     return `<div id="top" class="detail-intro">${button(home,tr('العودة إلى المحادثة','Back to conversation'),'ink-link')}<h1>${name}</h1>
       <p class="professional-title">${escape(fields)}</p>
@@ -146,8 +173,8 @@ function build(en, detailed) {
   const nav=[['capabilities','الاختصاصات','Expertise'],['featured','أعمال مختارة','Selected work'],['work','المسؤوليات','Roles'],['credentials','المؤهلات','Education'],['record','السجل','Record'],['assistant','البحث','Search'],['contact','للتواصل','Contact']];
   const title=name+' | '+tr('السيرة المهنية الكاملة','Full professional CV');
   const html=`<!doctype html>
-<html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${escape(heroText)}"><meta name="theme-color" content="#f7f5ef"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","@id":"https://ahusam.me/#person","name":name,"alternateName":"AHUSAM","url":"https://ahusam.me/","jobTitle":fields,"description":heroText,"knowsAbout":en?["Business analysis","Process improvement","Systems development"]:["تحليل الأعمال","تطوير الإجراءات","تطوير الأنظمة"]})}</script><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(heroText)}"><meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:locale" content="${en?'en_GB':'ar_SA'}"><link rel="canonical" href="https://ahusam.me/${file(en,detailed)==='index.html'?'':file(en,detailed)}"><link rel="alternate" hreflang="ar" href="https://ahusam.me/${file(false,detailed)}"><link rel="alternate" hreflang="en" href="https://ahusam.me/${file(true,detailed)}"><link rel="describedby" href="ai/manifest.json" type="application/json"><link rel="stylesheet" href="assets/site.css?v=43"><link rel="stylesheet" href="assets/identity.css?v=2"><link rel="stylesheet" href="assets/cv-print.css?v=1"><script defer src="app.js?v=41"></script></head>
-<body data-view="${detailed?'details':'executive'}"><a class="skip" href="#main">${tr('انتقل إلى المحتوى','Skip to content')}</a><header><div class="nav"><a href="${home}" class="brand detail-brand" aria-label="${name}"><img src="assets/identity-signature.png" width="2096" height="380" alt="${name}"></a><nav aria-label="${tr('التنقل الرئيسي','Main navigation')}">${nav.map(([id,a,b])=>button('#'+id,tr(a,b),'nav-link')).join('')}</nav><a class="lang" hreflang="${tr('en','ar')}" lang="${tr('en','ar')}" href="${file(!en,detailed)}">${tr('English','العربية')}</a></div></header><main id="main" tabindex="-1">${hero()}<div class="cv-print-contact" aria-label="${contactLabel}"><a href="mailto:${contactEmail}" dir="ltr">${contactEmail}</a><a href="tel:${publicInfo.phone}" dir="ltr">${publicInfo.phone}</a></div>${printBand}<div class="wrap">${featured()+expertise()+career()+qualifications()+additional+personalDetails()+contact+search+fold(tr('الاستفسار عبر مساعد خارجي','Ask an external assistant'),interview(),'external-assistants')}</div></main><footer><div><span>${name}</span></div><div>${button(home,tr('العودة إلى المحادثة','Back to conversation'),'ink-link')}${print}</div></footer></body></html>\n`;
+<html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${escape(heroText)}"><meta name="theme-color" content="#f7f5ef"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Person","@id":"https://ahusam.me/#person","name":name,"alternateName":"AHUSAM","url":"https://ahusam.me/","jobTitle":fields,"description":heroText,"knowsAbout":en?["Business analysis","Process improvement","Systems development"]:["تحليل الأعمال","تطوير الإجراءات","تطوير الأنظمة"]})}</script><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(heroText)}"><meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:locale" content="${en?'en_GB':'ar_SA'}"><link rel="canonical" href="https://ahusam.me/${file(en,detailed)==='index.html'?'':file(en,detailed)}"><link rel="alternate" hreflang="ar" href="https://ahusam.me/${file(false,detailed)}"><link rel="alternate" hreflang="en" href="https://ahusam.me/${file(true,detailed)}"><link rel="describedby" href="ai/manifest.json" type="application/json"><link rel="stylesheet" href="assets/site.css?v=43"><link rel="stylesheet" href="assets/identity.css?v=2"><link rel="stylesheet" href="assets/cv-print.css?v=2"><script defer src="app.js?v=42"></script></head>
+<body data-view="${detailed?'details':'executive'}"><a class="skip" href="#main">${tr('انتقل إلى المحتوى','Skip to content')}</a><header><div class="nav"><a href="${home}" class="brand detail-brand" aria-label="${name}"><img src="assets/identity-signature.png" width="2096" height="380" alt="${name}"></a><nav aria-label="${tr('التنقل الرئيسي','Main navigation')}">${nav.map(([id,a,b])=>button('#'+id,tr(a,b),'nav-link')).join('')}</nav><a class="lang" hreflang="${tr('en','ar')}" lang="${tr('en','ar')}" href="${file(!en,detailed)}">${tr('English','العربية')}</a></div></header><main id="main" tabindex="-1">${hero()}${printSummary}<div class="wrap">${featured()+expertise()+career()+qualifications()+additional+personalDetails()+contact+search+fold(tr('الاستفسار عبر مساعد خارجي','Ask an external assistant'),interview(),'external-assistants')}</div></main><footer><div><span>${name}</span></div><div>${button(home,tr('العودة إلى المحادثة','Back to conversation'),'ink-link')}${print}</div></footer></body></html>\n`;
   fs.writeFileSync(file(en,detailed),html);
 }
 for(const [en,detailed] of outputs) build(en,detailed);
