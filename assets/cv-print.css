@@ -33,5 +33,6 @@
   [data-view="details"] .personal-grid div{padding-top:1mm}
   [data-view="details"] .personal-grid dd{font-size:10pt}
   [data-view="details"] .contact-content a{font-size:10pt;color:var(--identity-ink)!important}
+  [data-view="details"] .project[hidden]{display:block!important}
   #external-assistants,#assistant,.project-filter{display:none!important}
 }
