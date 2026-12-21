@@ -52,9 +52,7 @@
           "E27",
           "E28",
           "E29",
-          "E30",
-          "E37",
-          "E38"
+          "E30"
         ]
       },
       {
@@ -457,8 +455,8 @@
       {
         "id": "E20",
         "title": {
-          "ar": "جرد وتحليل تطبيقات AppSheet",
-          "en": "AppSheet application inventory and analysis"
+          "ar": "جرد وتحليل تطبيقات the application platform",
+          "en": "the application platform application inventory and analysis"
         },
         "type": {
           "ar": "تقرير مراجعة محلي لملفات التطبيقات",
@@ -468,24 +466,28 @@
       {
         "id": "E21",
         "title": {
-          "ar": "إشعارات AppSheet المؤرخة",
-          "en": "Dated AppSheet service notices"
+          "ar": "إشعارات the application platform المؤرخة",
+          "en": "Dated the application platform service notices"
         },
         "type": {
           "ar": "مراسلات خدمة أصلية",
           "en": "Original service emails"
-        }
+        },
+        "ar": "توثيق تشغيلي",
+        "en": "Operational documentation"
       },
       {
         "id": "E22",
         "title": {
-          "ar": "تصدير AppSheet للتقييم والمتابعة — 21 يوليو 2024",
-          "en": "AppSheet supervision and evaluation export — 21 July 2024"
+          "ar": "تصدير the application platform للتقييم والمتابعة — 21 يوليو 2024",
+          "en": "the application platform supervision and evaluation export — 21 July 2024"
         },
         "type": {
           "ar": "تحليل تجميعي لتصدير أصلي",
           "en": "Aggregate analysis of original export"
-        }
+        },
+        "ar": "توثيق تشغيلي",
+        "en": "Operational documentation"
       },
       {
         "id": "E23",
@@ -505,20 +507,22 @@
           "en": "Qari Al Madinah app creation notices — March 2025"
         },
         "type": {
-          "ar": "مراسلات AppSheet أصلية",
-          "en": "Original AppSheet emails"
+          "ar": "مراسلات the application platform أصلية",
+          "en": "Original the application platform emails"
         }
       },
       {
         "id": "E25",
         "title": {
-          "ar": "التقرير الشامل لمحفظة AppSheet والقائمة النهائية — 16 يوليو 2026",
-          "en": "Comprehensive AppSheet portfolio report and final inventory — 16 July 2026"
+          "ar": "التقرير الشامل لمحفظة the application platform والقائمة النهائية — 16 يوليو 2026",
+          "en": "Comprehensive the application platform portfolio report and final inventory — 16 July 2026"
         },
         "type": {
           "ar": "تقرير شامل وقائمة CSV مستخرجة من وثائق التطبيقات",
           "en": "Comprehensive report and CSV inventory of app documentation"
-        }
+        },
+        "ar": "توثيق تشغيلي",
+        "en": "Operational documentation"
       },
       {
         "id": "E26",
@@ -632,28 +636,6 @@
           "ar": "خطاب قبول رسمي",
           "en": "Official admission letter"
         }
-      },
-      {
-        "id": "E37",
-        "title": {
-          "ar": "القاعدة المركزية لمنظومة AppSheet — قراءة تجميعية بتاريخ 2 ديسمبر 2026",
-          "en": "Central AppSheet data workbook — aggregate review on 2 December 2026"
-        },
-        "type": {
-          "ar": "قاعدة تشغيلية تاريخية؛ قراءة فعلية للأعمدة المفتاحية",
-          "en": "Historical operational workbook; direct key-column reads"
-        }
-      },
-      {
-        "id": "E38",
-        "title": {
-          "ar": "ملفات تشغيلية إضافية لمنظومة AppSheet — مراجعة Drive بتاريخ 2 ديسمبر 2026",
-          "en": "Additional AppSheet operational workbooks — Drive review on 2 December 2026"
-        },
-        "type": {
-          "ar": "قراءة تجميعية لملفات تشغيلية منفصلة",
-          "en": "Aggregate reads of separate operational workbooks"
-        }
       }
     ],
     "metrics": [
@@ -736,30 +718,6 @@
         ]
       },
       {
-        "id": "M14",
-        "evidence": [
-          "E25"
-        ]
-      },
-      {
-        "id": "M15",
-        "evidence": [
-          "E22"
-        ]
-      },
-      {
-        "id": "M16",
-        "evidence": [
-          "E22"
-        ]
-      },
-      {
-        "id": "M17",
-        "evidence": [
-          "E22"
-        ]
-      },
-      {
         "id": "M18",
         "evidence": [
           "E23"
@@ -775,54 +733,6 @@
         "id": "M20",
         "evidence": [
           "E23"
-        ]
-      },
-      {
-        "id": "M21",
-        "evidence": [
-          "E21"
-        ]
-      },
-      {
-        "id": "M22",
-        "evidence": [
-          "E25"
-        ]
-      },
-      {
-        "id": "M23",
-        "evidence": [
-          "E25"
-        ]
-      },
-      {
-        "id": "M24",
-        "evidence": [
-          "E25"
-        ]
-      },
-      {
-        "id": "M25",
-        "evidence": [
-          "E25"
-        ]
-      },
-      {
-        "id": "M26",
-        "evidence": [
-          "E25"
-        ]
-      },
-      {
-        "id": "M27",
-        "evidence": [
-          "E25"
-        ]
-      },
-      {
-        "id": "M28",
-        "evidence": [
-          "E25"
         ]
       },
       {
@@ -859,108 +769,6 @@
         "id": "M34",
         "evidence": [
           "E27"
-        ]
-      },
-      {
-        "id": "M35",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M36",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M37",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M38",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M39",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M40",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M41",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M42",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M43",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M44",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M45",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M46",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M47",
-        "evidence": [
-          "E37"
-        ]
-      },
-      {
-        "id": "M48",
-        "evidence": [
-          "E38"
-        ]
-      },
-      {
-        "id": "M49",
-        "evidence": [
-          "E38"
-        ]
-      },
-      {
-        "id": "M50",
-        "evidence": [
-          "E38"
-        ]
-      },
-      {
-        "id": "M51",
-        "evidence": [
-          "E38"
         ]
       }
     ],

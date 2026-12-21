@@ -38,7 +38,33 @@ He is a founding member of Al Aliya Schools in Sudan and serves on its board, co
 
 He helped plan and administer the Qari Al Madinah competition and coordinated the work of its secretariat and committees. He developed its management system. He also founded the Friends of the Library Club at the Islamic University of Madinah and helped organise two editions of the Book and Information Fair.
 
-He developed digital workflows for exams, recitation certification and reporting. He is developing HalaqatAI to answer questions from circle records within each user’s access rights, and Midad to connect research sources with multiple AI models. His commercial project Areef also uses AI.
+## Selected achievements
+
+**Founding the Examinations Department** — Founded Muzn’s Examinations Department, established its operating procedures and proposed a combined term-based and continuous assessment plan for 1447 AH.
+
+**Founding the Ijazah Department** — Founded Muzn’s Ijazah Department and organised oversight of recitation circles and their staffing needs.
+
+**Muzn Ijazat Platform** — Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates.
+
+**Prophet’s Mosque examination system** — Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.
+
+**Muzn examinations system** — Built a separate system for entering and reviewing marks and publishing results.
+
+**Qari Al Madinah competition system** — Built the registration, qualifying, judging and scoring system for the competition’s five categories.
+
+**Student transport system** — Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors.
+
+## Other achievements
+
+**Prophet’s Mosque applications** — Built intensive and practice exam apps and a Quran question bank. Developed teacher sign-in and QR attendance, linked visit reports to teacher responses, and built tools for visitor, review and Takaful circles.
+
+**Circle reporting and supervision** — Delivered a reporting file linking women’s circle entries to circle numbers for remote education teams. Previously helped prepare teacher training materials and provided training and support for the Waqar system.
+
+**Operations and distribution** — Built a meal delivery verification system and a system connecting stock counts and invoices. The design portfolio also includes books, warehouse management, distribution, appointments and permissions; a documented design does not establish current operation.
+
+**Founding and participation** — Helped establish Al Aliya Schools, served on its board and developed its visual identity. Founded the Friends of the Library Club, helped organise two editions of the Book and Information Fair and led a Ramadan programme team in Sudan. Advised Al-Wahyain on circle management, assessment and follow-up.
+
+**AI and work in development** — Developed and tested HalaqatAI for authorised access to circle records; no institution-wide rollout is claimed. Midad is a research project in development. Areef is his commercial AI project. Other work in development includes Quran Path, PATH and specifications for an audio Al-Qaida Al-Madaniyah edition.
 
 ## Education
 
@@ -80,7 +106,6 @@ For Muzn’s 1447 AH examination plan, he assessed term-based and continuous tes
 
 Two Muzn examination reports document 915 nominations, 709 attendances and 602 passes. Students may appear in both periods. Departmental counts do not establish causal effects on pass rates or measurable time and cost savings.
 
-At the Prophet’s Mosque he linked examination stages from nomination to certification and organised supervision and visits. The evaluation archive contains 1,046 supervision records from September 2023 to July 2024. The central workbook includes over 439,000 records with student IDs. Individuals may appear more than once.
 
 The Ijazah system covers admission, interviews, assignment to teachers, recitation progress and certification. The Qari Al Madinah system handles registration, qualifying rounds, judging and results. The Ramadan 1446 AH plan covered five categories.
 

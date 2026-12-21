@@ -46,7 +46,33 @@ He is a founding member of Al Aliya Schools in Sudan and serves on its board, co
 
 He helped plan and administer the Qari Al Madinah competition and coordinated the work of its secretariat and committees. He developed its management system. He also founded the Friends of the Library Club at the Islamic University of Madinah and helped organise two editions of the Book and Information Fair.
 
-He developed digital workflows for exams, recitation certification and reporting. He is developing HalaqatAI to answer questions from circle records within each user’s access rights, and Midad to connect research sources with multiple AI models. His commercial project Areef also uses AI.
+## Selected achievements
+
+**Founding the Examinations Department** — Founded Muzn’s Examinations Department, established its operating procedures and proposed a combined term-based and continuous assessment plan for 1447 AH.
+
+**Founding the Ijazah Department** — Founded Muzn’s Ijazah Department and organised oversight of recitation circles and their staffing needs.
+
+**Muzn Ijazat Platform** — Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates.
+
+**Prophet’s Mosque examination system** — Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.
+
+**Muzn examinations system** — Built a separate system for entering and reviewing marks and publishing results.
+
+**Qari Al Madinah competition system** — Built the registration, qualifying, judging and scoring system for the competition’s five categories.
+
+**Student transport system** — Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors.
+
+## Other achievements
+
+**Prophet’s Mosque applications** — Built intensive and practice exam apps and a Quran question bank. Developed teacher sign-in and QR attendance, linked visit reports to teacher responses, and built tools for visitor, review and Takaful circles.
+
+**Circle reporting and supervision** — Delivered a reporting file linking women’s circle entries to circle numbers for remote education teams. Previously helped prepare teacher training materials and provided training and support for the Waqar system.
+
+**Operations and distribution** — Built a meal delivery verification system and a system connecting stock counts and invoices. The design portfolio also includes books, warehouse management, distribution, appointments and permissions; a documented design does not establish current operation.
+
+**Founding and participation** — Helped establish Al Aliya Schools, served on its board and developed its visual identity. Founded the Friends of the Library Club, helped organise two editions of the Book and Information Fair and led a Ramadan programme team in Sudan. Advised Al-Wahyain on circle management, assessment and follow-up.
+
+**AI and work in development** — Developed and tested HalaqatAI for authorised access to circle records; no institution-wide rollout is claimed. Midad is a research project in development. Areef is his commercial AI project. Other work in development includes Quran Path, PATH and specifications for an audio Al-Qaida Al-Madaniyah edition.
 
 ## Education
 
@@ -88,7 +114,6 @@ For Muzn’s 1447 AH examination plan, he assessed term-based and continuous tes
 
 Two Muzn examination reports document 915 nominations, 709 attendances and 602 passes. Students may appear in both periods. Departmental counts do not establish causal effects on pass rates or measurable time and cost savings.
 
-At the Prophet’s Mosque he linked examination stages from nomination to certification and organised supervision and visits. The evaluation archive contains 1,046 supervision records from September 2023 to July 2024. The central workbook includes over 439,000 records with student IDs. Individuals may appear more than once.
 
 The Ijazah system covers admission, interviews, assignment to teachers, recitation progress and certification. The Qari Al Madinah system handles registration, qualifying rounds, judging and results. The Ramadan 1446 AH plan covered five categories.
 
@@ -138,7 +163,33 @@ Current development includes HalaqatAI for permission-based retrieval, shared id
 
 شارك في تخطيط مسابقة قارئ المدينة وتنفيذها وتنسيق أعمال الأمانة العامة واللجان، وتولّى تطوير نظامها الإلكتروني. وأسّس نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات.
 
-طوّر مسارات رقمية للاختبارات والإجازات والتقارير. وفي HalaqatAI يعمل على مساعد يرجع إلى بيانات الحلقات المتاحة لكل مستخدم بحسب صلاحياته. ويطوّر «مداد» لربط البحث بمصادره، ويعمل على «عريف»، مشروعه التجاري الذي يستخدم الذكاء الاصطناعي.
+## إنجازات مختارة
+
+**تأسيس قسم الاختبارات** — أسّس قسم الاختبارات في جمعية مزن ووضع آلية عمله، واقترح الجمع بين الاختبارات الفصلية والمستمرة في خطة 1447هـ.
+
+**تأسيس قسم الإجازات** — أسّس قسم الإجازات في جمعية مزن ونظّم متابعة احتياجات الحلقات والإقراء.
+
+**منصة إجازات مزن** — طوّر منصة تدير طلبات الالتحاق والمقابلات وإسناد الطلاب، وتتابع تقدّمهم حتى إصدار الإجازة.
+
+**نظام اختبارات المسجد النبوي** — بنى نظام الاختبارات المستخدم منذ 2022، ويجمع الترشيح والاعتماد وحجز المواعيد والدرجات والنتائج والشهادات. لا يزال مستخدمًا.
+
+**نظام اختبارات مزن** — بنى نظامًا مستقلًا لتسجيل الدرجات وتدقيقها وإصدار النتائج.
+
+**أتمتة مسابقة قارئ المدينة** — بنى منظومة التسجيل والتصفيات والتحكيم واحتساب نتائج الفروع الخمسة.
+
+**نظام النقل التعليمي** — بنى تطبيقَي وحدة النقل وتحضير النقل؛ ربط تسجيل الطلاب بالحافلات والتحضير اليومي، وأتاح تقارير حضور الطلاب والمشرفين.
+
+## أعمال أخرى
+
+**تطبيقات المسجد النبوي** — بنى تطبيقات اختبارات الحلقات المكثفة والاختبارات التجريبية وتطبيق بنك أسئلة القرآن. وطوّر تطبيق دخول المعلم والتحضير برمز QR، وجمع تقارير الزيارات وردود المعلمين، وبنى أدوات لحلقات الزوار والمراجعة وتكافل.
+
+**متابعة الحلقات والحصاد** — سلّم ملفًا يربط إدخالات حصاد حلقات المعلمات بأرقام الحلقات لفرق التعليم عن بُعد. وشارك سابقًا في إعداد الحقيبة التدريبية للمعلمين وقدم الدعم والتدريب على نظام وقار.
+
+**التشغيل والتوزيع** — بنى نظام توثيق تسليم وجبات الإفطار ونظامًا يجمع الجرد اليومي والفواتير. وتضم محفظة التصميم أعمالًا لإدارة الكتب والمستودع والتوزيع، والمواعيد والتصاريح؛ لا يُفترض استمرار تشغيل كل تطبيق موثّق.
+
+**التأسيس والمشاركة** — شارك في تأسيس مدارس العالية المطورة ومجلس إدارتها وطوّر هويتها البصرية. أسّس نادي أصدقاء المكتبة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات، وأدار فريق ملتقى رمضاني في السودان. وقدّم لجمعية الوحيين عملًا استشاريًا في تنظيم الحلقات والتقييم والمتابعة.
+
+**الذكاء الاصطناعي ومشاريع قيد التطوير** — طوّر واختبر HalaqatAI لاسترجاع المعلومات من سجلات الحلقات وفق الصلاحيات، دون ادعاء تعميمه. يطوّر مداد للبحث، وعريف مشروعه التجاري الذي يستخدم الذكاء الاصطناعي. وتشمل مبادراته قيد التطوير مسار القرآن ودرب ومواصفات القاعدة المدنية الناطقة.
 
 ## المؤهلات العلمية
 
@@ -180,7 +231,6 @@ me@ahusam.me · +966559860271
 
 سجّل تقريران لقسم الاختبارات بمزن 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. تقيس هذه الأعداد حجم عمل القسم في فترتين مع احتمال تكرار الطالب. لا تثبت هذه التقارير أثرًا سببيًا للنظام في نسب النجاح أو وفورات محددة في الوقت والتكلفة.
 
-في حلقات المسجد النبوي ربط مراحل الاختبار من الترشيح إلى الشهادة، ونظّم إجراءات الزيارات والمتابعة. يضمّ أرشيف التقييم والمتابعة 1,046 سجلًا بين سبتمبر 2023 ويوليو 2024، وتضمّ القاعدة المركزية أكثر من 439 ألف سجلّ يحمل معرّف طالب. قد يتكرّر الشخص في أكثر من سجل.
 
 في مزن طوّر نظام الإجازات للالتحاق والمقابلات وإسناد الطالب إلى المجيز ومتابعة الختمة وإصدار الإجازة. وفي قارئ المدينة طوّر نظام التسجيل والتصفيات والتحكيم وفرز النتائج، وشملت خطة رمضان 1446هـ خمسة فروع.
 

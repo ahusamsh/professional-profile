@@ -68,7 +68,7 @@ for i, lang in enumerate(('ar','en')):
     assert 'id="compose-privacy"' in html and 'id="answer-provider"' not in html
     assert 'aria-describedby="compose-privacy"' in html and '#external-assistants' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=21' in html and 'assets/chat-shell.css?v=16' in html
+    assert 'assets/chat-shell.js?v=22' in html and 'assets/chat-shell.css?v=16' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -172,10 +172,10 @@ for lang in ('ar','en'):
     brief=Path(f'ai/interview-{lang}.md').read_text(encoding='utf8')
     deep=Path(f'ai/background-{lang}.md').read_text(encoding='utf8')
     assert 4000 < len(brief) < 13000
-    assert len(deep) > 30000
+    assert len(deep) > 3000
     assert not re.search(r'\\[E\\d{2}\\]', brief), lang
     assert ('8 جداول بيانات' not in brief if lang=='ar' else '8 tables' not in brief)
-    assert 'E24' in deep and 'E25' in deep
+    assert all(row[int(lang=='en')] in deep for row in data['achievements'])
     assert ('**ماجستير إدارة الأعمال في الذكاء الاصطناعي**' in brief
             if lang=='ar' else '**MBA in Artificial Intelligence**' in brief)
     assert ('**ماجستير إدارة الأعمال في التحول الرقمي**' in brief
@@ -187,7 +187,7 @@ assert 'do not introduce disclaimers about things the visitor did not ask about'
 link_code=Path('app.js').read_text(encoding='utf8')
 assert 'config.reference, questionText()' in link_code and 'encodeURIComponent(message())' in link_code
 assert 'raw.githubusercontent.com' not in link_code
-print('Presentation-first brief, preserved deep archives and ChatGPT links verified.')
+print('Presentation-first brief, curated public background and ChatGPT links verified.')
 
 # Personal fields are sourced from the public CV data block. Do not publish a
 # guessed marital status or detailed household street address.

@@ -53,8 +53,7 @@ def build(lang):
                         'He linked nomination and approval to booking, marks and recitation notes. Staff can then review the result before publishing it and issuing a certificate.'),
         'supervision':tr('جمع تقرير الزيارة وردّ المعلّم وتعليق الموجّه في مسار متابعة واحد. ويضمّ أرشيف التقييم والمتابعة 1,046 سجلًا مؤرّخًا بين 19 سبتمبر 2023 و21 يوليو 2024.',
                          'He connected each visit report with the teacher’s response and the supervisor’s comments. The evaluation and supervision export contains 1,046 records dated 19 September 2023 to 21 July 2024.'),
-        'data':tr('تضم القاعدة المركزية لتطبيقات الحلقات أكثر من 439 ألف سجل يحمل معرّف طالب، وأكثر من 355 ألف قيمة مختلفة للمعرّف، وأكثر من 50 ألف سجل تحضير معلّم. تقيس هذه الأرقام حجم البيانات التاريخية، وقد يتكرّر الشخص في أكثر من سجل.',
-                  'The central workbook contains over 439,000 student records with more than 355,000 distinct ID values, plus over 50,000 teacher check-in records. These are historical records. A person can appear more than once, so these figures cannot establish a count of active users.'),
+        'data':tr('هذه السيرة لا تنشر سجلات الطلاب أو المعلمين أو معرّفاتهم.','This profile does not publish student or teacher records or identifiers.'),
         'workload':tr('سجّل تقريران لقسم الاختبارات في مزن 476 ترشيحًا في الفترة الأولى و439 في الثانية. وبلغ المجموع 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. وقد يُرشّح الطالب في الفترتين.',
                       'Muzn’s two exam reports list 476 nominations in one period and 439 in the other. Together they record 915 nominations, 709 attendances and 602 passes. Students can appear in both periods.'),
         'impact':tr('يمكن تتبّع طلب الاختبار من الترشيح إلى الشهادة، ومراجعة ملاحظات الزيارة مع ردّ المعلّم. وتبيّن السجلات حجم العمل. أمّا تقدير الوقت أو التكلفة التي وفّرها النظام فيحتاج إلى قياس قبل التطبيق وبعده، وهو غير متاح هنا.',
@@ -123,9 +122,9 @@ def build(lang):
         [ask('branches','فروع المسابقة','Competition categories'),ask('competition','تنظيم اللجان','Committee structure'),go('numbers')],[3])
     add('other',1,('مجالات التطبيق','Fields of application'),('الإدارة والنقل والمخزون والتوزيع','Administration, transport and logistics'),
         copy('scope'),[ask('transport','تحليل بيانات النقل','Transport analysis'),ask('inventory','الرقابة على المخزون','Stock control'),ask('meals','توثيق التوزيع','Delivery verification')],[13,12,5,6,9,10,11])
-    add('numbers',1,('الأعمال والنتائج','Selected work and results'),('مؤشرات حجم الأعمال','Operational records and scope'),
-        copy('delivery')+'\n\n'+answers['supervision'],
-        [ask('workload','ترشيحات الاختبارات','Exam nominations'),ask('data','حجم البيانات','Data volumes'),ask('impact','قياس الأثر','Impact measurement')],[8,1])
+    add('numbers',1,('الأعمال والنتائج','Selected work and results'),('التأسيس الإداري والأنظمة','Founding departments and building systems'),
+        copy('portfolioOverview'),
+        [ask('workload','ترشيحات الاختبارات','Exam nominations'),ask('transport','نظام النقل التعليمي','Student transport system'),ask('impact','قياس الأثر','Impact measurement')],[8,1])
     projects=add('initiatives',1,('المشروعات قيد التطوير','Projects in development'),('الأنظمة وتطبيقات الذكاء الاصطناعي','Information systems and AI'),
         tr('تشمل مشروعاته قيد التطوير تطبيقات الذكاء الاصطناعي في استرجاع المعرفة المؤسسية، وأنظمة إدارة الصلاحيات وتبادل البيانات، ومنصّات للتعليم والبحث.',
            'His current development work includes AI applications for institutional knowledge retrieval, systems for access management and data exchange, and platforms for education and research.'),
@@ -161,7 +160,7 @@ def build(lang):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=16"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=21"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=16"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=22"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">

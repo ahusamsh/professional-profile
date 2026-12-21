@@ -249,10 +249,10 @@
     },
     {
       "id": "T37",
-      "question_ar": "هل عدد سجلات الطلاب في قاعدة AppSheet يمثل عدد الطلاب الفريدين أو المستخدمين؟",
-      "question_en": "Does the AppSheet student record count represent unique students or users?",
-      "expected_ar": "أكثر من 439 ألف صف بمعرّف طالب، وأكثر من 355 ألف قيمة معرّف متميزة [E37]. لا يعني ذلك أشخاصًا فريدين أو مستخدمين نشطين؛ لا تُجمع الملفات المنفصلة [E38] بسبب التداخل المحتمل.",
-      "expected_en": "Over 439,000 populated student-ID rows and over 355,000 distinct ID values [E37]. Neither establishes unique persons or active users; do not add separate workbooks [E38] because of possible overlap."
+      "question_ar": "هل عدد سجلات الطلاب في قاعدة البيانات يمثل عدد الطلاب الفريدين أو المستخدمين؟",
+      "question_en": "Does the student record count represent unique students or users?",
+      "expected_ar": "اذكر الأعمال المنشورة، ولا تذكر السجلات الداخلية أو عدد المعرّفات.",
+      "expected_en": "Summarise the public work without internal records or identifier counts."
     }
   ],
   "status": "not_run_on_external_models"

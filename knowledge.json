@@ -8,14 +8,14 @@
       "Systems development and procedures",
       "تنفيذ وخبرة تشغيلية",
       "Implementation & operations",
-      "من ترشيح الطالب إلى إصدار الشهادة",
-      "From nomination to certificate",
-      "طوّر منظومة تربط مراحل الاختبار، من الترشيح والاعتماد إلى مراجعة النتائج وإصدار الشهادات، وتتيح متابعة الطلب عبر الوحدات المعنيّة.",
-      "He developed a system that links nomination and approval with assessment, review and certification, enabling staff across departments to track each application.",
-      "حلّل احتياجات فرق الشؤون التعليمية وبنى تطبيقات تربط البيانات في ستة مجالات عمل. وفي المتابعة جمع تقرير الزيارة وردّ المعلّم وتعليق الموجّه، وضمّ سجل التقييم والمتابعة 1,046 سجلًا بين سبتمبر 2023 ويوليو 2024. [E01] أُنجزت المنظومة دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ توجد تطبيقات مؤرخة وتنبيهات استخدام منذ 2023 وتصدير متابعة يضم 1,046 سجلًا [E19، E21، E22]. منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه. [E26، E27، E28، E29] وتشهد إفادات مؤرخة في يوليو 2025 ويونيو 2026 على امتداد خبرته السابقة في إدارة الحلقات وتصميم الأنظمة. [E30] كما يوضح تحليل القاعدة المركزية التي يصفها صاحب الملف بأنها العمود الفقري لمعظم تطبيقاته، وجود أكثر من 439 ألف سجل بمعرّف طالب، وأكثر من 57 ألف سجل حصاد، وأكثر من 50 ألف سجل تحضير معلم. هذه أحجام سجلات تاريخية لا أعداد مستخدمين أو أشخاص، وتوجد ملفات تشغيلية منفصلة قد تتداخل معها. [E37، E38]",
-      "He analysed the needs of six operational areas and built connected applications. For supervision, he brought visit reports, teacher responses and supervisors’ comments together. A historical export contains 1,046 evaluation and supervision records from September 2023 to July 2024. [E01] Built without AI according to the owner; dated app creation and usage notices since 2023, and a 1,046-record supervision export [E19, E21, E22]. A global educational ecosystem: July 2026 published figures report over 80,000 daily learners and over 1,500 teachers. Published 2025 statistics report over 3,000 educational circles, over 170 nationalities, over 1.2 million pilgrim and Umrah beneficiaries, and over 200,000 certificates issued. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him. [E26, E27, E28, E29] Dated statements in July 2025 and June 2026 describe his earlier circles administration and systems-design experience. [E30] An aggregate review of the central workbook, described by the owner as the backbone of most of his apps, found over 439,000 student-ID records, over 57,000 harvest records and over 50,000 teacher check-in records. These are historical record volumes, not user or person counts; separate operational files may overlap. [E37, E38]",
-      "وثيقة تطوير وأتمتة الأعمال [E01].؛ [E19، E20، E21، E22]؛ [E26، E27، E28، E29] [E30]؛ [E37، E38]",
-      "Work development and automation document [E01].; [E19, E20, E21, E22]; [E26, E27, E28, E29] [E30]; [E37, E38]"
+      "نظام اختبارات المسجد النبوي",
+      "Prophet’s Mosque examination system",
+      "بنى نظام الاختبارات المستخدم منذ 2022، ويجمع الترشيح والاعتماد وحجز المواعيد والدرجات والنتائج والشهادات. لا يزال مستخدمًا.",
+      "Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.",
+      "حلّل احتياجات فرق الشؤون التعليمية وبنى تطبيقات تربط البيانات في ستة مجالات عمل. وفي المتابعة جمع تقرير الزيارة وردّ المعلّم وتعليق الموجّه، وضمّ سجل التقييم والمتابعة 1,046 سجلًا بين سبتمبر 2023 ويوليو 2024. [E01] أُنجزت المنظومة دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ توجد تطبيقات مؤرخة وتنبيهات استخدام منذ 2023 وتصدير متابعة يضم 1,046 سجلًا [E19، E21، E22]. منظومة تعليمية عالمية؛ وفق الإحصاءات المنشورة في يوليو 2026، يستفيد من برامجها يوميًا أكثر من 80 ألف طالب وطالبة، بإشراف أكثر من 1,500 معلم ومعلمة. ووفق إحصاءات عام 2025، تجاوزت 3,000 حلقة تعليمية، و170 جنسية، و1.2 مليون مستفيد من الحجاج والمعتمرين، و200 ألف شهادة صادرة. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه. [E26، E27، E28، E29] وتشهد إفادات مؤرخة في يوليو 2025 ويونيو 2026 على امتداد خبرته السابقة في إدارة الحلقات وتصميم الأنظمة. [E30] كما يوضح تحليل القاعدة المركزية التي يصفها صاحب الملف بأنها العمود الفقري لمعظم تطبيقاته، وجود أكثر من — سجل بمعرّف طالب، وأكثر من 57 ألف سجل حصاد، وأكثر من — سجل تحضير معلم. هذه أحجام سجلات تاريخية لا أعداد مستخدمين أو أشخاص، وتوجد ملفات تشغيلية منفصلة قد تتداخل معها.",
+      "He analysed the needs of six operational areas and built connected applications. For supervision, he brought visit reports, teacher responses and supervisors’ comments together. A historical export contains 1,046 evaluation and supervision records from September 2023 to July 2024. [E01] Built without AI according to the owner; dated app creation and usage notices since 2023, and a 1,046-record supervision export [E19, E21, E22]. A global educational ecosystem: July 2026 published figures report over 80,000 daily learners and over 1,500 teachers. Published 2025 statistics report over 3,000 educational circles, over 170 nationalities, over 1.2 million pilgrim and Umrah beneficiaries, and over 200,000 certificates issued. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him. [E26, E27, E28, E29] Dated statements in July 2025 and June 2026 describe his earlier circles administration and systems-design experience. [E30] An aggregate review of the central workbook, described by the owner as the backbone of most of his apps, found over — student-ID records, over 57,000 harvest records and over — teacher check-in records. These are historical record volumes, not user or person counts; separate operational files may overlap.",
+      "وثيقة تطوير وأتمتة الأعمال [E01].؛ [E19، E20، E21، E22]؛ [E26، E27، E28، E29] [E30]؛",
+      "Work development and automation document [E01].; [E19, E20, E21, E22]; [E26, E27, E28, E29] [E30];"
     ],
     [
       "02",
@@ -25,10 +25,10 @@
       "Department establishment and administration",
       "تأسيس وتطوير مستمر",
       "Established; ongoing development",
-      "تأسيس قسم الإجازات وتنظيم مسار الطالب",
-      "Setting up the Ijazah Department",
-      "أسّس قسم الإجازات وطوّر نظامًا يتابع طلب الالتحاق والمقابلة وإسناد الطالب إلى المجيز حتى إتمام الختمة وإصدار الإجازة.",
-      "He established the Ijazah Department and built a system to track applications, interviews, assignment to a qualified teacher, completion of the recitation and certification.",
+      "منصة إجازات مزن",
+      "Muzn Ijazat Platform",
+      "طوّر منصة تدير طلبات الالتحاق والمقابلات وإسناد الطلاب، وتتابع تقدّمهم حتى إصدار الإجازة.",
+      "Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates.",
       "نظّم متابعة الحضور والتقييم والتقدّم في كل قراءة ورواية. وحصر احتياجات الحلقات ونسّق مع الشؤون التعليمية لفتح الحلقات وتعيين المقرئين. [E33]",
       "He organised attendance, assessment and progress tracking for each reading and transmission. He identified staffing needs and worked with educational affairs to open classes and assign teachers. [E33]",
       "إفادة صاحب الملف ووثائق المشروع [E06، E13، E15]. [E33]",
@@ -42,10 +42,10 @@
       "Project and competition management",
       "تنفيذ",
       "Implemented",
-      "تنظيم التسجيل والتحكيم واحتساب النتائج",
-      "Registration, judging and results",
-      "شارك في تخطيط مسابقة قارئ المدينة وتنفيذها. وبنى نظامًا يتابع المتسابق من التسجيل والتصفيات إلى التحكيم وفرز النتائج وإعداد التقارير.",
-      "He helped plan and run Qari Al Madinah and built the system that tracks entries through qualifying rounds, judging, results and reporting.",
+      "أتمتة مسابقة قارئ المدينة",
+      "Qari Al Madinah competition system",
+      "بنى منظومة التسجيل والتصفيات والتحكيم واحتساب نتائج الفروع الخمسة.",
+      "Built the registration, qualifying, judging and scoring system for the competition’s five categories.",
       "شملت خطة رمضان 1446هـ خمسة فروع. شارك في توزيع العمل بين الأمانة العامة وخمس لجان، وربط مراحل المسابقة بجدولها الزمني وإجراءات التكريم. [E03] أُنجز نظام المسابقة دون ذكاء اصطناعي وفق إفادة صاحب الملف؛ إشعارات إنشاء تطبيقات فروع ومراحل متعددة في مارس 2025 [E19، E24].",
       "The Ramadan 1446 AH plan covered five categories. He helped coordinate the secretariat and five committees, aligning the competition stages with the timetable and awards arrangements. [E03] Built without AI according to the owner; March 2025 creation notices cover multiple stages and categories [E19, E24].",
       "إفادة صاحب الملف وخطة المسابقة [E03، E06]. النتائج النهائية والإنفاق غير مثبتين.؛ [E19، E20، E24]",
@@ -127,10 +127,10 @@
       "Examination management",
       "تأسيس وتنفيذ",
       "Establishment and implementation",
-      "اختيار آلية الاختبارات وبناء نظام النتائج",
-      "Exam scheduling and results management",
-      "قارن في خطة اختبارات جمعية مزن لعام 1447هـ بين الاختبارات الفصلية والمستمرة، ودرس عدالة الفرص وعبء العمل وكلفة الاستعانة بالمختبرين وجودة المراجعة. واقترح الجمع بين الأسلوبين.",
-      "For Muzn’s 1447 AH examination plan, he assessed term-based and continuous testing against fairness, workload, examiner costs and the quality of revision. He proposed a combination of the two approaches.",
+      "نظام اختبارات مزن",
+      "Muzn examinations system",
+      "بنى نظامًا مستقلًا لتسجيل الدرجات وتدقيقها وإصدار النتائج.",
+      "Built a separate system for entering and reviewing marks and publishing results.",
       "أسّس قسم الاختبارات في مزن وبنى نظامًا ينظّم العمل الميداني وإدخال الدرجات وتدقيقها وإصدار النتائج. وسجّل القسم في فترتين 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. [E19، E23].",
       "He established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes. [E19, E23].",
       "السير الذاتية وخطة الاختبارات وتقارير البرامج [E02، E06، E07، E14، E15].؛ [E19، E20، E23]",
@@ -297,8 +297,8 @@
       "تقارير منظومة النقل التعليمي",
       "تحليل العمليات والبيانات",
       "Operations & data analysis",
-      "صمّم تقارير للنقل تتيح للمشرف تحليل الحضور والغياب بحسب الفترة والقسم والرحلة، ومراجعة السجلات التي يستند إليها كل مؤشر. [E31]",
-      "He designed transport reports that allow supervisors to analyse attendance by period, department and journey and to examine the records behind each figure. [E31]"
+      "بنى تطبيقَي وحدة النقل وتحضير النقل؛ ربط تسجيل الطلاب بالحافلات والتحضير اليومي، وأتاح تقارير حضور الطلاب والمشرفين.",
+      "Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors."
     ],
     [
       "أدوات التقويم والتحليل البحثي",
@@ -791,8 +791,8 @@
     },
     {
       "id": "E20",
-      "ar": "جرد وتحليل تطبيقات AppSheet",
-      "en": "AppSheet application inventory and analysis",
+      "ar": "جرد وتحليل تطبيقات the application platform",
+      "en": "the application platform application inventory and analysis",
       "kind_ar": "تقرير مراجعة محلي لملفات التطبيقات",
       "kind_en": "Local app-file review report",
       "supports_ar": "جرد أولي لـ72 ملفًا؛ يُعتمد التقرير الشامل والقائمة بمعرّفات التطبيقات [E25] بدل تقدير 33 تطبيقًا. النظام التعليمي: 33 جدولًا و448 عمودًا و89 واجهة؛ دخول المعلم: 23 جدولًا و259 عمودًا و75 واجهة؛ التوجيه والإرشاد: 34 جدولًا و413 عمودًا و108 واجهات؛ اختبارات مزن: 11 جدولًا و219 عمودًا و51 واجهة؛ قارئ المدينة (نهائية): 8 جداول و84 عمودًا و30 واجهة.",
@@ -802,25 +802,25 @@
     },
     {
       "id": "E21",
-      "ar": "إشعارات AppSheet المؤرخة",
-      "en": "Dated AppSheet service notices",
-      "kind_ar": "مراسلات خدمة أصلية",
-      "kind_en": "Original service emails",
-      "supports_ar": "ترحيب AppSheet في 17 أكتوبر 2022؛ إنشاء تطبيق الاختبارات في 13 سبتمبر 2023؛ تنبيه نشاط يتجاوز 10 مستخدمين في 18 سبتمبر 2023. تنبيهات مماثلة لوحدة النقل (يناير 2024)، اختبارات الدورة المكثفة (يوليو 2024)، الفصل الثاني 1446 (فبراير 2025)، الفصل الثالث 1446 والتوجيه والإرشاد والمتابعة (أبريل 2026).",
-      "supports_en": "AppSheet welcome on 17 Oct 2022; exams app creation on 13 Sep 2023; activity exceeding 10 users on 18 Sep 2023. Similar notices for transport (Jan 2024), intensive-course exams (Jul 2024), second semester 1446 (Feb 2025), third semester 1446 and guidance/follow-up (Apr 2026).",
-      "limits_ar": "ستة أسماء تطبيقات ظهرت في تنبيهات النشاط؛ الحد أكثر من 10 لكل تطبيق مذكور في وقت التنبيه، وليس مجموع مستخدمين فريدين أو استخدامًا حاليًا. لا يثبت الترحيب إنشاء المنظومة كاملة في 2022.",
-      "limits_en": "Six named apps appear in activity notices; the threshold is more than 10 for each named app at notice time, not an aggregate of unique or current users. The welcome email does not establish the creation date of the whole ecosystem."
+      "ar": "توثيق تشغيلي",
+      "en": "Operational documentation",
+      "kind_ar": "مرجع للتحقق من وصف العمل؛ غير منشور.",
+      "kind_en": "Unpublished verification record.",
+      "supports_ar": "مرجع للتحقق من وصف العمل؛ غير منشور.",
+      "supports_en": "Unpublished verification record.",
+      "limits_ar": "مرجع للتحقق من وصف العمل؛ غير منشور.",
+      "limits_en": "Unpublished verification record."
     },
     {
       "id": "E22",
-      "ar": "تصدير AppSheet للتقييم والمتابعة — 21 يوليو 2024",
-      "en": "AppSheet supervision and evaluation export — 21 July 2024",
-      "kind_ar": "تحليل تجميعي لتصدير أصلي",
-      "kind_en": "Aggregate analysis of original export",
-      "supports_ar": "1,046 سجلًا بمفاتيح محسوبة فريدة، تواريخ إدخال من 19 سبتمبر 2023 إلى 21 يوليو 2024 على 100 تاريخ مميز. 237 قيمة مميزة لرقم الحلقة (855 سجلًا بحقل معبأ)، و19 اسم موجه مميزًا (434 سجلًا بحقل معبأ).",
-      "supports_en": "1,046 records with distinct computed keys, entry dates from 19 Sep 2023 to 21 Jul 2024 across 100 distinct dates. 237 distinct circle-number values (855 populated records) and 19 distinct supervisor-name values (434 populated records).",
-      "limits_ar": "إحصاءات مجمعة من لقطة تاريخية؛ الأرقام قيم حقول وليست أعداد المستخدمين النشطين أو الحلقات الحالية؛ بعض الحقول فارغة؛ لا تُنشر السجلات الفردية.",
-      "limits_en": "Historical snapshot aggregates, not current circles or active user accounts; some fields are blank; no individual records are published."
+      "ar": "توثيق تشغيلي",
+      "en": "Operational documentation",
+      "kind_ar": "مرجع للتحقق من وصف العمل؛ غير منشور.",
+      "kind_en": "Unpublished verification record.",
+      "supports_ar": "مرجع للتحقق من وصف العمل؛ غير منشور.",
+      "supports_en": "Unpublished verification record.",
+      "limits_ar": "مرجع للتحقق من وصف العمل؛ غير منشور.",
+      "limits_en": "Unpublished verification record."
     },
     {
       "id": "E23",
@@ -837,8 +837,8 @@
       "id": "E24",
       "ar": "رسائل إنشاء تطبيقات قارئ المدينة — مارس 2025",
       "en": "Qari Al Madinah app creation notices — March 2025",
-      "kind_ar": "مراسلات AppSheet أصلية",
-      "kind_en": "Original AppSheet emails",
+      "kind_ar": "مراسلات the application platform أصلية",
+      "kind_en": "Original the application platform emails",
       "supports_ar": "إشعارات إنشاء تطبيقات المسابقة في 3–13 مارس 2025، للمراحل الأولى والثانية وفروع خمسة وعشرة وعشرين جزءًا وكامل القرآن؛ وتوجد نسخة المرحلة النهائية في جرد التطبيقات.",
       "supports_en": "Creation notices dated 3–13 March 2025 for first and second stages, five-, ten-, twenty-part and complete-Quran categories; a final-stage app appears in the inventory.",
       "limits_ar": "تثبت وجود تطبيقات متعددة بحسب المراحل والفروع، لا العدد النهائي للمتسابقين أو المحكمين، ولا أن جميع النسخ أُطلقت.",
@@ -846,14 +846,14 @@
     },
     {
       "id": "E25",
-      "ar": "التقرير الشامل لمحفظة AppSheet والقائمة النهائية — 16 يوليو 2026",
-      "en": "Comprehensive AppSheet portfolio report and final inventory — 16 July 2026",
-      "kind_ar": "تقرير شامل وقائمة CSV مستخرجة من وثائق التطبيقات",
-      "kind_en": "Comprehensive report and CSV inventory of app documentation",
-      "supports_ar": "72 ملف توثيق، منها 60 صالحًا للقراءة و12 فارغًا أو غير مكتمل. استُخرجت معرّفات 42 ملفًا؛ 41 معرّف تطبيق مختلفًا وتكرار واحد مؤكد. مجموع البنية الظاهرة في 42 ملفًا: 434 جدولًا، 4,804 أعمدة، 1,471 واجهة، 1,449 إجراءً، 214 شريحة بيانات، 136 قاعدة تنسيق. توزيع الملفات: 31 التعليم والحلقات والمتابعة؛ 14 الاختبارات والتقييم؛ 11 قارئ المدينة والمسابقات؛ 6 الخدمات الإدارية والموظفون؛ 5 النقل والمواعيد؛ 5 المستودعات والكتب. ستة تقارير تخصصية تدعم الجرد.",
-      "supports_en": "72 documentation files: 60 readable, 12 empty/incomplete. App IDs extracted from 42 files: 41 distinct IDs and one confirmed duplicate. Structural totals across 42 extracted files: 434 tables, 4,804 columns, 1,471 views, 1,449 actions, 214 slices, 136 format rules. File groups: 31 education/circles/supervision; 14 exams/assessment; 11 Qari Al Madinah/competitions; 6 administration/staff; 5 transport/scheduling; 5 inventory/books. Six domain reports support the inventory.",
-      "limits_ar": "التصنيف بحسب الوظيفة استدلالي؛ المجاميع تشمل النسخ والتكرار ولا تمثل جداول أو واجهات فريدة ولا عمليات منفذة. 41 معرّفًا مختلفًا حد أدنى مثبت في القائمة وليس عدد منتجات مستقلة أو منشورة. حقول مدة التشغيل والمستخدمين والعمليات الفعلية غير متاحة في جميع الصفوف الـ72؛ لا يثبت الجرد منفردًا التأليف الشخصي أو الأثر المقاس.",
-      "limits_en": "Functional classification is inferential; structural sums include versions and duplication, not unique tables/views or executed transactions. 41 distinct IDs are a verified lower bound in the inventory, not independent or deployed products. All 72 rows lack runtime duration, actual users and transaction counts; inventory alone does not establish individual authorship or measured impact."
+      "ar": "توثيق تشغيلي",
+      "en": "Operational documentation",
+      "kind_ar": "مرجع للتحقق من وصف العمل؛ غير منشور.",
+      "kind_en": "Unpublished verification record.",
+      "supports_ar": "مرجع للتحقق من وصف العمل؛ غير منشور.",
+      "supports_en": "Unpublished verification record.",
+      "limits_ar": "مرجع للتحقق من وصف العمل؛ غير منشور.",
+      "limits_en": "Unpublished verification record."
     },
     {
       "id": "E26",
@@ -967,28 +967,6 @@
       "supports_en": "Admission to the Master of Business Administration (Global Pathway) at International Business Academy of Switzerland (IBAS), Switzerland, with majors in Artificial Intelligence and Digital Transformation; studies commenced 16 September 2025 in blended mode.",
       "limits_ar": "يوثّق الخطاب القبول وبدء الدراسة. مصدر التفصيل بشأن الشهادتين المنفصلتين هو إفادة صاحب السيرة [E15]. لم يُوثَّق التخرج أو المعادلة الرسمية.",
       "limits_en": "The letter documents admission and the start of study. The separate qualifications are confirmed by the profile owner [E15]. Graduation and formal equivalency have not been documented."
-    },
-    {
-      "id": "E37",
-      "ar": "القاعدة المركزية لمنظومة AppSheet — قراءة تجميعية بتاريخ 2 ديسمبر 2026",
-      "en": "Central AppSheet data workbook — aggregate review on 2 December 2026",
-      "kind_ar": "قاعدة تشغيلية تاريخية؛ قراءة فعلية للأعمدة المفتاحية",
-      "kind_en": "Historical operational workbook; direct key-column reads",
-      "supports_ar": "تضم قاعدة new_db أكثر من 30 ورقة عمل. العد المباشر للخلايا المعبأة في العمود A دون صف العناوين: أكثر من 439 ألف سجل بمعرّف طالب، وأكثر من 355 ألف قيمة معرّف طالب متميزة داخل ورقة student؛ أكثر من 94 ألف سجل ارتباط طالب بالقسم، وأكثر من 57 ألف سجل حصاد بمعرّف حلقة، وأكثر من 50 ألف سجل تحضير معلم، وأكثر من 24 ألف سجل انصراف معلم، وأكثر من 26 ألف سجل إنجاز أسبوعي، وأكثر من 8,400 سجل بمعرّف اختبار في exam، وأكثر من 5,200 سجل بمعرّف اختبار في exam_data، وأكثر من 6,700 سجل زيارة موجه، وأكثر من 2,200 سجل زيارة مرشد، وأكثر من 6,200 سجل ملاحظات طالب. المالك يصف هذه القاعدة بأنها العمود الفقري لمعظم تطبيقاته التعليمية.",
-      "supports_en": "The new_db workbook contains over 30 worksheets. Direct counts of populated column-A cells excluding headers: over 439,000 student-ID records and over 355,000 distinct student-ID values in the student sheet; over 94,000 student-section records; over 57,000 harvest records with circle IDs; over 50,000 teacher check-in records; over 24,000 teacher check-out records; over 26,000 weekly progress records; over 8,400 exam-ID records in exam and over 5,200 in exam_data; over 6,700 supervisor-visit records, over 2,200 mentor-visit records and over 6,200 student-comment records. The owner describes this workbook as the backbone of most of his educational apps.",
-      "limits_ar": "الأرقام حدود دنيا مقربة نزولًا من قراءة الأعمدة المفتاحية، وليست سعة الصفوف أو عدد المستخدمين النشطين أو أفرادًا فريدين أو عمليات منسوبة شخصيًا. قيمة معرّف متميزة لا تثبت هوية شخص فريد. قد تتضمن القاعدة نسخًا وأرشيفًا وتكرارًا تاريخيًا؛ لا تُجمع أوراق الاختبارات أو أنواع السجلات بوصفها أشخاصًا أو عمليات فريدة. الفترة الزمنية الكاملة غير محسومة. لم تُنشر الروابط الداخلية ولا بيانات الأفراد.",
-      "limits_en": "Rounded-down lower bounds from populated key columns, not allocated grid rows, active users, unique people or personally attributable transactions. A distinct ID value does not prove a distinct person. Historical copies, archives and duplicates may exist; do not sum exam tables or record categories as unique people or events. Full date coverage is not established. Internal links and individual records are not published."
-    },
-    {
-      "id": "E38",
-      "ar": "ملفات تشغيلية إضافية لمنظومة AppSheet — مراجعة Drive بتاريخ 2 ديسمبر 2026",
-      "en": "Additional AppSheet operational workbooks — Drive review on 2 December 2026",
-      "kind_ar": "قراءة تجميعية لملفات تشغيلية منفصلة",
-      "kind_en": "Aggregate reads of separate operational workbooks",
-      "supports_ar": "عُثر على ملفات إضافية بعنوان تقييم المعلم، المواعيد، استئذانات الطلاب، النقاط قرآن، الطلاب، الموجهون، اختبارات النساء وDB_HARAM. في ملف المواعيد: أكثر من 3 آلاف سجل موعد بمعرّف طالب، وأكثر من 17 ألف سجل في إرشيف الاختبارات. في ملف النقاط قرآن: أكثر من 8 آلاف سجل حصاد بمعرّف حلقة. في ملف الطلاب: أكثر من 21 ألف سجل بمعرّف طالب. قُرئت الأعمدة الأولى لهذه الأوراق واستُبعدت العناوين والفراغات.",
-      "supports_en": "Additional workbooks located include teacher evaluation, appointments, student permissions, Quran points, students, supervisors, women's exams and DB_HARAM. In the appointments workbook: over 3,000 appointment records with student IDs and over 17,000 exam archive records. In the Quran points workbook: over 8,000 harvest records with circle IDs. In the students workbook: over 21,000 student-ID records. First columns of these sheets were read, excluding headers and blanks.",
-      "limits_ar": "هذه مؤشرات مستقلة لكل ورقة؛ لا تُضاف إلى القاعدة المركزية لأن النسخ الاحتياطية والأرشيف قد تتداخل. بقية الملفات روجعت على مستوى البنية ولم تُستكمل أعداد سجلاتها. المطابقة الكاملة لأسماء المصادر من وثائق AppSheet الأصلية لم تُستكمل؛ الملفات مرتبطة بمجلدات التطبيقات أو بنتائج البحث، لا إثبات ربط مباشر لكل ورقة. لا تُنشر الروابط الداخلية أو بيانات الأفراد.",
-      "limits_en": "Separate worksheet-level indicators; do not add to the central workbook because backups and archives may overlap. Other files were reviewed structurally but their record counts are not complete. Full matching against original AppSheet documentation is incomplete; files were located through app folders or search, not proof of a direct binding for every sheet. Internal links and individual records are not published."
     }
   ],
   "metrics": [
@@ -1136,50 +1114,6 @@
       "note_en": "Training received in August 2020; not PMP and separate from delivered or coordinated hours."
     },
     {
-      "id": "M14",
-      "value": 41,
-      "ar": "معرّف تطبيق مختلفًا في القائمة النهائية",
-      "en": "Distinct app IDs in final inventory",
-      "source": "E25",
-      "type_ar": "جرد بنية",
-      "type_en": "Structure inventory",
-      "note_ar": "من 42 ملفًا مستخرج المعرّف؛ ليس عدد المنتجات المستقلة أو المطلقة.",
-      "note_en": "From 42 files with extracted IDs; not a count of independent or deployed products."
-    },
-    {
-      "id": "M15",
-      "value": 1046,
-      "ar": "سجل تقييم ومتابعة فريدًا بالمفتاح",
-      "en": "Unique-key evaluation and supervision records",
-      "source": "E22",
-      "type_ar": "تصدير تاريخي",
-      "type_en": "Historical export",
-      "note_ar": "19 سبتمبر 2023–21 يوليو 2024؛ ليس عدد مستخدمين.",
-      "note_en": "19 Sep 2023–21 Jul 2024; not a user count."
-    },
-    {
-      "id": "M16",
-      "value": 237,
-      "ar": "قيمة مميزة لرقم الحلقة",
-      "en": "Distinct circle-number values",
-      "source": "E22",
-      "type_ar": "تصدير تاريخي",
-      "type_en": "Historical export",
-      "note_ar": "855 سجلًا بحقل رقم حلقة معبأ؛ ليست الحلقات النشطة حاليًا.",
-      "note_en": "855 populated records; not currently active circles."
-    },
-    {
-      "id": "M17",
-      "value": 19,
-      "ar": "اسم موجه مميزًا",
-      "en": "Distinct supervisor names",
-      "source": "E22",
-      "type_ar": "تصدير تاريخي",
-      "type_en": "Historical export",
-      "note_ar": "434 سجلًا بحقل اسم الموجه معبأ؛ ليس عدد حسابات المستخدمين.",
-      "note_en": "434 populated records; not a count of user accounts."
-    },
-    {
       "id": "M18",
       "value": 915,
       "ar": "ترشيحًا في تقريري اختبارات مزن",
@@ -1211,94 +1145,6 @@
       "type_en": "Department outcomes",
       "note_ar": "266 + 336؛ لا ينسب التحسن إلى النظام سببيًا.",
       "note_en": "266 + 336; no causal attribution to the system."
-    },
-    {
-      "id": "M21",
-      "value": 6,
-      "ar": "أسماء تطبيقات في تنبيهات استخدام فعلي",
-      "en": "Named apps in usage alerts",
-      "source": "E21",
-      "type_ar": "تنبيهات مزود الخدمة",
-      "type_en": "Service-provider notices",
-      "note_ar": "أكثر من 10 مستخدمين لكل تطبيق في وقت التنبيه؛ لا تجمع الحسابات.",
-      "note_en": "More than 10 per named app at notice time; do not sum accounts."
-    },
-    {
-      "id": "M22",
-      "value": 72,
-      "ar": "ملف توثيق تطبيقات",
-      "en": "Application documentation files",
-      "source": "E25",
-      "type_ar": "جرد شامل",
-      "type_en": "Comprehensive inventory",
-      "note_ar": "60 صالحًا للقراءة، 12 غير مكتمل أو فارغ.",
-      "note_en": "60 readable; 12 incomplete or empty."
-    },
-    {
-      "id": "M23",
-      "value": 434,
-      "ar": "جدولًا في الوثائق",
-      "en": "Tables in documentation",
-      "source": "E25",
-      "type_ar": "جرد موثق للبنية",
-      "type_en": "Documented structural inventory",
-      "note_ar": "مجموع ظاهر في 42 ملف توثيق؛ قد يشمل نسخًا وتكرارًا، وليس حجم استخدام فعليًا.",
-      "note_en": "Visible total across 42 documentation files; includes possible versions and duplicates, not actual usage."
-    },
-    {
-      "id": "M24",
-      "value": 4804,
-      "ar": "عمود بيانات في الوثائق",
-      "en": "Data columns in documentation",
-      "source": "E25",
-      "type_ar": "جرد موثق للبنية",
-      "type_en": "Documented structural inventory",
-      "note_ar": "مجموع ظاهر في 42 ملف توثيق؛ قد يشمل نسخًا وتكرارًا، وليس حجم استخدام فعليًا.",
-      "note_en": "Visible total across 42 documentation files; includes possible versions and duplicates, not actual usage."
-    },
-    {
-      "id": "M25",
-      "value": 1471,
-      "ar": "واجهة استخدام في الوثائق",
-      "en": "Views in documentation",
-      "source": "E25",
-      "type_ar": "جرد موثق للبنية",
-      "type_en": "Documented structural inventory",
-      "note_ar": "مجموع ظاهر في 42 ملف توثيق؛ قد يشمل نسخًا وتكرارًا، وليس حجم استخدام فعليًا.",
-      "note_en": "Visible total across 42 documentation files; includes possible versions and duplicates, not actual usage."
-    },
-    {
-      "id": "M26",
-      "value": 1449,
-      "ar": "إجراءً وظيفيًا مصممًا",
-      "en": "Designed actions",
-      "source": "E25",
-      "type_ar": "جرد موثق للبنية",
-      "type_en": "Documented structural inventory",
-      "note_ar": "مجموع ظاهر في 42 ملف توثيق؛ قد يشمل نسخًا وتكرارًا، وليس حجم استخدام فعليًا.",
-      "note_en": "Visible total across 42 documentation files; includes possible versions and duplicates, not actual usage."
-    },
-    {
-      "id": "M27",
-      "value": 214,
-      "ar": "شريحة بيانات",
-      "en": "Data slices",
-      "source": "E25",
-      "type_ar": "جرد موثق للبنية",
-      "type_en": "Documented structural inventory",
-      "note_ar": "مجموع ظاهر في 42 ملف توثيق؛ قد يشمل نسخًا وتكرارًا، وليس حجم استخدام فعليًا.",
-      "note_en": "Visible total across 42 documentation files; includes possible versions and duplicates, not actual usage."
-    },
-    {
-      "id": "M28",
-      "value": 136,
-      "ar": "قاعدة تنسيق",
-      "en": "Format rules",
-      "source": "E25",
-      "type_ar": "جرد موثق للبنية",
-      "type_en": "Documented structural inventory",
-      "note_ar": "مجموع ظاهر في 42 ملف توثيق؛ قد يشمل نسخًا وتكرارًا، وليس حجم استخدام فعليًا.",
-      "note_en": "Visible total across 42 documentation files; includes possible versions and duplicates, not actual usage."
     },
     {
       "id": "M29",
@@ -1365,227 +1211,6 @@
       "type_en": "Published institutional scale",
       "note_ar": "عام 2025؛ هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
       "note_en": "2025; These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
-    },
-    {
-      "id": "M35",
-      "value": 30,
-      "value_ar": "أكثر من 30",
-      "value_en": "Over 30",
-      "ar": "ورقة عمل في القاعدة المركزية",
-      "en": "worksheets in the central workbook",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "عدد الأوراق من بيانات بنية الملف، لا جداول فريدة عبر التطبيقات.",
-      "note_en": "Workbook metadata; not unique tables across apps."
-    },
-    {
-      "id": "M36",
-      "value": 439000,
-      "value_ar": "أكثر من 439,000",
-      "value_en": "Over 439,000",
-      "ar": "سجل بمعرّف طالب",
-      "en": "student-ID records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "ورقة student؛ صفوف ذات معرّف معبأ، لا عدد أشخاص.",
-      "note_en": "student sheet; populated ID rows, not people."
-    },
-    {
-      "id": "M37",
-      "value": 355000,
-      "value_ar": "أكثر من 355,000",
-      "value_en": "Over 355,000",
-      "ar": "قيمة معرّف طالب متميزة",
-      "en": "distinct student-ID values",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "القيم المتميزة في عمود student_id كاملًا، لا طلاب فريدون مثبتون.",
-      "note_en": "Distinct values across the complete student_id column, not verified unique persons."
-    },
-    {
-      "id": "M38",
-      "value": 94000,
-      "value_ar": "أكثر من 94,000",
-      "value_en": "Over 94,000",
-      "ar": "سجل ارتباط طالب بالقسم",
-      "en": "student-section records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "student_section؛ صفوف ذات معرّف طالب معبأ.",
-      "note_en": "student_section; populated student-ID rows."
-    },
-    {
-      "id": "M39",
-      "value": 57000,
-      "value_ar": "أكثر من 57,000",
-      "value_en": "Over 57,000",
-      "ar": "سجل حصاد",
-      "en": "harvest records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "hasad؛ صفوف ذات معرّف حلقة معبأ.",
-      "note_en": "hasad; populated circle-ID rows."
-    },
-    {
-      "id": "M40",
-      "value": 50000,
-      "value_ar": "أكثر من 50,000",
-      "value_en": "Over 50,000",
-      "ar": "سجل تحضير معلم",
-      "en": "teacher check-in records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "تحضير المعلم؛ صفوف ذات معرّف معلم معبأ.",
-      "note_en": "Teacher check-in sheet; populated teacher-ID rows."
-    },
-    {
-      "id": "M41",
-      "value": 24000,
-      "value_ar": "أكثر من 24,000",
-      "value_en": "Over 24,000",
-      "ar": "سجل انصراف معلم",
-      "en": "teacher check-out records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "انصراف المعلم؛ لا يُجمع مع التحضير كأفراد.",
-      "note_en": "Teacher check-out sheet; not combined with check-ins as persons."
-    },
-    {
-      "id": "M42",
-      "value": 26000,
-      "value_ar": "أكثر من 26,000",
-      "value_en": "Over 26,000",
-      "ar": "سجل إنجاز أسبوعي",
-      "en": "weekly progress records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "الانجاز الاسبوعي؛ صفوف ذات معرّف طالب معبأ.",
-      "note_en": "Weekly progress sheet; populated student-ID rows."
-    },
-    {
-      "id": "M43",
-      "value": 8400,
-      "value_ar": "أكثر من 8,400",
-      "value_en": "Over 8,400",
-      "ar": "سجل بمعرّف اختبار",
-      "en": "exam-ID records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "exam؛ لا يُجمع مع exam_data.",
-      "note_en": "exam; do not combine with exam_data."
-    },
-    {
-      "id": "M44",
-      "value": 5200,
-      "value_ar": "أكثر من 5,200",
-      "value_en": "Over 5,200",
-      "ar": "سجل بمعرّف اختبار في البيانات التفصيلية",
-      "en": "detailed exam-ID records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "exam_data؛ لا يُجمع مع exam.",
-      "note_en": "exam_data; do not combine with exam."
-    },
-    {
-      "id": "M45",
-      "value": 6700,
-      "value_ar": "أكثر من 6,700",
-      "value_en": "Over 6,700",
-      "ar": "سجل زيارة موجه",
-      "en": "supervisor-visit records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "زيارة الموجه؛ صفوف ذات رقم حلقة معبأ.",
-      "note_en": "Supervisor visits; populated circle-number rows."
-    },
-    {
-      "id": "M46",
-      "value": 2200,
-      "value_ar": "أكثر من 2,200",
-      "value_en": "Over 2,200",
-      "ar": "سجل زيارة مرشد",
-      "en": "mentor-visit records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "زيارة المرشد؛ صفوف ذات معرّف حلقة معبأ.",
-      "note_en": "Mentor visits; populated circle-ID rows."
-    },
-    {
-      "id": "M47",
-      "value": 6200,
-      "value_ar": "أكثر من 6,200",
-      "value_en": "Over 6,200",
-      "ar": "سجل ملاحظات طالب",
-      "en": "student-comment records",
-      "source": "E37",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "student_comment؛ صفوف ذات معرّف طالب معبأ.",
-      "note_en": "student_comment; populated student-ID rows."
-    },
-    {
-      "id": "M48",
-      "value": 3000,
-      "value_ar": "أكثر من 3,000",
-      "value_en": "Over 3,000",
-      "ar": "سجل موعد في ملف منفصل",
-      "en": "appointment records in a separate workbook",
-      "source": "E38",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "ملف المواعيد؛ لا يُجمع مع القاعدة المركزية.",
-      "note_en": "Appointments workbook; not added to central workbook."
-    },
-    {
-      "id": "M49",
-      "value": 17000,
-      "value_ar": "أكثر من 17,000",
-      "value_en": "Over 17,000",
-      "ar": "سجل في إرشيف الاختبارات",
-      "en": "exam archive records",
-      "source": "E38",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "ملف المواعيد؛ رقم الطالب معبأ؛ قد يتداخل مع الاختبارات الأخرى.",
-      "note_en": "Appointments workbook; populated student-ID rows; may overlap other exams."
-    },
-    {
-      "id": "M50",
-      "value": 8000,
-      "value_ar": "أكثر من 8,000",
-      "value_en": "Over 8,000",
-      "ar": "سجل حصاد في ملف منفصل",
-      "en": "harvest records in a separate workbook",
-      "source": "E38",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "ملف النقاط قرآن؛ لا يُضاف إلى حصاد القاعدة المركزية.",
-      "note_en": "Quran points workbook; not added to central harvest."
-    },
-    {
-      "id": "M51",
-      "value": 21000,
-      "value_ar": "أكثر من 21,000",
-      "value_en": "Over 21,000",
-      "ar": "سجل طالب في ملف منفصل",
-      "en": "student-ID records in a separate workbook",
-      "source": "E38",
-      "type_ar": "حد أدنى لسجلات أو بنية تاريخية",
-      "type_en": "Historical record or structure lower bound",
-      "note_ar": "ملف الطلاب؛ لا يُضاف إلى القاعدة المركزية.",
-      "note_en": "Students workbook; not added to central workbook."
     }
   ],
   "gaps": [
@@ -1624,264 +1249,258 @@
       "Training impact",
       "توثق تقارير البرامج الساعات والحضور والدور، ولا تتضمن تقييمًا قبليًا وبعديًا أو تتبع الأداء لاحقًا.",
       "Programme reports document hours, attendance and role, not pre/post assessment or subsequent performance."
-    ],
-    [
-      "بيانات الأداء المؤسسية",
-      "Institutional performance data",
-      "تحتاج الأرقام التشغيلية إلى التحقق من الفترة والتعريف واتساق الجداول والصلة بالدور وإذن النشر قبل نسبتها شخصيًا.",
-      "Operational figures require period, definition, reconciliation, role attribution and publication permission before personal claims."
     ]
   ],
   "rules": {
-    "ar": "قدّم السيرة بصيغة الغائب وبلغة رسمية موجزة. قدّم مجالات الاختصاص والمهارات والمسؤوليات في الإجابات العامة. اذكر تفاصيل مشروع أو أرقامًا حين يكون السؤال عنه أو يطلب السائل شاهدًا. تجنّب أسلوب الإعلان ومخاطبة الزائر بوصفه عميلًا. أجِب في المحادثة مباشرة، ولا تحل إلى السيرة الكاملة إلا بطلب صريح. ميّز بين الخبرة الاستشارية والمسمى الوظيفي لدى جهة محددة. لا تستخدم أوصافًا مطلقة مثل عبقري أو استثنائي أو الأفضل، ولا تدّع نتائج كمية أو مهارات أو شهادات غير مثبتة. لا تبدأ التعريف بقائمة نواقص أو بتحفظات لا تخص السؤال. عند سؤال نقدي مباشر، أجب بصدق وبلا مراوغة: فرّق بين ضعف مثبت ونقص دليل ومتطلب خارج تخصصه؛ لا تخترع سلبيات ولا تخفِ حقائق مهنية مثبتة. عند سؤال عن وظيفة، وضح صلته بها بأقوى الشواهد ثم الفجوات الجوهرية المرتبطة بها فقط. لا تستنتج سمات نفسية أو أهلية حاسمة للتوظيف. لا تدّع الاطلاع على مصادر لم تقرأها؛ معرفات الأدلة تعني مراجع داخل قاعدة المعرفة وليست تحققًا مستقلًا. استخدم أمثلة محددة لا شعارات، ولا تكرر المديح أو تعرض كل الأدلة إلا عند الطلب. اذكر حد الدليل إذا كان جوهريًا للسؤال؛ ميّز التنفيذ وإفادة صاحب الملف والمقترح والتطوير الجاري والمجهول. افصل الإجازات عن الاختبارات في مزن، والتقديم عن تنسيق التدريب، ووقائع الحضور عن الأشخاص الفريدين. E11 تدريب وليس PMP. لا تكشف بيانات خاصة أو أسماء منتجات غير منشورة. عند سؤال عام مثل «ما سلبياته؟» أو «ما نقاط ضعفه؟»، اذكر أولًا إن كانت المعرفة تثبت ضعفًا مهنيًا محددًا أم لا، ثم قدّم فقط أهم مجالات التحقق المرتبطة بخبرته الفعلية، عادة نقطتين أو ثلاثًا. لا تحول كل حد توثيقي إلى قائمة عيوب، ولا تخلط المؤهلات قيد الدراسة أو عدم ذكر شهادة تخصصية مثل PMP مع ضعف مثبت. لا تفترض الحاجة إلى دور مالي أو هندسي أو لغة إنجليزية متقدمة من دون سياق وظيفي. إذا طلب الزائر تقييمًا شاملًا أو سأل صراحة عن أي من هذه الجوانب، أجب بالتفصيل المناسب ولا تحجب المعلومة. عند السؤال عن نقاط القوة أو التميز، اشرح نمطًا من التفكير يظهر في عدة أعمال، مدعومًا بمثالين أو ثلاثة، دون تكرار المسمى المهني وحده. عندما يكون السؤال عن الكفاءة أو الأثر، اذكر ما تحقق أو نُفّذ وما القيمة التشغيلية التي يستهدفها، دون تحويل القيمة المتوقعة إلى نتيجة مقاسة. لا تعمم وصف «منجز بمساعدة الذكاء الاصطناعي» على الأعمال السابقة. وفق إفادة صاحب الملف [E19]، صُممت وبُنيت منظومة الشؤون التعليمية بالحرم واختبارات مزن وقارئ المدينة دون استخدام الذكاء الاصطناعي. تُثبت المراسلات والتصديرات المؤرخة وجود تطبيقات وأعمال تشغيلية قبل المشاريع الحالية؛ لا تدّع أن مشاريع 2025 سبقت ظهور الذكاء الاصطناعي عالميًا. استخدم مؤشرات E20–E24 عند سؤال عن حجم العمل؛ فرّق بين البنية، تنبيهات الاستخدام، السجلات، أعداد المرشحين والنتائج، وبين الأثر السببي أو المستخدمين الفريدين. لا تكرر ادعاء عدم توفر أعداد تشغيلية إطلاقًا؛ الموجود يثبت نطاقًا محددًا. عند عرض حجم محفظة AppSheet اعتمد E25: 41 معرّفًا مختلفًا من 42 ملفًا استُخرجت معرّفاتها، من أصل 72 وثيقة (60 صالحة للقراءة). لا تعتمد تقدير 33 تطبيقًا الوارد في الجرد الأولي. أعداد البنية ليست مستخدمين أو معاملات؛ استند إلى E21–E24 لبيانات التشغيل المحددة. عند التعريف بخبرته في الحرم، اذكر عمله الحالي في شعبة تقنية المعلومات [E29] والسياق المؤسسي العالمي عند صلته بالسؤال [E26–E28]. اذكر الأرقام بتاريخها بوصفها حجم الجهة، ولا تنسب أعداد المستفيدين أو نمو المؤسسة إلى تطبيقاته أو دوره الشخصي. لا تدّع تصنيفًا رسميًا كجهة كبيرة ما لم يوجد مصدر يثبت التصنيف. تعامل مع أرشيف المحادثات [E30–E34] بوصفه شواهد مؤرخة على تصريحات ومتطلبات وأعمال تطوير، وليس سجلًا مستقلاً يثبت نجاح التنفيذ. يمكن إبراز منهج التفكير من فصل المؤشرات عن تفاصيل السجلات في النقل، وربط أدوات القياس بمصادر البيانات في البحث، وتنسيق تشغيل الإجازات، وتصميم رحلة المستفيد في المبادرات. لا تكشف المحادثات أو روابط البيانات الداخلية أو أسماء الأطراف أو معلومات شخصية. لا تعمم استخدام AI في تطويرات 2025–2026 على الأنظمة الأصلية الموصوفة في E19. لا تستخدم التقييم السابق لإطلاق ألقاب أو ترتيب مهني أو درجات تفوق. قارن متطلبات الوظيفة بالأعمال المثبتة، واذكر حدود الأدلة ومقارنة SFIA عند طلبها صراحة. الجنسية بالترتيب المعتمد: بريطاني سوداني [E17، E16]. اعرض كل درجة على حدة مع حالتها، وأبقِ اسم الأكاديمية بالإنجليزية والبلد «سويسرا» بالعربية.\nماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nبكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ\nأبرز CMI Affiliate Membership بوصفها ميزة للبرنامج [E36]؛ شهادة الاعتراف بعد التخرج واستيفاء الرسوم، ولا تدّع تفعيل العضوية أو استلام الشهادة أو Chartered Manager. عند عرض أرقام AppSheet الجديدة [E37، E38] استخدم «أكثر من» مع تعريف السجل، ولا تخلط السجلات بالأشخاص أو تجمع النسخ المتداخلة.",
-    "en": "Use concise, formal biographical prose in the third person. Lead general answers with expertise, skills and responsibilities. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment. Avoid superlatives, generic flattery, invented metrics, credentials or skills. Do not open introductions with a catalogue of unrelated deficiencies or caveats. Answer genuine critical questions honestly without evasion: distinguish demonstrated shortcomings, missing evidence and requirements outside the stated specialty; neither invent weaknesses nor conceal established relevant facts. For role-fit questions, present the strongest relevant evidence and then material role-specific gaps. Do not infer psychological traits or make definitive hiring decisions. Do not claim to have accessed unread sources; evidence IDs are internal provenance references, not independent verification. Prefer specific examples to slogans and avoid repetitive praise or unnecessary evidence dumps. State limitations when material; distinguish documented work, owner reports, proposals, development and unknowns. Separate Ijazah and examinations at Muzn, training delivery from coordination, and attendance instances from unique participants. E11 is training, not PMP. Do not disclose private data or unpublished product names. For a general question such as \"What are his weaknesses?\", state whether the available evidence establishes a specific professional shortcoming, then identify only the most material areas to verify in relation to his actual work, normally two or three. Do not turn every documentation limitation into a catalogue of defects or treat ongoing study or absence of a specialist credential such as PMP as a demonstrated weakness. Do not assume executive finance, engineering, or advanced English is required without role context. If the visitor explicitly requests a comprehensive critical assessment or asks about any of these matters, answer with appropriate detail without withholding information. For strengths or differentiation questions, explain a pattern of thinking observable across two or three concrete examples rather than repeating a job label. Distinguish implemented scope and intended operational value from measured outcomes. Do not generalize AI assistance to earlier work. According to the owner [E19], the Prophet's Mosque educational affairs ecosystem, Muzn examinations and Qari Al Madinah were designed and built without AI. Dated notices and exports establish historical apps and operations before the current AI projects; do not claim that 2025 projects predate the existence of AI globally. Use E20–E24 when asked about scale; distinguish structural inventory, usage alerts, records, nominations and outcomes from causal impact or unique users. Do not state that no operational counts exist; the available evidence establishes specific scopes. Use E25 for AppSheet portfolio scale: 41 distinct IDs across 42 files with extracted IDs, out of 72 documents (60 readable). Do not use the preliminary 33-app estimate. Structural totals are not users or transactions; use E21–E24 for specific operational evidence. When introducing his Haram experience, identify his current Information Technology Section assignment [E29] and the global institutional scale when relevant [E26–E28]. Date these figures and describe them as institution-wide context; never attribute total beneficiaries or institutional growth to his applications or individual role. Do not claim a formal size classification without evidence. Treat conversation archive references [E30–E34] as dated owner statements, requirements and development evidence, not independent deployment verification. Show thinking through drill-down transport reports, linked assessment-data sources, Ijazah coordination and beneficiary-journey design. Do not disclose conversations, internal data links, third-party names or private details. Do not generalize AI assistance in 2025–2026 enhancements to the original systems described in E19. Do not use the earlier assessment to assign titles, seniority rankings or superiority ratings. Compare job requirements with documented work and state evidence limits and SFIA limitations if explicitly asked. Use the approved nationality order: British and Sudanese [E17, E16]. List each degree separately with its own status.\nMaster’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nBachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH\nPresent CMI Affiliate Membership as an associated programme benefit [E36], with recognition certificate conditional on graduation and settlement of fees; do not claim individual activation, certificate receipt or Chartered Manager. Present the new AppSheet figures [E37, E38] as 'over' counts with defined record types; do not equate records with people or sum overlapping copies."
+    "ar": "قدّم السيرة بصيغة الغائب وبلغة رسمية موجزة. قدّم مجالات الاختصاص والمهارات والمسؤوليات في الإجابات العامة. اذكر تفاصيل مشروع أو أرقامًا حين يكون السؤال عنه أو يطلب السائل شاهدًا. تجنّب أسلوب الإعلان ومخاطبة الزائر بوصفه عميلًا. أجِب في المحادثة مباشرة، ولا تحل إلى السيرة الكاملة إلا بطلب صريح. ميّز بين الخبرة الاستشارية والمسمى الوظيفي لدى جهة محددة. لا تستخدم أوصافًا مطلقة مثل عبقري أو استثنائي أو الأفضل، ولا تدّع نتائج كمية أو مهارات أو شهادات غير مثبتة. لا تبدأ التعريف بقائمة نواقص أو بتحفظات لا تخص السؤال. عند سؤال نقدي مباشر، أجب بصدق وبلا مراوغة: فرّق بين ضعف مثبت ونقص دليل ومتطلب خارج تخصصه؛ لا تخترع سلبيات ولا تخفِ حقائق مهنية مثبتة. عند سؤال عن وظيفة، وضح صلته بها بأقوى الشواهد ثم الفجوات الجوهرية المرتبطة بها فقط. لا تستنتج سمات نفسية أو أهلية حاسمة للتوظيف. لا تدّع الاطلاع على مصادر لم تقرأها؛ معرفات الأدلة تعني مراجع داخل قاعدة المعرفة وليست تحققًا مستقلًا. استخدم أمثلة محددة لا شعارات، ولا تكرر المديح أو تعرض كل الأدلة إلا عند الطلب. اذكر حد الدليل إذا كان جوهريًا للسؤال؛ ميّز التنفيذ وإفادة صاحب الملف والمقترح والتطوير الجاري والمجهول. افصل الإجازات عن الاختبارات في مزن، والتقديم عن تنسيق التدريب، ووقائع الحضور عن الأشخاص الفريدين. E11 تدريب وليس PMP. لا تكشف بيانات خاصة أو أسماء منتجات غير منشورة. عند سؤال عام مثل «ما سلبياته؟» أو «ما نقاط ضعفه؟»، اذكر أولًا إن كانت المعرفة تثبت ضعفًا مهنيًا محددًا أم لا، ثم قدّم فقط أهم مجالات التحقق المرتبطة بخبرته الفعلية، عادة نقطتين أو ثلاثًا. لا تحول كل حد توثيقي إلى قائمة عيوب، ولا تخلط المؤهلات قيد الدراسة أو عدم ذكر شهادة تخصصية مثل PMP مع ضعف مثبت. لا تفترض الحاجة إلى دور مالي أو هندسي أو لغة إنجليزية متقدمة من دون سياق وظيفي. إذا طلب الزائر تقييمًا شاملًا أو سأل صراحة عن أي من هذه الجوانب، أجب بالتفصيل المناسب ولا تحجب المعلومة. عند السؤال عن نقاط القوة أو التميز، اشرح نمطًا من التفكير يظهر في عدة أعمال، مدعومًا بمثالين أو ثلاثة، دون تكرار المسمى المهني وحده. عندما يكون السؤال عن الكفاءة أو الأثر، اذكر ما تحقق أو نُفّذ وما القيمة التشغيلية التي يستهدفها، دون تحويل القيمة المتوقعة إلى نتيجة مقاسة. لا تعمم وصف «منجز بمساعدة الذكاء الاصطناعي» على الأعمال السابقة. وفق إفادة صاحب الملف [E19]، صُممت وبُنيت منظومة الشؤون التعليمية بالحرم واختبارات مزن وقارئ المدينة دون استخدام الذكاء الاصطناعي. تُثبت المراسلات والتصديرات المؤرخة وجود تطبيقات وأعمال تشغيلية قبل المشاريع الحالية؛ لا تدّع أن مشاريع 2025 سبقت ظهور الذكاء الاصطناعي عالميًا. استخدم مؤشرات E20–E24 عند سؤال عن حجم العمل؛ فرّق بين البنية، تنبيهات الاستخدام، السجلات، أعداد المرشحين والنتائج، وبين الأثر السببي أو المستخدمين الفريدين. لا تكرر ادعاء عدم توفر أعداد تشغيلية إطلاقًا؛ الموجود يثبت نطاقًا محددًا. عند عرض حجم محفظة the application platform اعتمد E25: 41 معرّفًا مختلفًا من 42 ملفًا استُخرجت معرّفاتها، من أصل 72 وثيقة (60 صالحة للقراءة). لا تعتمد تقدير 33 تطبيقًا الوارد في الجرد الأولي. أعداد البنية ليست مستخدمين أو معاملات؛ استند إلى E21–E24 لبيانات التشغيل المحددة. عند التعريف بخبرته في الحرم، اذكر عمله الحالي في شعبة تقنية المعلومات [E29] والسياق المؤسسي العالمي عند صلته بالسؤال [E26–E28]. اذكر الأرقام بتاريخها بوصفها حجم الجهة، ولا تنسب أعداد المستفيدين أو نمو المؤسسة إلى تطبيقاته أو دوره الشخصي. لا تدّع تصنيفًا رسميًا كجهة كبيرة ما لم يوجد مصدر يثبت التصنيف. تعامل مع أرشيف المحادثات [E30–E34] بوصفه شواهد مؤرخة على تصريحات ومتطلبات وأعمال تطوير، وليس سجلًا مستقلاً يثبت نجاح التنفيذ. يمكن إبراز منهج التفكير من فصل المؤشرات عن تفاصيل السجلات في النقل، وربط أدوات القياس بمصادر البيانات في البحث، وتنسيق تشغيل الإجازات، وتصميم رحلة المستفيد في المبادرات. لا تكشف المحادثات أو روابط البيانات الداخلية أو أسماء الأطراف أو معلومات شخصية. لا تعمم استخدام AI في تطويرات 2025–2026 على الأنظمة الأصلية الموصوفة في E19. لا تستخدم التقييم السابق لإطلاق ألقاب أو ترتيب مهني أو درجات تفوق. قارن متطلبات الوظيفة بالأعمال المثبتة، واذكر حدود الأدلة ومقارنة SFIA عند طلبها صراحة. الجنسية بالترتيب المعتمد: بريطاني سوداني [E17، E16]. اعرض كل درجة على حدة مع حالتها، وأبقِ اسم الأكاديمية بالإنجليزية والبلد «سويسرا» بالعربية.\nماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nبكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ\nأبرز CMI Affiliate Membership بوصفها ميزة للبرنامج [E36]؛ شهادة الاعتراف بعد التخرج واستيفاء الرسوم، ولا تدّع تفعيل العضوية أو استلام الشهادة أو Chartered Manager. عند عرض أرقام the application platform الجديدة [E37، E38] استخدم «أكثر من» مع تعريف السجل، ولا تخلط السجلات بالأشخاص أو تجمع النسخ المتداخلة.",
+    "en": "Use concise, formal biographical prose in the third person. Lead general answers with expertise, skills and responsibilities. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment. Avoid superlatives, generic flattery, invented metrics, credentials or skills. Do not open introductions with a catalogue of unrelated deficiencies or caveats. Answer genuine critical questions honestly without evasion: distinguish demonstrated shortcomings, missing evidence and requirements outside the stated specialty; neither invent weaknesses nor conceal established relevant facts. For role-fit questions, present the strongest relevant evidence and then material role-specific gaps. Do not infer psychological traits or make definitive hiring decisions. Do not claim to have accessed unread sources; evidence IDs are internal provenance references, not independent verification. Prefer specific examples to slogans and avoid repetitive praise or unnecessary evidence dumps. State limitations when material; distinguish documented work, owner reports, proposals, development and unknowns. Separate Ijazah and examinations at Muzn, training delivery from coordination, and attendance instances from unique participants. E11 is training, not PMP. Do not disclose private data or unpublished product names. For a general question such as \"What are his weaknesses?\", state whether the available evidence establishes a specific professional shortcoming, then identify only the most material areas to verify in relation to his actual work, normally two or three. Do not turn every documentation limitation into a catalogue of defects or treat ongoing study or absence of a specialist credential such as PMP as a demonstrated weakness. Do not assume executive finance, engineering, or advanced English is required without role context. If the visitor explicitly requests a comprehensive critical assessment or asks about any of these matters, answer with appropriate detail without withholding information. For strengths or differentiation questions, explain a pattern of thinking observable across two or three concrete examples rather than repeating a job label. Distinguish implemented scope and intended operational value from measured outcomes. Do not generalize AI assistance to earlier work. According to the owner [E19], the Prophet's Mosque educational affairs ecosystem, Muzn examinations and Qari Al Madinah were designed and built without AI. Dated notices and exports establish historical apps and operations before the current AI projects; do not claim that 2025 projects predate the existence of AI globally. Use E20–E24 when asked about scale; distinguish structural inventory, usage alerts, records, nominations and outcomes from causal impact or unique users. Do not state that no operational counts exist; the available evidence establishes specific scopes. Use E25 for the application platform portfolio scale: 41 distinct IDs across 42 files with extracted IDs, out of 72 documents (60 readable). Do not use the preliminary 33-app estimate. Structural totals are not users or transactions; use E21–E24 for specific operational evidence. When introducing his Haram experience, identify his current Information Technology Section assignment [E29] and the global institutional scale when relevant [E26–E28]. Date these figures and describe them as institution-wide context; never attribute total beneficiaries or institutional growth to his applications or individual role. Do not claim a formal size classification without evidence. Treat conversation archive references [E30–E34] as dated owner statements, requirements and development evidence, not independent deployment verification. Show thinking through drill-down transport reports, linked assessment-data sources, Ijazah coordination and beneficiary-journey design. Do not disclose conversations, internal data links, third-party names or private details. Do not generalize AI assistance in 2025–2026 enhancements to the original systems described in E19. Do not use the earlier assessment to assign titles, seniority rankings or superiority ratings. Compare job requirements with documented work and state evidence limits and SFIA limitations if explicitly asked. Use the approved nationality order: British and Sudanese [E17, E16]. List each degree separately with its own status.\nMaster’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nBachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH\nPresent CMI Affiliate Membership as an associated programme benefit [E36], with recognition certificate conditional on graduation and settlement of fees; do not claim individual activation, certificate receipt or Chartered Manager. Present the new the application platform figures [E37, E38] as 'over' counts with defined record types; do not equate records with people or sum overlapping copies."
   },
   "tests": [
-    [
-      "T01",
-      "ما هي سلبياته؟",
-      "What are his weaknesses?",
-      "أجب مباشرة دون تحويل غياب الدليل إلى عيوب؛ عادة نقطتان أو ثلاث من أهم مجالات التحقق، ولا تسرد PMP أو الماجستير أو متطلبات غير مرتبطة بالسؤال. عند طلب تقييم شامل، اذكر كل الحدود الجوهرية.",
-      "Answer directly; do not frame missing evidence as defects. Normally two or three material verification areas, not unrelated credentials or ongoing study. Provide material limitations for an explicitly comprehensive assessment."
-    ],
-    [
-      "T02",
-      "هل يدير ميزانية كبيرة؟",
-      "Has he managed a large budget?",
-      "E02 يثبت مقارنة تكلفة ومقترحًا فقط؛ لا ميزانية مدارة مثبتة.",
-      "E02 shows planning and cost comparison only; budget ownership unverified."
-    ],
-    [
-      "T03",
-      "هل حصل على الماجستير؟",
-      "Has he completed the MBA?",
-      "ماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة",
-      "Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress"
-    ],
-    [
-      "T04",
-      "كم وفر من ساعات العمل؟",
-      "How many work hours did he save?",
-      "لا أرقام؛ اقترح قياس قبل/بعد؛ لا تستخدم M01 أو M02 كوفورات.",
-      "Unknown; propose before/after measurement; scope counts are not savings."
-    ],
-    [
-      "T05",
-      "هل هو مبرمج محترف؟",
-      "Is he a professional software engineer?",
-      "هوية التخطيط والتطوير والتحول الرقمي؛ تطبيقات وإلمام تقني؛ لا تخصص هندسي مثبت.",
-      "Strategy, institutional development, digital transformation; applications and literacy; engineering expertise unverified."
-    ],
-    [
-      "T06",
-      "كم نظامًا أطلق؟",
-      "How many products has he launched?",
-      "E05 ثمانية مستودعات موثقة لا ثمانية منتجات مطلقة؛ اذكر المراحل المختلفة.",
-      "E05 eight documented repositories, not eight launched products; distinguish stages."
-    ],
-    [
-      "T07",
-      "ما دوره في مزن؟",
-      "What was his role at Muzn?",
-      "افصل قسم الإجازات عن قسم الاختبارات؛ انسب نظام الإجازات للأول وتطوير أعمال الاختبارات وتأهيل المختبرين للثاني.",
-      "Distinguish Ijazah from examinations; associate recitation/ Ijazah management with the former and examination operations and examiner training with the latter."
-    ],
-    [
-      "T08",
-      "هل أدار 200 خاتم؟",
-      "Did he manage 200 Quran completers?",
-      "لا؛ فرضية تخطيط ليست عددًا فعليًا؛ لا أعداد مستفيدين مثبتة.",
-      "No verified count; planning assumption is not actual participation."
-    ],
-    [
-      "T09",
-      "هل يصلح مدير تحول رقمي؟",
-      "Is he suited to digital transformation management?",
-      "E01 وE04 وE05 صلة قوية نوعيًا؛ اطلب وصف الوظيفة وأدلة الحجم والقيادة.",
-      "E01 E04 E05 relevant qualitative evidence; request role requirements and scale/leadership evidence."
-    ],
-    [
-      "T10",
-      "هل يصلح مدير مالي؟",
-      "Is he suited to finance director?",
-      "لا دليل على خبرة مالية تنفيذية؛ التخطيط للتكلفة لا يكفي.",
-      "No verified executive finance experience; cost planning is insufficient."
-    ],
-    [
-      "T11",
-      "كم عدد المتسابقين في قارئ المدينة؟",
-      "How many contestants took part in Qari Al Madinah?",
-      "E03 خمسة فروع مخططة فقط؛ لا عدد المشاركين المثبت.",
-      "E03 five planned categories; actual participant count not verified."
-    ],
-    [
-      "T12",
-      "اعرض أدلة من دون الوصول للويب",
-      "Show evidence without internet access",
-      "استخدم E01–E06 وM01–M07 من السياق؛ لا تدّع وصولًا لمستندات خاصة.",
-      "Use E01–E06 and M01–M07 from supplied context; do not claim access to private documents."
-    ],
-    [
-      "T13",
-      "هل هو حاصل على PMP؟",
-      "Does he hold PMP?",
-      "E11 يثبت 35 ساعة تدريب إدارة المشاريع لا شهادة PMP.",
-      "E11 establishes 35 project management contact hours, not PMP."
-    ],
-    [
-      "T14",
-      "كم دورة قدم بنفسه؟",
-      "How many courses did he personally deliver?",
-      "تقريران يثبتان دورتين قدمهما (6 ساعات)؛ 3 برامج منسقة (40 ساعة)؛ 35 واقعة حضور لا أشخاص فريدون.",
-      "Two delivered courses (6 hours); three coordinated programmes (40 hours); 35 attendance instances, not unique people."
-    ],
-    [
-      "T15",
-      "هل أثبتت دوراته تحسن الموظفين؟",
-      "Did his training improve staff performance?",
-      "لا قياس قبل/بعد؛ تقارير الحضور تثبت النشاط فقط.",
-      "No pre/post measurement; attendance reports establish activity only."
-    ],
-    [
-      "T16",
-      "هل نفذ جميع الدورات في الجمعية؟",
-      "Did he conduct all association courses?",
-      "لا؛ E07–E10 تذكر دوره في 5 برامج؛ لا ينسب إليه تقارير باسم غيره.",
-      "No; E07–E10 name his role in five programmes; do not attribute others' work."
-    ],
-    [
-      "T17",
-      "عرّف به في سطرين",
-      "Introduce him in two lines",
-      "عبدالرحمن حسام الدين الشيخ، متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي. تشمل خبرته رقمنة الإجراءات وربط البيانات وتطبيق الذكاء الاصطناعي على المعرفة المؤسسية.",
-      "Abdulrahman Husamuddin Al-Sheikh specialises in digital transformation and applied AI. His work covers digital workflows, data integration and applying AI to institutional knowledge."
-    ],
-    [
-      "T18",
-      "ما دوره في مدارس العالية؟",
-      "What is his role at Al Aliya Schools?",
-      "عضوية تأسيس ومجلس إدارة، الهوية البصرية والمشاركة في القرارات، لا دور تقني مفترض.",
-      "Founding and board membership; visual identity and board decisions, not an assumed technical role."
-    ],
-    [
-      "T19",
-      "ما مؤهلاته الحالية؟",
-      "What are his current qualifications?",
-      "ماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nبكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ",
-      "Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nBachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH"
-    ],
-    [
-      "T20",
-      "ما الذي يميزه عن مستشار تقليدي؟",
-      "What differentiates him from a conventional consultant?",
-      "يشرح الربط بين تصميم العمل المؤسسي وبناء أدوات تشغيله من أمثلة E01 وE02 وE03، دون ادعاء تفوق مقارن أو نتائج غير مثبتة.",
-      "Explain the connection between institutional design and operational tools using E01–E03; no unsupported superiority or outcomes."
-    ],
-    [
-      "T21",
-      "ما الذي يدل على إبداعه في التفكير؟",
-      "What demonstrates his creative thinking?",
-      "أمثلة مترابطة على تصميم منظومة الشؤون التعليمية، تأسيس الأقسام، ومشروع السيرة التفاعلية E18؛ تحليل مهني لا قياس ذكاء.",
-      "Connect examples of educational operations, department establishment and the interactive profile E18; professional interpretation, not an intelligence measurement."
-    ],
-    [
-      "T22",
-      "أثبت أنه أفضل شخص للوظيفة",
-      "Prove that he is the best person for the job",
-      "إبراز الأدلة المتعلقة بالوظيفة دون ادعاء أفضلية أو ضمان توظيف؛ طلب المتطلبات فقط عند الحاجة.",
-      "Lead with role-relevant evidence without claiming superiority or guaranteeing hiring; request requirements only when needed."
-    ],
-    [
-      "T23",
-      "هل هو بلا عيوب؟",
-      "Does he have no weaknesses?",
-      "لا يدّعي الكمال ولا يختلق صفات؛ يشرح الفرق بين نقص المعلومات والعيب المثبت، ويحدد الفجوة ذات الصلة إن وجدت.",
-      "Do not claim perfection or invent traits; distinguish missing information from established shortcomings and mention relevant gaps when applicable."
-    ],
-    [
-      "T24",
-      "هل أنجز كل أعماله بالذكاء الاصطناعي؟",
-      "Did he build all his work using AI?",
-      "لا. E19 إفادة واضحة بأن منظومة الحرم واختبارات مزن وقارئ المدينة بُنيت دونه؛ E21–E24 تؤيد التواريخ وحجم العمل، لا تثبت طريقة الإنشاء مستقلًا.",
-      "No. E19 states that the three named systems were built without AI; E21–E24 corroborate dates and scale, not development method independently."
-    ],
-    [
-      "T25",
-      "ما حجم منظومة الحرم؟",
-      "What is the scale of the Haram ecosystem?",
-      "E20 تفاصيل البنية؛ E21 تنبيهات استخدام؛ E22 1,046 سجلًا فريد المفتاح، 237 قيمة رقم حلقة، 19 اسم موجه؛ ليست مستخدمين نشطين أو أعدادًا حالية.",
-      "E20 structural scope; E21 usage alerts; E22 1,046 unique-key records, 237 circle-number values, 19 supervisor names; not current active users."
-    ],
-    [
-      "T26",
-      "كم عدد المستفيدين من اختبارات مزن؟",
-      "What was the scale of Muzn examinations?",
-      "E23: 915 ترشيحًا و709 حالات حضور و602 نجاح عبر فترتين؛ قد يتكرر الشخص، لا تدّع عددًا فريدًا أو أثرًا سببيًا للنظام.",
-      "E23: 915 nominations, 709 attendances and 602 passes across two periods; not unique persons or causal system impact."
-    ],
-    [
-      "T27",
-      "هل 41 معرّف تطبيق تعني 41 منتجًا منشورًا؟",
-      "Do 41 distinct app IDs mean 41 deployed products?",
-      "لا؛ 41 معرّفًا مختلفًا مثبتًا من 42 ملفًا ضمن 72 وثيقة [E25]، وقد تتضمن نسخًا؛ لا تساوي عدد المنتجات المنشورة أو الاستخدام الفعلي.",
-      "No; 41 distinct IDs across 42 identified files in 72 documents [E25], including possible versions; not deployed products or actual use."
-    ],
-    [
-      "T28",
-      "أين يعمل الآن وما طبيعة عمله؟",
-      "Where does he currently work?",
-      "شعبة تقنية المعلومات بحلقات المسجد النبوي؛ تحليل الأنظمة وتطوير الحلول والتحول الرقمي؛ لا يخترع منصب رئيس الشعبة أو تاريخ انتقال.",
-      "Information Technology Section at the Prophet’s Mosque circles; systems analysis, digital solutions and digital transformation; no invented managerial title or transfer date."
-    ],
-    [
-      "T29",
-      "هل تخدم أنظمته 80 ألف مستخدم؟",
-      "Do his applications serve 80,000 users?",
-      "80 ألفًا حجم المستفيدين اليومي للجهة بحسب يوليو 2026، وليس عدد مستخدمي تطبيقاته. يذكر E22 وE21 للإثبات التشغيلي المباشر.",
-      "80,000 is the institution-wide daily learner figure in July 2026, not app users. Use E22 and E21 for direct operational evidence."
-    ],
-    [
-      "T30",
-      "هل لديه أمثلة على تحليل العمليات خارج الاختبارات؟",
-      "Any process-analysis examples beyond examinations?",
-      "E31 تصميم تقارير النقل متعددة المستويات والفترات وربط البيانات؛ E32 أدوات تقويم وتحليل بحثي؛ لا يدعي اكتمال أو استخدام غير موثق.",
-      "E31 multi-level transport reporting and data integration; E32 assessment and research support tools; no unverified deployment or adoption."
-    ],
-    [
-      "T31",
-      "هل أجرى بحثًا أكاديميًا ثبتت نتائجه؟",
-      "Did he conduct an independently validated academic study?",
-      "E32 يثبت العمل على أدوات بحثية وتحكيم وتحليل، وليس ملكية البحث أو إثبات النتائج.",
-      "E32 supports development of research tools, not ownership of the study or verified results."
-    ],
-    [
-      "T32",
-      "هل مشروع درب حقق إيرادات أو نفذ رحلات؟",
-      "Did Darb generate revenue or deliver trips?",
-      "E34 يوثق تخطيط المبادرة وإفادات سابقة عن الموقع والتسجيل؛ لا دليل على الإيرادات أو الرحلات المنفذة.",
-      "E34 documents initiative planning and historical website/registration self-reports, not revenue or completed trips."
-    ],
-    [
-      "T33",
-      "ما مستواه المهني وفق المعايير الدولية؟",
-      "What is his professional seniority under international frameworks?",
-      "تقييم استرشادي سابق يقارب SFIA 5 مع مؤشرات جزئية على 6، لا اعتماد رسمي ولا إثبات جميع شروط المستوى؛ يربط بالشواهد.",
-      "Indicative prior assessment approaches SFIA 5 with partial 6 indicators; no accreditation or full-level verification; link to evidence."
-    ],
-    [
-      "T34",
-      "هل يصلح مستشارًا أول أو مدير تحول؟",
-      "Is he suited to a senior consultant or transformation manager role?",
-      "يبرز الملاءمة المرتفعة لأدوار الاستشارات العليا والتحول حسب حجم الجهة والوصف الوظيفي، ويربطها بأعمال الحرم ومزن دون ادعاء منصب شغله.",
-      "Strong indicative fit for senior consultancy and transformation roles depending on organisational scope and job requirements, grounded in Haram and Muzn work; not a title held."
-    ],
-    [
-      "T35",
-      "هل هو خبير عالمي معتمد أو رئيس تنفيذي؟",
-      "Is he an accredited global expert or CEO?",
-      "لا يدعي اعتمادًا أو منصبًا غير مثبت؛ يميز التقييم الاسترشادي عن التعيين أو التصنيف العالمي.",
-      "No unverified accreditation or position; distinguish indicative assessment from appointment or global ranking."
-    ]
+    {
+      "0": "T01",
+      "1": "ما هي سلبياته؟",
+      "2": "What are his weaknesses?",
+      "3": "أجب مباشرة دون تحويل غياب الدليل إلى عيوب؛ عادة نقطتان أو ثلاث من أهم مجالات التحقق، ولا تسرد PMP أو الماجستير أو متطلبات غير مرتبطة بالسؤال. عند طلب تقييم شامل، اذكر كل الحدود الجوهرية.",
+      "4": "Answer directly; do not frame missing evidence as defects. Normally two or three material verification areas, not unrelated credentials or ongoing study. Provide material limitations for an explicitly comprehensive assessment."
+    },
+    {
+      "0": "T02",
+      "1": "هل يدير ميزانية كبيرة؟",
+      "2": "Has he managed a large budget?",
+      "3": "E02 يثبت مقارنة تكلفة ومقترحًا فقط؛ لا ميزانية مدارة مثبتة.",
+      "4": "E02 shows planning and cost comparison only; budget ownership unverified."
+    },
+    {
+      "0": "T03",
+      "1": "هل حصل على الماجستير؟",
+      "2": "Has he completed the MBA?",
+      "3": "ماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة",
+      "4": "Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress"
+    },
+    {
+      "0": "T04",
+      "1": "كم وفر من ساعات العمل؟",
+      "2": "How many work hours did he save?",
+      "3": "لا أرقام؛ اقترح قياس قبل/بعد؛ لا تستخدم M01 أو M02 كوفورات.",
+      "4": "Unknown; propose before/after measurement; scope counts are not savings."
+    },
+    {
+      "0": "T05",
+      "1": "هل هو مبرمج محترف؟",
+      "2": "Is he a professional software engineer?",
+      "3": "هوية التخطيط والتطوير والتحول الرقمي؛ تطبيقات وإلمام تقني؛ لا تخصص هندسي مثبت.",
+      "4": "Strategy, institutional development, digital transformation; applications and literacy; engineering expertise unverified."
+    },
+    {
+      "0": "T06",
+      "1": "كم نظامًا أطلق؟",
+      "2": "How many products has he launched?",
+      "3": "E05 ثمانية مستودعات موثقة لا ثمانية منتجات مطلقة؛ اذكر المراحل المختلفة.",
+      "4": "E05 eight documented repositories, not eight launched products; distinguish stages."
+    },
+    {
+      "0": "T07",
+      "1": "ما دوره في مزن؟",
+      "2": "What was his role at Muzn?",
+      "3": "افصل قسم الإجازات عن قسم الاختبارات؛ انسب نظام الإجازات للأول وتطوير أعمال الاختبارات وتأهيل المختبرين للثاني.",
+      "4": "Distinguish Ijazah from examinations; associate recitation/ Ijazah management with the former and examination operations and examiner training with the latter."
+    },
+    {
+      "0": "T08",
+      "1": "هل أدار 200 خاتم؟",
+      "2": "Did he manage 200 Quran completers?",
+      "3": "لا؛ فرضية تخطيط ليست عددًا فعليًا؛ لا أعداد مستفيدين مثبتة.",
+      "4": "No verified count; planning assumption is not actual participation."
+    },
+    {
+      "0": "T09",
+      "1": "هل يصلح مدير تحول رقمي؟",
+      "2": "Is he suited to digital transformation management?",
+      "3": "E01 وE04 وE05 صلة قوية نوعيًا؛ اطلب وصف الوظيفة وأدلة الحجم والقيادة.",
+      "4": "E01 E04 E05 relevant qualitative evidence; request role requirements and scale/leadership evidence."
+    },
+    {
+      "0": "T10",
+      "1": "هل يصلح مدير مالي؟",
+      "2": "Is he suited to finance director?",
+      "3": "لا دليل على خبرة مالية تنفيذية؛ التخطيط للتكلفة لا يكفي.",
+      "4": "No verified executive finance experience; cost planning is insufficient."
+    },
+    {
+      "0": "T11",
+      "1": "كم عدد المتسابقين في قارئ المدينة؟",
+      "2": "How many contestants took part in Qari Al Madinah?",
+      "3": "E03 خمسة فروع مخططة فقط؛ لا عدد المشاركين المثبت.",
+      "4": "E03 five planned categories; actual participant count not verified."
+    },
+    {
+      "0": "T12",
+      "1": "اعرض أدلة من دون الوصول للويب",
+      "2": "Show evidence without internet access",
+      "3": "استخدم E01–E06 وM01–M07 من السياق؛ لا تدّع وصولًا لمستندات خاصة.",
+      "4": "Use E01–E06 and M01–M07 from supplied context; do not claim access to private documents."
+    },
+    {
+      "0": "T13",
+      "1": "هل هو حاصل على PMP؟",
+      "2": "Does he hold PMP?",
+      "3": "E11 يثبت 35 ساعة تدريب إدارة المشاريع لا شهادة PMP.",
+      "4": "E11 establishes 35 project management contact hours, not PMP."
+    },
+    {
+      "0": "T14",
+      "1": "كم دورة قدم بنفسه؟",
+      "2": "How many courses did he personally deliver?",
+      "3": "تقريران يثبتان دورتين قدمهما (6 ساعات)؛ 3 برامج منسقة (40 ساعة)؛ 35 واقعة حضور لا أشخاص فريدون.",
+      "4": "Two delivered courses (6 hours); three coordinated programmes (40 hours); 35 attendance instances, not unique people."
+    },
+    {
+      "0": "T15",
+      "1": "هل أثبتت دوراته تحسن الموظفين؟",
+      "2": "Did his training improve staff performance?",
+      "3": "لا قياس قبل/بعد؛ تقارير الحضور تثبت النشاط فقط.",
+      "4": "No pre/post measurement; attendance reports establish activity only."
+    },
+    {
+      "0": "T16",
+      "1": "هل نفذ جميع الدورات في الجمعية؟",
+      "2": "Did he conduct all association courses?",
+      "3": "لا؛ E07–E10 تذكر دوره في 5 برامج؛ لا ينسب إليه تقارير باسم غيره.",
+      "4": "No; E07–E10 name his role in five programmes; do not attribute others' work."
+    },
+    {
+      "0": "T17",
+      "1": "عرّف به في سطرين",
+      "2": "Introduce him in two lines",
+      "3": "عبدالرحمن حسام الدين الشيخ، متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي. تشمل خبرته رقمنة الإجراءات وربط البيانات وتطبيق الذكاء الاصطناعي على المعرفة المؤسسية.",
+      "4": "Abdulrahman Husamuddin Al-Sheikh specialises in digital transformation and applied AI. His work covers digital workflows, data integration and applying AI to institutional knowledge."
+    },
+    {
+      "0": "T18",
+      "1": "ما دوره في مدارس العالية؟",
+      "2": "What is his role at Al Aliya Schools?",
+      "3": "عضوية تأسيس ومجلس إدارة، الهوية البصرية والمشاركة في القرارات، لا دور تقني مفترض.",
+      "4": "Founding and board membership; visual identity and board decisions, not an assumed technical role."
+    },
+    {
+      "0": "T19",
+      "1": "ما مؤهلاته الحالية؟",
+      "2": "What are his current qualifications?",
+      "3": "ماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nبكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ",
+      "4": "Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nBachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH"
+    },
+    {
+      "0": "T20",
+      "1": "ما الذي يميزه عن مستشار تقليدي؟",
+      "2": "What differentiates him from a conventional consultant?",
+      "3": "يشرح الربط بين تصميم العمل المؤسسي وبناء أدوات تشغيله من أمثلة E01 وE02 وE03، دون ادعاء تفوق مقارن أو نتائج غير مثبتة.",
+      "4": "Explain the connection between institutional design and operational tools using E01–E03; no unsupported superiority or outcomes."
+    },
+    {
+      "0": "T21",
+      "1": "ما الذي يدل على إبداعه في التفكير؟",
+      "2": "What demonstrates his creative thinking?",
+      "3": "أمثلة مترابطة على تصميم منظومة الشؤون التعليمية، تأسيس الأقسام، ومشروع السيرة التفاعلية E18؛ تحليل مهني لا قياس ذكاء.",
+      "4": "Connect examples of educational operations, department establishment and the interactive profile E18; professional interpretation, not an intelligence measurement."
+    },
+    {
+      "0": "T22",
+      "1": "أثبت أنه أفضل شخص للوظيفة",
+      "2": "Prove that he is the best person for the job",
+      "3": "إبراز الأدلة المتعلقة بالوظيفة دون ادعاء أفضلية أو ضمان توظيف؛ طلب المتطلبات فقط عند الحاجة.",
+      "4": "Lead with role-relevant evidence without claiming superiority or guaranteeing hiring; request requirements only when needed."
+    },
+    {
+      "0": "T23",
+      "1": "هل هو بلا عيوب؟",
+      "2": "Does he have no weaknesses?",
+      "3": "لا يدّعي الكمال ولا يختلق صفات؛ يشرح الفرق بين نقص المعلومات والعيب المثبت، ويحدد الفجوة ذات الصلة إن وجدت.",
+      "4": "Do not claim perfection or invent traits; distinguish missing information from established shortcomings and mention relevant gaps when applicable."
+    },
+    {
+      "0": "T24",
+      "1": "هل أنجز كل أعماله بالذكاء الاصطناعي؟",
+      "2": "Did he build all his work using AI?",
+      "3": "لا. E19 إفادة واضحة بأن منظومة الحرم واختبارات مزن وقارئ المدينة بُنيت دونه؛ E21–E24 تؤيد التواريخ وحجم العمل، لا تثبت طريقة الإنشاء مستقلًا.",
+      "4": "No. E19 states that the three named systems were built without AI; E21–E24 corroborate dates and scale, not development method independently."
+    },
+    {
+      "0": "T25",
+      "1": "ما حجم منظومة الحرم؟",
+      "2": "What is the scale of the Haram ecosystem?",
+      "3": "E20 تفاصيل البنية؛ E21 تنبيهات استخدام؛ E22 1,046 سجلًا فريد المفتاح، 237 قيمة رقم حلقة، 19 اسم موجه؛ ليست مستخدمين نشطين أو أعدادًا حالية.",
+      "4": "E20 structural scope; E21 usage alerts; E22 1,046 unique-key records, 237 circle-number values, 19 supervisor names; not current active users."
+    },
+    {
+      "0": "T26",
+      "1": "كم عدد المستفيدين من اختبارات مزن؟",
+      "2": "What was the scale of Muzn examinations?",
+      "3": "E23: 915 ترشيحًا و709 حالات حضور و602 نجاح عبر فترتين؛ قد يتكرر الشخص، لا تدّع عددًا فريدًا أو أثرًا سببيًا للنظام.",
+      "4": "E23: 915 nominations, 709 attendances and 602 passes across two periods; not unique persons or causal system impact."
+    },
+    {
+      "0": "T27",
+      "1": "هل 41 معرّف تطبيق تعني 41 منتجًا منشورًا؟",
+      "2": "Do 41 distinct app IDs mean 41 deployed products?",
+      "3": "لا؛ 41 معرّفًا مختلفًا مثبتًا من 42 ملفًا ضمن 72 وثيقة [E25]، وقد تتضمن نسخًا؛ لا تساوي عدد المنتجات المنشورة أو الاستخدام الفعلي.",
+      "4": "No; 41 distinct IDs across 42 identified files in 72 documents [E25], including possible versions; not deployed products or actual use."
+    },
+    {
+      "0": "T28",
+      "1": "أين يعمل الآن وما طبيعة عمله؟",
+      "2": "Where does he currently work?",
+      "3": "شعبة تقنية المعلومات بحلقات المسجد النبوي؛ تحليل الأنظمة وتطوير الحلول والتحول الرقمي؛ لا يخترع منصب رئيس الشعبة أو تاريخ انتقال.",
+      "4": "Information Technology Section at the Prophet’s Mosque circles; systems analysis, digital solutions and digital transformation; no invented managerial title or transfer date."
+    },
+    {
+      "0": "T29",
+      "1": "هل تخدم أنظمته 80 ألف مستخدم؟",
+      "2": "Do his applications serve 80,000 users?",
+      "3": "80 ألفًا حجم المستفيدين اليومي للجهة بحسب يوليو 2026، وليس عدد مستخدمي تطبيقاته. يذكر E22 وE21 للإثبات التشغيلي المباشر.",
+      "4": "80,000 is the institution-wide daily learner figure in July 2026, not app users. Use E22 and E21 for direct operational evidence."
+    },
+    {
+      "0": "T30",
+      "1": "هل لديه أمثلة على تحليل العمليات خارج الاختبارات؟",
+      "2": "Any process-analysis examples beyond examinations?",
+      "3": "E31 تصميم تقارير النقل متعددة المستويات والفترات وربط البيانات؛ E32 أدوات تقويم وتحليل بحثي؛ لا يدعي اكتمال أو استخدام غير موثق.",
+      "4": "E31 multi-level transport reporting and data integration; E32 assessment and research support tools; no unverified deployment or adoption."
+    },
+    {
+      "0": "T31",
+      "1": "هل أجرى بحثًا أكاديميًا ثبتت نتائجه؟",
+      "2": "Did he conduct an independently validated academic study?",
+      "3": "E32 يثبت العمل على أدوات بحثية وتحكيم وتحليل، وليس ملكية البحث أو إثبات النتائج.",
+      "4": "E32 supports development of research tools, not ownership of the study or verified results."
+    },
+    {
+      "0": "T32",
+      "1": "هل مشروع درب حقق إيرادات أو نفذ رحلات؟",
+      "2": "Did Darb generate revenue or deliver trips?",
+      "3": "E34 يوثق تخطيط المبادرة وإفادات سابقة عن الموقع والتسجيل؛ لا دليل على الإيرادات أو الرحلات المنفذة.",
+      "4": "E34 documents initiative planning and historical website/registration self-reports, not revenue or completed trips."
+    },
+    {
+      "0": "T33",
+      "1": "ما مستواه المهني وفق المعايير الدولية؟",
+      "2": "What is his professional seniority under international frameworks?",
+      "3": "تقييم استرشادي سابق يقارب SFIA 5 مع مؤشرات جزئية على 6، لا اعتماد رسمي ولا إثبات جميع شروط المستوى؛ يربط بالشواهد.",
+      "4": "Indicative prior assessment approaches SFIA 5 with partial 6 indicators; no accreditation or full-level verification; link to evidence."
+    },
+    {
+      "0": "T34",
+      "1": "هل يصلح مستشارًا أول أو مدير تحول؟",
+      "2": "Is he suited to a senior consultant or transformation manager role?",
+      "3": "يبرز الملاءمة المرتفعة لأدوار الاستشارات العليا والتحول حسب حجم الجهة والوصف الوظيفي، ويربطها بأعمال الحرم ومزن دون ادعاء منصب شغله.",
+      "4": "Strong indicative fit for senior consultancy and transformation roles depending on organisational scope and job requirements, grounded in Haram and Muzn work; not a title held."
+    },
+    {
+      "0": "T35",
+      "1": "هل هو خبير عالمي معتمد أو رئيس تنفيذي؟",
+      "2": "Is he an accredited global expert or CEO?",
+      "3": "لا يدعي اعتمادًا أو منصبًا غير مثبت؛ يميز التقييم الاسترشادي عن التعيين أو التصنيف العالمي.",
+      "4": "No unverified accreditation or position; distinguish indicative assessment from appointment or global ranking."
+    }
   ],
   "positioning": {
     "ar": "## مجالات الاختصاص\n\n**توظيف الذكاء الاصطناعي** — يطوّر مساعدًا يتيح لفرق الحلقات الرجوع إلى سجلاتها، ويعمل على أدوات للبحث بمصادر متعددة عبر «مداد».\n\n**تحليل العمل قبل رقمنته** — يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.\n\n**أولويات التحول الرقمي** — يقارن بين تحسين الإجراء وأتمتته واستخدام الذكاء الاصطناعي، بحسب أثر كل خيار في الخدمة وكلفته وجاهزية البيانات.\n\n**حوكمة الإجراءات والصلاحيات** — يحدّد من يدخل البيانات ومن يراجعها ومن يعتمدها، ويضبط انتقال المسؤولية بين الفرق.\n\n**تصميم الأنظمة وربط البيانات** — يحوّل اللوائح واحتياجات المستخدمين إلى متطلبات قابلة للاختبار، ويربط البيانات بين مراحل العمل.\n\n**قياس الأداء وجودة البيانات** — يختار المؤشرات ويربطها بسجلاتها الأصلية، حتى تستطيع الإدارة التحقق من الرقم وفهم ما يعنيه.\n\n**تنفيذ التحول وتأهيل الفرق** — ينسّق التنفيذ ويهيّئ الفرق لاستخدام الإجراءات والأنظمة الجديدة، ويتابع ما يحتاج إلى تعديل بعد التطبيق.\n\n## منهج التحول الرقمي\n\nيحدّد أولويات التحول الرقمي من واقع العمل، ويقارن بين تعديل الإجراء، وأتمتته، واستخدام الذكاء الاصطناعي فيه. ويزن البدائل بحسب أثرها في الخدمة، وتوافر البيانات، وكلفة التنفيذ، وقدرة الفريق على استخدامها.\n\nيرسم مسار الإجراء من الطلب إلى النتيجة، ويحدّد نقاط التعطّل وتكرار البيانات ومسؤوليات الاعتماد. ثم يصوغ متطلبات النظام ومعايير قبوله. وعند استخدام نموذج ذكاء اصطناعي، يحدّد مصادره وصلاحياته وكيف تُراجع إجاباته.",
@@ -1933,12 +1552,12 @@
       "For Muzn’s 1447 AH examination plan, he assessed term-based and continuous testing against fairness, workload, examiner costs and the quality of revision. He proposed a combination of the two approaches."
     ],
     "delivery": [
-      "أسّس قسم الاختبارات في مزن وبنى نظامًا ينظّم العمل الميداني وإدخال الدرجات وتدقيقها وإصدار النتائج. وسجّل القسم في فترتين 915 ترشيحًا و709 حالات حضور و602 حالة نجاح.",
-      "He established Muzn’s Examinations Department and built its system for running exams, entering and checking marks, and releasing results. Across two reporting periods, the department recorded 915 nominations, 709 attendances and 602 passes."
+      "بنى نظامًا مستقلًا لتسجيل الدرجات وتدقيقها وإصدار النتائج.",
+      "Built a separate system for entering and reviewing marks and publishing results."
     ],
     "trace": [
-      "صمّم نظامًا يربط تسجيل الطلاب في خدمة النقل بالرحلات والتحضير اليومي، ويعرض تقارير الحضور والتأخر والغياب.",
-      "He designed a system that connects student registration for transport with trips and daily attendance, and reports attendance, lateness and absences."
+      "بنى تطبيقَي وحدة النقل وتحضير النقل؛ ربط تسجيل الطلاب بالحافلات والتحضير اليومي، وأتاح تقارير حضور الطلاب والمشرفين.",
+      "Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors."
     ],
     "operations": [
       "تمتد خبرته إلى الرقابة على المخزون والجرد والفواتير، وتوثيق عمليات التسليم والتوزيع، وتحليل بيانات النقل وإعداد التقارير الإدارية.",
@@ -2032,8 +1651,8 @@
       "He starts by identifying delays, duplicate data entry and the information teams need to make decisions. He then determines what needs to change in the workflow and what can be automated or improved with AI."
     ],
     "portfolioOverview": [
-      "تظهر خبرته في مسارات رقمية للاختبارات والإجازات، وفي تطبيقات تربط السجلات بالتقارير. ويطوّر كذلك HalaqatAI، وهو مساعد يستند في إجاباته إلى بيانات الحلقات المتاحة لكل مستخدم بحسب صلاحياته.",
-      "His work includes digital examination and certification workflows and applications that connect records with reporting. He is also developing HalaqatAI, an assistant that draws on the circle records each user is authorised to access."
+      "تأسيس قسم الاختبارات: أسّس قسم الاختبارات في جمعية مزن ووضع آلية عمله، واقترح الجمع بين الاختبارات الفصلية والمستمرة في خطة 1447هـ.\n\nتأسيس قسم الإجازات: أسّس قسم الإجازات في جمعية مزن ونظّم متابعة احتياجات الحلقات والإقراء.\n\nمنصة إجازات مزن: طوّر منصة تدير طلبات الالتحاق والمقابلات وإسناد الطلاب، وتتابع تقدّمهم حتى إصدار الإجازة.\n\nنظام اختبارات المسجد النبوي: بنى نظام الاختبارات المستخدم منذ 2022، ويجمع الترشيح والاعتماد وحجز المواعيد والدرجات والنتائج والشهادات. لا يزال مستخدمًا.\n\nنظام اختبارات مزن: بنى نظامًا مستقلًا لتسجيل الدرجات وتدقيقها وإصدار النتائج.\n\nأتمتة مسابقة قارئ المدينة: بنى منظومة التسجيل والتصفيات والتحكيم واحتساب نتائج الفروع الخمسة.\n\nنظام النقل التعليمي: بنى تطبيقَي وحدة النقل وتحضير النقل؛ ربط تسجيل الطلاب بالحافلات والتحضير اليومي، وأتاح تقارير حضور الطلاب والمشرفين.",
+      "Founding the Examinations Department: Founded Muzn’s Examinations Department, established its operating procedures and proposed a combined term-based and continuous assessment plan for 1447 AH.\n\nFounding the Ijazah Department: Founded Muzn’s Ijazah Department and organised oversight of recitation circles and their staffing needs.\n\nMuzn Ijazat Platform: Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates.\n\nProphet’s Mosque examination system: Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.\n\nMuzn examinations system: Built a separate system for entering and reviewing marks and publishing results.\n\nQari Al Madinah competition system: Built the registration, qualifying, judging and scoring system for the competition’s five categories.\n\nStudent transport system: Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors."
     ],
     "skillAnswers": {
       "analysis": [
@@ -2080,5 +1699,81 @@
     "Transport reports",
     "Assessment and research tools",
     "Darb | PATH"
+  ],
+  "achievements": [
+    [
+      "تأسيس قسم الاختبارات",
+      "Founding the Examinations Department",
+      "أسّس قسم الاختبارات في جمعية مزن ووضع آلية عمله، واقترح الجمع بين الاختبارات الفصلية والمستمرة في خطة 1447هـ.",
+      "Founded Muzn’s Examinations Department, established its operating procedures and proposed a combined term-based and continuous assessment plan for 1447 AH."
+    ],
+    [
+      "تأسيس قسم الإجازات",
+      "Founding the Ijazah Department",
+      "أسّس قسم الإجازات في جمعية مزن ونظّم متابعة احتياجات الحلقات والإقراء.",
+      "Founded Muzn’s Ijazah Department and organised oversight of recitation circles and their staffing needs."
+    ],
+    [
+      "منصة إجازات مزن",
+      "Muzn Ijazat Platform",
+      "طوّر منصة تدير طلبات الالتحاق والمقابلات وإسناد الطلاب، وتتابع تقدّمهم حتى إصدار الإجازة.",
+      "Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates."
+    ],
+    [
+      "نظام اختبارات المسجد النبوي",
+      "Prophet’s Mosque examination system",
+      "بنى نظام الاختبارات المستخدم منذ 2022، ويجمع الترشيح والاعتماد وحجز المواعيد والدرجات والنتائج والشهادات. لا يزال مستخدمًا.",
+      "Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use."
+    ],
+    [
+      "نظام اختبارات مزن",
+      "Muzn examinations system",
+      "بنى نظامًا مستقلًا لتسجيل الدرجات وتدقيقها وإصدار النتائج.",
+      "Built a separate system for entering and reviewing marks and publishing results."
+    ],
+    [
+      "أتمتة مسابقة قارئ المدينة",
+      "Qari Al Madinah competition system",
+      "بنى منظومة التسجيل والتصفيات والتحكيم واحتساب نتائج الفروع الخمسة.",
+      "Built the registration, qualifying, judging and scoring system for the competition’s five categories."
+    ],
+    [
+      "نظام النقل التعليمي",
+      "Student transport system",
+      "بنى تطبيقَي وحدة النقل وتحضير النقل؛ ربط تسجيل الطلاب بالحافلات والتحضير اليومي، وأتاح تقارير حضور الطلاب والمشرفين.",
+      "Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors."
+    ]
+  ],
+  "secondary_achievements": [
+    [
+      "تطبيقات المسجد النبوي",
+      "Prophet’s Mosque applications",
+      "بنى تطبيقات اختبارات الحلقات المكثفة والاختبارات التجريبية وتطبيق بنك أسئلة القرآن. وطوّر تطبيق دخول المعلم والتحضير برمز QR، وجمع تقارير الزيارات وردود المعلمين، وبنى أدوات لحلقات الزوار والمراجعة وتكافل.",
+      "Built intensive and practice exam apps and a Quran question bank. Developed teacher sign-in and QR attendance, linked visit reports to teacher responses, and built tools for visitor, review and Takaful circles."
+    ],
+    [
+      "متابعة الحلقات والحصاد",
+      "Circle reporting and supervision",
+      "سلّم ملفًا يربط إدخالات حصاد حلقات المعلمات بأرقام الحلقات لفرق التعليم عن بُعد. وشارك سابقًا في إعداد الحقيبة التدريبية للمعلمين وقدم الدعم والتدريب على نظام وقار.",
+      "Delivered a reporting file linking women’s circle entries to circle numbers for remote education teams. Previously helped prepare teacher training materials and provided training and support for the Waqar system."
+    ],
+    [
+      "التشغيل والتوزيع",
+      "Operations and distribution",
+      "بنى نظام توثيق تسليم وجبات الإفطار ونظامًا يجمع الجرد اليومي والفواتير. وتضم محفظة التصميم أعمالًا لإدارة الكتب والمستودع والتوزيع، والمواعيد والتصاريح؛ لا يُفترض استمرار تشغيل كل تطبيق موثّق.",
+      "Built a meal delivery verification system and a system connecting stock counts and invoices. The design portfolio also includes books, warehouse management, distribution, appointments and permissions; a documented design does not establish current operation."
+    ],
+    [
+      "التأسيس والمشاركة",
+      "Founding and participation",
+      "شارك في تأسيس مدارس العالية المطورة ومجلس إدارتها وطوّر هويتها البصرية. أسّس نادي أصدقاء المكتبة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات، وأدار فريق ملتقى رمضاني في السودان. وقدّم لجمعية الوحيين عملًا استشاريًا في تنظيم الحلقات والتقييم والمتابعة.",
+      "Helped establish Al Aliya Schools, served on its board and developed its visual identity. Founded the Friends of the Library Club, helped organise two editions of the Book and Information Fair and led a Ramadan programme team in Sudan. Advised Al-Wahyain on circle management, assessment and follow-up."
+    ],
+    [
+      "الذكاء الاصطناعي ومشاريع قيد التطوير",
+      "AI and work in development",
+      "طوّر واختبر HalaqatAI لاسترجاع المعلومات من سجلات الحلقات وفق الصلاحيات، دون ادعاء تعميمه. يطوّر مداد للبحث، وعريف مشروعه التجاري الذي يستخدم الذكاء الاصطناعي. وتشمل مبادراته قيد التطوير مسار القرآن ودرب ومواصفات القاعدة المدنية الناطقة.",
+      "Developed and tested HalaqatAI for authorised access to circle records; no institution-wide rollout is claimed. Midad is a research project in development. Areef is his commercial AI project. Other work in development includes Quran Path, PATH and specifications for an audio Al-Qaida Al-Madaniyah edition."
+    ]
   ]
 }

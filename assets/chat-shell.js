@@ -352,7 +352,7 @@
       navigate(followup.topic_id);
       return;
     }
-    addReply({question:followup.question,answerText:followup.answer,userMessage:true});
+    addReply({question:followup.question,answerText:followup.answer,userMessage:false});
     scroller.scrollTop = scroller.scrollHeight;
   };
   const setActiveTopic = item => {
@@ -389,7 +389,7 @@
     addReply({
       question:originalQuestion || item.question,
       answerText:welcome ? model.welcome : missed ? ui.unmatched : item.body,
-      item,missed,userMessage:!welcome,detailsAllowed:!welcome
+      item,missed,userMessage:false,detailsAllowed:!welcome
     });
     renderSuggestions(item);
     scroller.scrollTop = 0;
@@ -408,7 +408,7 @@
       question:question || topic.question,
       answerText:missed ? ui.unmatched : topic.body,
       item:topic, missed:Boolean(missed),
-      userMessage:true, detailsAllowed:!missed && topic.id !== 'about'
+      userMessage:Boolean(question), detailsAllowed:!missed && topic.id !== 'about'
     });
     renderSuggestions(topic);
     closeSidebar();
@@ -477,7 +477,7 @@
     if (has(/ضعف|سلبيات|عيوب|نواقص|weakness|shortcoming|limitation/)) return say('numbers',tr('تظهر قوّته في تحليل الإجراءات وبناء الأنظمة. ولتقييم الأثر طويل المدى، يفيد استكمال قياسات زمن الإنجاز والتكلفة قبل التطبيق وبعده، وتوثيق نطاق مسؤوليته عن الفرق والميزانيات في كل مشروع.','His strongest evidence is in workflow analysis and systems delivery. A fuller assessment would benefit from before-and-after time and cost measures and a clearer account of team and budget responsibility on each project.'));
     if (has(/خبير عالمي|رئيس تنفيذي|معايير الدوليه|مدير تحول|مستشار اول|افضل شخص|sfia|senior consultant|transformation manag|professional seniority|accredited global|\bceo\b|best person/)) return say('consulting',tr('خبرته الاستشارية في تحليل الأعمال وتطوير الإجراءات والأنظمة تظهر في تأسيس أقسام مزن وتصميم مسارات العمل. ويتطلب تقدير ملاءمته لمنصب قيادي معرفة حجم الفريق والميزانية والصلاحيات المطلوبة. ولا يثبت السجل رتبة دولية معتمدة أو منصب رئيس تنفيذي.','His consulting expertise is evident in the departments and systems he established at Muzn. Assessing a leadership role requires its team, budget and decision scope. The profile establishes neither a formal international rank nor a CEO appointment.'));
     if (has(/سجلات الطلاب|مستخدمين|student record|unique student|active users/) && has(/appsheet|القاعده|قاعده|workbook|سجل|record/)) return answer('haram','data');
-    if (has(/(?:41|عدد|كم).{0,22}(?:معرف|تطبيق|نظام|اطلق)|appsheet|app ids|products has|how many (?:apps|systems|products)/)) return say('numbers',tr('أظهر جرد وثائق AppSheet وجود 41 معرّف تطبيق مختلفًا في 42 ملفًا. وقد تشمل الوثائق إصدارات متعددة، لذلك لا يُستنتج منها عدد المنتجات المطروحة.','The AppSheet inventory yielded 41 distinct application IDs across 42 files. Versions can overlap, so this does not establish a product launch count.'));
+    if (has(/(?:41|عدد|كم).{0,22}(?:معرف|تطبيق|نظام|اطلق)|appsheet|app ids|products has|how many (?:apps|systems|products)/)) return say('numbers',tr('يتضمن الملف أعمالًا مختارة؛ لا ينشر جرد التطبيقات الداخلية.','The profile presents selected work, not an inventory of internal apps.'));
     if (has(/80 ?000|80 الف|٨٠ الف|٨٠ ألف/)) return say('haram',tr('يمثّل رقم 80 ألفًا عدد الدارسين يوميًا في برامج الحلقات في إحصاء يوليو 2026 على مستوى الجهة. لا يحدّد هذا الإحصاء عدد مستخدمي تطبيقاته.','The July 2026 figure of over 80,000 daily learners covers the whole institution. It does not measure users of his applications.'));
     if (has(/200 خاتم|200 quran/)) return say('muzn',tr('ورد العدد في التخطيط للاختبارات. لا يثبت ذلك أنه تولّى إدارة هذا العدد فعليًا.','The figure appears in planning. It does not establish that he personally managed that many candidates.'));
     // Expertise questions stand on their own. Specific projects and evidence have separate answers.
@@ -635,7 +635,7 @@
     setActiveTopic(topic);
     document.body.dataset.viewMode = 'conversation';
     addReply({question:topic.question,answerText:topic.body,item:topic,
-      userMessage:true,detailsAllowed:topic.id !== 'about'});
+      userMessage:false,detailsAllowed:topic.id !== 'about'});
     renderSuggestions(topic);
     closeSidebar();
     scroller.scrollTop = scroller.scrollHeight;
