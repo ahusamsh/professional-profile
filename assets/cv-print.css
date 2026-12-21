@@ -31,7 +31,7 @@
   [data-view="details"] .project .org{font-size:8pt;color:var(--identity-accent)}
   [data-view="details"] ul{margin-block:1mm 1.6mm;padding-inline-start:5mm}
   [data-view="details"] li{margin:0 0 .6mm;orphans:2;widows:2}
-  [data-view="details"] .personal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2mm 5mm}
+  [data-view="details"] .personal-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:2mm 5mm}
   [data-view="details"] .personal-grid div{padding-top:1mm}
   [data-view="details"] .personal-grid dd{font-size:10pt}
   [data-view="details"] .contact-content a{font-size:10pt;color:var(--identity-ink)!important}
