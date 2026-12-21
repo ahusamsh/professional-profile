@@ -32,7 +32,7 @@ if (['en', 'ar'].includes(requested) && requested !== doc.documentElement.lang) 
     if (titleBeforePrint === undefined) titleBeforePrint = doc.title;
     doc.title = tr('السيرة الذاتية - عبدالرحمن حسام الدين الشيخ','CV - Abdulrahman Husamuddin Al-Sheikh');
     for (const panel of doc.querySelectorAll('main details:not([open])')) {
-      if (panel.closest('#external-assistants')) continue;
+      if (panel.closest('#external-assistants, #record')) continue;
       panel.open = true;
       openedForPrint.push(panel);
     }
