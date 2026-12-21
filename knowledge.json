@@ -567,7 +567,7 @@
       "Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH"
     ]
   ],
-  "version": "2026-12-21.39",
+  "version": "2026-12-21.40",
   "identity": {
     "ar": "عبدالرحمن حسام الدين الشيخ، متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي. تشمل خبرته رقمنة الإجراءات وربط البيانات وتطبيق الذكاء الاصطناعي على المعرفة المؤسسية.",
     "en": "Abdulrahman Husamuddin Al-Sheikh specialises in digital transformation and applied AI. His work covers digital workflows, data integration and applying AI to institutional knowledge.",
@@ -597,8 +597,8 @@
       "en": "Muzn 1447 AH examination plan",
       "kind_ar": "وثيقة تخطيط أصلية",
       "kind_en": "Original planning document",
-      "supports_ar": "مقارنة الجدولة الفصلية والاختبارات المستمرة، العدالة، العبء، تكلفة المختبرين، جودة المراجعة، ومقترح مسار هجين ومؤشرات لتصميم التكريم.",
-      "supports_en": "Term-based vs continuous exams, fairness, workload, examiner staffing cost and revision quality; hybrid option and recognition planning.",
+      "supports_ar": "مقارنة الجدولة الفصلية والاختبارات المستمرة، العدالة، العبء، تكلفة المختبرين، جودة المراجعة، ومؤشرات لتصميم التكريم.",
+      "supports_en": "Term-based vs continuous exams, fairness, workload, examiner staffing cost and revision quality; recognition planning.",
       "limits_ar": "مقترحات وتقديرات وليست قرارات معتمدة أو إنفاقًا فعليًا أو نتائج.",
       "limits_en": "Proposals and estimates, not adopted decisions, actual expenditure or results."
     },
@@ -1548,8 +1548,8 @@
       "He has worked with the Prophet’s Mosque Quran circles since 2015. He built the examination system in use since 2022 and developed attendance and supervision tools."
     ],
     "decision": [
-      "قارن في خطة اختبارات جمعية مزن لعام 1447هـ بين الاختبارات الفصلية والمستمرة، ودرس عدالة الفرص وعبء العمل وكلفة الاستعانة بالمختبرين وجودة المراجعة. واقترح الجمع بين الأسلوبين.",
-      "For Muzn’s 1447 AH examination plan, he assessed term-based and continuous testing against fairness, workload, examiner costs and the quality of revision. He proposed a combination of the two approaches."
+      "في تخطيط اختبارات جمعية مزن، درس عدالة الفرص وعبء العمل وكلفة الاستعانة بالمختبرين وجودة المراجعة.",
+      "In planning Muzn’s examinations, he assessed fairness, workload, examiner costs and the quality of revision."
     ],
     "delivery": [
       "بناء نظام مستقل لتسجيل الدرجات وتدقيقها وإصدار النتائج.",
@@ -1651,8 +1651,8 @@
       "He starts by identifying delays, duplicate data entry and the information teams need to make decisions. He then determines what needs to change in the workflow and what can be automated or improved with AI."
     ],
     "portfolioOverview": [
-      "نظام اختبارات المسجد النبوي: بناء نظام الاختبارات المستخدم منذ 2022، ويجمع الترشيح والاعتماد وحجز المواعيد والدرجات والنتائج والشهادات. لا يزال مستخدمًا.\n\nدخول المعلم والتحضير: تطوير تطبيق دخول المعلم والتحضير اليومي برمز QR لحلقات المسجد النبوي.\n\nمتابعة الحلقات والإشراف: تطوير أدوات تجمع تقارير الزيارات وملاحظات الموجّهين وردود المعلّمين في حلقات المسجد النبوي.\n\nتأسيس قسم الاختبارات: وضع آلية عمل القسم في جمعية مزن واقتراح الجمع بين الاختبارات الفصلية والمستمرة في خطة 1447هـ.\n\nتأسيس قسم الإجازات: تنظيم متابعة احتياجات الحلقات والإقراء في جمعية مزن.\n\nمنصة إجازات مزن: تطوير منصة تدير طلبات الالتحاق والمقابلات وإسناد الطلاب، وتتابع تقدّمهم حتى إصدار الإجازة.\n\nنظام اختبارات مزن: بناء نظام مستقل لتسجيل الدرجات وتدقيقها وإصدار النتائج.\n\nأتمتة مسابقة قارئ المدينة: بناء منظومة التسجيل والتصفيات والتحكيم واحتساب نتائج الفروع الخمسة.\n\nنظام النقل التعليمي: بناء تطبيقَي وحدة النقل وتحضير النقل؛ ربط تسجيل الطلاب بالحافلات والتحضير اليومي، وأتاح تقارير حضور الطلاب والمشرفين.",
-      "Prophet’s Mosque examination system: Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.\n\nTeacher sign-in and attendance: Developed teacher sign-in and daily QR attendance for the Prophet’s Mosque Quran circles.\n\nCircle supervision and follow-up: Developed tools linking visit reports, supervisors’ notes and teacher responses for the Prophet’s Mosque Quran circles.\n\nFounding the Examinations Department: Founded Muzn’s Examinations Department, established its operating procedures and proposed a combined term-based and continuous assessment plan for 1447 AH.\n\nFounding the Ijazah Department: Founded Muzn’s Ijazah Department and organised oversight of recitation circles and their staffing needs.\n\nMuzn Ijazat Platform: Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates.\n\nMuzn examinations system: Built a separate system for entering and reviewing marks and publishing results.\n\nQari Al Madinah competition system: Built the registration, qualifying, judging and scoring system for the competition’s five categories.\n\nStudent transport system: Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors."
+      "نظام اختبارات المسجد النبوي: بناء نظام الاختبارات المستخدم منذ 2022، ويجمع الترشيح والاعتماد وحجز المواعيد والدرجات والنتائج والشهادات. لا يزال مستخدمًا.\n\nدخول المعلم والتحضير: تطوير تطبيق دخول المعلم والتحضير اليومي برمز QR لحلقات المسجد النبوي.\n\nمتابعة الحلقات والإشراف: تطوير أدوات تجمع تقارير الزيارات وملاحظات الموجّهين وردود المعلّمين في حلقات المسجد النبوي.\n\nتأسيس قسم الاختبارات: وضع آلية عمل القسم في جمعية مزن.\n\nتأسيس قسم الإجازات: تنظيم متابعة احتياجات الحلقات والإقراء في جمعية مزن.\n\nمنصة إجازات مزن: تطوير منصة تدير طلبات الالتحاق والمقابلات وإسناد الطلاب، وتتابع تقدّمهم حتى إصدار الإجازة.\n\nنظام اختبارات مزن: بناء نظام مستقل لتسجيل الدرجات وتدقيقها وإصدار النتائج.\n\nأتمتة مسابقة قارئ المدينة: بناء منظومة التسجيل والتصفيات والتحكيم واحتساب نتائج الفروع الخمسة.\n\nنظام النقل التعليمي: بناء تطبيقَي وحدة النقل وتحضير النقل؛ ربط تسجيل الطلاب بالحافلات والتحضير اليومي، وأتاح تقارير حضور الطلاب والمشرفين.",
+      "Prophet’s Mosque examination system: Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.\n\nTeacher sign-in and attendance: Developed teacher sign-in and daily QR attendance for the Prophet’s Mosque Quran circles.\n\nCircle supervision and follow-up: Developed tools linking visit reports, supervisors’ notes and teacher responses for the Prophet’s Mosque Quran circles.\n\nFounding the Examinations Department: Founded Muzn’s Examinations Department and established its operating procedures.\n\nFounding the Ijazah Department: Founded Muzn’s Ijazah Department and organised oversight of recitation circles and their staffing needs.\n\nMuzn Ijazat Platform: Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates.\n\nMuzn examinations system: Built a separate system for entering and reviewing marks and publishing results.\n\nQari Al Madinah competition system: Built the registration, qualifying, judging and scoring system for the competition’s five categories.\n\nStudent transport system: Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors."
     ],
     "skillAnswers": {
       "analysis": [
@@ -1722,8 +1722,8 @@
     [
       "تأسيس قسم الاختبارات",
       "Founding the Examinations Department",
-      "تأسيس قسم الاختبارات في جمعية مزن ووضع آلية عمله، واقترح الجمع بين الاختبارات الفصلية والمستمرة في خطة 1447هـ.",
-      "Founded Muzn’s Examinations Department, established its operating procedures and proposed a combined term-based and continuous assessment plan for 1447 AH."
+      "تأسيس قسم الاختبارات في جمعية مزن ووضع آلية عمله.",
+      "Founded Muzn’s Examinations Department and established its operating procedures."
     ],
     [
       "تأسيس قسم الإجازات",

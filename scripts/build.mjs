@@ -103,16 +103,16 @@ function build(en, detailed) {
     const ai=[0,6].map(i=>K.portfolio[i]);
     const supplemental=fold(tr('أعمال أخرى','Other achievements'),K.secondary_achievements.map(x=>'<p><strong>'+pick(x)+'</strong> · '+pick(x,2)+'</p>').join(''),'other-achievements');
     const entries=[
-      ...K.achievements.map((entry,i)=>[[3,4].includes(i)?tr('تأسيس إداري','Department establishment'):'',pick(entry),pick(entry,2)]),
-      [tr('مشروع تجاري · قيد التطوير','Commercial project · in development'),tr('عريف','Areef'),tr('مشروعه التجاري قيد التطوير ويستخدم الذكاء الاصطناعي.','His commercial project in development uses AI.')],
-      [tr('توظيف الذكاء الاصطناعي · قيد التطوير','Applied AI · in development'),en?K.portfolio_titles_en[0]:ai[0][0],pick(ai[0],3)],
-      [tr('البحث بالذكاء الاصطناعي · قيد التطوير','AI-assisted research · in development'),en?K.portfolio_titles_en[6]:ai[1][0],pick(ai[1],3)],
+      ...K.achievements.map(entry=>[pick(entry),pick(entry,2)]),
+      [tr('عريف','Areef'),tr('مشروعه التجاري قيد التطوير ويستخدم الذكاء الاصطناعي.','His commercial project in development uses AI.')],
+      [en?K.portfolio_titles_en[0]:ai[0][0],pick(ai[0],3)+' '+tr('المشروع قيد التطوير.','The project is in development.')],
+      [en?K.portfolio_titles_en[6]:ai[1][0],pick(ai[1],3)+' '+tr('المشروع قيد التطوير.','The project is in development.')],
     ];
-    return sect('featured',tr('أعمال مختارة','Selected work'),'<div class="projects">'+entries.map(x=>'<article class="project">'+(x[0]?'<span class="org">'+escape(x[0])+'</span>':'')+'<h3>'+escape(x[1])+'</h3><p>'+escape(x[2])+'</p></article>').join('')+'</div>'+supplemental);
+    return sect('featured',tr('أعمال مختارة','Selected work'),'<div class="projects">'+entries.map(([title,description])=>'<article class="project"><h3>'+escape(title)+'</h3><p>'+escape(description)+'</p></article>').join('')+'</div>'+supplemental);
   }
   function projects() {
     const filter=`<div class="project-filter js-only"><label for="project-search">${tr('بحث المشاريع','Search projects')}</label><input id="project-search" type="search"><p id="project-count" role="status"></p></div>`;
-    const items=K.portfolio.map((x,i)=>`<article class="project"><span class="org">${pick(x,1)}</span><h3>${escape(en?K.portfolio_titles_en[i]:x[0])}</h3><p>${escape(String(x[3+Number(en)]).split('[E')[0].trim())}</p></article>`).join('');
+    const items=K.portfolio.map((x,i)=>`<article class="project"><h3>${escape(en?K.portfolio_titles_en[i]:x[0])}</h3><p>${escape(String(x[3+Number(en)]).split('[E')[0].trim())}</p></article>`).join('');
     return fold(tr('المشروعات وحالة تطويرها','Projects and development status'),filter+'<div class="projects">'+items+'</div>','portfolio');
   }
   // The public case studies foreground work rather than the audit trail.
@@ -121,9 +121,8 @@ function build(en, detailed) {
     .replace(/وفق إفادة صاحب الملف/g,'').replace(/according to the owner/g,'').trim());
   function cases() {
     const items=K.cases.map(x=>fold(pick(x,7),
-      '<p class="org">'+pick(x,1)+' / '+pick(x,5)+'</p>'+
       '<h3>'+tr('المهمة','The task')+'</h3><p>'+pick(x,9)+'</p>'+
-      '<h3>'+tr('مساهمته','His contribution')+'</h3><p>'+roleSummary(x)+'</p>',
+      '<h3>'+tr('مساهمته','His contribution')+'</h3><p>'+roleSummary(x)+'</p><p>'+pick(x,1)+'</p>',
       'case-'+x[0])).join('');
     return fold(tr('الأعمال والمسؤوليات التفصيلية','Selected work and responsibilities'),items,'cases');
   }
