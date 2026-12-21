@@ -28,16 +28,16 @@ def build(lang):
         'brand':copy('role'), 'new':tr('محادثة جديدة','New conversation'),
         'record':tr('السيرة الكاملة','Full CV'), 'contact':tr('للتواصل','Contact'),
         'lang':tr('English','العربية'), 'assistant':tr('السيرة المهنية','Professional profile'),
-        'prompt':tr('اسأل عن التحول الرقمي أو تطبيقات الذكاء الاصطناعي في أعماله…','Ask about digital transformation or how he applies AI…'),
+        'prompt':tr('اكتب سؤالك عن السيرة','Ask about the CV'),
         'send':tr('إرسال','Send'), 'also':tr('موضوعات ذات صلة','Related topics'),
         'menu':tr('موضوعات المحادثة','Conversation topics'),
         'identity':tr('عبدالرحمن حسام الدين الشيخ','Abdulrahman Husamuddin Al-Sheikh'),
         'link':tr('تفاصيل المشروع','Project details'),
-        'unmatched':tr('يرجى تحديد المهارة أو المسؤولية أو الجهة المقصودة بالسؤال.','Please specify the skill, responsibility or organisation you are asking about.'),
+        'unmatched':tr('لا تتضمن السيرة جوابًا عن هذا السؤال.','The CV does not answer this question.'),
         'process':tr('محادثة السيرة','Profile conversation'),
         'noJS':tr('يمكنك قراءة الإجابات أدناه أو تفعيل JavaScript لطرح سؤال.','Read the answers below or enable JavaScript to ask a question.'),
     }
-    welcome=copy('lead')+'\n\n'+copy('brief')
+    welcome=''
     # Answers shared by typed questions and follow-up buttons.
     answers={
         'education':study(0,1,2,3), 'masters':study(0,1,2), 'mba':study(0,1),
@@ -56,15 +56,12 @@ def build(lang):
         'data':tr('هذه السيرة لا تنشر سجلات الطلاب أو المعلمين أو معرّفاتهم.','This profile does not publish student or teacher records or identifiers.'),
         'workload':tr('سجّل تقريران لقسم الاختبارات في مزن 476 ترشيحًا في الفترة الأولى و439 في الثانية. وبلغ المجموع 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. وقد يُرشّح الطالب في الفترتين.',
                       'Muzn’s two exam reports list 476 nominations in one period and 439 in the other. Together they record 915 nominations, 709 attendances and 602 passes. Students can appear in both periods.'),
-        'impact':tr('يمكن تتبّع طلب الاختبار من الترشيح إلى الشهادة، ومراجعة ملاحظات الزيارة مع ردّ المعلّم. وتبيّن السجلات حجم العمل. أمّا تقدير الوقت أو التكلفة التي وفّرها النظام فيحتاج إلى قياس قبل التطبيق وبعده، وهو غير متاح هنا.',
-                    'Staff can track an exam from nomination to certificate and review teachers’ responses alongside visit notes. The records show workload. Quantifying time or cost savings would require before-and-after measurements that are unavailable here.'),
-        'system':tr('مجاله التحول الرقمي وتوظيف الذكاء الاصطناعي. يحلّل الإجراءات ويصمّم مساراتها الرقمية، ويربط البيانات ويحدّد كيف تُراجع مخرجات الأنظمة والنماذج.',
-                    'He specialises in digital transformation and applied AI. He analyses procedures, designs digital workflows, connects data and defines how system and model outputs will be checked.'),
+        'impact':tr('يربط نظام اختبارات المسجد النبوي الترشيح بالموعد والنتيجة والشهادة. لم يُقَس مقدار الوقت أو التكلفة التي وفرها النظام.','The Prophet’s Mosque exams system links nomination to booking, results and certification. Time and cost savings have not been measured.'),
+        'system':tr('في منصة إجازات مزن، ربط طلب الالتحاق بالمقابلة وإسناد الطالب للمجيز ومتابعة التقدّم حتى إصدار الإجازة.','In Muzn Ijazat, he connected applications, interviews, teacher assignment and progress tracking through to certification.'),
         'competition':case(3,11),
         'branches':tr('شملت خطة رمضان 1446هـ خمسة فروع، هي القرآن كاملًا، و15 جزءًا، و5 أجزاء، والكبار، وأجمل تلاوة.','The Ramadan 1446 AH plan listed five categories covering the full Quran, 15 parts, five parts, adults and best recitation.'),
         'finals':tr('بنى نظام فرز النتائج والتقارير. وتوثّق الخطة خمسة فروع، أما أعداد المشاركين النهائية وأسماء الفائزين فلم تُنشر هنا.','He built the results and reporting system. The plan lists five categories. Final participant totals and winners are not available here.'),
-        'ai':tr('يوظّف الذكاء الاصطناعي في الوصول إلى المعرفة المؤسسية والبحث في المصادر. ومن أمثلة ذلك HalaqatAI: '+project(0),
-                'He applies AI to institutional knowledge and source-based research. One example is HalaqatAI: '+project(0)),
+        'ai':tr('طوّر واختبر HalaqatAI لاسترجاع معلومات الحلقات من سجلاتها ضمن صلاحيات المستخدم. ويطوّر مداد للبحث بمصادر متعددة.','He developed and tested HalaqatAI to retrieve information from circle records within each user’s access rights. He is developing Midad for research across multiple sources.'),
         'assistant':project(0),'core':project(1),'platform':project(2),'path':project(12),'research':project(11),
         'since':tr('بدأ عمله الإداري في حلقات المسجد النبوي عام 2015 في القبول والتسجيل والاختبارات. وانتقل من تنفيذ الإجراءات إلى تحليلها وتطوير أنظمتها، ويعمل اليوم في شعبة تقنية المعلومات.',
                    'He began in admissions, registration and exams at the Prophet’s Mosque in 2015. He went on to analyse and redesign those workflows and now works in the IT Section.'),
@@ -140,6 +137,13 @@ def build(lang):
     personal.append(dict(kind='personal',items=[dict(label=tr(a,b),value=person['phone'] if key=='phone' else person[key+'_'+lang],href='tel:'+person['phone'] if key=='phone' else None) for a,b,key in facts]))
     add('contact',2,('للتواصل','Contact'),('الجوال والبريد','Phone and email'),
         email+'\n'+person['phone'],[go('career'),go('personal')])
+    editorial = json.loads("{\"about\":[\"نبذة\",\"Overview\",\"\",\"\",\"يعمل في شعبة تقنية المعلومات بحلقات المسجد النبوي. بنى نظام الاختبارات فيها، وأسّس قسمي الاختبارات والإجازات في جمعية مزن.\",\"He works in IT for the Prophet’s Mosque Quran circles. He built their examinations system and founded Muzn’s Examinations and Ijazah departments.\"],\"skills\":[\"المهارات\",\"Skills\",\"\",\"\",\"بنى أنظمة للتسجيل والتحضير والاختبارات، وطوّر أدوات للبحث واسترجاع المعلومات بالذكاء الاصطناعي.\",\"He built registration, attendance and examination systems and developed AI tools for research and information retrieval.\"],\"consulting\":[\"تصميم الأنظمة\",\"Systems design\",\"\",\"\",\"في نظام اختبارات المسجد النبوي، ربط الترشيح والاعتماد بحجز الموعد. ثم جمع الدرجات والنتائج والشهادات في النظام نفسه.\",\"For the Prophet’s Mosque examinations system, he connected nomination and approval with booking. He brought marks, results and certificates into the same system.\"],\"methods\":[\"تحليل الإجراءات\",\"Process analysis\",\"\",\"\",\"في النقل التعليمي، ربط تسجيل الطالب بالحافلة والتحضير اليومي. وأتاح للمشرف الرجوع من التقرير إلى سجلات الحضور.\",\"In student transport, he linked enrolment to bus assignments and daily attendance. Supervisors can trace reports back to the attendance records.\"],\"career\":[\"المسار المهني\",\"Career\",\"\",\"\",\"بدأ في القبول والتسجيل بحلقات المسجد النبوي عام 2015، ثم تولّى تنسيق الاختبارات. يعمل حاليًا في شعبة تقنية المعلومات.\",\"He began in admissions and registration for the Prophet’s Mosque Quran circles in 2015, then coordinated exams. He now works in the IT section.\"],\"education\":[\"المؤهلات\",\"Education\",\"\",\"\"],\"haram\":[\"حلقات المسجد النبوي\",\"Prophet’s Mosque Quran circles\",\"الاختبارات والتحضير\",\"Exams and attendance\",\"بنى نظام الاختبارات المستخدم منذ 2022، من ترشيح الطالب إلى إصدار شهادته. وطوّر تطبيق دخول المعلم والتحضير برمز QR.\",\"He built the examination system in use since 2022, from nominating students to issuing certificates. He also developed teacher sign-in and QR attendance.\"],\"muzn\":[\"جمعية مزن للإتقان\",\"Muzn Association\",\"الإجازات والاختبارات\",\"Recitation certification and exams\",\"أسّس قسم الاختبارات وقسم الإجازات. وطوّر منصة إجازات مزن ونظامًا مستقلًا لتسجيل درجات الاختبارات وتدقيقها وإصدار نتائجها.\",\"He founded the Examinations and Ijazah departments. He developed the Muzn Ijazat platform and a separate system for entering and reviewing marks and publishing results.\"],\"qari\":[\"مسابقة قارئ المدينة\",\"Qari Al Madinah\",\"\",\"\",\"بنى نظام التسجيل والتصفيات والتحكيم واحتساب نتائج الفروع الخمسة.\",\"He built the registration, qualifying, judging and scoring system for the competition’s five categories.\"],\"other\":[\"النقل والمخزون والتوزيع\",\"Transport, inventory and distribution\",\"\",\"\",\"بنى تطبيقَي النقل والتحضير وربطهما بتسجيل الطلاب والحافلات. وطوّر نظامًا لتوثيق تسليم الوجبات وآخر يربط الجرد اليومي بالفواتير.\",\"He built the transport and attendance apps and linked them to student registration and bus assignments. He also built a meal delivery verification system and another connecting stock counts and invoices.\"],\"numbers\":[\"أعمال مختارة\",\"Selected work\",\"\",\"\"],\"initiatives\":[\"مشروعات قيد التطوير\",\"Projects in development\",\"\",\"\",\"طوّر واختبر HalaqatAI لاسترجاع معلومات الحلقات وفق الصلاحيات. ويطوّر مداد للبحث، وعريف مشروعه التجاري الذي يستخدم الذكاء الاصطناعي.\",\"He developed and tested HalaqatAI for authorised access to circle records. He is developing Midad for research and Areef, his commercial project that uses AI.\"],\"personal\":[\"البيانات الشخصية\",\"Personal details\",\"\",\"\"],\"contact\":[\"للتواصل\",\"Contact\",\"\",\"\"]}")
+    for item in built:
+        copy_row=editorial[item['id']]
+        item['question']=copy_row[side]
+        item['description']=copy_row[2+side]
+        if len(copy_row)>4:
+            item['body']=copy_row[4+side]
     questions={item['id']:item['question'] for item in built}
     for item in built:
         for f in item['followups']:
@@ -160,7 +164,7 @@ def build(lang):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=16"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=22"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=16"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=23"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
@@ -208,7 +212,7 @@ def build(lang):
     '__WELCOME_TOPIC__':h(t['identity']),
     '__ALT_HOME__':'index.html' if en else 'index-en.html','__ALT_LANG__':'ar' if en else 'en','__LANG_LABEL__':h(t['lang']),
     '__COMPOSE_PRIVACY__':h(tr('الأسئلة غير الموجودة في السيرة قد تُرسل للنموذج المحلي أو إلى OpenAI. لا تدخل بيانات خاصة.','Questions not answered by the CV may be sent to the local model or OpenAI. Do not enter private information.')),'__EXTERNAL_ASSISTANT__':h(tr('مساعد خارجي','External assistant')),'__CONTACT__':h(t['contact']),'__EMAIL__':email,'__PROCESS__':h(t['process']),
-    '__WELCOME_DESC__':h(t['brand']),
+    '__WELCOME_DESC__':h(tr('التحول الرقمي وتوظيف الذكاء الاصطناعي','Digital transformation and applied AI')),
     '__ALSO__':h(t['also']),'__PROMPT__':h(t['prompt']),'__SEND__':h(t['send']),
     '__FULL__':h(t['record']),'__DATA__':json_data,
     '__PREVIEW_LABEL__':'Document preview' if en else 'معاينة السيرة الكاملة',

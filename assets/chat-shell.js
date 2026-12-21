@@ -386,7 +386,8 @@
     thread.replaceChildren();
     const welcome = item.id === 'about' && !originalQuestion && !missed;
     document.body.dataset.viewMode = welcome ? 'welcome' : 'conversation';
-    addReply({
+    $('topic-summary').hidden = !welcome;
+    if (!welcome) addReply({
       question:originalQuestion || item.question,
       answerText:welcome ? model.welcome : missed ? ui.unmatched : item.body,
       item,missed,userMessage:false,detailsAllowed:!welcome
@@ -565,7 +566,7 @@
     document.body.dataset.viewMode='conversation';
     related.replaceChildren(); document.querySelector('.related-threads').hidden = true;
     thread.append(makeBubble('visitor',question));
-    const pending=makeBubble('assistant',msg('أبحث عن الإجابة في السيرة…','Looking for an answer in the CV…'));
+    const pending=makeBubble('assistant',msg('لحظة…','One moment…'));
     thread.append(pending);
     const out=pending.querySelector('.bubble');
     scroller.scrollTop=scroller.scrollHeight;

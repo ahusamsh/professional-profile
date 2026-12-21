@@ -68,7 +68,7 @@ for i, lang in enumerate(('ar','en')):
     assert 'id="compose-privacy"' in html and 'id="answer-provider"' not in html
     assert 'aria-describedby="compose-privacy"' in html and '#external-assistants' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=22' in html and 'assets/chat-shell.css?v=16' in html
+    assert 'assets/chat-shell.js?v=23' in html and 'assets/chat-shell.css?v=16' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))

@@ -49,10 +49,12 @@ for (const [s,lang] of ['ar','en'].entries()) {
     return r;
   };
   for (const row of checks) assert.equal(ask(row[s+1]).id,row[0],row[s+1]);
-  // General answers describe scope and competence without falling back to a project.
+  // General answers may cite concrete work without promotional language or artificial questions.
+  assert.ok(model.welcome.length < 140);
+  for (const title of topics.map(t=>t.question)) assert.doesNotMatch(title,/[؟?]/);
   const general = [model.welcome,...['about','skills','consulting','methods'].map(id=>byId.get(id).body)];
   for(const [,ar,en] of checks.filter(r=>['about','skills','consulting','methods'].includes(r[0]))) general.push(ask(s?en:ar).text);
-  for(const text of general) assert.doesNotMatch(text,/مزن|اختبارات|ترشيح|المسجد النبوي|يفيدك|جهتك|Muzn|Mosque|exams|examination|bring him in|915|1,046|[؟?]/i);
+  for(const text of general) assert.doesNotMatch(text,/يفيدك|جهتك|bring him in|915|1,046|[؟?]/i);
   assert.equal(ask(s?'How did he compare options at Muzn?':'ما البدائل التي درسها في مزن؟').text,model.answers.decision);
   assert.equal(ask(s?'What is his expertise in planning?':'ما خبرته في التخطيط؟').text,model.answers.planning);
   assert.equal(ask(s?'What are his technical skills?':'ما مهاراته التقنية؟').text,model.answers.systems);
