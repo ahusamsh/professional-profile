@@ -326,3 +326,15 @@ for suffix in ('', '-en'):
 style = Path('assets/cv-print.css').read_text(encoding='utf8')
 assert 'break-before:page' in style and '.cv-print-summary{display:none}' in style
 assert '[data-view="details"] main>:not(.cv-print-summary){display:none!important}' in style
+
+# Removed display badges and withdrawn hybrid examination proposal.
+for suffix in ('', '-en'):
+    doc = Path('details'+suffix+'.html').read_text(encoding='utf8')
+    assert 'class="org"' not in doc
+    assert doc.count('<article class="project"><h3>') == len(data['achievements'])+3+len(data['portfolio'])
+for path in ['index.html', 'index-en.html', 'details.html', 'details-en.html',
+             'knowledge.json', 'ai/manifest.json', 'ai/interview-ar.md', 'ai/interview-en.md',
+             'ai/background-ar.md', 'ai/background-en.md', 'ai/profile-ar.html', 'ai/profile-en.html',
+             'llms-full.txt', 'backend/public-cv.ts']:
+    body = Path(path).read_text(encoding='utf8')
+    assert not re.search(r'(?:اقتراح|اقترح) الجمع بين|مسار هجين|hybrid option|proposed a combin', body, re.I), path
