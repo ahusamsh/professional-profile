@@ -74,7 +74,7 @@ for i, lang in enumerate(('ar','en')):
     for short,brand,logo in [('/g/','ChatGPT','openai'),('/c/','Claude','claude')]:
         assert f'href="{short}" aria-label="{brand}" title="{brand}"><img src="assets/{logo}.svg" alt=""' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=23' in html and 'assets/chat-shell.css?v=17' in html
+    assert 'assets/chat-shell.js?v=24' in html and 'assets/chat-shell.css?v=18' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))

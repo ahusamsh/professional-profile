@@ -249,8 +249,33 @@
     append(row, icon, bubble);
     return row;
   };
+  // Use only editorial questions already in the public CV, never typed visitor text.
+  const makeHandoff = (item, publicQuestion = '') => {
+    const generic = isEnglish ? "What are Abdulrahman's main professional achievements?"
+      : 'ما أبرز إنجازات عبدالرحمن المهنية؟';
+    const prompt = isEnglish
+      ? 'Read the public CV and answer in concise English. For general questions, lead with the work at the Prophet’s Mosque. Use only information supported by the CV.'
+      : 'اقرأ السيرة العامة وأجب بالعربية بإيجاز. قدّم أعمال حلقات المسجد النبوي عند السؤال العام. لا تذكر إلا ما تدعمه السيرة.';
+    const safeTopic = item && !['contact','personal'].includes(item.id) ? item.question : '';
+    const reference = 'https://ahusam.me/ai/interview-' + (isEnglish ? 'en' : 'ar') + '.md';
+    const row = make('div','continue-in');
+    row.append(make('span','continue-label',isEnglish ? 'Continue in' : 'المتابعة في'));
+    for(const [name,base,asset] of [['ChatGPT','https://chatgpt.com/','openai'],['Claude','https://claude.ai/new','claude']]){
+      const url = new URL(base);
+      url.searchParams.set('q',[prompt,reference,publicQuestion || safeTopic || generic].join('\n'));
+      const anchor = link('',url.href,'continue-provider');
+      anchor.setAttribute('aria-label',name);
+      anchor.title=name;anchor.target='_blank';anchor.rel='noopener noreferrer';
+      anchor.referrerPolicy='no-referrer';
+      const logo = make('img','continue-logo');
+      logo.src='assets/'+asset+'.svg';logo.alt='';logo.width=18;logo.height=18;
+      anchor.append(logo);row.append(anchor);
+    }
+    row.append(link(isEnglish ? 'Another assistant' : 'مساعد آخر',model.detail+'#external-assistants','continue-other'));
+    return row;
+  };
   const addReply = ({question, answerText, item, missed = false, userMessage = true,
-                     detailsAllowed = false, full = false}) => {
+                     detailsAllowed = false, full = false, publicQuestion = ''}) => {
     const epoch = renderEpoch;
     if (userMessage) thread.append(makeBubble('visitor', question));
     const assistant = make('div', 'message assistant');
@@ -288,6 +313,7 @@
       }
       footer.append(choices);
     }
+    footer.append(makeHandoff(item,publicQuestion));
     append(container, answer, details, footer);
     append(assistant, avatar, container);
     thread.append(assistant);
@@ -352,7 +378,7 @@
       navigate(followup.topic_id);
       return;
     }
-    addReply({question:followup.question,answerText:followup.answer,userMessage:false});
+    addReply({question:followup.question,answerText:followup.answer,userMessage:false,publicQuestion:followup.question});
     scroller.scrollTop = scroller.scrollHeight;
   };
   const setActiveTopic = item => {
@@ -598,7 +624,10 @@
       }
       if(pending.isConnected)out.textContent=ui.unmatched;
     }catch{if(pending.isConnected)out.textContent=ui.unmatched;}
-    finally{liveBusy=false;sendButton.disabled=false;}
+    finally{
+      if(pending.isConnected)out.parentNode.append(makeHandoff(null));
+      liveBusy=false;sendButton.disabled=false;
+    }
   };
   form.addEventListener('submit', e => {
     e.preventDefault();
