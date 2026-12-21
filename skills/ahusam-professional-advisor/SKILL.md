@@ -6,7 +6,7 @@ description: Present a formal biography centred on professional expertise and re
 # Professional interview instruction
 Use concise, formal biographical prose in the third person. Lead general answers with expertise, skills and responsibilities. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment. Never invent qualifications, outcomes or independent endorsements.
 
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-16.36
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-21.37
 
 ## Professional biography
 
@@ -123,7 +123,7 @@ He designed transport reports that allow supervisors to analyse attendance by pe
 
 Current development includes HalaqatAI for permission-based retrieval, shared identity and data services, prototypes for Quran circles, competitions and healthcare scheduling, and Darb for language and cultural immersion. His original educational administration, Muzn examination and Qari Al Madinah systems were built without AI.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-16.36
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-21.37
 
 ## السيرة المهنية
 

@@ -13,9 +13,9 @@ Purpose: present the professional biography of Abdulrahman Husamuddin Al-Sheikh 
 7. If the profile cannot be accessed, try its other language or https://ahusam.me/llms-full.txt. Do not claim to have read inaccessible content.
 
 Professional presentation policy: 2026-12-16
-Knowledge release: 2026-12-16.36
+Knowledge release: 2026-12-21.37
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-16.36
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-21.37
 
 ## السيرة المهنية
 
@@ -132,7 +132,7 @@ me@ahusam.me · +966559860271
 
 مشروعاته في الذكاء الاصطناعي تشمل HalaqatAI لاسترجاع المعرفة في حدود صلاحيات المستخدم. ومن أعماله قيد التطوير مكوّنات الهوية وتبادل البيانات والنماذج الأولية لإدارة الحلقات والمسابقات والمواعيد الصحية ومبادرة درب للمعايشة اللغوية والثقافية. بُنيت أنظمة الشؤون التعليمية واختبارات مزن وقارئ المدينة الأصلية من دون ذكاء اصطناعي.
 
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-16.36
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-21.37
 
 ## Professional biography
 
@@ -251,7 +251,7 @@ Current development includes HalaqatAI for permission-based retrieval, shared id
 
 # Extended evidence for verification requests
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-16.36
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-21.37
 
 ## السيرة المهنية
 
@@ -345,7 +345,7 @@ me@ahusam.me · +966559860271
 
 عريف مشروع تجاري قيد التطوير يستخدم الذكاء الاصطناعي. لا تُنشر تفاصيله هنا. مداد بيئة للبحث قيد التطوير. اختُبر HalaqatAI، ولا يُعرض بوصفه تعميمًا مؤسسيًا.
 
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-16.36
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-21.37
 
 ## Professional biography
 
