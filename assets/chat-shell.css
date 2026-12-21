@@ -479,3 +479,9 @@ html[dir="ltr"] .message.visitor .bubble{border-radius:19px 19px 19px 5px}
 @media(max-width:760px){.chat-home .profile-role{font-size:17px}.chat-home .topic-heading h1{font-size:19px}}
 @media print{.chat-home .topic-heading h1{color:#111}}
 .compose-privacy{max-width:760px;margin:0 auto 8px;font-size:11px;line-height:1.4;color:var(--identity-ink,#ddd)}
+.header-provider-links{display:inline-flex;align-items:center;gap:2px;flex:none}
+.header-actions a.header-provider{display:grid;place-items:center;box-sizing:border-box;width:34px;height:36px;border-radius:8px;background:var(--identity-paper,#f8f2e7);border:1px solid var(--identity-line,#cbc2b4)}
+.header-actions a.header-provider:hover{border-color:var(--identity-ink,#243456)}
+.header-actions a.header-provider:focus-visible{outline:2px solid var(--identity-ink,#243456);outline-offset:2px}
+.header-provider img{display:block;width:18px;height:18px}
+@media(max-width:420px){.header-actions{gap:7px}.header-actions a.header-provider{width:30px;height:34px}.header-provider img{width:16px;height:16px}}

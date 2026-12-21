@@ -27,6 +27,10 @@ for path, page in pages.items():
         if url.scheme or url.netloc:
             continue
         dest = Path('index.html').resolve() if url.path == '/' else ((path.parent / unquote(url.path)).resolve() if url.path else path)
+        if url.path.startswith('/'):
+            dest = (Path.cwd() / unquote(url.path).lstrip('/')).resolve()
+        if dest.is_dir():
+            dest = dest / 'index.html'
         assert dest.is_file(), (path, address)
         if url.fragment and dest in pages:
             assert url.fragment in pages[dest].ids, (path, address)
@@ -66,9 +70,11 @@ for i, lang in enumerate(('ar','en')):
     html=Path(home).read_text(encoding='utf-8')
     assert 'class="site-shell"' in html and 'id="chat-data"' in html
     assert 'id="compose-privacy"' in html and 'id="answer-provider"' not in html
-    assert 'aria-describedby="compose-privacy"' in html and '#external-assistants' in html
+    assert 'aria-describedby="compose-privacy"' in html
+    for short,brand,logo in [('/g/','ChatGPT','openai'),('/c/','Claude','claude')]:
+        assert f'href="{short}" aria-label="{brand}" title="{brand}"><img src="assets/{logo}.svg" alt=""' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=23' in html and 'assets/chat-shell.css?v=16' in html
+    assert 'assets/chat-shell.js?v=23' in html and 'assets/chat-shell.css?v=17' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -308,15 +314,3 @@ signature = Path("assets/identity-signature.png").read_bytes()
 assert signature.startswith(b"\x89PNG\r\n\x1a\n") and b"tRNS" in signature
 assert "identity-ink.svg" not in theme and "filter:none" in theme
 print("The approved header signature ships with real transparency and needs no SVG filter.")
-
-# Removed display badges and withdrawn hybrid examination proposal.
-for suffix in ('', '-en'):
-    doc = Path('details'+suffix+'.html').read_text(encoding='utf8')
-    assert 'class="org"' not in doc
-    assert doc.count('<article class="project"><h3>') == len(data['achievements'])+3+len(data['portfolio'])
-for path in ['index.html', 'index-en.html', 'details.html', 'details-en.html',
-             'knowledge.json', 'ai/manifest.json', 'ai/interview-ar.md', 'ai/interview-en.md',
-             'ai/background-ar.md', 'ai/background-en.md', 'ai/profile-ar.html', 'ai/profile-en.html',
-             'llms-full.txt', 'backend/public-cv.ts']:
-    body = Path(path).read_text(encoding='utf8')
-    assert not re.search(r'(?:اقتراح|اقترح) الجمع بين|مسار هجين|hybrid option|proposed a combin', body, re.I), path

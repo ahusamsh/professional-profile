@@ -167,7 +167,7 @@ def build(lang):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=16"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=23"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=17"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=23"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
@@ -180,7 +180,7 @@ def build(lang):
 <div id="scrim" class="scrim" hidden></div>
 <main id="main" class="workspace"><header class="workspace-header">
 <div class="header-start"><button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="true" aria-controls="sidebar" aria-label="__MENU_LABEL__" title="__MENU_LABEL__"><span aria-hidden="true">☰</span></button><a class="identity-masthead" href="__HOME__"><img class="identity-signature" src="assets/identity-signature.png" alt="__IDENTITY__" width="2096" height="380"></a></div>
-<div class="header-actions"><a id="language-link" href="__ALT_HOME__" lang="__ALT_LANG__">__LANG_LABEL__</a><a href="__DETAIL__#external-assistants" class="external-assistant">__EXTERNAL_ASSISTANT__</a><a href="__DETAIL__#contact" class="email-action">__CONTACT__</a></div></header>
+<div class="header-actions"><a id="language-link" href="__ALT_HOME__" lang="__ALT_LANG__">__LANG_LABEL__</a><div class="header-provider-links"><a class="header-provider" href="/g/" aria-label="ChatGPT" title="ChatGPT"><img src="assets/openai.svg" alt="" width="18" height="18"></a><a class="header-provider" href="/c/" aria-label="Claude" title="Claude"><img src="assets/claude.svg" alt="" width="18" height="18"></a></div><a href="__DETAIL__#contact" class="email-action">__CONTACT__</a></div></header>
 <section class="chat-scroll" id="chat-scroll" tabindex="-1" aria-label="__PROCESS__"><div class="chat-inner">
 
 <div class="topic-heading"><h1 id="topic-heading">__WELCOME_TOPIC__</h1><p id="topic-summary">__WELCOME_DESC__</p></div>
@@ -214,7 +214,7 @@ def build(lang):
     '__DETAIL__':detail,'__RECORD__':h(t['record']),
     '__WELCOME_TOPIC__':h(t['identity']),
     '__ALT_HOME__':'index.html' if en else 'index-en.html','__ALT_LANG__':'ar' if en else 'en','__LANG_LABEL__':h(t['lang']),
-    '__COMPOSE_PRIVACY__':h(tr('الأسئلة غير الموجودة في السيرة قد تُرسل للنموذج المحلي أو إلى OpenAI. لا تدخل بيانات خاصة.','Questions not answered by the CV may be sent to the local model or OpenAI. Do not enter private information.')),'__EXTERNAL_ASSISTANT__':h(tr('مساعد خارجي','External assistant')),'__CONTACT__':h(t['contact']),'__EMAIL__':email,'__PROCESS__':h(t['process']),
+    '__COMPOSE_PRIVACY__':h(tr('الأسئلة غير الموجودة في السيرة قد تُرسل للنموذج المحلي أو إلى OpenAI. لا تدخل بيانات خاصة.','Questions not answered by the CV may be sent to the local model or OpenAI. Do not enter private information.')),'__CONTACT__':h(t['contact']),'__EMAIL__':email,'__PROCESS__':h(t['process']),
     '__WELCOME_DESC__':h(tr('التحول الرقمي وتوظيف الذكاء الاصطناعي · حلقات المسجد النبوي منذ 2015','Digital transformation and applied AI · Prophet’s Mosque Quran circles since 2015')),
     '__ALSO__':h(t['also']),'__PROMPT__':h(t['prompt']),'__SEND__':h(t['send']),
     '__FULL__':h(t['record']),'__DATA__':json_data,
