@@ -567,7 +567,7 @@
       "Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH"
     ]
   ],
-  "version": "2026-12-21.40",
+  "version": "2026-12-22.41",
   "identity": {
     "ar": "عبدالرحمن حسام الدين الشيخ، متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي. تشمل خبرته رقمنة الإجراءات وربط البيانات وتطبيق الذكاء الاصطناعي على المعرفة المؤسسية.",
     "en": "Abdulrahman Husamuddin Al-Sheikh specialises in digital transformation and applied AI. His work covers digital workflows, data integration and applying AI to institutional knowledge.",
@@ -1302,8 +1302,8 @@
       "0": "T07",
       "1": "ما دوره في مزن؟",
       "2": "What was his role at Muzn?",
-      "3": "افصل قسم الإجازات عن قسم الاختبارات؛ انسب نظام الإجازات للأول وتطوير أعمال الاختبارات وتأهيل المختبرين للثاني.",
-      "4": "Distinguish Ijazah from examinations; associate recitation/ Ijazah management with the former and examination operations and examiner training with the latter."
+      "3": "اذكر العمل في مزن منذ أغسطس 2024 والمسمى الحالي إداري؛ افصل قسم الإجازات عن قسم الاختبارات؛ انسب نظام الإجازات للأول وتطوير أعمال الاختبارات وتأهيل المختبرين للثاني.",
+      "4": "State employment at Muzn since August 2024 and current job title Administrator. Distinguish Ijazah from examinations; associate recitation/ Ijazah management with the former and examination operations and examiner training with the latter."
     },
     {
       "0": "T08",
@@ -1539,6 +1539,8 @@
     "marital_status_en": "Married, 3 children"
   },
   "profile": {
+    "muznDates": ["أغسطس 2024 – حتى الآن", "Aug 2024 – Present"],
+    "muznEmployment": ["يعمل في جمعية مزن للإتقان منذ أغسطس 2024، ومسمّاه الوظيفي الحالي إداري.", "He has worked at Muzn Association since August 2024; his current job title is Administrator."],
     "role": [
       "متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي",
       "Digital transformation and applied AI specialist"
@@ -1580,8 +1582,8 @@
       "He maps the path from request to outcome, identifying delays, duplicate data entry and approval responsibilities. He defines system requirements and acceptance criteria. For AI, he specifies source material, access permissions and how answers will be reviewed."
     ],
     "career": [
-      "بدأ في حلقات المسجد النبوي عام 2015 في القبول والتسجيل والاختبارات، ثم انتقل إلى تحليل هذه الإجراءات وتطوير تطبيقاتها وربط بياناتها. وفي جمعية مزن للإتقان أسّس قسمي الإجازات والاختبارات وطوّر أنظمتهما من التسجيل إلى إصدار النتائج والإجازات. كما شارك في تأسيس مدارس العالية المطوّرة في السودان، وهو عضو في مجلس إدارتها.",
-      "He began in admissions, registration and examinations at the Prophet’s Mosque in 2015, then went on to redesign those workflows, develop their applications and connect their data. At Muzn, he established the Ijazah and Examinations departments and developed their systems from intake to results and certificates. He is also a founding board member of Al Aliya Schools in Sudan."
+      "بدأ في حلقات المسجد النبوي عام 2015 في القبول والتسجيل والاختبارات، ثم انتقل إلى تحليل هذه الإجراءات وتطوير تطبيقاتها وربط بياناتها. ويعمل في جمعية مزن للإتقان منذ أغسطس 2024، ومسمّاه الوظيفي الحالي إداري. ومن أعماله تأسيس قسمي الإجازات والاختبارات وتطوير أنظمتهما من التسجيل إلى إصدار النتائج والإجازات. كما شارك في تأسيس مدارس العالية المطوّرة في السودان، وهو عضو في مجلس إدارتها.",
+      "He began in admissions, registration and examinations at the Prophet’s Mosque in 2015, then went on to redesign those workflows, develop their applications and connect their data. He has worked at Muzn Association since August 2024; his current job title is Administrator. There, he established the Ijazah and Examinations departments and developed their systems from intake to results and certificates. He is also a founding board member of Al Aliya Schools in Sudan."
     ],
     "disciplines": [
       [
@@ -1789,7 +1791,7 @@
     ]
   ],
   "answer_priority": {
-    "ar": "عند سؤال عام عن الخبرة أو الإنجازات، ابدأ بالعمل في حلقات المسجد النبوي منذ 2015 وأبرز أنظمتها، ثم اذكر جمعية مزن. عند السؤال عن جهة بعينها، أجب عنها مباشرة.",
-    "en": "For general questions about experience or achievements, lead with work at the Prophet’s Mosque Quran circles since 2015 and its systems, then mention Muzn. For questions about a specific organisation, answer about that organisation directly."
+    "ar": "عند سؤال عام عن الخبرة أو الإنجازات، ابدأ بالعمل في حلقات المسجد النبوي منذ 2015 وأبرز أنظمتها، ثم اذكر العمل في جمعية مزن منذ أغسطس 2024. عند السؤال عن جهة بعينها، أجب عنها مباشرة.",
+    "en": "For general questions about experience or achievements, lead with work at the Prophet’s Mosque Quran circles since 2015 and its systems, then mention employment at Muzn since August 2024. For questions about a specific organisation, answer about that organisation directly."
   }
 }

@@ -474,6 +474,7 @@
     const qari = has(/(?:^| )(?:ال)?قار[يءئ](?: |$)|مسابق|تحكيم|qari|competition|judging/);
     const where = muzn ? 'muzn' : qari ? 'qari' : mosque ? 'haram' : null;
     const context = where || active?.id;
+    if ((muzn || (!where && context==='muzn')) && has(/متي|منذ|كم (?:سن|له)|(?:مده|تاريخ|بدايه).{0,20}(?:عمل|انضم|التحق)|when (?:did|has)|since when|how long|years of|how many years|start date|date of (?:joining|employment)/)) return answer('muzn','muznSince');
     const count = has(/كم|عدد|حجم|ارقام|احصا|how many|how (?:large|big)|volum|scale|figures|numbers|statistics/);
     if (has(/خارج.{0,20}(تعليم|اختبار)|غير التعليم|فقط في التعليم|التعليم فقط|قطاع اخر|القطاعات|ينحصر|تقتصر|مقتصر|محصور|(?:beyond|outside|other than|apart from|limited to|only in).{0,24}(?:education|teaching|exam)|other sectors|non educational/)) return answer('other','scope');
     const education = has(/ماجست|ماستر|مؤهل|موهل|يدرس|تدرس|دراست|الدراسه|تعليمه|تخصصه الجامعي|درجاته العلميه|شهاداته|جامع|اكاديميه|سويسرا|^تعليم$|\b(?:mba|mbas|ibas|degrees?|education|schooling)\b|universit|master|postgrad|qualifica|stud(?:y|ies|ied)|switzerland/);

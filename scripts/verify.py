@@ -338,3 +338,12 @@ for path in ['index.html', 'index-en.html', 'details.html', 'details-en.html',
              'llms-full.txt', 'backend/public-cv.ts']:
     body = Path(path).read_text(encoding='utf8')
     assert not re.search(r'(?:اقتراح|اقترح) الجمع بين|مسار هجين|hybrid option|proposed a combin', body, re.I), path
+
+# Owner-confirmed association start date must appear in both the printable and detailed CV and model references.
+for suffix,lang,date,full_date in (("", "ar", "أغسطس 2024 – حتى الآن", "أغسطس 2024"), ("-en", "en", "Aug 2024 – Present", "August 2024")):
+    doc=Path("details"+suffix+".html").read_text(encoding="utf8")
+    summary=doc.split('class="cv-print-summary"',1)[1].split('<div class="wrap">',1)[0]
+    assert date in summary and date in doc.split('class="career-row" id="role-1"',1)[1]
+    for path in [f"index{suffix}.html",f"ai/interview-{lang}.md",f"ai/background-{lang}.md",f"ai/profile-{lang}.html","llms-full.txt","skills/ahusam-professional-advisor/SKILL.md","backend/public-cv.ts"]:
+        assert full_date in Path(path).read_text(encoding="utf8"),path
+print("Bilingual employment start dates and generated references verified.")

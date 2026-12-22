@@ -43,6 +43,7 @@ def build(lang):
         'education':study(0,1,2,3), 'masters':study(0,1,2), 'mba':study(0,1),
         'aiDegree':study(0), 'digitalDegree':study(1), 'hadith':study(2), 'bachelor':study(3),
         'current':k['identity']['current_role_'+lang],
+        'muznSince':copy('muznEmployment'),
         'decision':copy('decision'), 'exam':copy('delivery'), 'transport':copy('trace'),
         'operations':copy('operations'), 'inventory':case(13)+' '+case(13,11), 'meals':case(12)+' '+case(12,11),
         'ijazah':case(2)+' '+case(2,11),'schools':case(5)+' '+case(5,11), 'club':case(6)+' '+case(9),
@@ -112,7 +113,7 @@ def build(lang):
     add('muzn',1,('جمعية مزن للإتقان','Muzn Association'),('تأسيس الأقسام وتطوير نظم العمل','Departmental and systems development'),
         tr('أسّس قسمي الإجازات والاختبارات في جمعية مزن للإتقان، وتولّى تنظيم العمل فيهما وتطوير أنظمتهما. وشملت مسؤولياته إعداد الخطط ودراسة بدائل التنفيذ وتنسيق تأهيل المختبرين.',
            'He established the Ijazah and Examinations departments at Muzn, defined their procedures and developed their systems. His responsibilities included planning, assessing operating options and coordinating examiner training.'),
-        [ask('decision','تخطيط الاختبارات','Examination planning'),ask('workload','إحصاءات الاختبارات','Examination statistics'),ask('training','التدريب والتأهيل','Training and staff development')],[2,8,7])
+        [ask('muznSince','متى بدأ العمل في مزن؟','When did he start at Muzn?'),ask('decision','تخطيط الاختبارات','Examination planning'),ask('workload','إحصاءات الاختبارات','Examination statistics'),ask('training','التدريب والتأهيل','Training and staff development')],[2,8,7])
     add('qari',1,('مسابقة قارئ المدينة','Qari Al Madinah'),('التخطيط وتنسيق أعمال اللجان','Planning and committee coordination'),
         tr('شارك في تخطيط المسابقة وتنفيذها وتنسيق أعمال الأمانة العامة واللجان، وتطوير النظام الإلكتروني لإدارة مراحلها وإصدار نتائجها.',
            'He helped plan and administer the competition, coordinated the work of the secretariat and committees, and developed the system for managing the competition and publishing its results.'),
@@ -144,6 +145,10 @@ def build(lang):
         item['description']=copy_row[2+side]
         if len(copy_row)>4:
             item['body']=copy_row[4+side]
+        if item['id'] in ('about','career'):
+            item['body'] += '\n\n' + copy('muznEmployment')
+        elif item['id']=='muzn':
+            item['body'] = copy('muznEmployment') + '\n\n' + item['body']
     selected=next(item for item in built if item['id']=='numbers')
     built.remove(selected)
     built.insert(next(i for i,item in enumerate(built) if item['id']=='muzn'),selected)
@@ -167,7 +172,7 @@ def build(lang):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=18"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=24"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=18"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=25"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">

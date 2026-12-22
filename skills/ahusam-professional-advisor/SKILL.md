@@ -6,9 +6,9 @@ description: Present a formal biography centred on professional expertise and re
 # Professional interview instruction
 Use concise, formal biographical prose in the third person. Lead general answers with expertise, skills and responsibilities. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment. Never invent qualifications, outcomes or independent endorsements.
 
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-21.40
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-22.41
 
-For general questions about experience or achievements, lead with work at the Prophet’s Mosque Quran circles since 2015 and its systems, then mention Muzn. For questions about a specific organisation, answer about that organisation directly.
+For general questions about experience or achievements, lead with work at the Prophet’s Mosque Quran circles since 2015 and its systems, then mention employment at Muzn since August 2024. For questions about a specific organisation, answer about that organisation directly.
 
 ## Professional biography
 
@@ -42,7 +42,7 @@ He maps the path from request to outcome, identifying delays, duplicate data ent
 
 Abdulrahman Husamuddin Al-Sheikh began his administrative career at the Prophet’s Mosque in 2015. His early responsibilities included admissions, registration and examination coordination. He now works in the IT Section serving the Quran and scholarly texts circles, specialising in systems analysis, application development and data integration.
 
-He established the Ijazah and Examinations departments at Muzn, defined their procedures and developed their information systems. He prepared operating plans, evaluated alternatives and coordinated staff training.
+He has worked at Muzn Association since August 2024; his current job title is Administrator. He established the Ijazah and Examinations departments at Muzn, defined their procedures and developed their information systems. He prepared operating plans, evaluated alternatives and coordinated staff training.
 
 He is a founding member of Al Aliya Schools in Sudan and serves on its board, contributing to its deliberations and decisions.
 
@@ -129,11 +129,11 @@ He designed transport reports that allow supervisors to analyse attendance by pe
 
 Current development includes HalaqatAI for permission-based retrieval, shared identity and data services, prototypes for Quran circles, competitions and healthcare scheduling, and Darb for language and cultural immersion. His original educational administration, Muzn examination and Qari Al Madinah systems were built without AI.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-21.40
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-22.41
 
 اعرض كل إنجاز عربي بصيغة اسمية مثل «بناء» و«تطوير» و«تأسيس» بدل «بنى» و«طوّر» و«أسّس».
 
-عند سؤال عام عن الخبرة أو الإنجازات، ابدأ بالعمل في حلقات المسجد النبوي منذ 2015 وأبرز أنظمتها، ثم اذكر جمعية مزن. عند السؤال عن جهة بعينها، أجب عنها مباشرة.
+عند سؤال عام عن الخبرة أو الإنجازات، ابدأ بالعمل في حلقات المسجد النبوي منذ 2015 وأبرز أنظمتها، ثم اذكر العمل في جمعية مزن منذ أغسطس 2024. عند السؤال عن جهة بعينها، أجب عنها مباشرة.
 
 ## السيرة المهنية
 
@@ -167,7 +167,7 @@ Current development includes HalaqatAI for permission-based retrieval, shared id
 
 بدأ عبدالرحمن حسام الدين الشيخ مساره الإداري في حلقات المسجد النبوي عام 2015، وشملت مسؤولياته القبول والتسجيل وتنسيق الاختبارات. ويعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، حيث يتولّى تحليل النظم وتطوير التطبيقات وربط مصادر البيانات.
 
-أسّس قسمي الإجازات والاختبارات في جمعية مزن للإتقان، ووضع إجراءات العمل فيهما وطوّر أنظمتهما. وشملت مسؤولياته إعداد الخطط ودراسة بدائل التنفيذ وتنسيق برامج التأهيل.
+يعمل في جمعية مزن للإتقان منذ أغسطس 2024، ومسمّاه الوظيفي الحالي إداري. أسّس قسمي الإجازات والاختبارات في جمعية مزن للإتقان، ووضع إجراءات العمل فيهما وطوّر أنظمتهما. وشملت مسؤولياته إعداد الخطط ودراسة بدائل التنفيذ وتنسيق برامج التأهيل.
 
 شارك في تأسيس شركة مدارس العالية المطوّرة في السودان، وهو عضو في مجلس إدارتها يشارك في مداولاته وقراراته.
 

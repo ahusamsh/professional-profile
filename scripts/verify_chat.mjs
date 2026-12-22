@@ -77,5 +77,13 @@ for (const [s,lang] of ['ar','en'].entries()) {
   ctx.active=byId.get('haram');
   assert.equal(ask(s?'And the exams?':'والاختبارات؟').id,'haram');
   assert.equal(ask(s?'And Muzn exams?':'واختبارات مزن؟').id,'muzn');
+  for(const q of s?['When did he start working at Muzn?','How long has he worked at Muzn?']:['متى بدأ العمل في جمعية مزن؟','كم مدة عمله في مزن؟']) {
+    assert.equal(ask(q).id,'muzn');
+    assert.equal(ask(q).text,model.answers.muznSince);
+    assert.match(ask(q).text,s?/August 2024/:/أغسطس 2024/);
+  }
+  assert.match(ask(s?'What did he do at Muzn?':'ما دوره في مزن؟').text,s?/August 2024/:/أغسطس 2024/);
+  assert.match(ask(s?'Describe his career path':'ما أبرز محطات مسيرته المهنية؟').text,s?/August 2024/:/أغسطس 2024/);
+  assert.match(ask(s?'How long has he worked at the Prophet’s Mosque?':'منذ متى يعمل في المسجد النبوي؟').text,/2015/);
   console.log(lang,checks.length+' route assertions, '+evaluation.length+' scenario matches, menu and follow-ups, education and explicit CV request verified.');
 }

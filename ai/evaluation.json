@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21.40",
+  "version": "2026-12-22.41",
   "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
   "tests": [
     {
@@ -48,8 +48,8 @@
       "id": "T07",
       "question_ar": "ما دوره في مزن؟",
       "question_en": "What was his role at Muzn?",
-      "expected_ar": "افصل قسم الإجازات عن قسم الاختبارات؛ انسب نظام الإجازات للأول وتطوير أعمال الاختبارات وتأهيل المختبرين للثاني.",
-      "expected_en": "Distinguish Ijazah from examinations; associate recitation/ Ijazah management with the former and examination operations and examiner training with the latter."
+      "expected_ar": "اذكر العمل في مزن منذ أغسطس 2024 والمسمى الحالي إداري؛ افصل قسم الإجازات عن قسم الاختبارات؛ انسب نظام الإجازات للأول وتطوير أعمال الاختبارات وتأهيل المختبرين للثاني.",
+      "expected_en": "State employment at Muzn since August 2024 and current job title Administrator. Distinguish Ijazah from examinations; associate recitation/ Ijazah management with the former and examination operations and examiner training with the latter."
     },
     {
       "id": "T08",

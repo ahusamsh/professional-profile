@@ -59,7 +59,7 @@ function build(en, detailed) {
      </section>
      <section class="cv-print-page">
        <div class="cv-print-kicker">${name}</div>
-       <h2 class="cv-print-section-title">${tr('جمعية مزن للإتقان','Muzn Association')}</h2>
+       <h2 class="cv-print-section-title">${tr('جمعية مزن للإتقان','Muzn Association')} <span class="cv-print-employment-date">· ${escape(copy('muznDates'))}</span></h2>
        ${printItem(tr('تأسيس قسمَي الاختبارات والإجازات','Establishment of the Examinations and Ijazah departments'),tr('وضع آلية عمل قسم الاختبارات وتنظيم متابعة احتياجات حلقات الإقراء.','Established procedures for examinations and organised oversight of recitation circles.'))}
        ${printAchievement(5)}${printAchievement(6)}
        <h2 class="cv-print-section-title">${tr('أعمال أخرى','Other work')}</h2>
@@ -107,7 +107,7 @@ function build(en, detailed) {
     }
     const rows=[
       role(0,null,tr('في شعبة تقنية المعلومات، يحوّل إجراءات الشؤون التعليمية إلى مسارات رقمية مترابطة؛ من القبول والترشيح إلى الاختبارات والشهادات، ومن الزيارة الميدانية إلى متابعة ملاحظاتها.','In the IT Section, he connects education workflows digitally, from admissions and nominations to exams and certificates, and from site visits to follow-up on supervisors’ findings.'),responsibilities(0)),
-      role(1,tr('جمعية مزن للإتقان','Muzn Association'),tr('أسّس قسمي الإجازات والاختبارات وطوّر مسارين رقميين: الأول يتابع الطالب من طلب الالتحاق إلى إصدار الإجازة، والثاني يربط عمل المختبرين بتسجيل الدرجات ومراجعة النتائج.','He established the Ijazah and Examinations departments and developed two digital workflows: one tracks applicants through recitation certification; the other connects exam operations with marking and results review.'),responsibilities(1,2,4)),
+      role(1,tr('جمعية مزن للإتقان','Muzn Association'),tr('مسمّاه الوظيفي الحالي إداري. أسّس قسمي الإجازات والاختبارات وطوّر مسارين رقميين: الأول يتابع الطالب من طلب الالتحاق إلى إصدار الإجازة، والثاني يربط عمل المختبرين بتسجيل الدرجات ومراجعة النتائج.','His current job title is Administrator. He established the Ijazah and Examinations departments and developed two digital workflows: one tracks applicants through recitation certification; the other connects exam operations with marking and results review.'),responsibilities(1,2,4)),
       role(5,null,tr('عضو مؤسّس وعضو مجلس الإدارة.','Founding member and member of the board of directors.'),responsibilities(5)),
       role(3,null,tr('تطوير نظام يربط التسجيل والتصفيات والتحكيم وفرز النتائج، وشارك في تخطيط عمل اللجان وتنفيذه.','He developed a system connecting registration, qualifying rounds, judging and results, and helped plan and coordinate the committees’ work.'),responsibilities(3))
     ].join('');
