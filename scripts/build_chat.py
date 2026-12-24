@@ -39,8 +39,9 @@ def build(lang):
     }
     welcome=''
     # Answers shared by typed questions and follow-up buttons.
+    edyou_hr=tr('شهادة إكمال المحتوى التعليمي: الإدارة الاستراتيجية للموارد البشرية (EDYOU، ديسمبر 2026). وهي شهادة إكمال محتوى تعليمي وليست مؤهلًا أكاديميًا أو إثباتًا لساعات معتمدة.','Certificate of completion of learning content: Strategic Human Resource Management (EDYOU, December 2026). It certifies completion of learning content, not an academic award or proof of academic credit.')
     answers={
-        'education':study(0,1,2,3), 'masters':study(0,1,2), 'mba':study(0,1),
+        'education':study(0,1,2,3)+'\n\n'+edyou_hr, 'edyouHR':edyou_hr, 'masters':study(0,1,2), 'mba':study(0,1),
         'aiDegree':study(0), 'digitalDegree':study(1), 'hadith':study(2), 'bachelor':study(3),
         'current':k['identity']['current_role_'+lang],
         'muznSince':copy('muznEmployment'),
@@ -105,7 +106,7 @@ def build(lang):
     add('career',0,('المسار المهني','Career history'),('المسؤوليات والعضويات','Appointments and board service'),
         copy('career'),[go('haram'),go('muzn'),ask('board','عضوية مجلس الإدارة','Board membership'),go('qari')],sources=['E06','E14','E15','E29'])
     add('education',0,('المؤهلات العلمية','Education'),('الدراسات العليا والدرجة الجامعية','Postgraduate and undergraduate studies'),
-        study(0,1,2,3),[ask('mba','الدراسة في سويسرا','Studies in Switzerland'),ask('hadith','الدراسات العليا في الحديث','Postgraduate studies in Hadith'),ask('bachelor','الدرجة الجامعية','Undergraduate degree')],sources=['E15','E35','E14'])
+        answers['education'],[ask('mba','الدراسة في سويسرا','Studies in Switzerland'),ask('hadith','الدراسات العليا في الحديث','Postgraduate studies in Hadith'),ask('bachelor','الدرجة الجامعية','Undergraduate degree'),ask('edyouHR','شهادة الإدارة الاستراتيجية للموارد البشرية','Strategic Human Resource Management certificate')],sources=['E15','E35','E14'])
     add('haram',1,('حلقات المسجد النبوي','Prophet’s Mosque'),('شعبة تقنية المعلومات','Information Technology Section'),
         answers['current']+' '+tr('وسبق له العمل في القبول والتسجيل وتنسيق الاختبارات وإعداد مواد التدريب.',
                                   'He previously worked in admissions, registration, examination coordination and the preparation of training materials.'),
@@ -172,7 +173,7 @@ def build(lang):
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=18"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=25"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=18"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=26"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
