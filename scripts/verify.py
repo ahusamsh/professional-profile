@@ -284,16 +284,26 @@ for slug, provider, expected_host, expected_path in [
 ]:
     route = Path(slug, 'index.html')
     html = route.read_text(encoding='utf-8')
-    match = re.search(r'<meta http-equiv="refresh" content="0; url=([^"]+)">', html)
-    assert match, route
+    if slug == 'g':
+        match = re.search(r'<a class="identity-redirect-primary" href="([^"]+)"', html)
+        assert match and 'location.replace(' not in html, route
+        assert 'id="copy"' in html and 'id="prompt"' in html and 'readonly' in html, route
+        assert 'href="https://chatgpt.com/"' in html and 'navigator.clipboard.writeText' in html, route
+    else:
+        match = re.search(r'<meta http-equiv="refresh" content="0; url=([^"]+)">', html)
+        assert match, route
     target = unescape(match.group(1))
     resolved = urlsplit(target)
     assert (resolved.scheme, resolved.netloc, resolved.path) == ('https', expected_host, expected_path), route
     question = parse_qs(resolved.query).get('q', [''])[0]
     assert question == 'https://ahusam.me/ai/interview-ar.md\nهات نبذة عن عبدالرحمن حسام الدين', route
     assert 'href="' + match.group(1) + '"' in html and provider in html, route
-    js = re.search(r'location\.replace\(("[^"]+")\);', html)
-    assert js and json.loads(js.group(1)) == target, route
+    if slug == 'g':
+        visible = re.search(r'<textarea[^>]*id="prompt"[^>]*>(.*?)</textarea>', html, re.S)
+        assert visible and unescape(visible.group(1)) == question, route
+    else:
+        js = re.search(r'location\.replace\(("[^"]+")\);', html)
+        assert js and json.loads(js.group(1)) == target, route
     assert '../assets/identity.css?v=2' in html and '<a class="identity-redirect-local" href="/">' in html, route
 for suffix in ('', '-en'):
     home = Path('index' + suffix + '.html').read_text(encoding='utf-8')
