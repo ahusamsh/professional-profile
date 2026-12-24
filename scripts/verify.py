@@ -290,7 +290,7 @@ for slug, provider, expected_host, expected_path in [
     resolved = urlsplit(target)
     assert (resolved.scheme, resolved.netloc, resolved.path) == ('https', expected_host, expected_path), route
     question = parse_qs(resolved.query).get('q', [''])[0]
-    assert 'https://ahusam.me/ai/interview-ar.md' in question, route
+    assert question == 'https://ahusam.me/ai/interview-ar.md\nهات نبذة عن عبدالرحمن حسام الدين', route
     assert 'href="' + match.group(1) + '"' in html and provider in html, route
     js = re.search(r'location\.replace\(("[^"]+")\);', html)
     assert js and json.loads(js.group(1)) == target, route
