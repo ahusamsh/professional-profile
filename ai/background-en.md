@@ -84,6 +84,8 @@ He helped plan and administer the Qari Al Madinah competition and coordinated th
 
 ## Professional development and training
 
+Certificate of completion of learning content: Strategic Human Resource Management (EDYOU, December 2026). It certifies completion of learning content, not an academic award or proof of academic credit.
+
 His professional development includes a leadership diploma from the Leadership Studies Centre in Riyadh and 35 hours of project management training in August 2020. He has also studied institutional management, planning, digital transformation and artificial intelligence.
 
 He taught two courses on Google services and Rafed for administrators and teachers, totalling six hours. He coordinated three examiner courses and the first Al-Qaida Al-Madaniyah course. Reports for two examiner courses and the Al-Qaida course document 40 hours of coordinated training.

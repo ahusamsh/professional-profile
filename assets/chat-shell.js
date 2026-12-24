@@ -487,6 +487,7 @@
     if (has(/متزوج|اطفال|اولاد|الاجتماعيه|الاسريه|married|marital|children|family/)) return answer('personal','family');
     if (has(/يسكن|يقيم|اقامته|وين ساكن|فين ساكن|where.{0,18}(?:based|live)|residen/)) return answer('personal','location');
     if (has(/تواصل|اتواصل|البريد|ايميل|جوال|الهاتف|رقمه|رقمك|واتس|e ?mail|contact|phone|whatsapp|reach (?:him|you)|get in touch/)) return topic('contact');
+    if (has(/(?:الاداره|اداره) الاستراتيجيه للموارد البشريه|الموارد البشريه الاستراتيجيه|strategic human resource management|edyou.{0,25}(?:hr|الموارد البشريه)/)) return answer('education','edyouHR');
     if (has(/\bcmi\b|تشارترد/)) return say('education',tr('لا توجد عضوية أو شهادة موثّقة في السيرة.','The CV does not list a verified membership or certificate.'));
     if (has(/pmp|تدريب اداره المشاريع|project management training/)) return say('education',tr('أتمّ تدريبًا في إدارة المشاريع مدته 35 ساعة في أغسطس 2020. ولا توثّق السيرة حصوله على شهادة PMP.','He completed 35 hours of project management training in August 2020. The record does not establish PMP certification.'));
     if (has(/بحث.{0,12}اكاديمي|validated academic|research (?:study|results)/)) return say('initiatives',model.answers.research+' '+tr('الموثّق هنا تطوير الأدوات، وتحتاج نتائج البحث إلى توثيق مستقل.','Research findings would require separate validation.'));
