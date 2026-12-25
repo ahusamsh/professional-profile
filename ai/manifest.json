@@ -1,7 +1,7 @@
 {
   "protocol": "AHUSAM",
   "protocol_version": "4",
-  "knowledge_release": "2026-12-26.2",
+  "knowledge_release": "2026-12-26.3",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH"
@@ -358,6 +358,27 @@
         "title": {
           "ar": "شهادات المسجد النبوي: الدورة الثالثة وإعداد المعلمين",
           "en": "Prophet’s Mosque certificates: third intensive programme and teacher preparation"
+        }
+      },
+      {
+        "id": "E51",
+        "title": {
+          "ar": "شهادات النشاط الطلابي بدار الحديث",
+          "en": "Dar al-Hadith student activity records"
+        }
+      },
+      {
+        "id": "E52",
+        "title": {
+          "ar": "شهادتا مهارات العرض وتعظيم قدر الصلاة",
+          "en": "Presentation skills and prayer awareness training certificates"
+        }
+      },
+      {
+        "id": "E53",
+        "title": {
+          "ar": "وثيقة البكالوريوس من الجامعة الإسلامية",
+          "en": "Islamic University bachelor’s degree certificate"
         }
       }
     ],
@@ -849,7 +870,8 @@
         },
         "evidence": [
           "E36",
-          "E47"
+          "E47",
+          "E53"
         ]
       },
       {
@@ -952,7 +974,8 @@
           "en": "Presentation and public speaking"
         },
         "evidence": [
-          "E14"
+          "E14",
+          "E52"
         ]
       },
       {
@@ -1174,6 +1197,51 @@
         },
         "evidence": [
           "E50"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: المشاركة الفاعلة في النشاط الطلابي",
+          "en": "Recognition: Active participation in student activities"
+        },
+        "evidence": [
+          "E51"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: التميز في النشاط الطلابي",
+          "en": "Recognition: Excellence in student activities"
+        },
+        "evidence": [
+          "E51"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: المشاركة في إعداد درس في مسائل العقيدة",
+          "en": "Recognition: Preparing a lesson on matters of creed"
+        },
+        "evidence": [
+          "E51"
+        ]
+      },
+      {
+        "title": {
+          "ar": "دورة تعظيم قدر الصلاة",
+          "en": "Prayer awareness training"
+        },
+        "evidence": [
+          "E52"
+        ]
+      },
+      {
+        "title": {
+          "ar": "وثيقة بكالوريوس الحديث الشريف",
+          "en": "Bachelor’s degree certificate in Hadith"
+        },
+        "evidence": [
+          "E53"
         ]
       }
     ]

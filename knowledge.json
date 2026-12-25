@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26.2",
+  "version": "2026-12-26.3",
   "url": "https://ahusam.me/",
   "name": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
@@ -1028,13 +1028,14 @@
         "en": "Islamic University of Madinah"
       },
       "status": {
-        "ar": "تخرّج عام 2019م / 1441هـ",
-        "en": "Awarded in 2019 / 1441 AH"
+        "ar": "تخرّج عام 2020م / 1441هـ",
+        "en": "Awarded in 2020 / 1441 AH"
       },
       "awarded": true,
       "evidence": [
         "E36",
-        "E47"
+        "E47",
+        "E53"
       ]
     }
   ],
@@ -1312,11 +1313,22 @@
         "en": "Al-Riyadi Training and Consulting Centre with the Islamic University"
       },
       "date": {
-        "ar": "6 ساعات",
-        "en": "6 hours"
+        "ar": "28 أبريل 2017م، 6 ساعات",
+        "en": "28 April 2017, 6 hours"
       },
       "evidence": [
-        "E14"
+        "E14",
+        "E52"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/riyadi-presentation-2017.jpg",
+          "pdf": "assets/certificates/riyadi-presentation-2017.pdf",
+          "label": {
+            "ar": "مهارات العرض والإلقاء (رقم الهوية محجوب)",
+            "en": "Speaking and presentation skills (ID redacted)"
+          }
+        }
       ]
     },
     {
@@ -1976,6 +1988,146 @@
           "label": {
             "ar": "شهادة تقدير: إعداد حقيبة برنامج إعداد المعلمين",
             "en": "Recognition: Preparation of teacher development programme materials"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: المشاركة الفاعلة في النشاط الطلابي",
+        "en": "Recognition: Active participation in student activities"
+      },
+      "issuer": {
+        "ar": "دار الحديث المدنية",
+        "en": "Dar al-Hadith al-Madani"
+      },
+      "date": {
+        "ar": "1433–1434هـ",
+        "en": "1433–1434 AH"
+      },
+      "evidence": [
+        "E51"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/dar-hadith-student-activity-1434.jpg",
+          "pdf": "assets/certificates/dar-hadith-student-activity-1434.pdf",
+          "label": {
+            "ar": "شهادة تقدير: المشاركة الفاعلة في النشاط الطلابي",
+            "en": "Recognition: Active participation in student activities"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: التميز في النشاط الطلابي",
+        "en": "Recognition: Excellence in student activities"
+      },
+      "issuer": {
+        "ar": "دار الحديث المدنية",
+        "en": "Dar al-Hadith al-Madani"
+      },
+      "date": {
+        "ar": "1434–1435هـ",
+        "en": "1434–1435 AH"
+      },
+      "evidence": [
+        "E51"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/dar-hadith-student-activity-1435.jpg",
+          "pdf": "assets/certificates/dar-hadith-student-activity-1435.pdf",
+          "label": {
+            "ar": "شهادة تقدير: التميز في النشاط الطلابي",
+            "en": "Recognition: Excellence in student activities"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: المشاركة في إعداد درس في مسائل العقيدة",
+        "en": "Recognition: Preparing a lesson on matters of creed"
+      },
+      "issuer": {
+        "ar": "دار الحديث المدنية",
+        "en": "Dar al-Hadith al-Madani"
+      },
+      "date": {
+        "ar": "",
+        "en": ""
+      },
+      "evidence": [
+        "E51"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/dar-hadith-aqidah-lesson.jpg",
+          "pdf": "assets/certificates/dar-hadith-aqidah-lesson.pdf",
+          "label": {
+            "ar": "شهادة تقدير: المشاركة في إعداد درس في مسائل العقيدة",
+            "en": "Recognition: Preparing a lesson on matters of creed"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "دورة تعظيم قدر الصلاة",
+        "en": "Prayer awareness training"
+      },
+      "issuer": {
+        "ar": "وقف مشروع تعظيم قدر الصلاة بطيبة",
+        "en": "Prayer Awareness Endowment, Madinah"
+      },
+      "date": {
+        "ar": "13 شعبان 1439هـ، 4 ساعات",
+        "en": "13 Sha’ban 1439 AH, 4 hours"
+      },
+      "evidence": [
+        "E52"
+      ],
+      "category": "training",
+      "documents": [
+        {
+          "path": "assets/certificates/prayer-awareness-1439.jpg",
+          "pdf": "assets/certificates/prayer-awareness-1439.pdf",
+          "label": {
+            "ar": "شهادة حضور (رقم الهوية محجوب)",
+            "en": "Attendance certificate (ID redacted)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "وثيقة بكالوريوس الحديث الشريف",
+        "en": "Bachelor’s degree certificate in Hadith"
+      },
+      "issuer": {
+        "ar": "الجامعة الإسلامية بالمدينة المنورة",
+        "en": "Islamic University of Madinah"
+      },
+      "date": {
+        "ar": "9 يناير 2020م، 3.96 من 5 (جيد جدًا)",
+        "en": "9 January 2020, GPA 3.96/5 (Very good)"
+      },
+      "evidence": [
+        "E53"
+      ],
+      "category": "academic",
+      "documents": [
+        {
+          "path": "assets/certificates/bachelor-hadith-2020.jpg",
+          "pdf": "assets/certificates/bachelor-hadith-2020.pdf",
+          "label": {
+            "ar": "وثيقة البكالوريوس (الأرقام الشخصية والباركود محجوبة)",
+            "en": "Degree certificate (personal numbers and barcode redacted)"
           }
         }
       ]
@@ -2839,6 +2991,51 @@
       "limit": {
         "ar": "نسختان مصورتان من شهادات قدّمها صاحب السيرة.",
         "en": "Photographic copies of two certificates provided by the profile owner."
+      }
+    },
+    {
+      "id": "E51",
+      "title": {
+        "ar": "شهادات النشاط الطلابي بدار الحديث",
+        "en": "Dar al-Hadith student activity records"
+      },
+      "scope": {
+        "ar": "شهادتا تقدير للمشاركة الفاعلة في النشاط الطلابي خلال عامي 1433–1434 و1434–1435هـ، وشهادة لإعداد درس في مسائل العقيدة.",
+        "en": "Recognition for active student activities in 1433–1434 and 1434–1435 AH and for preparing a lesson on matters of creed."
+      },
+      "limit": {
+        "ar": "نسخة مصورة من وثيقة قدّمها صاحب السيرة، دون رابط تحقق إلكتروني.",
+        "en": "Photographic copy provided by the profile owner; no online verification link."
+      }
+    },
+    {
+      "id": "E52",
+      "title": {
+        "ar": "شهادتا مهارات العرض وتعظيم قدر الصلاة",
+        "en": "Presentation skills and prayer awareness training certificates"
+      },
+      "scope": {
+        "ar": "دورة مهارات العرض والإلقاء، 6 ساعات في 28 أبريل 2017، ودورة تعظيم قدر الصلاة، 4 ساعات في 13 شعبان 1439هـ.",
+        "en": "Speaking and presentation skills, 6 hours on 28 April 2017, and prayer awareness, 4 hours on 13 Sha’ban 1439 AH."
+      },
+      "limit": {
+        "ar": "نسخة مصورة من وثيقة قدّمها صاحب السيرة، دون رابط تحقق إلكتروني.",
+        "en": "Photographic copy provided by the profile owner; no online verification link."
+      }
+    },
+    {
+      "id": "E53",
+      "title": {
+        "ar": "وثيقة البكالوريوس من الجامعة الإسلامية",
+        "en": "Islamic University bachelor’s degree certificate"
+      },
+      "scope": {
+        "ar": "قرار منح الدرجة بتاريخ 9 يناير 2020م (14 جمادى الأولى 1441هـ)، بمعدل 3.96 من 5 وتقدير جيد جداً.",
+        "en": "Degree conferred on 9 January 2020 (14 Jumada al-Awwal 1441 AH), GPA 3.96/5, Very Good."
+      },
+      "limit": {
+        "ar": "نسخة مصورة من وثيقة قدّمها صاحب السيرة، دون رابط تحقق إلكتروني.",
+        "en": "Photographic copy provided by the profile owner; no online verification link."
       }
     }
   ],

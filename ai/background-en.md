@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.2
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.3
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -369,3 +369,21 @@ Photographic copy provided by the profile owner; no online verification link.
 Recognition for work in the third intensive programme in 1436 AH as data entry staff in the memorisation section, and for preparing teacher development materials in 1438 AH.
 
 Photographic copies of two certificates provided by the profile owner.
+
+## E51 · Dar al-Hadith student activity records
+
+Recognition for active student activities in 1433–1434 and 1434–1435 AH and for preparing a lesson on matters of creed.
+
+Photographic copy provided by the profile owner; no online verification link.
+
+## E52 · Presentation skills and prayer awareness training certificates
+
+Speaking and presentation skills, 6 hours on 28 April 2017, and prayer awareness, 4 hours on 13 Sha’ban 1439 AH.
+
+Photographic copy provided by the profile owner; no online verification link.
+
+## E53 · Islamic University bachelor’s degree certificate
+
+Degree conferred on 9 January 2020 (14 Jumada al-Awwal 1441 AH), GPA 3.96/5, Very Good.
+
+Photographic copy provided by the profile owner; no online verification link.
