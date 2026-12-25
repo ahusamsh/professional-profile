@@ -74,7 +74,7 @@ for i, lang in enumerate(('ar','en')):
     for short,brand,logo in [('/g/','ChatGPT','openai'),('/c/','Claude','claude')]:
         assert f'href="{short}" aria-label="{brand}" title="{brand}"><img src="assets/{logo}.svg" alt=""' in html
     assert 'id="compose-form"' in html and 'id="thread-messages"' in html
-    assert 'assets/chat-shell.js?v=26' in html and 'assets/chat-shell.css?v=18' in html
+    assert 'assets/chat-shell.js?v=26' in html and 'assets/chat-shell.css?v=19' in html
     match=re.search(r'<script type="application/json" id="chat-data">(.+?)</script>',html)
     assert match, ('missing topic payload', home)
     payload=json.loads(match.group(1))
@@ -89,7 +89,7 @@ for i, lang in enumerate(('ar','en')):
                for topic in payload['topics'] for f in topic['followups'])
     assert len({topic['id'] for topic in payload['topics']}) == len(payload['topics'])
     assert 'class="source-rail"' not in html and 'سؤال الزائر' not in html
-    assert 'assets/identity-signature.png' in html and 'assets/identity.css?v=2' in html
+    assert 'assets/identity-signature.png' in html and 'assets/identity.css?v=3' in html
 
     assert all('case-'+b['id'] in pages[Path('details'+suffix+'.html').resolve()].ids
                for topic in payload['topics'] for b in topic['blocks'] if b['kind']=='case')
@@ -304,7 +304,7 @@ for slug, provider, expected_host, expected_path in [
     else:
         js = re.search(r'location\.replace\(("[^"]+")\);', html)
         assert js and json.loads(js.group(1)) == target, route
-    assert '../assets/identity.css?v=2' in html and '<a class="identity-redirect-local" href="/">' in html, route
+    assert '../assets/identity.css?v=3' in html and '<a class="identity-redirect-local" href="/">' in html, route
 for suffix in ('', '-en'):
     home = Path('index' + suffix + '.html').read_text(encoding='utf-8')
     assert 'href="details' + suffix + '.html#contact" class="email-action"' in home
@@ -315,9 +315,9 @@ print('Two fixed, accessible assistant redirects and public contact links verifi
 
 for web_page in ('details.html','details-en.html','ai/profile-ar.html','ai/profile-en.html','ai/architecture-ar.html','ai/architecture.html'):
     text = Path(web_page).read_text(encoding='utf-8')
-    assert 'assets/identity.css?v=2' in text and 'assets/identity-signature.png' in text, web_page
+    assert 'assets/identity.css?v=3' in text and 'assets/identity-signature.png' in text, web_page
 theme = Path('assets/identity.css').read_text(encoding='utf-8')
-assert all(color in theme for color in ('#F8F2E7','#243456','#A83B2C','#4E5C70','#CBC2B4','#E9EDF4'))
+assert all(color in theme for color in ('#F7F5EF','#14243B','#278B87','#196965','#CBD5D0','#E5ECE7'))
 print('One shared identity across both languages, all profile pages and assistant links.')
 
 signature = Path("assets/identity-signature.png").read_bytes()
@@ -329,10 +329,11 @@ print("The approved header signature ships with real transparency and needs no S
 for suffix in ('', '-en'):
     doc = Path('details'+suffix+'.html').read_text(encoding='utf8')
     assert doc.count('class="cv-print-page"') == 2
-    assert 'assets/cv-print.css?v=2' in doc
+    assert 'assets/cv-print.css?v=3' in doc
     summary = doc.split('class="cv-print-summary"', 1)[1].split('<div class="wrap">', 1)[0]
     assert all(text in summary for text in ('2015', '2022', '01 / 02', '02 / 02', 'ahusam.me'))
     assert summary.count('class="cv-print-qr"') == 3
+    assert 'class="cv-print-signature"' in summary and 'assets/identity-signature.png' in summary
 style = Path('assets/cv-print.css').read_text(encoding='utf8')
 assert 'break-before:page' in style and '.cv-print-summary{display:none}' in style
 assert '[data-view="details"] main>:not(.cv-print-summary){display:none!important}' in style
