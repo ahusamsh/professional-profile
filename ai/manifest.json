@@ -132,8 +132,8 @@
       {
         "id": "E18",
         "title": {
-          "ar": "الموقع المهني التفاعلي AH/1",
-          "en": "AH/1 interactive professional profile"
+          "ar": "الموقع المهني",
+          "en": "Professional website"
         }
       },
       {
@@ -855,7 +855,9 @@
           "en": "Leadership 101 / 201 / 301 / 401 / 501"
         },
         "evidence": [
-          "E12"
+          "E12",
+          "E14",
+          "E15"
         ]
       },
       {

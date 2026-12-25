@@ -14,12 +14,12 @@
     "en": "Digital transformation and applied AI"
   },
   "lead": {
-    "ar": "خبرة في تحليل أعمال المؤسسات وتحديد متطلبات الأنظمة، تمتد من تنظيم إجراءات القبول والاختبارات إلى متابعة التشغيل ودعم الفرق التي تستخدمها.",
-    "en": "His work spans business analysis, systems requirements and operational support. His experience in admissions and examinations informs the way he designs procedures for the teams who use them."
+    "ar": "خبرة في تحديد متطلبات العمل وتنظيم الإجراءات ومتابعة التشغيل. من شواهدها بناء أنظمة الاختبارات والمتابعة في حلقات المسجد النبوي، وتأسيس قسمَي الاختبارات والإجازات في جمعية مزن.",
+    "en": "His work combines requirements analysis, process design and operational support. It includes building examination and supervision systems for the Prophet’s Mosque circles and establishing the Examinations and Ijazah Departments at Muzn."
   },
   "approach": {
-    "ar": "يبدأ بتحديد القرار المطلوب، ومن يملكه، وما يحتاج إليه من بيانات. وعلى هذا الأساس يحدّد مواضع تعديل الإجراء وما يصلح للأتمتة وكيف يمكن التحقق من النتيجة.",
-    "en": "He identifies the decision, who has authority to make it and which records they need. That defines what to change, where automation helps and how to check the result."
+    "ar": "يبدأ تحليل العمل بتحديد القرار، وصاحب الصلاحية، والبيانات اللازمة له. ومن ذلك تحديد من يرشّح الطالب للاختبار، ومن يعتمد الترشيح، وكيف تُراجع النتيجة قبل إصدار الشهادة.",
+    "en": "His analysis starts with the decision, who can make it and what evidence they need. In examinations, this means defining who nominates candidates, who approves each nomination and how results are checked before certification."
   },
   "public_contact": {
     "nationality_ar": "سوداني، بريطاني",
@@ -58,7 +58,7 @@
       },
       "summary": {
         "ar": "تشمل خبرته القبول والتسجيل، وسكرتارية شعبة امتحانات القرآن الكريم، وتنسيق الاختبارات التنشيطية واختبارات التعليم عن بُعد. وتركّز مسؤولياته الحالية على تحليل النظم، وتحديد المتطلبات، وتطوير الإجراءات والتطبيقات، ومتابعة التشغيل والدعم الفني.",
-        "en": "His earlier responsibilities included admissions, registration, exam administration and coordination of refresher and distance learning exams. His current work covers systems analysis, requirements, process and application development, operational follow-up and technical support."
+        "en": "His experience includes admissions, registration, exam administration and coordination of refresher and distance learning exams. His current responsibilities include systems analysis, requirements definition, process and application development, operational support and troubleshooting."
       },
       "cases": [
         "01",
@@ -94,7 +94,7 @@
         "en": "Examinations and Ijazah"
       },
       "summary": {
-        "ar": "يمتد عمله من وضع إجراءات القسمين ودراسة بدائل التنفيذ إلى تطوير الأنظمة التي يستخدمها المختبرون والمجيزون وتنسيق التأهيل.",
+        "ar": "يشمل عمله وضع إجراءات قسمَي الاختبارات والإجازات، ودراسة بدائل تنظيم الاختبارات، وتطوير الأنظمة التي يستخدمها المختبرون والمجيزون، وتنسيق برامج تأهيلهم.",
         "en": "His work includes defining departmental procedures, comparing examination schedules, developing systems for examiners and recitation teachers, and coordinating training."
       },
       "cases": [
@@ -729,8 +729,8 @@
       "source": "E01",
       "relation": "context",
       "description": {
-        "ar": "أنواع اختبارات مذكورة · أنواع إدخال الدرجات في الوثيقة. ليست عدد الاختبارات المنفذة.",
-        "en": "Exam categories listed · Grade-entry categories listed in the source. not completed exam count."
+        "ar": "فئات لإدخال الدرجات في الوثيقة. لا يُستنتج منها عدد الاختبارات المنفذة.",
+        "en": "Categories for recording marks in the specification. The exam count is separate."
       }
     },
     {
@@ -739,8 +739,8 @@
       "source": "E06",
       "relation": "context",
       "description": {
-        "ar": "قسمان في مزن · الإجازات والاختبارات. ليس عدد الموظفين.",
-        "en": "Muzn departments · Ijazah and examinations. not employee headcount."
+        "ar": "قسمان في جمعية مزن، للاختبارات والإجازات.",
+        "en": "Muzn departments covering examinations and recitation certification."
       }
     },
     {
@@ -769,8 +769,8 @@
       "source": "E05",
       "relation": "context",
       "description": {
-        "ar": "مستودعات موثقة · في تقرير 24 أكتوبر 2026. ليست ثمانية منتجات مطلقة.",
-        "en": "Repositories documented · As of 24 October 2026. not eight launched products."
+        "ar": "مستودعات في جرد أكتوبر 2026. لا يدل الجرد على عدد المنتجات المشغّلة.",
+        "en": "Repositories listed in October 2026. The inventory gives no count of operational products."
       }
     },
     {
@@ -790,7 +790,7 @@
       "relation": "context",
       "description": {
         "ar": "دورتا مختبرين بتقريرين · من أصل ثلاث دورات وفق إفادة صاحب الملف. لا تضاف الدورتان مرة أخرى إلى M04.",
-        "en": "Examiner courses with reports · Two of the three owner-reported courses. do not add these to M04."
+        "en": "Examiner courses with reports · Two of the three owner-reported courses. Do not add these to M04."
       }
     },
     {
@@ -809,8 +809,8 @@
       "source": "E08",
       "relation": "context",
       "description": {
-        "ar": "دورتان قدمهما مباشرة · Google ورافد. 6 ساعات برامج و12 واقعة حضور، لا أفراد فريدون.",
-        "en": "Courses personally delivered · Google and Rafid. six programme hours and 12 attendance instances, not unique people."
+        "ar": "دورتان في خدمات Google ونظام رافد بإجمالي ست ساعات.",
+        "en": "Courses delivered on Google services and Rafed over six hours."
       }
     },
     {
@@ -819,8 +819,8 @@
       "source": "E07",
       "relation": "context",
       "description": {
-        "ar": "ساعة برامج تدريبية · 40 ساعة تنسيق + 6 ساعات تقديم. ليست 46 ساعة تدريس شخصي.",
-        "en": "Training programme hours · 40 coordinated programme hours + 6 delivered hours. not 46 hours of personal instruction."
+        "ar": "ساعة لبرامج التدريب، منها 40 ساعة تنسيق وست ساعات تقديم.",
+        "en": "Programme hours, including 40 hours of coordination and six hours of instruction."
       }
     },
     {
@@ -829,8 +829,8 @@
       "source": "E07",
       "relation": "context",
       "description": {
-        "ar": "واقعة حضور في 5 برامج · 6+7+10+7+5. قد يتكرر الشخص. ليس أثرًا تعليميًا مقاسًا.",
-        "en": "Attendance instances across 5 programmes · 6+7+10+7+5. individuals may repeat. not measured learning outcomes."
+        "ar": "واقعة حضور في خمسة برامج. قد يتكرر المشارك.",
+        "en": "Attendance records across five programmes. Some participants may appear more than once."
       }
     },
     {
@@ -839,38 +839,47 @@
       "source": "E11",
       "relation": "context",
       "description": {
-        "ar": "ساعة تدريب إدارة المشاريع · تدريب تلقاه في أغسطس 2020. ليس PMP ولا ضمن ساعات تقديمه أو تنسيقه.",
-        "en": "Project management contact hours · Training received in August 2020. not PMP and separate from delivered or coordinated hours."
+        "ar": "ساعة اتصال في تدريب إدارة المشاريع في أغسطس 2020. لا تثبت شهادة PMP.",
+        "en": "Contact hours of project management training in August 2020. No PMP credential is documented."
       }
     },
     {
       "id": "M18",
-      "value": 915,
+      "value": [
+        476,
+        439
+      ],
       "source": "E23",
-      "relation": "context",
+      "relation": "periods",
       "description": {
-        "ar": "ترشيحًا في تقريري اختبارات مزن · 476 + 439. قد يتكرر الطلاب.",
-        "en": "Nominations across two Muzn exam reports · 476 + 439. students may repeat."
+        "ar": "في الفصل الثاني لعام 1446هـ 476 ترشيحًا، وفي الفصل الأول لعام 2026م 439 ترشيحًا.",
+        "en": "The second term of 1446 AH recorded 476 nominations. The first term of 2026 recorded 439 nominations."
       }
     },
     {
       "id": "M19",
-      "value": 709,
+      "value": [
+        351,
+        358
+      ],
       "source": "E23",
-      "relation": "context",
+      "relation": "periods",
       "description": {
-        "ar": "حالة حضور للاختبارات · 351 + 358. حضور عبر فترتين وليس أفرادًا فريدين.",
-        "en": "Examination attendances · 351 + 358. attendances, not unique people."
+        "ar": "في الفصل الثاني لعام 1446هـ 351 حالة حضور، وفي الفصل الأول لعام 2026م 358 حالة حضور.",
+        "en": "The second term of 1446 AH recorded 351 attendances. The first term of 2026 recorded 358 attendances."
       }
     },
     {
       "id": "M20",
-      "value": 602,
+      "value": [
+        266,
+        336
+      ],
       "source": "E23",
-      "relation": "context",
+      "relation": "periods",
       "description": {
-        "ar": "حالة نجاح في تقريري الاختبارات · 266 + 336. لا ينسب التحسن إلى النظام سببيًا.",
-        "en": "Pass outcomes in two exam reports · 266 + 336. no causal attribution to the system."
+        "ar": "في الفصل الثاني لعام 1446هـ 266 حالة نجاح، وفي الفصل الأول لعام 2026م 336 حالة نجاح.",
+        "en": "The second term of 1446 AH recorded 266 passes. The first term of 2026 recorded 336 passes."
       }
     },
     {
@@ -879,8 +888,8 @@
       "source": "E26",
       "relation": "context",
       "description": {
-        "ar": "طالب وطالبة يوميًا في حلقات المسجد النبوي · يوليو 2026. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
-        "en": "Daily learners at Prophet’s Mosque circles · July 2026. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+        "ar": "طالب وطالبة يوميًا في حلقات المسجد النبوي · يوليو 2026.",
+        "en": "Daily learners at Prophet’s Mosque circles · July 2026."
       }
     },
     {
@@ -889,48 +898,48 @@
       "source": "E26",
       "relation": "context",
       "description": {
-        "ar": "معلم ومعلمة في الحلقات · يوليو 2026. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
-        "en": "Teachers across the circles · July 2026. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+        "ar": "معلم ومعلمة في الحلقات · يوليو 2026.",
+        "en": "Teachers across the circles · July 2026."
       }
     },
     {
       "id": "M31",
-      "value": "3,000+",
+      "value": "3,000",
       "source": "E27",
       "relation": "context",
       "description": {
-        "ar": "حلقة تعليمية · عام 2025. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
-        "en": "Educational circles · 2025. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+        "ar": "حلقة تعليمية · عام 2025.",
+        "en": "Educational circles · 2025."
       }
     },
     {
       "id": "M32",
-      "value": "170+",
+      "value": "170",
       "source": "E27",
       "relation": "context",
       "description": {
-        "ar": "جنسية · عام 2025. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
-        "en": "Nationalities · 2025. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+        "ar": "جنسية · عام 2025.",
+        "en": "Nationalities · 2025."
       }
     },
     {
       "id": "M33",
-      "value": "1,200,000+",
+      "value": "1,200,000",
       "source": "E27",
       "relation": "context",
       "description": {
-        "ar": "مستفيد من الحجاج والمعتمرين · عام 2025. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
-        "en": "Pilgrim and Umrah beneficiaries · 2025. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+        "ar": "مستفيد من الحجاج والمعتمرين · عام 2025.",
+        "en": "Pilgrim and Umrah beneficiaries · 2025."
       }
     },
     {
       "id": "M34",
-      "value": "200,000+",
+      "value": "200,000",
       "source": "E27",
       "relation": "context",
       "description": {
-        "ar": "شهادة صادرة · عام 2025. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه.",
-        "en": "Certificates issued · 2025. These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him."
+        "ar": "شهادة صادرة · عام 2025.",
+        "en": "Certificates issued · 2025."
       }
     },
     {
@@ -1156,7 +1165,9 @@
         "en": "2018"
       },
       "evidence": [
-        "E12"
+        "E12",
+        "E14",
+        "E15"
       ]
     },
     {
@@ -1428,7 +1439,7 @@
       },
       "scope": {
         "ar": "ست مجموعات أعمال تعليمية، وسير عمل الحصاد والتحضير والملاحظات والزيارات والاختبارات والشهادات.",
-        "en": "Six educational workstreams. progress reporting, attendance, observations, visits, examinations and certificates."
+        "en": "Six areas of educational work covering progress, attendance, observations, visits, examinations and certificates."
       },
       "limit": {
         "ar": "لا تتضمن إحصاءات الاستخدام أو قياس الوفورات أو إثبات تشغيل كل وظيفة في تاريخ المراجعة.",
@@ -1443,7 +1454,7 @@
       },
       "scope": {
         "ar": "مقارنة الجدولة الفصلية والاختبارات المستمرة، العدالة، العبء، تكلفة المختبرين، جودة المراجعة، ومؤشرات لتصميم التكريم.",
-        "en": "Term-based vs continuous exams, fairness, workload, examiner staffing cost and revision quality. recognition planning."
+        "en": "Comparison of term exams and continuous assessment in terms of fairness, workload, examiner costs and revision time."
       },
       "limit": {
         "ar": "مقترحات وتقديرات وليست قرارات معتمدة أو إنفاقًا فعليًا أو نتائج.",
@@ -1458,7 +1469,7 @@
       },
       "scope": {
         "ar": "خمسة فروع. هيكلة الأمانة واللجان. التسجيل والتصفيات والتحكيم وفرز النتائج والتكريم والتقرير النهائي.",
-        "en": "Five categories. secretariat and committee structure. registration, rounds, judging, results, recognition and final report."
+        "en": "Five competition categories and procedures for committees, registration, qualifying rounds, judging, results and awards."
       },
       "limit": {
         "ar": "توثق التصميم والنطاق المخطط. لا تثبت أعداد المشاركين أو الجوائز المصروفة أو النتائج النهائية.",
@@ -1472,12 +1483,12 @@
         "en": "Earlier professional CV – October 2026 copy"
       },
       "scope": {
-        "ar": "الخبرة الإدارية منذ 1436هـ، خمس سنوات تنسيق أنشطة، أعمال الاختبارات، إدارة الأنظمة، تدريب المستخدمين، ودورات القيادة.",
-        "en": "Administration since 1436 AH. five years of activity coordination. examination work, systems, training and leadership courses."
+        "ar": "المسار المهني منذ 1436هـ، وخبرة سابقة في تنسيق الأنشطة لمدة خمس سنوات، وأعمال الاختبارات والأنظمة والتدريب.",
+        "en": "Professional experience since 1436 AH, five earlier years of activity coordination, examinations, systems work and training."
       },
       "limit": {
-        "ar": "ليست شهادة جهة عمل مستقلة. بعض مسميات الوظائف والمشاريع أُعيد ضبطها وفق الهوية المهنية الحالية. لا تنشر بيانات شخصية من الوثيقة.",
-        "en": "Not independent employer verification. Titles and project descriptions are aligned with current positioning. personal details excluded."
+        "ar": "تُعتمد إفادة صاحب السيرة الأحدث في المسمّيات الحالية وتواريخ العمل.",
+        "en": "Current job titles and employment dates follow the owner’s latest update."
       }
     },
     {
@@ -1488,7 +1499,7 @@
       },
       "scope": {
         "ar": "تأكيد توثيق ثمانية مستودعات، تعليمات توثيق التغييرات وسجلها وقوالب المراجعة. يثبت حوكمة تطوير لا تشغيلًا إنتاجيًا.",
-        "en": "Eight repositories documented. change policy, changelog and review templates. development governance, not production operation."
+        "en": "Eight repositories documented. Change policy, changelog and review templates. Development governance, not production operation."
       },
       "limit": {
         "ar": "لا يثبت اكتمال المنتجات أو النشر الحي أو الاختبارات التشغيلية أو تبني المؤسسات.",
@@ -1522,7 +1533,7 @@
       },
       "limit": {
         "ar": "تثبت التقارير التنسيق لدورتين لا تقديمهما. الثالثة وفق إفادة صاحب الملف E06 ولم يُعثر على تقريرها في هذه الجولة. الحضور ليس عدد أشخاص فريدين أو قياس كفاءة لاحقة.",
-        "en": "Reports establish coordination of two courses, not delivery. the third is owner-reported (E06), with its report not located this round. Attendance is not unique people or measured later competence."
+        "en": "Reports establish coordination of two courses, not delivery. The third is owner-reported (E06), with its report not located this round. Attendance is not unique people or measured later competence."
       }
     },
     {
@@ -1533,7 +1544,7 @@
       },
       "scope": {
         "ar": "يذكر عبدالرحمن مقدمًا لدورة أربع ساعات، حضرها 7 إداريين من 7 مستهدفين. حماية البيانات الشخصية، جداول ومستندات ونماذج Google وDrive، المشاركة وتحويل ملفات Office.",
-        "en": "Names Abdulrahman as instructor of a four-hour course, attended by 7 administrators out of 7 targeted. personal data protection, Google Sheets, Docs, Forms, Drive, sharing and Office file conversion."
+        "en": "Names Abdulrahman as instructor of a four-hour course, attended by 7 administrators out of 7 targeted. Personal data protection, Google Sheets, Docs, Forms, Drive, sharing and Office file conversion."
       },
       "limit": {
         "ar": "تقرير حضور ومحتوى لا اختبار كفاءة أو إثبات تحسن أداء لاحق.",
@@ -1548,7 +1559,7 @@
       },
       "scope": {
         "ar": "يذكر عبدالرحمن مقدمًا لدورة ساعتين، بحضور خمسة من خمسة مستهدفين من المشرفين والمعلمين. الصلاحيات، إنشاء الحلقات والمشرفين والتدريب العملي والتقارير.",
-        "en": "Names Abdulrahman as instructor of a two-hour course, with five attendees out of five targeted supervisors and teachers. permissions, circles, supervisors, practical training and reports."
+        "en": "Names Abdulrahman as instructor of a two-hour course, with five attendees out of five targeted supervisors and teachers. Permissions, circles, supervisors, practical training and reports."
       },
       "limit": {
         "ar": "لا ينسب إليه تقديم الدورات الأخرى التي تسمي مقدمين مختلفين.",
@@ -1563,11 +1574,11 @@
       },
       "scope": {
         "ar": "يذكر عبدالرحمن منسقًا للدورة 24–26 سبتمبر 2024، 12 ساعة، 10 حضور من 13 مستهدفًا. منهج قراءة الكتاب وتدريسه.",
-        "en": "Names Abdulrahman as coordinator, 24–26 September 2024, 12 hours, 10 attendees out of 13 targeted. reading and teaching methodology."
+        "en": "Names Abdulrahman as coordinator, 24–26 September 2024, 12 hours, 10 attendees out of 13 targeted. Reading and teaching methodology."
       },
       "limit": {
         "ar": "التنسيق لا يعني تقديم الدورة أو إثبات أثرها على التعلم. الدورة الثانية تسمي منسقًا آخر.",
-        "en": "Coordination is not instruction or proof of learning impact. the second course names another coordinator."
+        "en": "Coordination is not instruction or proof of learning impact. The second course names another coordinator."
       }
     },
     {
@@ -1582,7 +1593,7 @@
       },
       "limit": {
         "ar": "ليست شهادة PMP أو اعتمادًا مهنيًا صادرًا من PMI. لا يدعى اجتياز اختبار PMP.",
-        "en": "Not PMP certification or a professional credential issued by PMI. no PMP exam pass claimed."
+        "en": "Not PMP certification or a professional credential issued by PMI. No PMP exam pass claimed."
       }
     },
     {
@@ -1593,11 +1604,11 @@
       },
       "scope": {
         "ar": "رسائل EDYOU بإتمام التحول الرقمي للمديرين (5 أكتوبر 2026)، SPI (6 أكتوبر)، أساسيات AI (17 أكتوبر)، AI المستدام والأخلاقيات (11 نوفمبر)، ورسائل شهادات القيادة 201 و301 و401 و501 والدبلوم القيادي في يونيو 2018. القيادة التنفيذية في يونيو/يوليو 2020. القيادة 101 واردة في السيرة السابقة وتأكيد صاحب الملف [E14، E15].",
-        "en": "EDYOU completion emails: digital transformation (5 Oct 2026), SPI (6 Oct), AI foundations (17 Oct), sustainable AI and ethics (11 Nov). leadership certificate emails for 201, 301, 401, 501 and diploma in June 2018. executive leadership emails June/July 2020. Leadership 101 appears in the earlier CV and owner correction [E14, E15]."
+        "en": "EDYOU completion emails: digital transformation (5 Oct 2026), SPI (6 Oct), AI foundations (17 Oct), sustainable AI and ethics (11 Nov). Leadership certificate emails for 201, 301, 401, 501 and diploma in June 2018. Executive leadership emails June/July 2020. Leadership 101 appears in the earlier CV and owner correction [E14, E15]."
       },
       "limit": {
         "ar": "التواريخ تواريخ الرسائل. لا تعامل دورات الإتمام كشهادات أكاديمية أو اعتمادات تخصصية. لم تُراجع مرفقات القيادة جميعها.",
-        "en": "Dates are email dates. completion courses are not academic awards or professional accreditations. Not all leadership attachments were reviewed."
+        "en": "Dates are email dates. Completion courses are not academic awards or professional accreditations. Not all leadership attachments were reviewed."
       }
     },
     {
@@ -1623,11 +1634,11 @@
       },
       "scope": {
         "ar": "تنسيق الأنشطة والتعاون الإداري والحاسوبي بدار الحديث. نادي أصدقاء المكتبة. وكالة النشاط الطلابي ومركز تنمية المهارات. إعداد معرض الكتاب في دورتَيه 33 و34. ملتقى رمضاني وإدارة فريقه في السودان 1439هـ. بث دروس علمية. حقيبة إعداد المعلمين 1438هـ. نظام توثيق وجبات الإفطار. نظام المخزون والجرد والفواتير. القيادة 101. أساسيات برنامج 3B2.",
-        "en": "Dar Al Hadith activity coordination and computer support. Friends of the Library Club. student activities and skills centre. 33rd and 34th book fairs. Ramadan gathering and delivery team in Sudan in 1439 AH. lecture broadcasting. teacher preparation materials in 1438 AH. iftar meal documentation system. inventory, stocktaking and invoicing system. Leadership 101. 3B2 basics."
+        "en": "Dar Al Hadith activity coordination and computer support. Friends of the Library Club. Student activities and skills centre. 33rd and 34th book fairs. Ramadan gathering and delivery team in Sudan in 1439 AH. Lecture broadcasting. Teacher preparation materials in 1438 AH. Iftar meal documentation system. Inventory, stocktaking and invoicing system. Leadership 101. 3B2 basics."
       },
       "limit": {
         "ar": "إفادات في السير الذاتية، لا تثبت وحدها حجم الأثر أو التشغيل الحالي.",
-        "en": "Owner-authored CVs. do not independently establish impact or current operation."
+        "en": "Owner-authored CVs. Do not independently establish impact or current operation."
       }
     },
     {
@@ -1657,7 +1668,7 @@
       },
       "limit": {
         "ar": "يقتصر النشر على الجنسية بطلب صاحب الملف. لا تُنشر وثائق التسجيل أو بياناتها الأخرى.",
-        "en": "Publication is limited to nationality at the owner's request. the application and its other details remain unpublished."
+        "en": "Publication is limited to nationality at the owner's request. The application and its other details remain unpublished."
       }
     },
     {
@@ -1678,16 +1689,16 @@
     {
       "id": "E18",
       "title": {
-        "ar": "الموقع المهني التفاعلي AH/1",
-        "en": "AH/1 interactive professional profile"
+        "ar": "الموقع المهني",
+        "en": "Professional website"
       },
       "scope": {
-        "ar": "معرفة مهنية مركزية ثنائية اللغة، ملف تهيئة، روابط إطلاق للنماذج، شبكة إشارات للأدلة ومسار اكتشاف معماري.",
-        "en": "Central bilingual professional knowledge, session initializer, assistant launch links, evidence-reference graph and architecture discovery path."
+        "ar": "سجل موحّد للسيرة بالعربية والإنجليزية، وأسئلة مهنية وإجابات محلية، ومراجع عامة للمساعدات الخارجية.",
+        "en": "A bilingual professional record, a local interview and public briefs for external assistants."
       },
       "limit": {
-        "ar": "مشروع منجز بمساعدة الذكاء الاصطناعي. لا يثبت وحده إتقانًا هندسيًا شاملًا أو نجاح جميع النماذج في قراءة الروابط.",
-        "en": "AI-assisted project. does not establish comprehensive engineering mastery or successful link retrieval across all assistants."
+        "ar": "تختلف إمكانية قراءة الرابط وتعبئة السؤال باختلاف الخدمة وحالة تسجيل الدخول.",
+        "en": "Link retrieval and prompt handling depend on the service and sign-in state."
       }
     },
     {
@@ -1698,11 +1709,11 @@
       },
       "scope": {
         "ar": "منظومة الشؤون التعليمية بالحرم، ونظام اختبارات مزن، ونظام قارئ المدينة أُنجزت دون استخدام الذكاء الاصطناعي في بنائها. تُفصل عن المشاريع الحديثة التي استخدمت الذكاء الاصطناعي.",
-        "en": "The educational affairs ecosystem at the Prophet's Mosque, Muzn examination system and Qari Al Madinah competition system were built without AI, according to the owner. distinguish them from later AI-assisted projects."
+        "en": "The educational affairs ecosystem at the Prophet's Mosque, Muzn examination system and Qari Al Madinah competition system were built without AI, according to the owner. Distinguish them from later AI-assisted projects."
       },
       "limit": {
         "ar": "التواريخ والمراسلات تؤيد وجود التطبيقات. عدم استخدام الذكاء الاصطناعي إفادة صاحب الملف، لا نتيجة تدقيق مستقل أو ادعاء أنها سبقت ظهور الذكاء الاصطناعي عالميًا.",
-        "en": "Dated records support existence of the apps. non-use of AI is the owner's statement, not an independent audit or a claim that they predate AI globally."
+        "en": "Dated records support existence of the apps. Non-use of AI is the owner's statement, not an independent audit or a claim that they predate AI globally."
       }
     },
     {
@@ -1731,8 +1742,8 @@
         "en": "Dated usage notifications."
       },
       "limit": {
-        "ar": "وصف للنطاق المتاح. لا يثبت تفويضًا إداريًا أو أثرًا ماليًا.",
-        "en": "A description of scope. It establishes neither delegated authority nor a financial outcome."
+        "ar": "تدل الإشعارات على الاستخدام في تاريخها. تستند مدة التشغيل إلى تحديث صاحب السيرة.",
+        "en": "The notices document use on their dates. Duration comes from the owner’s update."
       }
     },
     {
@@ -1757,12 +1768,12 @@
         "en": "Muzn semester examination reports"
       },
       "scope": {
-        "ar": "الفصل الثاني 1446: 476 ترشيحًا، 266 ناجحًا، 85 راسبًا، 125 غائبًا. الفصل الأول 2026: 439 ترشيحًا، 336 ناجحًا، 22 راسبًا، 81 غائبًا. مجموع الفترتين 915 ترشيحًا، 709 حالات حضور، 602 نجاح، 107 رسوب، 206 غياب.",
-        "en": "Second semester 1446: 476 nominations, 266 passes, 85 failures, 125 absences. First semester 2026: 439 nominations, 336 passes, 22 failures, 81 absences. Combined: 915 nominations, 709 attendances, 602 passes, 107 failures, 206 absences."
+        "ar": "يتناول التقرير الأول الفصل الثاني من عام 1446هـ، ويتناول الثاني الفصل الأول من عام 2026م. يفصل كل تقرير الترشيح عن الحضور والنجاح.",
+        "en": "The reports cover the second term of 1446 AH and the first term of 2026. Each distinguishes nominations, attendance and passes."
       },
       "limit": {
-        "ar": "حجم أعمال القسم في تقريري الفترتين. قد يتكرر الطالب، ولا تُنسب نتائج النجاح أو تحسنها إلى النظام سببيًا، ولا تفترض معالجة كل سجل في التطبيق دون ربط مباشر.",
-        "en": "Department workload across the two reports. students may repeat. Do not attribute pass outcomes or changes causally to the system or assume each record was processed by the app without direct linkage."
+        "ar": "قد يتكرر الطالب بين الفترتين. لا تثبت التقارير نسبة استخدام النظام أو أثره على نتائج الطلاب.",
+        "en": "Individuals may appear in both periods. These reports do not establish system adoption or its effect on results."
       }
     },
     {
@@ -1773,7 +1784,7 @@
       },
       "scope": {
         "ar": "إشعارات إنشاء تطبيقات المسابقة في 3–13 مارس 2025، للمراحل الأولى والثانية وفروع خمسة وعشرة وعشرين جزءًا وكامل القرآن. وتوجد نسخة المرحلة النهائية في جرد التطبيقات.",
-        "en": "Creation notices dated 3–13 March 2025 for first and second stages, five-, ten-, twenty-part and complete-Quran categories. a final-stage app appears in the inventory."
+        "en": "Creation notices dated 3–13 March 2025 for first and second stages, five-, ten-, twenty-part and complete-Quran categories. A final-stage app appears in the inventory."
       },
       "limit": {
         "ar": "تثبت وجود تطبيقات متعددة بحسب المراحل والفروع، لا العدد النهائي للمتسابقين أو المحكمين، ولا أن جميع النسخ أُطلقت.",
@@ -1791,8 +1802,8 @@
         "en": "Application structure. Identifiers remain private."
       },
       "limit": {
-        "ar": "وصف للنطاق المتاح. لا يثبت تفويضًا إداريًا أو أثرًا ماليًا.",
-        "en": "A description of scope. It establishes neither delegated authority nor a financial outcome."
+        "ar": "قد تخص المعرّفات تطبيقات تجريبية أو نسخًا مختلفة من التطبيق نفسه.",
+        "en": "Identifiers may refer to prototypes or multiple versions of an application."
       }
     },
     {
@@ -1885,7 +1896,7 @@
       },
       "limit": {
         "ar": "تثبت المحادثات تصميم المتطلبات والعمل على نماذج وتقارير بمساعدة AI في هذه المرحلة. لا تثبت اكتمال جميع التقارير أو نشرها. لم تراجع ملفات البيانات الأصلية. لا تنشر الأعداد الواردة في ملخص المحادثة كإحصاءات مؤكدة.",
-        "en": "Conversation evidence establishes requirements and work on prototypes/reports with AI assistance at this stage. not completion or deployment of every report. Original datasets were not inspected. do not present conversation-summary counts as verified."
+        "en": "Conversation evidence establishes requirements and work on prototypes/reports with AI assistance at this stage. Not completion or deployment of every report. Original datasets were not inspected. Do not present conversation-summary counts as verified."
       }
     },
     {
@@ -1926,11 +1937,11 @@
       },
       "scope": {
         "ar": "خلال أبريل–يونيو 2026 عمل على تصميم مبادرة معايشة لغوية وثقافية في المدينة المنورة، تشمل برامج العربية والتعلم والخدمات المساندة، وتصميم رحلة المستفيد والهوية والمحتوى وموقع ثنائي اللغة والتسجيل الأولي والتواصل مع المؤسسات. ذكر في 23 أبريل نشر الموقع وربطه بالنطاق، وفي 28 مايو بدء التسجيل.",
-        "en": "Between April and June 2026 he worked on an Arabic-language and cultural immersion initiative in Madinah, combining learning programmes and supporting services, beneficiary journey design, identity/content, bilingual website, initial registration and institutional outreach. On 23 April he reported website publication and domain linkage. on 28 May he reported registration had started."
+        "en": "Between April and June 2026 he worked on an Arabic-language and cultural immersion initiative in Madinah, combining learning programmes and supporting services, beneficiary journey design, identity/content, bilingual website, initial registration and institutional outreach. On 23 April he reported website publication and domain linkage. On 28 May he reported registration had started."
       },
       "limit": {
         "ar": "مرحلة تأسيس وتطوير وتسويق. إفادات سابقة عن الموقع والتسجيل لا تثبت تنفيذ الرحلات أو الإيرادات أو الوضع التنظيمي الحالي. لا يُنشر التخطيط التجاري الداخلي.",
-        "en": "Initiative development and marketing stage. historical website/registration reports do not establish delivered trips, revenue or current regulatory status. Internal commercial planning remains unpublished."
+        "en": "Initiative development and marketing stage. Historical website/registration reports do not establish delivered trips, revenue or current regulatory status. Internal commercial planning remains unpublished."
       }
     },
     {
@@ -1941,7 +1952,7 @@
       },
       "scope": {
         "ar": "القبول في برنامج Master of Business Administration (Global Pathway) لدى International Business Academy of Switzerland (IBAS)، سويسرا، بتخصصي الذكاء الاصطناعي والتحول الرقمي. بدء الدراسة 16 سبتمبر 2025، والتعليم مدمج.",
-        "en": "Admission to the Master of Business Administration (Global Pathway) at International Business Academy of Switzerland (IBAS), Switzerland, with majors in Artificial Intelligence and Digital Transformation. studies commenced 16 September 2025 in blended mode."
+        "en": "Admission to the Master of Business Administration (Global Pathway) at IBAS, Switzerland, with majors in Artificial Intelligence and Digital Transformation. Blended studies began on 16 September 2025."
       },
       "limit": {
         "ar": "يوثّق الخطاب القبول وبدء الدراسة. تفصيل المسارين وحالتهما الحالية وفق إفادة صاحب السيرة. لا يثبت الخطاب التخرّج أو المعادلة.",
@@ -2073,7 +2084,7 @@
   },
   "continuity": {
     "ar": "تعمل الأنظمة التعليمية منذ أكثر من أربع سنوات، ويتواصل تطويرها. وتتولى الفرق التنفيذية تشغيلها اليوم، ويتابع عبدالرحمن متطلباتها ويقدّم الدعم الفني.",
-    "en": "The educational systems have been in use and under continuous development for more than four years. Operations teams now run them, with ongoing requirements review and technical support."
+    "en": "The educational systems have been in use and under continuous development for more than four years. Operations teams now run them. Abdulrahman reviews their requirements and provides technical support."
   },
   "limits": {
     "ar": "تصف الأرقام سجلات مختلفة وفترات قد تتداخل. ويُقرأ كل رقم في سياقه المستقل.",

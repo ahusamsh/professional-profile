@@ -12,7 +12,7 @@
   .pr-title{font:700 13pt/1.35 var(--display)}
   .pr-title .signature{width:95mm}
   [lang=en] .pr-title .signature{width:72mm}
-  [lang=en] .pr-title div{max-width:72mm;text-align:end;font-size:16pt}
+  [lang=en] .pr-title div{text-wrap:balance;max-width:80mm;text-align:end;font-size:16pt}
   .pr-contact{margin:3mm 0 4mm;justify-content:space-between;gap:0;font-size:9.2pt;padding-block:2mm;border-block:1px solid var(--rule)}
   .sheet h2{font-size:15.5pt;color:var(--accent);margin-bottom:1mm}
   .sheet h3{font-size:13.5pt;border-bottom:1px solid var(--rule);padding-bottom:1mm;margin:4mm 0 1.5mm}
@@ -23,6 +23,7 @@
   .pr-highlight{border-inline-start:2pt solid var(--accent);padding:1.4mm 3mm;margin:2.5mm 0 0;background:#f6f3ed;font-weight:bold}
   .pr-row{margin-top:2.3mm;break-inside:avoid}
   .sheet:first-child .pr-row{margin-top:3mm}
+  .sheet p{text-wrap:pretty}
   .pr-limit{border-inline-start:2pt solid var(--rule);padding-inline-start:3mm;margin-top:4mm;font-size:10pt;color:var(--muted)}
   .bottom{margin-top:auto;padding-top:2mm}
   .codes{display:grid;grid-template-columns:1.12fr 1fr 1fr;gap:2mm;border-top:1px solid var(--rule);padding-block:2mm}

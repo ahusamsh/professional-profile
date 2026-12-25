@@ -12,7 +12,17 @@ class Static(SimpleHTTPRequestHandler):
         pass
     def __init__(self,*args,**kwargs):
         super().__init__(*args,directory=str(ROOT),**kwargs)
-def run(browser,origin,out):
+def scan_accessibility(page,axe,errors):
+    if not axe:return
+    page.evaluate(axe)
+    issues=page.evaluate("""async()=> {
+        let result=await axe.run({runOnly:{type:"tag",values:["wcag2a","wcag2aa","wcag21a","wcag21aa"]}});
+        return result.violations.map(v=>[v.id,v.nodes.map(n=>n.target).slice(0,5)])
+    }""")
+    print('Accessibility',page.url.split('/')[-1],issues,flush=True)
+    if issues:errors.append((page.url,issues))
+
+def run(browser,origin,out,axe=None):
     errors=[]
     context=browser.new_context()
     page=context.new_page()
@@ -43,6 +53,7 @@ def run(browser,origin,out):
                 if overflow>1:errors.append(f'{filename} overflow {overflow}px at {width}px')
                 if out and width in [390,1440] and kind in ['index','details']:
                     page.screenshot(path=out/f'{kind}-{lang}-{width}.png',full_page=kind=='index')
+            scan_accessibility(page,axe,errors)
             if kind=='index':
                 page.get_by_role('button').filter(has_text='إنجازاته' if lang=='ar' else 'main achievements').first.click()
                 assert '35,000' in page.locator('#thread').inner_text()
@@ -76,12 +87,20 @@ def run(browser,origin,out):
                 page.click('#verify')
                 expect(page.locator('#status')).to_contain_text('✓')
                 assert page.locator('#status').inner_text().count('✓')==7
+    for direction in ('','-en'):
+        page.goto(origin+'/details'+direction+'.html#role-0')
+        assert page.locator('.scale').evaluate('e=>getComputedStyle(e).position')=='static'
     page.goto(origin+'/details.html?lang=en#case-08')
     page.wait_for_url('**/details-en.html#case-08')
     page.click('.lang')
     page.wait_for_url('**/details.html#case-08')
     for slug,host in [('g','chatgpt.com'),('c','claude.ai')]:
         page.goto(origin+'/'+slug+'/')
+        scan_accessibility(page,axe,errors)
+        context.grant_permissions(['clipboard-read','clipboard-write'],origin=origin)
+        page.locator('#copy').click()
+        expect(page.locator('#copy-status')).to_contain_text('تم نسخ')
+        assert page.evaluate('navigator.clipboard.readText()')==page.locator('#prompt').input_value()
         uri=urlsplit(page.locator('h1 a').get_attribute('href'))
         assert uri.hostname==host
         assert parse_qs(uri.query)['q']==[page.locator('#prompt').input_value()]
@@ -103,13 +122,16 @@ def run(browser,origin,out):
 if __name__=='__main__':
     args=argparse.ArgumentParser()
     args.add_argument('--screens',type=Path)
-    out=args.parse_args().screens
+    args.add_argument('--axe',type=Path)
+    options=args.parse_args()
+    out=options.screens
+    axe=options.axe.read_text(encoding='utf-8') if options.axe else None
     if out:out.mkdir(exist_ok=True,parents=True)
     with ThreadingHTTPServer(('127.0.0.1',0),Static) as server, sync_playwright() as p:
         Thread(target=server.serve_forever,daemon=True).start()
         browser=chromium(p)
         try:
-            run(browser,'http://127.0.0.1:'+str(server.server_port),out)
+            run(browser,'http://127.0.0.1:'+str(server.server_port),out,axe)
         finally:
             browser.close()
             server.shutdown()

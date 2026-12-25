@@ -32,7 +32,7 @@ def chat_model(k, tr):
     muzn_systems = case('08')+' '+case('02')
     strengths = tr('أبرز نقاط قوته الجمع بين معرفة العمل الميداني وتحليل النظم ومتابعة التشغيل. يظهر ذلك في ربط الترشيح بالنتيجة والشهادة، وفي ربط ملاحظة الموجّه برد المعلّم ومراجعة الرد.',
                    'His strength is combining first-hand operational knowledge with systems analysis and follow-up. Examples include tracing a nomination through to certification and connecting a supervisor’s observation with the teacher’s response and review.')
-    work = start+' '+case('01')+' '+figures(36)+'\n\n'+k['continuity']+'\n\n'+association+' '+foundation+' '+muzn_systems
+    work = start+' '+case('01')+' '+figures(36,38)+' '+case('14')+' '+case('15')+'\n\n'+k['continuity']+'\n\n'+association+' '+foundation+' '+muzn_systems
     pilots = tr('من المشروعات قيد التطوير والاختبار','Projects in development and testing')+'\n'+case('20')+' '+k['projects'][0]['text']+' '+k['projects'][1]['text']
     a = {
         'about': k['name']+'\n'+start+' '+case('01')+' '+k['continuity']+'\n\n'+association+' '+foundation,
@@ -45,15 +45,14 @@ def chat_model(k, tr):
         'progress': detail('14')+' '+figures(40), 'supervision': case('15')+' '+figures(41),
         'adoption': case('04',True), 'ongoing': case('01')+' '+case('14')+' '+case('15')+'\n\n'+k['continuity'],
         'continuity': k['continuity'], 'initiatives': pilots+'\n\n'+detail('20'),
-        'allProjects': k['continuity']+'\n\n'+pilots, 'assistant': case('20',True),
+        'allProjects': case('01')+' '+case('14')+' '+case('15')+' '+k['continuity']+'\n\n'+pilots, 'assistant': case('20',True),
         'ai': case('20',True)+' '+k['projects'][0]['text'],
         'original': tr('بناء الأنظمة التعليمية الأصلية واختبارات مزن ونظام قارئ المدينة تمّ دون استخدام الذكاء الاصطناعي، وفق إفادته.',
                        'He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI.')+' '+case('20',True),
         'muzn': association+'\n\n'+foundation+'\n\n'+muzn_systems, 'muznSince': association,
         'department': foundation, 'muznExam': case('16')+'\n\n'+case('08'), 'ijazah': case('17')+'\n\n'+case('02',True),
         'decision': detail('16'), 'training': case('07',True),
-        'workload': tr('يظهر في تقريرَي اختبارات مزن 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. قد يتكرر الطالب في الفترتين، ولذلك لا يمكن استنتاج عدد المستفيدين الفريدين.',
-                       'Two Muzn reports record 915 nominations, 709 attendances and 602 passes. The same students may appear in both periods, so the number of distinct beneficiaries is unknown.'),
+        'workload': figures(18,19,20)+' '+tr('قد يتكرر الطالب في الفترتين.','Students may appear in both periods.'),
         'qari': case('03',True), 'finals': tr('تحدّد خطة المسابقة خمسة فروع. لا يتوافر عدد نهائي موثّق للمشاركين أو الفائزين.',
                                              'The competition plan lists five categories. Final participant and winner counts are unavailable.'),
         'other': case('18',True)+'\n\n'+case('13')+' '+case('12'), 'transport':case('18',True),

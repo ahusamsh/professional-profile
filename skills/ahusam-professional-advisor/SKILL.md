@@ -25,9 +25,9 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 تحليل الأعمال والنظم وتطوير الإجراءات
 
-خبرة في تحليل أعمال المؤسسات وتحديد متطلبات الأنظمة، تمتد من تنظيم إجراءات القبول والاختبارات إلى متابعة التشغيل ودعم الفرق التي تستخدمها.
+خبرة في تحديد متطلبات العمل وتنظيم الإجراءات ومتابعة التشغيل. من شواهدها بناء أنظمة الاختبارات والمتابعة في حلقات المسجد النبوي، وتأسيس قسمَي الاختبارات والإجازات في جمعية مزن.
 
-يبدأ بتحديد القرار المطلوب، ومن يملكه، وما يحتاج إليه من بيانات. وعلى هذا الأساس يحدّد مواضع تعديل الإجراء وما يصلح للأتمتة وكيف يمكن التحقق من النتيجة.
+يبدأ تحليل العمل بتحديد القرار، وصاحب الصلاحية، والبيانات اللازمة له. ومن ذلك تحديد من يرشّح الطالب للاختبار، ومن يعتمد الترشيح، وكيف تُراجع النتيجة قبل إصدار الشهادة.
 
 ## حلقات القرآن الكريم والمتون العلمية بالمسجد النبوي · منذ 2015
 
@@ -59,7 +59,7 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 إداري · الاختبارات والإجازات
 
-يمتد عمله من وضع إجراءات القسمين ودراسة بدائل التنفيذ إلى تطوير الأنظمة التي يستخدمها المختبرون والمجيزون وتنسيق التأهيل.
+يشمل عمله وضع إجراءات قسمَي الاختبارات والإجازات، ودراسة بدائل تنظيم الاختبارات، وتطوير الأنظمة التي يستخدمها المختبرون والمجيزون، وتنسيق برامج تأهيلهم.
 
 **تأسيس قسم الاختبارات** — تأسيس قسم الاختبارات ووضع آلية العمل فيه، وتنظيم إجراءات الاختبار ومراجعة النتائج. دراسة بديلَي الاختبارات الفصلية والاختبارات المستمرة من حيث عدالة الفرص وعبء العمل وتكلفة الاستعانة بالمختبرين وجودة المراجعة.
 
@@ -193,7 +193,7 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 بناء الأنظمة التعليمية الأصلية واختبارات مزن ونظام قارئ المدينة تمّ دون استخدام الذكاء الاصطناعي، وفق إفادته. تطوير واختبار مساعد يسترجع الإجابات من سجلات الحلقات في حدود صلاحية المستخدم. المشروع قيد الاختبار ولم يثبت تعميمه على فرق العمل.
 
-يظهر في تقريرَي اختبارات مزن 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. قد يتكرر الطالب في الفترتين، ولذلك لا يمكن استنتاج عدد المستفيدين الفريدين.
+في الفصل الثاني لعام 1446هـ 476 ترشيحًا، وفي الفصل الأول لعام 2026م 439 ترشيحًا. في الفصل الثاني لعام 1446هـ 351 حالة حضور، وفي الفصل الأول لعام 2026م 358 حالة حضور. في الفصل الثاني لعام 1446هـ 266 حالة نجاح، وفي الفصل الأول لعام 2026م 336 حالة نجاح. قد يتكرر الطالب في الفترتين.
 
 أقل جوانب الخبرة توثيقًا هو قياس الأثر بعد التطبيق. فالسجلات تبيّن حجم العمل واستمراره، ولا تتضمن مقارنة لزمن الإنجاز أو التكلفة قبل التطبيق وبعده. وفي تقييمه لمنصب قيادي، يبقى حجم الفريق المباشر وحدود التفويض المالي بحاجة إلى توضيح.
 
@@ -203,17 +203,17 @@ https://ahusam.me/ai/background-ar.md
 
 Business and systems analysis · Process improvement
 
-His work spans business analysis, systems requirements and operational support. His experience in admissions and examinations informs the way he designs procedures for the teams who use them.
+His work combines requirements analysis, process design and operational support. It includes building examination and supervision systems for the Prophet’s Mosque circles and establishing the Examinations and Ijazah Departments at Muzn.
 
-He identifies the decision, who has authority to make it and which records they need. That defines what to change, where automation helps and how to check the result.
+His analysis starts with the decision, who can make it and what evidence they need. In examinations, this means defining who nominates candidates, who approves each nomination and how results are checked before certification.
 
 ## Qur’an and Scholarly Text Circles at the Prophet’s Mosque · Since 2015
 
 Technician · Information Technology Section
 
-His earlier responsibilities included admissions, registration, exam administration and coordination of refresher and distance learning exams. His current work covers systems analysis, requirements, process and application development, operational follow-up and technical support.
+His experience includes admissions, registration, exam administration and coordination of refresher and distance learning exams. His current responsibilities include systems analysis, requirements definition, process and application development, operational support and troubleshooting.
 
-The educational systems have been in use and under continuous development for more than four years. Operations teams now run them, with ongoing requirements review and technical support.
+The educational systems have been in use and under continuous development for more than four years. Operations teams now run them. Abdulrahman reviews their requirements and provides technical support.
 
 An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. This count does not measure active enrolment.
 
@@ -371,7 +371,7 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI. Development and testing of an assistant that retrieves information from circle records within each user’s permissions. The project is being tested. A wider rollout has not been established.
 
-Two Muzn reports record 915 nominations, 709 attendances and 602 passes. The same students may appear in both periods, so the number of distinct beneficiaries is unknown.
+The second term of 1446 AH recorded 476 nominations. The first term of 2026 recorded 439 nominations. The second term of 1446 AH recorded 351 attendances. The first term of 2026 recorded 358 attendances. The second term of 1446 AH recorded 266 passes. The first term of 2026 recorded 336 passes. Students may appear in both periods.
 
 The least documented area is post-implementation impact. Records show scale and continuity, but there are no before-and-after measurements of time or cost. For a leadership role, direct team size and delegated financial authority also need clarification.
 

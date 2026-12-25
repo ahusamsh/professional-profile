@@ -29,7 +29,7 @@ for(const lang of ['ar','en']){
     volume:['394,883','50,000','57,000','6,000'],refresher:['1,548','1448'],numbers:['2015','2024','35,000'],
     leadership:[lang==='ar'?'مجلس الإدارة':'board'],weaknesses:[lang==='ar'?'قياس الأثر':'impact'],
     assistant:[lang==='ar'?'قيد الاختبار':'being tested'],ongoing:[k.continuity[lang]],muzn:[...jobs[1].cases.slice(0,4).map(id=>k.cases.find(c=>c.id===id).text[lang])],
-    impact:[lang==='ar'?'لا توجد':'no documented'],pmp:['35','PMP'],workload:['915','709','602']
+    impact:[lang==='ar'?'لا توجد':'no documented'],pmp:['35','PMP'],workload:['476','439','351','358','266','336']
   })) for (const fragment of fragments) assert.ok(a[key].includes(fragment),key+' '+fragment);
   for(const [i,row] of k.education.entries()){
     for(const field of ['title','school','status']){

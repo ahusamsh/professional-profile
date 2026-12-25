@@ -102,7 +102,7 @@ class Edition:
 </head><body data-view="{kind}">{body}</body></html>'''
     def header(self,details=False):
         tr=self.tr
-        first=link(self.home+'#ask',tr('اسأل عن السيرة','Ask a question')) if details else link(self.full,self.browse)
+        first=link((self.home if details else '')+'#ask',tr('اسأل عن السيرة','Ask a question'))
         return f'''<a class="skip" href="#main">{tr('انتقل إلى المحتوى','Skip to content')}</a>
 <header class="wrap mast"><a class="mark" href="{self.home}" aria-label="{self.name}" dir="ltr">AHUSAM<span>.</span></a>
 <nav aria-label="{tr('الرئيسية','Main navigation')}">{first}{link(self.pdf,tr('نسخة PDF','PDF CV'),'pdf')}{link('#contact',tr('للتواصل','Contact'),'contact-nav')}
@@ -146,7 +146,7 @@ class Edition:
         tr,k=self.tr,self.k
         line=lambda j:f'''<div class="posting"><div><strong>{esc(j['org'])}</strong><span>{j['role']} · {j['unit']}</span></div><bdi>{j['since']}</bdi></div>'''
         hero=f'''<div class="wrap opening"><section class="intro"><h1>{self.signature(label=self.lang=='ar')}{tr('','<span>'+self.name+'</span>')}</h1>
-<h2>{esc(k['focus'])}</h2><p>{esc(k['lead'])}</p>
+<h2>{esc(k['focus']).replace(' · ', '<br>')}</h2><p>{esc(k['lead'])}</p>
 <div class="posts">{line(self.h)}{line(self.m)}</div>
 <div class="actions">{link(self.full,self.browse,'primary')}{link(self.pdf,tr('السيرة في صفحتين','Two-page CV'),'text-link')}</div></section>{self.desk()}</div>'''
         band=f'''<section class="band"><div class="wrap band-content"><div><h2>{tr('الأنظمة التعليمية في المسجد النبوي','Educational systems at the Prophet’s Mosque')}</h2>
@@ -155,10 +155,11 @@ class Edition:
         body=self.header()+f'<main id="main" tabindex="-1">{hero}{band}{self.evidence()}</main>'+self.footer()
         write(self.home,self.frame(k['focus'],body,'home',self.home,page_stub('index',self.alt),scripts=['app.js','assets/chat-shell.js'],styles=['site','chat-shell'],index=True))
     def case_page(self,row):
+        level="h4" if row["id"] in self.h["cases"]+self.m["cases"] else "h3"
         metric=''.join(f'<li>{esc(self.metrics[x])}</li>' for x in row['metrics'])
         note=f'<ul class="counts">{metric}</ul>' if metric else ''
         more=f'<p>{esc(row["detail"])}</p>' if row['detail'] else ''
-        return f'''<article class="case" id="case-{row['id']}" data-record><h4>{esc(row['title'])}</h4>
+        return f'''<article class="case" id="case-{row['id']}" data-record><{level}>{esc(row['title'])}</{level}>
 <p>{esc(row['text'])}</p>{more}{note}</article>'''
     def job(self,j,i):
         tr=self.tr
@@ -199,7 +200,7 @@ class Edition:
         skills=f'''<div class="disciplines">{competencies}</div><p>{esc(k['otherSkills'])} {esc(k['languages'])}</p>'''
         job=self.job(self.h,0)+f'<small>{k["limits"]}</small>'+self.job(self.m,1)
         service=''.join(self.case_page(c) for c in k['cases'] if c['group']=='service')
-        projects=self.case_page(self.cases['20'])+''.join(f'''<article class="case" id="pilot-{i}" data-record><h4>{esc(c['title'])}</h4><p>{esc(c['text'])}</p></article>''' for i,c in enumerate(k['projects']))
+        projects=self.case_page(self.cases['20'])+''.join(f'''<article class="case" id="pilot-{i}" data-record><h3>{esc(c['title'])}</h3><p>{esc(c['text'])}</p></article>''' for i,c in enumerate(k['projects']))
         lookup=f'''<form class="lookup js-only" id="search-form"><label for="question">{tr('البحث في السيرة','Search the CV')}</label>
 <input type="search" id="question" maxlength="150" placeholder="{tr('مهارة أو جهة أو مؤهل','Skill, employer or degree')}">
 <small id="count" role="status"></small><ul id="matches"></ul></form>'''
@@ -312,7 +313,8 @@ class Edition:
         for m in k['metrics']:
             label=str(m['value'])+' · ' if m['relation']=='context' else ''
             if m['id']=='M42':
-                label= k['continuity']+' '
+                background.append(f"**{m['id']}** {k['continuity']} [{m['source']}]")
+                continue
             background.append(f"**{m['id']}** {label}{m['description']} [{m['source']}]")
         for s in k['sources']:
             background.extend([f"## {s['id']} · {s['title']}",s['scope'],s['limit']])
