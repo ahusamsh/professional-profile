@@ -76,7 +76,7 @@ class Edition:
         pair={self.lang:route,self.alt:other}
         title=self.name+' | '+title
         description=self.name+' · '+k['focus']+' · '+self.h['short']+' '+self.h['since']+' · '+self.m['short']+' '+self.m['since']
-        suffix={'card':'-portrait4','home':'-chat2'}.get(kind,'-identity3')
+        suffix={'card':'-portrait4','home':'-chat3'}.get(kind,'-identity3')
         style_revision=revision+suffix
         script_revision=style_revision if kind in ('card','home') else revision
         css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={style_revision}">' for s in ['identity',*styles])
