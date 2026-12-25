@@ -1,6 +1,6 @@
 # AHUSAM | Abdulrahman Husamuddin Al-Sheikh
 
-Business and systems analysis and process improvement
+Business and systems analysis · Process improvement
 
 - [connect.txt](https://ahusam.me/connect.txt)
 - [ai/interview-ar.md](https://ahusam.me/ai/interview-ar.md)

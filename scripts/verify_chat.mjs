@@ -19,7 +19,7 @@ for(const lang of ['ar','en']){
     assert.equal(route(q),key,q);
   }
   for(const id of ['numbers','scope','current','about','career']){
-    let positions=jobs.map(j=>a[id].indexOf(j.since[lang].toLowerCase()));
+    let positions=jobs.map(j=>a[id].indexOf(j.since[lang].replace(/^Since /,'since ')));
     if(lang==='ar') positions=jobs.map(j=>a[id].indexOf(j.since.ar));
     assert.ok(positions[0]>=0 && positions[1]>positions[0],id);
     jobs.forEach(j=>assert.ok(a[id].includes(j.role[lang])));

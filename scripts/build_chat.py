@@ -7,8 +7,9 @@ def chat_model(k, tr):
     skills = {s['id']: s['text'] for s in k['disciplines']}
     public, lang = k['public_contact'], k['lang']
     def job(j):
-        return tr(f"{j['org']} {j['since']}، والمسمى الحالي {j['role']}.",
-                  f"{j['org']} ({j['since'].lower()}). Current title: {j['role']}.")
+        since = j['since'].replace('Since ', 'since ')
+        return tr(f"يعمل في {j['org']} {since}، ومسمّاه الحالي «{j['role']}».",
+                  f"He has worked with {j['org']} {since}. His current title is {j['role']}.")
     def case(key, detail=False):
         row = cases[key]
         return (row['text'] + (' ' + row['detail'] if detail else '')).strip()
@@ -34,7 +35,7 @@ def chat_model(k, tr):
     work = start+' '+case('01')+' '+figures(36)+'\n\n'+k['continuity']+'\n\n'+association+' '+foundation+' '+muzn_systems
     pilots = tr('من المشروعات قيد التطوير والاختبار','Projects in development and testing')+'\n'+case('20')+' '+k['projects'][0]['text']+' '+k['projects'][1]['text']
     a = {
-        'about': start+' '+k['lead']+'\n\n'+association+' '+foundation,
+        'about': k['name']+'\n'+start+' '+case('01')+' '+k['continuity']+'\n\n'+association+' '+foundation,
         'intro': titles, 'current': titles+'\n\n'+h['summary'],
         'scope': history, 'career': history+'\n\n'+case('05'), 'since': start+' '+h['summary'],
         'numbers': work, 'haram': start+' '+case('01')+' '+figures(36)+'\n\n'+case('14')+' '+case('15')+'\n\n'+k['continuity'],

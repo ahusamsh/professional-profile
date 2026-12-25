@@ -4,7 +4,7 @@ The figures cover different records and potentially overlapping periods. Each me
 
 Only aggregate figures are available. Individual records, identifiers and internal links are private.
 
-**M35** An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. The number of active students is unknown. [E37]
+**M35** An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. This count does not measure active enrolment. [E37]
 
 **M36** The archive holds more than 35,000 exam records. [E38]
 

@@ -28,9 +28,9 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 تقني · شعبة تقنية المعلومات
 
-تشمل خبرته القبول والتسجيل، وسكرتارية شعبة امتحانات القرآن الكريم، وتنسيق الاختبارات التنشيطية واختبارات التعليم عن بُعد. ويشمل عمله الحالي تحليل النظم، وتحديد المتطلبات، وتطوير الإجراءات والتطبيقات، ومتابعة التشغيل والدعم الفني.
+تشمل خبرته القبول والتسجيل، وسكرتارية شعبة امتحانات القرآن الكريم، وتنسيق الاختبارات التنشيطية واختبارات التعليم عن بُعد. وتركّز مسؤولياته الحالية على تحليل النظم، وتحديد المتطلبات، وتطوير الإجراءات والتطبيقات، ومتابعة التشغيل والدعم الفني.
 
-لأكثر من أربع سنوات، استمر تشغيل الأنظمة التعليمية القائمة وتطويرها. وتتولى الفرق التنفيذية اليوم تشغيلها، مع متابعة المتطلبات والدعم الفني.
+تعمل الأنظمة التعليمية منذ أكثر من أربع سنوات، ويتواصل تطويرها. وتتولى الفرق التنفيذية تشغيلها اليوم، ويتابع عبدالرحمن متطلباتها ويقدّم الدعم الفني.
 
 تضم نسخة مدقّقة من قاعدة البيانات 394,883 معرّف طالب فريدًا، أي قرابة 395 ألف سجل طالب. ولا يُستدلّ منها على عدد الطلاب النشطين.
 
@@ -134,7 +134,7 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 **ماجستير الحديث وعلومه** — جامعة أم درمان الإسلامية · مرحلة كتابة الرسالة
 
-**بكالوريوس الحديث** — الجامعة الإسلامية بالمدينة المنورة · مكتمل، 2019م / 1441هـ
+**بكالوريوس الحديث** — الجامعة الإسلامية بالمدينة المنورة · تخرّج عام 2019م / 1441هـ
 
 ## الشهادات والدورات المهنية
 
@@ -196,7 +196,7 @@ https://ahusam.me/ai/background-ar.md
 
 # AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-25.1
 
-Business and systems analysis and process improvement
+Business and systems analysis · Process improvement
 
 His work spans business analysis, systems requirements and operational support. His experience in admissions and examinations informs the way he designs procedures for the teams who use them.
 
@@ -210,7 +210,7 @@ His earlier responsibilities included admissions, registration, exam administrat
 
 The educational systems have been in use and under continuous development for more than four years. Operations teams now run them, with ongoing requirements review and technical support.
 
-An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. The number of active students is unknown.
+An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. This count does not measure active enrolment.
 
 **Examinations and results** — Development of an examination system linking nominations and approvals with booking, marking, results review and certificates. Organisation of term and refresher exam reports, development of intensive course and practice exam applications, and creation of a Qur’an question bank.
 
@@ -436,7 +436,7 @@ https://ahusam.me/ai/background-en.md
 
 **M34** 200,000+ · شهادة صادرة · عام 2025. هذه مؤشرات حجم المؤسسة ككل، لا عدد المستخدمين المباشرين لتطبيقاته ولا إنجازات شخصية منسوبة إليه. [E27]
 
-**M42** لأكثر من أربع سنوات، استمر تشغيل الأنظمة التعليمية القائمة وتطويرها. وتتولى الفرق التنفيذية اليوم تشغيلها، مع متابعة المتطلبات والدعم الفني. سنوات تشغيل وتطوير الأنظمة التعليمية القائمة [E36]
+**M42** تعمل الأنظمة التعليمية منذ أكثر من أربع سنوات، ويتواصل تطويرها. وتتولى الفرق التنفيذية تشغيلها اليوم، ويتابع عبدالرحمن متطلباتها ويقدّم الدعم الفني. سنوات تشغيل وتطوير الأنظمة التعليمية القائمة [E36]
 
 ## E01 · تطوير وأتمتة الأعمال باستخدام Google Workspace
 
@@ -696,7 +696,7 @@ The figures cover different records and potentially overlapping periods. Each me
 
 Only aggregate figures are available. Individual records, identifiers and internal links are private.
 
-**M35** An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. The number of active students is unknown. [E37]
+**M35** An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. This count does not measure active enrolment. [E37]
 
 **M36** The archive holds more than 35,000 exam records. [E38]
 

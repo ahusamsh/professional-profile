@@ -7,7 +7,7 @@
   },
   "focus": {
     "ar": "تحليل الأعمال والنظم وتطوير الإجراءات",
-    "en": "Business and systems analysis and process improvement"
+    "en": "Business and systems analysis · Process improvement"
   },
   "specialty": {
     "ar": "التحول الرقمي وتوظيف الذكاء الاصطناعي",
@@ -57,7 +57,7 @@
         "en": "Information Technology Section"
       },
       "summary": {
-        "ar": "تشمل خبرته القبول والتسجيل، وسكرتارية شعبة امتحانات القرآن الكريم، وتنسيق الاختبارات التنشيطية واختبارات التعليم عن بُعد. ويشمل عمله الحالي تحليل النظم، وتحديد المتطلبات، وتطوير الإجراءات والتطبيقات، ومتابعة التشغيل والدعم الفني.",
+        "ar": "تشمل خبرته القبول والتسجيل، وسكرتارية شعبة امتحانات القرآن الكريم، وتنسيق الاختبارات التنشيطية واختبارات التعليم عن بُعد. وتركّز مسؤولياته الحالية على تحليل النظم، وتحديد المتطلبات، وتطوير الإجراءات والتطبيقات، ومتابعة التشغيل والدعم الفني.",
         "en": "His earlier responsibilities included admissions, registration, exam administration and coordination of refresher and distance learning exams. His current work covers systems analysis, requirements, process and application development, operational follow-up and technical support."
       },
       "cases": [
@@ -649,7 +649,7 @@
       "relation": "exact",
       "description": {
         "ar": "تضم نسخة مدقّقة من قاعدة البيانات 394,883 معرّف طالب فريدًا، أي قرابة 395 ألف سجل طالب. ولا يُستدلّ منها على عدد الطلاب النشطين.",
-        "en": "An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. The number of active students is unknown."
+        "en": "An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. This count does not measure active enrolment."
       },
       "source": "E37"
     },
@@ -1013,7 +1013,7 @@
         "en": "Islamic University of Madinah"
       },
       "status": {
-        "ar": "مكتمل، 2019م / 1441هـ",
+        "ar": "تخرّج عام 2019م / 1441هـ",
         "en": "Awarded in 2019 / 1441 AH"
       },
       "awarded": true,
@@ -2072,7 +2072,7 @@
     "en": "Give me a brief profile of Abdulrahman Husamuddin."
   },
   "continuity": {
-    "ar": "لأكثر من أربع سنوات، استمر تشغيل الأنظمة التعليمية القائمة وتطويرها. وتتولى الفرق التنفيذية اليوم تشغيلها، مع متابعة المتطلبات والدعم الفني.",
+    "ar": "تعمل الأنظمة التعليمية منذ أكثر من أربع سنوات، ويتواصل تطويرها. وتتولى الفرق التنفيذية تشغيلها اليوم، ويتابع عبدالرحمن متطلباتها ويقدّم الدعم الفني.",
     "en": "The educational systems have been in use and under continuous development for more than four years. Operations teams now run them, with ongoing requirements review and technical support."
   },
   "limits": {

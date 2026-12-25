@@ -68,13 +68,13 @@ class Edition:
         self.sections=[('capabilities',tr('الاختصاصات','Expertise')),('work',tr('الخبرة المؤسسية','Experience')),
                        ('credentials',tr('المؤهلات والتدريب','Education and training')),('service',tr('العضويات والأعمال','Other work')),
                        ('portfolio',tr('قيد التطوير','In development')),('contact',tr('للتواصل','Contact'))]
-    def signature(self,root=''):
-        return f'<img class="signature" width="2096" height="380" src="{root}assets/identity-signature.png" alt="{esc(self.name)}">'
+    def signature(self,root='',label=True):
+        return f'<img class="signature" width="2096" height="380" src="{root}assets/identity-signature.png" alt="{esc(self.name) if label else ""}">'
     def frame(self,title,body,kind,route,other,root='',scripts=(),styles=(),index=False):
         tr,k=self.tr,self.k
         pair={self.lang:route,self.alt:other}
         title=self.name+' | '+title
-        description=self.model['answers']['intro'].replace('\n',' ')+ ' '+k['focus']
+        description=self.name+' · '+k['focus']+' · '+self.h['short']+' '+self.h['since']+' · '+self.m['short']+' '+self.m['since']
         css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={revision}">' for s in ['identity',*styles])
         files=''.join(f'<script type="module" src="{root}{f}?v={revision}"></script>' for f in scripts)
         metadata='<meta name="robots" content="noindex,follow">'
@@ -145,7 +145,7 @@ class Edition:
     def home_page(self):
         tr,k=self.tr,self.k
         line=lambda j:f'''<div class="posting"><div><strong>{esc(j['org'])}</strong><span>{j['role']} · {j['unit']}</span></div><bdi>{j['since']}</bdi></div>'''
-        hero=f'''<div class="wrap opening"><section class="intro"><h1>{self.signature()}{tr('','<span>'+self.name+'</span>')}</h1>
+        hero=f'''<div class="wrap opening"><section class="intro"><h1>{self.signature(label=self.lang=='ar')}{tr('','<span>'+self.name+'</span>')}</h1>
 <h2>{esc(k['focus'])}</h2><p>{esc(k['lead'])}</p>
 <div class="posts">{line(self.h)}{line(self.m)}</div>
 <div class="actions">{link(self.full,self.browse,'primary')}{link(self.pdf,tr('السيرة في صفحتين','Two-page CV'),'text-link')}</div></section>{self.desk()}</div>'''
@@ -203,7 +203,7 @@ class Edition:
         lookup=f'''<form class="lookup js-only" id="search-form"><label for="question">{tr('البحث في السيرة','Search the CV')}</label>
 <input type="search" id="question" maxlength="150" placeholder="{tr('مهارة أو جهة أو مؤهل','Skill, employer or degree')}">
 <small id="count" role="status"></small><ul id="matches"></ul></form>'''
-        intro=f'''<div class="full-heading">{self.signature()}<h1>{esc(self.name)}</h1>
+        intro=f'''<div class="full-heading">{self.signature(label=False)}<h1>{esc(self.name)}</h1>
 <p class="byline">{esc(k['focus'])}</p><p>{esc(k['approach'])}</p>
 <div class="actions">{link(self.pdf,tr('نسخة PDF','PDF CV'),'primary')}<button class="text-link js-only" type="button" data-print>{tr('طباعة السيرة','Print CV')}</button>{link(self.home+'#ask',tr('محادثة السيرة','Ask a question'),'text-link')}</div></div>'''
         personal=' · '.join(self.contact[field+'_'+self.lang] for field in ['location','nationality','birth','marital_status'])
@@ -236,11 +236,11 @@ class Edition:
         overview=tr('تحليل متطلبات العمل وتطوير الإجراءات وربط البيانات وإعداد التقارير، مع متابعة التشغيل والدعم الفني وتدريب المستخدمين.',
                     'Business requirements, process design, data integration and reporting, backed by operational support and user training.')
         return f'''<div class="print-only">
-<section class="sheet"><div class="pr-title">{self.signature()}<div>{esc(self.name)}</div></div>
+<section class="sheet"><div class="pr-title">{self.signature(label=False)}<div>{esc(self.name)}</div></div>
 <div class="pr-contact">{self.contact_links()}<bdi>{self.contact['location_'+self.lang]}</bdi></div>
 <h2>{esc(k['focus'])}</h2><p>{overview}</p>
 {head(self.h)}<p>{esc(self.h['summary'])}</p><p class="pr-highlight">{k['continuity']}</p>
-{row('01',facts(36,37,38))}{row('14',facts(39,40))}{row('15',facts(41))}
+{row('01',a['01']['detail']+' '+facts(36,37,38))}{row('14',facts(39,40))}{row('15',facts(41))}{row('04')}
 <p class="pr-limit">{self.metrics['M35']}</p>
 <div class="bottom">{self.codes()}{foot(1)}</div></section>
 <section class="sheet"><div class="pr-running"><span>{self.name}</span><span>{tr('المسار المهني والمؤهلات','Experience and education')}</span></div>
@@ -257,7 +257,7 @@ class Edition:
     def card_page(self):
         k,tr=self.k,self.tr
         name=f'<span>{esc(self.name)}</span>' if self.lang=='en' else ''
-        body=f'''<main class="business-card"><div class="card-head"><div>{self.signature()}{name}</div><a href="{base}" dir="ltr">AHUSAM<span>.</span></a></div>
+        body=f'''<main class="business-card"><div class="card-head"><div>{self.signature(label=not name)}{name}</div><a href="{base}" dir="ltr">AHUSAM<span>.</span></a></div>
 <h1>{esc(k['focus'])}</h1><p>{esc(k['specialty'])}</p>
 <div class="card-contact">{self.contact_links()}</div>
 {self.codes(True)}</main>'''

@@ -22,7 +22,8 @@
   .pr-role{margin-bottom:1mm}
   .pr-highlight{border-inline-start:2pt solid var(--accent);padding:1.4mm 3mm;margin:2.5mm 0 0;background:#f6f3ed;font-weight:bold}
   .pr-row{margin-top:2.3mm;break-inside:avoid}
-  .pr-limit{margin-top:2.5mm;font-size:9.6pt;color:var(--muted)}
+  .sheet:first-child .pr-row{margin-top:3mm}
+  .pr-limit{border-inline-start:2pt solid var(--rule);padding-inline-start:3mm;margin-top:4mm;font-size:10pt;color:var(--muted)}
   .bottom{margin-top:auto;padding-top:2mm}
   .codes{display:grid;grid-template-columns:1.12fr 1fr 1fr;gap:2mm;border-top:1px solid var(--rule);padding-block:2mm}
   .codes a,.codes strong{display:flex;align-items:center;gap:1.5mm;text-decoration:none}

@@ -1,6 +1,6 @@
 # AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-25.1
 
-Business and systems analysis and process improvement
+Business and systems analysis · Process improvement
 
 His work spans business analysis, systems requirements and operational support. His experience in admissions and examinations informs the way he designs procedures for the teams who use them.
 
@@ -14,7 +14,7 @@ His earlier responsibilities included admissions, registration, exam administrat
 
 The educational systems have been in use and under continuous development for more than four years. Operations teams now run them, with ongoing requirements review and technical support.
 
-An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. The number of active students is unknown.
+An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. This count does not measure active enrolment.
 
 **Examinations and results** — Development of an examination system linking nominations and approvals with booking, marking, results review and certificates. Organisation of term and refresher exam reports, development of intensive course and practice exam applications, and creation of a Qur’an question bank.
 

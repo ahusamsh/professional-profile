@@ -20,10 +20,10 @@ body{background:white;margin:0;font-size:8pt;line-height:1.4}
 [lang=en] .card-head .signature{width:31mm}
 [lang=en] .card-head>div span{font:bold 8.8pt/1.04 Georgia,serif;max-width:34mm}
 [lang=en] .card-head>a{font-size:5.7pt}
-[lang=en] .card-head{padding-top:3.4mm}
-[lang=en] .business-card h1{font-size:8.3pt;margin-top:2mm}
+[lang=en] .card-head{padding-top:2.1mm}
+[lang=en] .business-card h1{font-size:7.45pt;margin-top:1.4mm}
 [lang=en] .business-card p{font-size:7.6pt}
-[lang=en] .card-contact{margin-top:2mm}
+[lang=en] .card-contact{margin-top:1.1mm}
 @media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 @media screen{
  body{display:grid;place-items:center;min-height:100vh;background:#ddd8d0}

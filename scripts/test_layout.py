@@ -4,7 +4,7 @@ from pathlib import Path
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from threading import Thread
 from urllib.parse import urlsplit,parse_qs
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 from print import chromium,ROOT
 
 class Static(SimpleHTTPRequestHandler):
@@ -20,7 +20,17 @@ def run(browser,origin,out):
     page.on('pageerror',lambda e: errors.append(str(e)))
     page.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
     page.on('response',lambda r: errors.append(str(r.url)) if r.status>=400 else None)
-    context.route('**/*',lambda route:route.continue_() if route.request.url.startswith(origin+'/') else route.abort())
+    outgoing=[]
+    def route_request(route):
+        url=route.request.url
+        if url.startswith(origin+'/'):
+            return route.continue_()
+        if urlsplit(url).hostname in ('claude.ai','chatgpt.com') and route.request.is_navigation_request():
+            outgoing.append(url)
+            return route.fulfill(content_type='text/html',body='<title>test</title>')
+        errors.append('Unexpected request '+url)
+        return route.abort()
+    context.route('**/*',route_request)
     for lang,suffix in [('ar',''),('en','-en')]:
         for kind in ['index','details','card-'+lang,'ai/profile-'+lang,'ai/architecture'+('-ar' if lang=='ar' else '')]:
             filename=kind+(suffix if kind in ('index','details') else '')+'.html'
@@ -64,7 +74,7 @@ def run(browser,origin,out):
             elif kind.startswith('ai/architecture'):
                 page.wait_for_selector('#edges details')
                 page.click('#verify')
-                page.wait_for_function("document.getElementById('status').innerText.length>0")
+                expect(page.locator('#status')).to_contain_text('✓')
                 assert page.locator('#status').inner_text().count('✓')==7
     page.goto(origin+'/details.html?lang=en#case-08')
     page.wait_for_url('**/details-en.html#case-08')
@@ -76,6 +86,12 @@ def run(browser,origin,out):
         assert uri.hostname==host
         assert parse_qs(uri.query)['q']==[page.locator('#prompt').input_value()]
         if out:page.screenshot(path=out/f'{slug}.png')
+        with page.expect_popup() as opened:
+            page.locator('h1 a').click()
+        popup=opened.value
+        popup.wait_for_load_state()
+        assert outgoing[-1]==uri.geturl() and popup.url==uri.geturl()
+        popup.close()
     fallback=browser.new_page(java_script_enabled=False)
     fallback.goto(origin+'/index.html')
     assert fallback.locator('#ask summary').first.is_visible()
