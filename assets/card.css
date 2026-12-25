@@ -18,6 +18,7 @@ body{margin:0;color:#14243B;background:var(--paper)}
 .verso{background:#F7F5EF;color:#14243B}
 .principal{position:absolute;width:100%;left:0;top:3%;flex-direction:column;color:#F7F5EF;line-height:1.35}
 .principal .code{width:42%}
+.principal strong,.principal bdi{background-color:#14243B}
 .principal strong{font-size:5.5cqw;margin-top:1.5cqw}
 .principal bdi{font:4.1cqw/1.2 Georgia,serif;color:#DCEAE6}
 .interview{position:absolute;inset:43% 6% 28%}
