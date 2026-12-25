@@ -75,7 +75,7 @@ class Edition:
         pair={self.lang:route,self.alt:other}
         title=self.name+' | '+title
         description=self.name+' · '+k['focus']+' · '+self.h['short']+' '+self.h['since']+' · '+self.m['short']+' '+self.m['since']
-        css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={revision}-identity2">' for s in ['identity',*styles])
+        css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={revision}-identity3">' for s in ['identity',*styles])
         files=''.join(f'<script type="module" src="{root}{f}?v={revision}"></script>' for f in scripts)
         metadata='<meta name="robots" content="noindex,follow">'
         if index:
@@ -296,7 +296,6 @@ class Edition:
 <strong>{tr('تصفح السيرة الذاتية','View the CV')}</strong>
 <bdi dir="ltr">{domain}</bdi></a>
 <div class="interview">
-<h2>{tr('اسأل عن خبرتي','Ask about my work')}</h2>
 <div class="channels">{assistant('chatgpt','ChatGPT','openai')}{assistant('claude','Claude','claude')}</div>
 </div>
 <div class="reach" dir="ltr">
