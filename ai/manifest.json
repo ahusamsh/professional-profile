@@ -1,7 +1,7 @@
 {
   "protocol": "AHUSAM",
   "protocol_version": "4",
-  "knowledge_release": "2026-12-25.2",
+  "knowledge_release": "2026-12-26.1",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH"
@@ -302,6 +302,41 @@
         "title": {
           "ar": "شهادة إكمال محتوى التخطيط الاستراتيجي",
           "en": "Strategic Planning learning certificate"
+        }
+      },
+      {
+        "id": "E43",
+        "title": {
+          "ar": "وثائق حفظ القرآن الكريم",
+          "en": "Quran memorisation records"
+        }
+      },
+      {
+        "id": "E44",
+        "title": {
+          "ar": "شهادات المسجد النبوي",
+          "en": "Prophet’s Mosque certificates"
+        }
+      },
+      {
+        "id": "E45",
+        "title": {
+          "ar": "شهادات التفوق والنشاط بدار الحديث",
+          "en": "Dar al-Hadith school recognition"
+        }
+      },
+      {
+        "id": "E46",
+        "title": {
+          "ar": "شهادات الجامعة الإسلامية والتدريب",
+          "en": "Islamic University and training certificates"
+        }
+      },
+      {
+        "id": "E47",
+        "title": {
+          "ar": "السجل الأكاديمي وشهادة معادلة البكالوريوس",
+          "en": "Academic record and degree equivalency certificate"
         }
       }
     ],
@@ -790,7 +825,8 @@
           "en": "Bachelor’s degree in Hadith"
         },
         "evidence": [
-          "E36"
+          "E36",
+          "E47"
         ]
       },
       {
@@ -873,7 +909,8 @@
           "en": "Institutional management and leadership"
         },
         "evidence": [
-          "E14"
+          "E14",
+          "E46"
         ]
       },
       {
@@ -882,7 +919,8 @@
           "en": "Personal planning skills"
         },
         "evidence": [
-          "E14"
+          "E14",
+          "E46"
         ]
       },
       {
@@ -900,7 +938,8 @@
           "en": "Modern secretarial skills"
         },
         "evidence": [
-          "E14"
+          "E14",
+          "E46"
         ]
       },
       {
@@ -909,7 +948,8 @@
           "en": "Psychological education in Quran circles"
         },
         "evidence": [
-          "E14"
+          "E14",
+          "E46"
         ]
       },
       {
@@ -918,7 +958,8 @@
           "en": "FOCUSKY presentation design"
         },
         "evidence": [
-          "E14"
+          "E14",
+          "E46"
         ]
       },
       {
@@ -936,7 +977,8 @@
           "en": "3B2 programme basics"
         },
         "evidence": [
-          "E14"
+          "E14",
+          "E44"
         ]
       },
       {
@@ -945,7 +987,8 @@
           "en": "Presentation and public speaking"
         },
         "evidence": [
-          "E14"
+          "E14",
+          "E46"
         ]
       },
       {
@@ -955,6 +998,123 @@
         },
         "evidence": [
           "E42"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: تنسيق نظام وقار وأعمال الاختبارات الفصلية",
+          "en": "Recognition: Waqar coordination and term examinations"
+        },
+        "evidence": [
+          "E44"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: سكرتير شعبة الامتحانات",
+          "en": "Recognition: Examinations Section secretary"
+        },
+        "evidence": [
+          "E44"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تميّز: الدورة المكثفة الخامسة لحفظ القرآن الكريم",
+          "en": "Excellence award: Fifth intensive Quran memorisation programme"
+        },
+        "evidence": [
+          "E44"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: الدورة المكثفة الرابعة لحفظ القرآن الكريم",
+          "en": "Recognition: Fourth intensive Quran memorisation programme"
+        },
+        "evidence": [
+          "E44"
+        ]
+      },
+      {
+        "title": {
+          "ar": "البرنامج التدريبي العملي على نظام وقار",
+          "en": "Practical training on the Waqar system"
+        },
+        "evidence": [
+          "E46"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: إدارة نادي أصدقاء المكتبة في معرض الكتاب والمعلومات 34",
+          "en": "Recognition: Friends of the Library Club management, 34th Book and Information Exhibition"
+        },
+        "evidence": [
+          "E46"
+        ]
+      },
+      {
+        "title": {
+          "ar": "تهنئة بإتمام حفظ القرآن الكريم",
+          "en": "Congratulations on completing Quran memorisation"
+        },
+        "evidence": [
+          "E43"
+        ]
+      },
+      {
+        "title": {
+          "ar": "حفظ عشرين جزءًا من القرآن الكريم (جيد جدًا)",
+          "en": "Memorisation of twenty juz of the Quran (very good)"
+        },
+        "evidence": [
+          "E43"
+        ]
+      },
+      {
+        "title": {
+          "ar": "حفظ عشرة أجزاء من القرآن الكريم (ممتاز)",
+          "en": "Memorisation of ten juz of the Quran (excellent)"
+        },
+        "evidence": [
+          "E43"
+        ]
+      },
+      {
+        "title": {
+          "ar": "حفظ خمسة أجزاء من القرآن الكريم (ممتاز)",
+          "en": "Memorisation of five juz of the Quran (excellent)"
+        },
+        "evidence": [
+          "E43"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تفوق دراسي: الصف الثالث المتوسط",
+          "en": "Academic excellence certificate: Third intermediate grade"
+        },
+        "evidence": [
+          "E45"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: المشاركة في الملتقى الثقافي",
+          "en": "Recognition: Cultural forum participation"
+        },
+        "evidence": [
+          "E45"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقويم ومعادلة بكالوريوس الحديث الشريف",
+          "en": "Hadith bachelor’s degree equivalency certificate"
+        },
+        "evidence": [
+          "E47"
         ]
       }
     ]

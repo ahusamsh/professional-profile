@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-25.2
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.1
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -321,3 +321,33 @@ Completion of learning content. It does not establish academic credit or a degre
 EDYOU certificate issued 25 December 2026 and independently verifiable on the issuer's website.
 
 Completion of learning content, not academic credit or a degree.
+
+## E43 · Quran memorisation records
+
+Certificates for five, ten and twenty juz and a congratulatory record for completion at Al-Mansour Mosque, 1430–1433 AH.
+
+Photographic copy provided by the profile owner; no online verification link available.
+
+## E44 · Prophet’s Mosque certificates
+
+Documented recognition for the fourth and fifth intensive programmes, term examinations, Waqar coordination, and 3B2 training.
+
+Photographic copy provided by the profile owner; no online verification link available.
+
+## E45 · Dar al-Hadith school recognition
+
+Academic excellence and cultural forum participation certificates.
+
+Photographic copy provided by the profile owner; no online verification link available.
+
+## E46 · Islamic University and training certificates
+
+Certificates for the 34th Book and Information Exhibition, institutional management and leadership, public speaking, personal planning, modern secretarial skills, psychological education, Focusky and Waqar.
+
+Photographic copy provided by the profile owner; no online verification link available.
+
+## E47 · Academic record and degree equivalency certificate
+
+The academic record confirms completion of the Bachelor’s degree; the Sudanese equivalency certificate dated 6 July 2022 confirms the 1441 AH award year. Private transcripts are not published.
+
+Photographic copy provided by the profile owner; no online verification link available.

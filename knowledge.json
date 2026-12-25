@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-25.2",
+  "version": "2026-12-26.1",
   "url": "https://ahusam.me/",
   "name": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
@@ -1027,7 +1027,8 @@
       },
       "awarded": true,
       "evidence": [
-        "E36"
+        "E36",
+        "E47"
       ]
     }
   ],
@@ -1249,11 +1250,22 @@
         "en": "Islamic University Skills Development Centre"
       },
       "date": {
-        "ar": "",
-        "en": ""
+        "ar": "1438هـ، 4 ساعات",
+        "en": "1438 AH, 4 hours"
       },
       "evidence": [
-        "E14"
+        "E14",
+        "E46"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/institutional-leadership-1438.jpg",
+          "pdf": "assets/certificates/institutional-leadership-1438.pdf",
+          "label": {
+            "ar": "مهارات إدارة وقيادة المؤسسات",
+            "en": "Institutional management and leadership"
+          }
+        }
       ]
     },
     {
@@ -1262,15 +1274,26 @@
         "en": "Personal planning skills"
       },
       "issuer": {
-        "ar": "مركز رعاية طلاب المنح",
-        "en": "Scholarship Students Care Centre"
+        "ar": "جمعية رعاية طلاب العلم بالمدينة المنورة",
+        "en": "Association for the Care of Students of Knowledge, Madinah"
       },
       "date": {
-        "ar": "15 ساعة",
-        "en": "15 hours"
+        "ar": "1439هـ، 15 ساعة و4 جلسات استشارية",
+        "en": "1439 AH, 15 hours and 4 advisory sessions"
       },
       "evidence": [
-        "E14"
+        "E14",
+        "E46"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/planning-students-1439.jpg",
+          "pdf": "assets/certificates/planning-students-1439.pdf",
+          "label": {
+            "ar": "التخطيط الشخصي لطلاب العلم",
+            "en": "Personal planning for students of knowledge"
+          }
+        }
       ]
     },
     {
@@ -1300,11 +1323,22 @@
         "en": "Waai Training Centre"
       },
       "date": {
-        "ar": "",
-        "en": ""
+        "ar": "1437هـ",
+        "en": "1437 AH"
       },
       "evidence": [
-        "E14"
+        "E14",
+        "E46"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/waai-secretarial-1437.jpg",
+          "pdf": "assets/certificates/waai-secretarial-1437.pdf",
+          "label": {
+            "ar": "فنون السكرتارية العصرية",
+            "en": "Modern secretarial skills"
+          }
+        }
       ]
     },
     {
@@ -1317,11 +1351,22 @@
         "en": "Qiyam Training Centre"
       },
       "date": {
-        "ar": "5 ساعات",
-        "en": "5 hours"
+        "ar": "28 رجب 1437هـ، 5 ساعات",
+        "en": "28 Rajab 1437 AH, 5 hours"
       },
       "evidence": [
-        "E14"
+        "E14",
+        "E46"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/qiyam-psychological-education-1437.jpg",
+          "pdf": "assets/certificates/qiyam-psychological-education-1437.pdf",
+          "label": {
+            "ar": "التربية النفسية في الحلقة القرآنية (رقم الهوية محجوب)",
+            "en": "Psychological education in Quran circles (ID number redacted)"
+          }
+        }
       ]
     },
     {
@@ -1334,11 +1379,22 @@
         "en": "Al Aws Schools Arts Club"
       },
       "date": {
-        "ar": "",
-        "en": ""
+        "ar": "18–20 جمادى الآخرة 1437هـ",
+        "en": "18–20 Jumada al-Akhirah 1437 AH"
       },
       "evidence": [
-        "E14"
+        "E14",
+        "E46"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/focusky-1437.jpg",
+          "pdf": "assets/certificates/focusky-1437.pdf",
+          "label": {
+            "ar": "العروض التقديمية FOCUSKY",
+            "en": "FOCUSKY presentation design"
+          }
+        }
       ]
     },
     {
@@ -1374,15 +1430,26 @@
         "en": "3B2 programme basics"
       },
       "issuer": {
-        "ar": "",
-        "en": ""
+        "ar": "قسم القرآن الكريم بالمسجد النبوي",
+        "en": "Quran Department, Prophet’s Mosque"
       },
       "date": {
-        "ar": "",
-        "en": ""
+        "ar": "19–21 شعبان 1437هـ، 11 ساعة",
+        "en": "19–21 Sha’ban 1437 AH, 11 hours"
       },
       "evidence": [
-        "E14"
+        "E14",
+        "E44"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/haram-3b2-1437.jpg",
+          "pdf": "assets/certificates/haram-3b2-1437.pdf",
+          "label": {
+            "ar": "أساسيات برنامج 3B2 مع التطبيقات العملية",
+            "en": "3B2 programme basics with practical applications"
+          }
+        }
       ]
     },
     {
@@ -1395,11 +1462,22 @@
         "en": "Al-Subaie Training Chair"
       },
       "date": {
-        "ar": "6 ساعات",
-        "en": "6 hours"
+        "ar": "15 جمادى الآخرة 1438هـ، 5 ساعات",
+        "en": "15 Jumada al-Akhirah 1438 AH, 5 hours"
       },
       "evidence": [
-        "E14"
+        "E14",
+        "E46"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/subaie-presentation-1438.jpg",
+          "pdf": "assets/certificates/subaie-presentation-1438.pdf",
+          "label": {
+            "ar": "مهارات العرض والإلقاء",
+            "en": "Presentation and public speaking"
+          }
+        }
       ]
     },
     {
@@ -1419,6 +1497,370 @@
         "E42"
       ],
       "verification_url": "https://edyoutech.net/verify/EDYOU-SJ3W-DEMC"
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: تنسيق نظام وقار وأعمال الاختبارات الفصلية",
+        "en": "Recognition: Waqar coordination and term examinations"
+      },
+      "issuer": {
+        "ar": "قسم القرآن الكريم بالمسجد النبوي",
+        "en": "Quran Department, Prophet’s Mosque"
+      },
+      "date": {
+        "ar": "الفصل الأول 1441هـ",
+        "en": "First term, 1441 AH"
+      },
+      "evidence": [
+        "E44"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/haram-waqar-coordinator-1441.jpg",
+          "pdf": "assets/certificates/haram-waqar-coordinator-1441.pdf",
+          "label": {
+            "ar": "شهادة تقدير: تنسيق نظام وقار وأعمال الاختبارات الفصلية",
+            "en": "Recognition: Waqar coordination and term examinations"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: سكرتير شعبة الامتحانات",
+        "en": "Recognition: Examinations Section secretary"
+      },
+      "issuer": {
+        "ar": "قسم القرآن الكريم بالمسجد النبوي",
+        "en": "Quran Department, Prophet’s Mosque"
+      },
+      "date": {
+        "ar": "الفصل الثاني 1440هـ",
+        "en": "Second term, 1440 AH"
+      },
+      "evidence": [
+        "E44"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/haram-exams-secretary-1440.jpg",
+          "pdf": "assets/certificates/haram-exams-secretary-1440.pdf",
+          "label": {
+            "ar": "شهادة تقدير: سكرتير شعبة الامتحانات",
+            "en": "Recognition: Examinations Section secretary"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تميّز: الدورة المكثفة الخامسة لحفظ القرآن الكريم",
+        "en": "Excellence award: Fifth intensive Quran memorisation programme"
+      },
+      "issuer": {
+        "ar": "قسم القرآن الكريم بالمسجد النبوي",
+        "en": "Quran Department, Prophet’s Mosque"
+      },
+      "date": {
+        "ar": "1438هـ",
+        "en": "1438 AH"
+      },
+      "evidence": [
+        "E44"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/haram-excellence-intensive-1438.jpg",
+          "pdf": "assets/certificates/haram-excellence-intensive-1438.pdf",
+          "label": {
+            "ar": "شهادة تميّز: الدورة المكثفة الخامسة لحفظ القرآن الكريم",
+            "en": "Excellence award: Fifth intensive Quran memorisation programme"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: الدورة المكثفة الرابعة لحفظ القرآن الكريم",
+        "en": "Recognition: Fourth intensive Quran memorisation programme"
+      },
+      "issuer": {
+        "ar": "قسم القرآن الكريم بالمسجد النبوي",
+        "en": "Quran Department, Prophet’s Mosque"
+      },
+      "date": {
+        "ar": "1437هـ",
+        "en": "1437 AH"
+      },
+      "evidence": [
+        "E44"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/haram-intensive-1437.jpg",
+          "pdf": "assets/certificates/haram-intensive-1437.pdf",
+          "label": {
+            "ar": "شهادة تقدير: الدورة المكثفة الرابعة لحفظ القرآن الكريم",
+            "en": "Recognition: Fourth intensive Quran memorisation programme"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "البرنامج التدريبي العملي على نظام وقار",
+        "en": "Practical training on the Waqar system"
+      },
+      "issuer": {
+        "ar": "شركة انسياب لنظم وتقنية المعلومات",
+        "en": "Ensyab Information Systems and Technology"
+      },
+      "date": {
+        "ar": "9–10 مايو 2018، 8 ساعات",
+        "en": "9–10 May 2018, 8 hours"
+      },
+      "evidence": [
+        "E46"
+      ],
+      "category": "training",
+      "documents": [
+        {
+          "path": "assets/certificates/waqar-training-2018.jpg",
+          "pdf": "assets/certificates/waqar-training-2018.pdf",
+          "label": {
+            "ar": "البرنامج التدريبي العملي على نظام وقار",
+            "en": "Practical training on the Waqar system"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: إدارة نادي أصدقاء المكتبة في معرض الكتاب والمعلومات 34",
+        "en": "Recognition: Friends of the Library Club management, 34th Book and Information Exhibition"
+      },
+      "issuer": {
+        "ar": "الجامعة الإسلامية بالمدينة المنورة",
+        "en": "Islamic University of Madinah"
+      },
+      "date": {
+        "ar": "13–26 شعبان 1438هـ",
+        "en": "13–26 Sha’ban 1438 AH"
+      },
+      "evidence": [
+        "E46"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/library-exhibition-34-1438.jpg",
+          "pdf": "assets/certificates/library-exhibition-34-1438.pdf",
+          "label": {
+            "ar": "شهادة تقدير: إدارة نادي أصدقاء المكتبة في معرض الكتاب والمعلومات 34",
+            "en": "Recognition: Friends of the Library Club management, 34th Book and Information Exhibition"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تهنئة بإتمام حفظ القرآن الكريم",
+        "en": "Congratulations on completing Quran memorisation"
+      },
+      "issuer": {
+        "ar": "مسجد المنصور",
+        "en": "Al-Mansour Mosque"
+      },
+      "date": {
+        "ar": "1433هـ",
+        "en": "1433 AH"
+      },
+      "evidence": [
+        "E43"
+      ],
+      "category": "quran",
+      "documents": [
+        {
+          "path": "assets/certificates/quran-completion-1433.jpg",
+          "pdf": "assets/certificates/quran-completion-1433.pdf",
+          "label": {
+            "ar": "تهنئة بإتمام حفظ القرآن الكريم",
+            "en": "Congratulations on completing Quran memorisation"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "حفظ عشرين جزءًا من القرآن الكريم (جيد جدًا)",
+        "en": "Memorisation of twenty juz of the Quran (very good)"
+      },
+      "issuer": {
+        "ar": "الجمعية الخيرية لتحفيظ القرآن الكريم بمنطقة المدينة المنورة",
+        "en": "Charitable Quran Memorisation Society, Madinah"
+      },
+      "date": {
+        "ar": "1432هـ",
+        "en": "1432 AH"
+      },
+      "evidence": [
+        "E43"
+      ],
+      "category": "quran",
+      "documents": [
+        {
+          "path": "assets/certificates/quran-20-parts-1432.jpg",
+          "pdf": "assets/certificates/quran-20-parts-1432.pdf",
+          "label": {
+            "ar": "حفظ عشرين جزءًا من القرآن الكريم (جيد جدًا)",
+            "en": "Memorisation of twenty juz of the Quran (very good)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "حفظ عشرة أجزاء من القرآن الكريم (ممتاز)",
+        "en": "Memorisation of ten juz of the Quran (excellent)"
+      },
+      "issuer": {
+        "ar": "الجمعية الخيرية لتحفيظ القرآن الكريم بمنطقة المدينة المنورة",
+        "en": "Charitable Quran Memorisation Society, Madinah"
+      },
+      "date": {
+        "ar": "1431هـ",
+        "en": "1431 AH"
+      },
+      "evidence": [
+        "E43"
+      ],
+      "category": "quran",
+      "documents": [
+        {
+          "path": "assets/certificates/quran-10-parts-1431.jpg",
+          "pdf": "assets/certificates/quran-10-parts-1431.pdf",
+          "label": {
+            "ar": "حفظ عشرة أجزاء من القرآن الكريم (ممتاز)",
+            "en": "Memorisation of ten juz of the Quran (excellent)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "حفظ خمسة أجزاء من القرآن الكريم (ممتاز)",
+        "en": "Memorisation of five juz of the Quran (excellent)"
+      },
+      "issuer": {
+        "ar": "الجمعية الخيرية لتحفيظ القرآن الكريم بمنطقة المدينة المنورة",
+        "en": "Charitable Quran Memorisation Society, Madinah"
+      },
+      "date": {
+        "ar": "1430هـ",
+        "en": "1430 AH"
+      },
+      "evidence": [
+        "E43"
+      ],
+      "category": "quran",
+      "documents": [
+        {
+          "path": "assets/certificates/quran-5-parts-1430.jpg",
+          "pdf": "assets/certificates/quran-5-parts-1430.pdf",
+          "label": {
+            "ar": "حفظ خمسة أجزاء من القرآن الكريم (ممتاز)",
+            "en": "Memorisation of five juz of the Quran (excellent)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تفوق دراسي: الصف الثالث المتوسط",
+        "en": "Academic excellence certificate: Third intermediate grade"
+      },
+      "issuer": {
+        "ar": "دار الحديث المدنية",
+        "en": "Dar al-Hadith al-Madani"
+      },
+      "date": {
+        "ar": "الفصل الأول 1431–1432هـ",
+        "en": "First term, 1431–1432 AH"
+      },
+      "evidence": [
+        "E45"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/dar-hadith-academic-excellence-1432.jpg",
+          "pdf": "assets/certificates/dar-hadith-academic-excellence-1432.pdf",
+          "label": {
+            "ar": "شهادة تفوق دراسي: الصف الثالث المتوسط",
+            "en": "Academic excellence certificate: Third intermediate grade"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: المشاركة في الملتقى الثقافي",
+        "en": "Recognition: Cultural forum participation"
+      },
+      "issuer": {
+        "ar": "دار الحديث المدنية",
+        "en": "Dar al-Hadith al-Madani"
+      },
+      "date": {
+        "ar": "الفصل الأول 1433–1434هـ",
+        "en": "First term, 1433–1434 AH"
+      },
+      "evidence": [
+        "E45"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/dar-hadith-cultural-club-1434.jpg",
+          "pdf": "assets/certificates/dar-hadith-cultural-club-1434.pdf",
+          "label": {
+            "ar": "شهادة تقدير: المشاركة في الملتقى الثقافي",
+            "en": "Recognition: Cultural forum participation"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقويم ومعادلة بكالوريوس الحديث الشريف",
+        "en": "Hadith bachelor’s degree equivalency certificate"
+      },
+      "issuer": {
+        "ar": "وزارة التعليم العالي والبحث العلمي، السودان",
+        "en": "Ministry of Higher Education and Scientific Research, Sudan"
+      },
+      "date": {
+        "ar": "6 يوليو 2022",
+        "en": "6 July 2022"
+      },
+      "evidence": [
+        "E47"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/degree-equivalency-2022.jpg",
+          "pdf": "assets/certificates/degree-equivalency-2022.pdf",
+          "label": {
+            "ar": "شهادة المعادلة (رقم المسلسل محجوب)",
+            "en": "Equivalency certificate (serial number redacted)"
+          }
+        }
+      ]
     }
   ],
   "projects": [
@@ -2159,6 +2601,81 @@
       "limit": {
         "ar": "إكمال محتوى تعليمي دون إثبات ساعات معتمدة أو درجة أكاديمية.",
         "en": "Completion of learning content, not academic credit or a degree."
+      }
+    },
+    {
+      "id": "E43",
+      "title": {
+        "ar": "وثائق حفظ القرآن الكريم",
+        "en": "Quran memorisation records"
+      },
+      "scope": {
+        "ar": "شهادات حفظ خمسة وعشرة وعشرين جزءًا وتهنئة إتمام الحفظ في مسجد المنصور، 1430–1433هـ.",
+        "en": "Certificates for five, ten and twenty juz and a congratulatory record for completion at Al-Mansour Mosque, 1430–1433 AH."
+      },
+      "limit": {
+        "ar": "نسخة مصوّرة من الوثيقة التي قدّمها صاحب السيرة، لا رابط تحقق إلكتروني متاح.",
+        "en": "Photographic copy provided by the profile owner; no online verification link available."
+      }
+    },
+    {
+      "id": "E44",
+      "title": {
+        "ar": "شهادات المسجد النبوي",
+        "en": "Prophet’s Mosque certificates"
+      },
+      "scope": {
+        "ar": "شهادات تقدير موثقة عن الدورات المكثفة الرابعة والخامسة والاختبارات الفصلية ودور منسق وقار، ودورة 3B2.",
+        "en": "Documented recognition for the fourth and fifth intensive programmes, term examinations, Waqar coordination, and 3B2 training."
+      },
+      "limit": {
+        "ar": "نسخة مصوّرة من الوثيقة التي قدّمها صاحب السيرة، لا رابط تحقق إلكتروني متاح.",
+        "en": "Photographic copy provided by the profile owner; no online verification link available."
+      }
+    },
+    {
+      "id": "E45",
+      "title": {
+        "ar": "شهادات التفوق والنشاط بدار الحديث",
+        "en": "Dar al-Hadith school recognition"
+      },
+      "scope": {
+        "ar": "شهادة تفوق دراسي وشهادة مشاركة في الملتقى الثقافي.",
+        "en": "Academic excellence and cultural forum participation certificates."
+      },
+      "limit": {
+        "ar": "نسخة مصوّرة من الوثيقة التي قدّمها صاحب السيرة، لا رابط تحقق إلكتروني متاح.",
+        "en": "Photographic copy provided by the profile owner; no online verification link available."
+      }
+    },
+    {
+      "id": "E46",
+      "title": {
+        "ar": "شهادات الجامعة الإسلامية والتدريب",
+        "en": "Islamic University and training certificates"
+      },
+      "scope": {
+        "ar": "شهادة معرض الكتاب والمعلومات 34، إدارة وقيادة المؤسسات، مهارات العرض والإلقاء، التخطيط الشخصي، فنون السكرتارية، التربية النفسية، Focusky ووقار.",
+        "en": "Certificates for the 34th Book and Information Exhibition, institutional management and leadership, public speaking, personal planning, modern secretarial skills, psychological education, Focusky and Waqar."
+      },
+      "limit": {
+        "ar": "نسخة مصوّرة من الوثيقة التي قدّمها صاحب السيرة، لا رابط تحقق إلكتروني متاح.",
+        "en": "Photographic copy provided by the profile owner; no online verification link available."
+      }
+    },
+    {
+      "id": "E47",
+      "title": {
+        "ar": "السجل الأكاديمي وشهادة معادلة البكالوريوس",
+        "en": "Academic record and degree equivalency certificate"
+      },
+      "scope": {
+        "ar": "السجل الأكاديمي يثبت اكتمال البكالوريوس، وشهادة المعادلة السودانية مؤرخة في 6 يوليو 2022 وتثبت سنة 1441هـ. تحفظ سجلات الدرجات الخاصة دون نشر.",
+        "en": "The academic record confirms completion of the Bachelor’s degree; the Sudanese equivalency certificate dated 6 July 2022 confirms the 1441 AH award year. Private transcripts are not published."
+      },
+      "limit": {
+        "ar": "نسخة مصوّرة من الوثيقة التي قدّمها صاحب السيرة، لا رابط تحقق إلكتروني متاح.",
+        "en": "Photographic copy provided by the profile owner; no online verification link available."
       }
     }
   ],

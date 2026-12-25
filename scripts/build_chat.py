@@ -114,7 +114,7 @@ def chat_model(k, tr):
         'education':studies(0,1,2,3),'masters':studies(0,1,2),'mba':studies(0,1),'aiDegree':studies(0),
         'digitalDegree':studies(1),'hadith':studies(2),'bachelor':studies(3),
         'graduated':tr('لم تُمنح له درجة ماجستير بعد.','No master’s degree has yet been awarded.')+'\n\n'+studies(0,1,2),
-        'certs':'\n'.join(cert(i) for i in [6,5,14,17,0,1,2,3,4]), 'edyouHR':cert(0), 'edyouPlanning':cert(17),
+        'certs':'\n'.join(cert(i) for i in [18,19,22,24,6,5,14,17,0,1,2,3,4]), 'edyouHR':cert(0), 'edyouPlanning':cert(17),
         'pmp':cert(14)+'\n'+tr('التدريب موثّق، ولا تتوافر شهادة PMP في السجل.','The training is documented. PMP certification is unverified.'),
         'languages':k['languages'], 'contact':public['email']+'\n'+public['phone'],
         'personal':' · '.join(personal(x) for x in ['location','nationality','birth','marital_status']),
