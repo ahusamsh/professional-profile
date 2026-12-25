@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.3
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.4
 
 Business and systems analysis · Process improvement
 
@@ -211,6 +211,8 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 **Prayer awareness training** — Prayer Awareness Endowment, Madinah · 13 Sha’ban 1439 AH, 4 hours
 
 **Bachelor’s degree certificate in Hadith** — Islamic University of Madinah · 9 January 2020, GPA 3.96/5 (Very good)
+
+**Statement of good behaviour and conduct** — Islamic University of Madinah · 27 February 2020
 
 ## Contact
 

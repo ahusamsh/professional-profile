@@ -3,7 +3,7 @@ name: ahusam-professional-advisor
 description: Answer professional questions from the public bilingual profile of ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH.
 ---
 
-# AHUSAM | 2026-12-26.3
+# AHUSAM | 2026-12-26.4
 
 https://ahusam.me/ai/interview-ar.md
 
@@ -21,7 +21,7 @@ Preserve units, periods and scope. Never sum overlapping records or backups. Ide
 Give each degree its own status. Separate training from accreditation, course coordination from instruction and pilot work from operations. State relevant limits without treating missing evidence as a personal weakness.
 Keep individual records and private links confidential. Offer the full CV or evidence codes only on request. Do not claim to have inspected private originals.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.3
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.4
 
 تحليل الأعمال والنظم وتطوير الإجراءات
 
@@ -235,6 +235,8 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 **وثيقة بكالوريوس الحديث الشريف** — الجامعة الإسلامية بالمدينة المنورة · 9 يناير 2020م، 3.96 من 5 (جيد جدًا)
 
+**إفادة حسن السيرة والسلوك** — الجامعة الإسلامية بالمدينة المنورة · 27 فبراير 2020
+
 ## للتواصل
 
 المدينة المنورة، المملكة العربية السعودية · me@ahusam.me · +966559860271
@@ -261,7 +263,7 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 https://ahusam.me/ai/background-ar.md
 
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.3
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.4
 
 Business and systems analysis · Process improvement
 
@@ -474,6 +476,8 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 **Prayer awareness training** — Prayer Awareness Endowment, Madinah · 13 Sha’ban 1439 AH, 4 hours
 
 **Bachelor’s degree certificate in Hadith** — Islamic University of Madinah · 9 January 2020, GPA 3.96/5 (Very good)
+
+**Statement of good behaviour and conduct** — Islamic University of Madinah · 27 February 2020
 
 ## Contact
 

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26.3",
+  "version": "2026-12-26.4",
   "url": "https://ahusam.me/",
   "name": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
@@ -2131,6 +2131,34 @@
           }
         }
       ]
+    },
+    {
+      "title": {
+        "ar": "إفادة حسن السيرة والسلوك",
+        "en": "Statement of good behaviour and conduct"
+      },
+      "issuer": {
+        "ar": "الجامعة الإسلامية بالمدينة المنورة",
+        "en": "Islamic University of Madinah"
+      },
+      "date": {
+        "ar": "27 فبراير 2020",
+        "en": "27 February 2020"
+      },
+      "evidence": [
+        "E54"
+      ],
+      "category": "academic",
+      "documents": [
+        {
+          "path": "assets/certificates/university-good-conduct-2020.jpg",
+          "pdf": "assets/certificates/university-good-conduct-2020.pdf",
+          "label": {
+            "ar": "إفادة حسن السيرة والسلوك (أرقام ملصق التصديق محجوبة)",
+            "en": "Good conduct statement (authentication-sticker numbers redacted)"
+          }
+        }
+      ]
     }
   ],
   "projects": [
@@ -3036,6 +3064,21 @@
       "limit": {
         "ar": "نسخة مصورة من وثيقة قدّمها صاحب السيرة، دون رابط تحقق إلكتروني.",
         "en": "Photographic copy provided by the profile owner; no online verification link."
+      }
+    },
+    {
+      "id": "E54",
+      "title": {
+        "ar": "إفادة حسن السيرة والسلوك من الجامعة الإسلامية",
+        "en": "Islamic University statement of good behaviour and conduct"
+      },
+      "scope": {
+        "ar": "إفادة من عمادة القبول والتسجيل بتاريخ 27 فبراير 2020م تثبت التخرج في الفصل الأول من عام 1441هـ وعدم تسجيل ما يخل بالسيرة والسلوك أثناء الدراسة.",
+        "en": "Statement from the Deanship of Admission and Registration dated 27 February 2020, confirming graduation in the first semester of 1441 AH and no recorded misconduct during study."
+      },
+      "limit": {
+        "ar": "نسخة مصورة من الوثيقة، حُجبت أرقام ملصق التصديق في نسخة العرض.",
+        "en": "Photographic copy with authentication-sticker numbers redacted in the public view."
       }
     }
   ],
