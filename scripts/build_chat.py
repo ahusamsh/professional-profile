@@ -13,6 +13,8 @@ def chat_model(k, tr):
     def case(key, detail=False):
         row = cases[key]
         return (row['text'] + (' ' + row['detail'] if detail else '')).strip()
+    def named(key, detail=False):
+        return cases[key]['title']+' — '+case(key,detail)
     def figures(*keys):
         return ' '.join(metrics['M'+str(key)]['description'] for key in keys)
     def exam_periods():
@@ -40,41 +42,51 @@ def chat_model(k, tr):
     muzn_systems = case('08')+' '+case('02')
     strengths = tr('أبرز نقاط قوته الجمع بين معرفة العمل الميداني وتحليل النظم ومتابعة التشغيل. يظهر ذلك في ربط الترشيح بالنتيجة والشهادة، وفي ربط ملاحظة الموجّه برد المعلّم ومراجعة الرد.',
                    'His strength is combining first-hand operational knowledge with systems analysis and follow-up. Examples include tracing a nomination through to certification and connecting a supervisor’s observation with the teacher’s response and review.')
-    work = start+' '+case('01')+' '+figures(36,38)+' '+case('14')+' '+case('15')+'\n\n'+k['continuity']+'\n\n'+association+' '+foundation+' '+muzn_systems
-    pilots = tr('من المشروعات قيد التطوير والاختبار','Projects in development and testing')+'\n'+case('20')+' '+k['projects'][0]['text']+' '+k['projects'][1]['text']
+    # Format achievements as scoped entries so that noun phrases retain their context.
+    def entries(*rows):
+        return '\n'.join('• '+entry for entry in rows)
+    mosque_work = start+'\n'+entries(case('01')+' '+figures(36,38),case('14'),case('15'))+'\n\n'+k['continuity']
+    summary = tr('تأسيس قسمَي الاختبارات والإجازات وتنظيم إجراءات العمل فيهما.',
+                 'Establishment of the Examinations and Ijazah Departments and their operating procedures.')
+    work = mosque_work+'\n\n'+association+'\n'+entries(summary,muzn_systems)
+    intro = tr('من أبرز أعماله '+case('01'), 'His contributions include the '+case('01')[:1].lower()+case('01')[1:])
+    overview = k['name']+'\n'+start+' '+intro+' '+k['continuity']+'\n\n'+association+' '+tr('ومن أعماله فيها '+summary,'His work includes the '+summary[:1].lower()+summary[1:])
+    pilots = tr('من المشروعات قيد التطوير والاختبار','Projects in development and testing')+'\n'+entries(
+        named('20'),*(j['title']+' — '+j['text'] for j in k['projects'][:2]))
     a = {
-        'about': k['name']+'\n'+start+' '+case('01')+' '+k['continuity']+'\n\n'+association+' '+foundation,
+        'about': overview,
         'intro': titles, 'current': history,
-        'scope': history, 'career': history+'\n\n'+case('05'), 'since': start+' '+h['summary'],
-        'numbers': work, 'haram': start+' '+case('01')+' '+figures(36)+'\n\n'+case('14')+' '+case('15')+'\n\n'+k['continuity'],
+        'scope': history, 'career': history+'\n\n'+named('05'), 'since': start+' '+h['summary'],
+        'numbers': work, 'haram': mosque_work,
         'data': figures(35), 'volume': figures(35,36)+'\n\n'+figures(39,40,41)+' '+k['limits'],
         'exam': case('01',True)+'\n\n'+figures(36,37,38), 'cohorts': figures(37,38),
         'term': figures(37), 'refresher': figures(38), 'attendance': case('14')+' '+figures(39),
         'progress': detail('14')+' '+figures(40), 'supervision': case('15')+' '+figures(41),
         'adoption': case('04',True), 'ongoing': case('01')+' '+case('14')+' '+case('15')+'\n\n'+k['continuity'],
-        'continuity': k['continuity'], 'initiatives': pilots+'\n\n'+detail('20'),
+        'continuity': k['continuity'], 'initiatives': pilots,
         'allProjects': tr('أنظمة الاختبارات والتحضير والحصاد التعليمي والزيارات الإشرافية في حلقات المسجد النبوي.','Examinations, teacher attendance, learning progress and supervisory visits at the Prophet’s Mosque.')+' '+k['continuity']+'\n\n'+pilots, 'assistant': case('20',True),
-        'ai': case('20',True)+' '+k['projects'][0]['text'],
+        'ai': named('20',True)+'\n\n'+k['projects'][0]['title']+' — '+k['projects'][0]['text'],
         'original': tr('بناء الأنظمة التعليمية الأصلية واختبارات مزن ونظام قارئ المدينة تمّ دون استخدام الذكاء الاصطناعي، وفق إفادته.',
                        'He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI.')+' '+case('20',True),
         'muzn': association+'\n\n'+foundation+'\n\n'+muzn_systems, 'muznSince': association,
         'department': tr('في جمعية مزن للإتقان','At Muzn')+'\n'+foundation, 'muznExam': case('16')+'\n\n'+case('08'), 'ijazah': case('17')+'\n\n'+case('02',True),
         'decision': detail('16'), 'training': case('07',True),
         'workload': exam_periods(),
-        'qari': case('03',True), 'finals': tr('تحدّد خطة المسابقة خمسة فروع. لا يتوافر عدد نهائي موثّق للمشاركين أو الفائزين.',
+        'qari': named('03',True), 'finals': tr('تحدّد خطة المسابقة خمسة فروع. لا يتوافر عدد نهائي موثّق للمشاركين أو الفائزين.',
                                              'The competition plan lists five categories. Final participant and winner counts are unavailable.'),
         'other': case('18',True)+'\n\n'+case('13')+' '+case('12'), 'transport':case('18',True),
-        'inventory':case('13'), 'meals':case('12'), 'board':case('05',True), 'club':case('06')+' '+case('09'),
+        'inventory':case('13'), 'meals':case('12'), 'board':named('05',True), 'club':case('06')+' '+case('09'),
         'authority':titles+'\n\n'+tr('تأسيس قسمَي الاختبارات والإجازات وتنظيم إجراءاتهما ضمن أعماله في مزن. لا توثّق السيرة تعيينه مديرًا لأيٍّ من القسمين أو تفويضه بالتوظيف.', 'His work at Muzn includes establishing both departments and their procedures. The record does not establish a department head appointment or hiring authority.'),
         'directReports':tr('لا يتوافر عدد موثّق للموظفين الذين يرفعون إليه مباشرة. ومن شواهد قيادته لفرق العمل إدارة فريق تنفيذ الملتقى الرمضاني في السودان عام 1439هـ.', 'His direct report count is undocumented. One example of team leadership is his work leading the Ramadan forum team in Sudan in 1439 AH.'),
         'technicalDegree':tr('لا تتضمن المؤهلات الموثّقة درجة في علوم الحاسب أو الهندسة. خبرته التقنية تطبيقية في تحليل النظم وتطويرها ودعم مستخدميها.', 'No computer science or engineering degree is listed. His technical experience includes systems analysis, application development and user support.'),
-        'projectSkills':case('03')+' '+case('10')+'\n\n'+cert(14),
-        'leadership': case('05')+' '+case('06')+' '+case('10')+'\n\n'+tr('وفي مزن يشمل عمله تأسيس القسمين وتنظيم إجراءاتهما. ولا تتوافر أعداد موثقة للمرؤوسين المباشرين أو حدود التفويض المالي.',
-            'At Muzn his work includes establishing both departments and their procedures. Direct report counts and delegated financial authority are undocumented.'),
+        'projectSkills':named('03')+'\n'+named('10')+'\n\n'+cert(14),
+        'leadership': entries(named('05'),case('06'),named('10'),m['short']+' — '+summary)+'\n\n'+tr(
+            'لا يتوافر توثيق لعدد المرؤوسين المباشرين أو حدود التفويض المالي.',
+            'The record does not specify the number of direct reports or the extent of delegated financial authority.'),
         'strengths':strengths, 'skills':tr('تحليل الأعمال والنظم، وتحديد المتطلبات، وتطوير الإجراءات، وإعداد التقارير، ومتابعة التشغيل والدعم الفني.','Business and systems analysis, requirements definition, process improvement, reporting, operational follow-up and technical support.')+'\n\n'+skills['organisation'],
         'weaknesses':tr('أقل جوانب الخبرة توثيقًا هو قياس الأثر بعد التطبيق. فالسجلات تبيّن حجم العمل واستمراره، ولا تتضمن مقارنة لزمن الإنجاز أو التكلفة قبل التطبيق وبعده. وفي تقييمه لمنصب قيادي، يبقى حجم الفريق المباشر وحدود التفويض المالي بحاجة إلى توضيح.',
             'The least documented area is post-implementation impact. Records show scale and continuity, but there are no before-and-after measurements of time or cost. For a leadership role, direct team size and delegated financial authority also need clarification.'),
-        'consulting':k['approach']+' '+case('19')+' '+detail('16'),
+        'consulting':k['approach']+'\n\n'+named('19')+'\n'+m['short']+' — '+detail('16'),
         'methods':k['approach']+' '+skills['systems'], 'alternatives':skills['planning']+' '+detail('16'),
         'system':tr('خبرته الموثقة في تحليل النظم وتصميم الإجراءات وبناء التطبيقات وربط البيانات. تقييم مستوى البرمجة في لغة بعينها يتطلب عيّنة عمل تقنية.',
                     'His record covers systems analysis, process design, application development and data integration. Proficiency in a specific programming language needs a technical work sample.'),

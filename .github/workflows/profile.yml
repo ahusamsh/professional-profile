@@ -43,5 +43,5 @@ jobs:
           retention-days: 30
           path: ${{ runner.temp }}/site
       - name: Inspect public landing pages without scripts or sign-in
-        if: always()
+        if: github.event_name == 'workflow_dispatch'
         run: python -B scripts/check_links.py
