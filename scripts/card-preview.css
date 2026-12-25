@@ -5,6 +5,7 @@ body{
 }
 .card-bar,.tools,#notice,.present{display:none!important}
 main,.business-card{width:338px;padding:0;margin:0}
+.stage{max-width:none}
 main{position:absolute;left:0;top:0}
 .face{
   position:absolute;
