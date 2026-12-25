@@ -56,40 +56,92 @@ def run(browser,origin,out,axe=None):
                     page.screenshot(path=out/f'{kind}-{lang}-{width}.png',full_page=kind=='index')
             scan_accessibility(page,axe,errors)
             if kind=='index':
-                page.get_by_role('button').filter(has_text='إنجازاته' if lang=='ar' else 'main achievements').first.click()
-                assert '35,000' in page.locator('#thread').inner_text()
-                for width in (390,1440):
-                    page.set_viewport_size(dict(width=width,height=940))
-                    assert page.evaluate('document.documentElement.scrollWidth - innerWidth')<=1
-                    assert page.locator('#thread').evaluate('e=>e.scrollHeight<=e.clientHeight+1')
-                    assert '2024' in page.locator('#thread').inner_text()
-                scan_accessibility(page,axe,errors)
-                if out:page.locator('.opening').screenshot(path=out/f'answer-{lang}.png')
-                for q,check in [('عدد الطلاب','394,883'),('مؤهلاته','MBA'),('هل حصل على الماجستير؟','MBA'),('ما هو دورك في مزن؟','2024')]:
+                ar=lang=='ar'
+                def ask(q,fragment):
                     page.fill('#compose-input',q)
                     page.press('#compose-input','Enter')
-                    assert check in page.locator('#thread section').last.inner_text(),q
-                assert page.locator('#thread section').count()==1
-                assert page.locator('#previous-questions section').count()==4
-                page.locator('#previous-questions summary').click()
-                assert '35,000' in page.locator('#previous-questions').inner_text()
-                page.locator('#previous-questions summary').click()
-                page.fill('#compose-input','<img onerror="1">')
-                page.press('#compose-input','Enter')
-                assert page.locator('#thread img').count()==0
+                    expect(page.locator('#thread section').last.locator('.reply')).to_contain_text(fragment)
+                def shot(name):
+                    if out:page.screenshot(path=out/f'{name}-{lang}.png')
+                assert page.locator('#sidebar').is_visible()
+                assert page.locator('#compose-input').is_visible()
+                assert page.locator('#send').is_disabled()
+                page.locator('#starters [data-topic=numbers]').click()
+                expect(page.locator('#thread .reply')).to_contain_text('35,000')
+                assert '2024' in page.locator('#thread').inner_text()
+                for width in (1440,390):
+                    page.set_viewport_size(dict(width=width,height=840))
+                    assert page.evaluate('document.documentElement.scrollWidth - innerWidth')<=1
+                    assert page.locator('#compose-form').bounding_box()['y']>page.locator('#thread').bounding_box()['y']
+                    shot(f'answer-{width}')
+                scan_accessibility(page,axe,errors)
+                page.emulate_media(reduced_motion='reduce')
+                ask('ودوره في مزن؟' if ar else 'What is his role at Muzn?', '2024')
+                ask('والاختبارات؟' if ar else 'And exams?', 'المختبرين' if ar else 'examiners')
+                ask('كم عددهم؟' if ar else 'How many?', '476')
+                ask('وفي الحرم؟' if ar else 'At the mosque?', '35,000')
+                assert page.locator('#thread section').count()==5
+                assert page.locator('#history button').count()==5
+                shot('conversation')
+                page.locator('#menu').click()
+                assert page.locator('#sidebar').is_visible()
+                shot('drawer')
+                page.locator('#history button').last.click()
+                assert not page.locator('#sidebar').is_visible()
+                assert page.locator('#conversation').evaluate('n=>n.scrollTop')<25
+                page.locator('#latest').click()
+                context.grant_permissions(['clipboard-read','clipboard-write'],origin=origin)
+                page.locator('#thread .copy').last.click()
+                expect(page.locator('#status')).to_contain_text('نُسخ' if ar else 'Copied')
+                assert '35,000' in page.evaluate('navigator.clipboard.readText()')
+                page.locator('.mobile-reset').click()
+                assert page.locator('#thread section').count()==0
+                assert page.locator('#history button').count()==0
+                page.locator('#suggest').click()
+                expect(page.locator('#suggestions')).to_be_visible()
+                page.locator('#suggestions [data-topic=ai]').click()
+                expect(page.locator('#thread .reply')).to_contain_text('HalaqatAI')
+                page.locator('#related [data-topic=aiDegree]').click()
+                expect(page.locator('#thread .reply').last).to_contain_text('على وشك التخرج' if ar else 'Nearing graduation')
+                page.set_viewport_size(dict(width=1440,height=900))
+                shot('followup')
+                scan_accessibility(page,axe,errors)
+                page.locator('.topics [data-topic=numbers]').click()
+                first=len(page.locator('#thread .reply').last.inner_text())
+                ask('اختصر الرد' if ar else 'Summarise', 'مزن' if ar else 'Muzn')
+                assert len(page.locator('#thread .reply').last.inner_text())<first
+                page.locator('#thread .variant').last.click()
+                expect(page.locator('#thread .reply').last).to_contain_text('35,000')
+                page.set_viewport_size(dict(width=360,height=480))
+                page.focus('#compose-input')
+                assert page.locator('#compose-form').evaluate('e=>e.getBoundingClientRect().bottom<=innerHeight')
+                assert page.evaluate('document.documentElement.scrollWidth-innerWidth')<=1
+                page.set_viewport_size(dict(width=1440,height=900))
+                expect(page.locator('#sidebar')).to_be_visible()
+                page.locator('#menu').click()
+                assert not page.locator('#sidebar').is_visible()
+                page.locator('#menu').click()
                 page.locator('.reset').click()
-                assert not page.locator('#thread').is_visible()
-                assert page.locator('#previous-questions section').count()==0
-                assert not page.locator('#previous-questions').is_visible()
-                page.fill('#compose-input','ما حجم مسؤولياته في المسجد النبوي؟' if lang=='ar' else 'What are his responsibilities at the mosque?')
-                page.press('#compose-input','Enter')
-                assert '2015' in page.locator('#thread').inner_text()
+                assert not page.locator('#conversation').is_visible()
+                page.fill('#compose-input','نظام الاختبارات')
+                page.press('#compose-input','Shift+Enter')
+                assert page.locator('#thread section').count()==0
+                for q,check in [('عدد الطلاب','394,883'),('مؤهلاته','MBA'),('هل حصل على الماجستير؟','MBA'),('ما هو دورك في مزن؟','2024')]:
+                    ask(q,check)
+                ask('<img onerror="1">','فقط' if ar else 'CV')
+                assert page.locator('#thread img').count()==0
+                ask('ما حجم مسؤولياته في المسجد النبوي؟' if ar else 'What are his responsibilities at the mosque?', '2015')
                 assert page.locator('#thread a').count()==0
                 page.locator('.reset').click()
-                for i in (1,4,6,0):
-                    page.locator(f'#tab-{i}').click()
-                    assert page.locator(f'#sample-{i}').is_visible()
-                    assert page.locator('.sample:visible').count()==1
+                page.emulate_media(reduced_motion='no-preference')
+                page.locator('#starters [data-topic=numbers]').click()
+                page.locator('#instant').click()
+                expect(page.locator('#thread .reply')).to_contain_text('35,000')
+                page.locator('.reset').click()
+                page.goto(origin+'/'+filename+'?motion=off#haram')
+                expect(page.locator('#thread .reply')).to_contain_text('2015')
+                page.locator('.reset').click()
+                assert '#' not in page.url
             elif kind.startswith('card-'):
                 for width in (320,390,768,1440):
                     page.set_viewport_size(dict(width=width,height=900))

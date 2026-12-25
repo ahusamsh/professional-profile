@@ -8,7 +8,8 @@ The Arabic and English professional profile at [ahusam.me](https://ahusam.me/) i
 | --- | --- |
 | `knowledge.json` | Bilingual employment, skills, achievements, project status, education, training, public contact details, metric units and scope, evidence summaries, provider URLs and QR prompts |
 | `scripts/build_chat.py` | Interview answers assembled from the same record, including the limits on what an interviewer can infer |
-| `assets/match.mjs` and `assets/chat-shell.js` | Local question routing, follow-ups and rendering using text nodes |
+| `assets/match.mjs` and `assets/chat-shell.js` | Local question routing, topic-aware follow-ups, reply controls and rendering using text nodes |
+| `scripts/chat_view.py` and `assets/chat-shell.css` | Full-screen Arabic and English chat, sidebar, mobile drawer and no-script fallback |
 | `scripts/generate.py` | Home, detailed CV, card and QR pages, search and print markup, structured metadata, public references, evidence graph, advisor package and gateway context |
 | `scripts/card-art.mjs`, `assets/card.css` and `assets/card.js` | Two-sided print layout and the digital card with QR presentation, sharing and contact controls |
 | `scripts/questions.json` | Bilingual regression scenarios, built into `ai/evaluation.json` |
@@ -43,6 +44,6 @@ An optional `python3 -B scripts/check_links.py` requests the public landing docu
 
 The review workflow runs on the review branch or on manual dispatch. The `ahusam-me` artifact is a complete static release for the site root. The `professional-profile` artifact contains print proofs and browser screenshots. GitHub Pages publishes the main branch. A separate job runs `scripts/verify_pages.py` after a push to main and compares the public files with the merged tree. The Arabic [review notes](scripts/review-ar.md) describe the evidence limits.
 
-The default interview runs entirely on the visitor’s device. An external assistant receives a question only after a visitor follows its link. The optional server gateway in `backend/` is outside the static bundle. It requires a configured `CV_WORKER_HASH` or the deployment-time hash substitution for worker operations. It uses `OPENAI_API_KEY` for the model. Access to the platform-wide provider registry requires an explicit `CV_ALLOW_PROVIDER_REGISTRY=true` setting. Gateway tests use isolated doubles.
+The home page opens a local chat. Answers and short versions come from the bilingual record. The current conversation lives in memory until a reload or a new chat. The visitor can skip progressive display or use reduced motion. Questions are never sent to a model by this page. An external assistant receives a question only after a visitor follows its link. The optional server gateway in `backend/` is outside the static bundle. It requires a configured `CV_WORKER_HASH` or the deployment-time hash substitution for worker operations. It uses `OPENAI_API_KEY` for the model. Access to the platform-wide provider registry requires an explicit `CV_ALLOW_PROVIDER_REGISTRY=true` setting. Gateway tests use isolated doubles.
 
 Arabic type uses the existing local Noto Sans Arabic subsets. See [font-license.txt](assets/font-license.txt).
