@@ -1,7 +1,7 @@
 {
   "protocol": "AHUSAM",
   "protocol_version": "4",
-  "knowledge_release": "2026-12-26.5",
+  "knowledge_release": "2026-12-26.6",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH"
@@ -400,6 +400,20 @@
         "title": {
           "ar": "رسائل شهادات EDYOU الأصلية",
           "en": "Original EDYOU certificate emails"
+        }
+      },
+      {
+        "id": "E57",
+        "title": {
+          "ar": "البيانات الضخمة",
+          "en": "Big Data"
+        }
+      },
+      {
+        "id": "E58",
+        "title": {
+          "ar": "مفاهيم وتطبيقات الذكاء الاصطناعي",
+          "en": "Concepts and Applications of Artificial Intelligence"
         }
       }
     ],
@@ -1286,6 +1300,24 @@
         },
         "evidence": [
           "E55"
+        ]
+      },
+      {
+        "title": {
+          "ar": "البيانات الضخمة",
+          "en": "Big Data"
+        },
+        "evidence": [
+          "E57"
+        ]
+      },
+      {
+        "title": {
+          "ar": "مفاهيم وتطبيقات الذكاء الاصطناعي",
+          "en": "Concepts and Applications of Artificial Intelligence"
+        },
+        "evidence": [
+          "E58"
         ]
       }
     ]

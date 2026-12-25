@@ -1,4 +1,4 @@
-# AHUSAM | 2026-12-26.5
+# AHUSAM | 2026-12-26.6
 
 https://ahusam.me/ai/interview-ar.md
 
@@ -16,7 +16,7 @@ Preserve units, periods and scope. Never sum overlapping records or backups. Ide
 Give each degree its own status. Separate training from accreditation, course coordination from instruction and pilot work from operations. State relevant limits without treating missing evidence as a personal weakness.
 Keep individual records and private links confidential. Offer the full CV or evidence codes only on request. Do not claim to have inspected private originals.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.5
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.6
 
 تحليل الأعمال والنظم وتطوير الإجراءات
 
@@ -234,6 +234,14 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 **شهادة تفوق دراسي: الصف الأول المتوسط (الترتيب الخامس)** — دار الحديث المدنية · 1429–1430هـ
 
+**البيانات الضخمة** — معهد الإدارة العامة – إثرائي · 8 نوفمبر 2025، ساعة ودقيقتان
+
+https://ethrai.sa/#!/certificate/1_60if0vqx20d696
+
+**مفاهيم وتطبيقات الذكاء الاصطناعي** — معهد الإدارة العامة – إثرائي · 29 ديسمبر 2025، 36 دقيقة
+
+https://ethrai.sa/#!/certificate/1_61imqjs7nvsud6
+
 ## للتواصل
 
 المدينة المنورة، المملكة العربية السعودية · me@ahusam.me · +966559860271
@@ -260,7 +268,7 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 https://ahusam.me/ai/background-ar.md
 
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.5
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.6
 
 Business and systems analysis · Process improvement
 
@@ -478,6 +486,14 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 **Academic excellence certificate: First intermediate grade (fifth place)** — Dar al-Hadith al-Madani · 1429–1430 AH
 
+**Big Data** — Institute of Public Administration – Ethrai · 8 November 2025, 1 hour and 2 minutes
+
+https://ethrai.sa/#!/certificate/1_60if0vqx20d696
+
+**Concepts and Applications of Artificial Intelligence** — Institute of Public Administration – Ethrai · 29 December 2025, 36 minutes
+
+https://ethrai.sa/#!/certificate/1_61imqjs7nvsud6
+
 ## Contact
 
 Madinah, Saudi Arabia · me@ahusam.me · +966559860271
@@ -504,7 +520,7 @@ The CV does not establish a specific professional weakness. Identifying developm
 
 https://ahusam.me/ai/background-en.md
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.5
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.6
 
 تصف الأرقام سجلات مختلفة وفترات قد تتداخل. ويُقرأ كل رقم في سياقه المستقل.
 
@@ -912,7 +928,19 @@ https://www.spa.gov.sa/N2235429
 
 نسخ مرئية من رسائل الشهادات الأصلية، وليست ملفات منفصلة من موقع التحقق.
 
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.5
+## E57 · البيانات الضخمة
+
+شهادة إكمال برنامج تدريبي إلكتروني معتمد من معهد الإدارة العامة، عبر إثرائي: البيانات الضخمة، 8 نوفمبر 2025، ساعة ودقيقتان.
+
+شهادة إكمال برنامج تدريبي قصير، لا مؤهل أكاديمي أو اعتماد تخصصي.
+
+## E58 · مفاهيم وتطبيقات الذكاء الاصطناعي
+
+شهادة إكمال برنامج تدريبي إلكتروني معتمد من معهد الإدارة العامة، عبر إثرائي: مفاهيم وتطبيقات الذكاء الاصطناعي، 29 ديسمبر 2025، 36 دقيقة.
+
+شهادة إكمال برنامج تدريبي قصير، لا مؤهل أكاديمي أو اعتماد تخصصي.
+
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.6
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -1319,3 +1347,15 @@ The nationality printed on the original differs from that in official documents.
 Issuer emails containing the certificate text, verification code and link.
 
 Print copies of the original certificate emails, not separate verification portal PDFs.
+
+## E57 · Big Data
+
+Institute of Public Administration online training completion certificate, Ethrai: Big Data, 8 November 2025, 1 hour and 2 minutes.
+
+Short training completion certificate, not an academic qualification or specialist accreditation.
+
+## E58 · Concepts and Applications of Artificial Intelligence
+
+Institute of Public Administration online training completion certificate, Ethrai: Concepts and Applications of Artificial Intelligence, 29 December 2025, 36 minutes.
+
+Short training completion certificate, not an academic qualification or specialist accreditation.

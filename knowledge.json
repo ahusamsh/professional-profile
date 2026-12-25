@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26.5",
+  "version": "2026-12-26.6",
   "url": "https://ahusam.me/",
   "name": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
@@ -2247,6 +2247,64 @@
           }
         }
       ]
+    },
+    {
+      "title": {
+        "ar": "البيانات الضخمة",
+        "en": "Big Data"
+      },
+      "issuer": {
+        "ar": "معهد الإدارة العامة – إثرائي",
+        "en": "Institute of Public Administration – Ethrai"
+      },
+      "date": {
+        "ar": "8 نوفمبر 2025، ساعة ودقيقتان",
+        "en": "8 November 2025, 1 hour and 2 minutes"
+      },
+      "evidence": [
+        "E57"
+      ],
+      "category": "training",
+      "verification_url": "https://ethrai.sa/#!/certificate/1_60if0vqx20d696",
+      "documents": [
+        {
+          "path": "assets/certificates/ipa-big-data-2025.jpg",
+          "pdf": "assets/certificates/ipa-big-data-2025.pdf",
+          "label": {
+            "ar": "البيانات الضخمة",
+            "en": "Big Data"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "مفاهيم وتطبيقات الذكاء الاصطناعي",
+        "en": "Concepts and Applications of Artificial Intelligence"
+      },
+      "issuer": {
+        "ar": "معهد الإدارة العامة – إثرائي",
+        "en": "Institute of Public Administration – Ethrai"
+      },
+      "date": {
+        "ar": "29 ديسمبر 2025، 36 دقيقة",
+        "en": "29 December 2025, 36 minutes"
+      },
+      "evidence": [
+        "E58"
+      ],
+      "category": "training",
+      "verification_url": "https://ethrai.sa/#!/certificate/1_61imqjs7nvsud6",
+      "documents": [
+        {
+          "path": "assets/certificates/ipa-ai-concepts-applications-2025.jpg",
+          "pdf": "assets/certificates/ipa-ai-concepts-applications-2025.pdf",
+          "label": {
+            "ar": "مفاهيم وتطبيقات الذكاء الاصطناعي",
+            "en": "Concepts and Applications of Artificial Intelligence"
+          }
+        }
+      ]
     }
   ],
   "projects": [
@@ -3197,6 +3255,36 @@
       "limit": {
         "ar": "نسخ مرئية من رسائل الشهادات الأصلية، وليست ملفات منفصلة من موقع التحقق.",
         "en": "Print copies of the original certificate emails, not separate verification portal PDFs."
+      }
+    },
+    {
+      "id": "E57",
+      "title": {
+        "ar": "البيانات الضخمة",
+        "en": "Big Data"
+      },
+      "scope": {
+        "ar": "شهادة إكمال برنامج تدريبي إلكتروني معتمد من معهد الإدارة العامة، عبر إثرائي: البيانات الضخمة، 8 نوفمبر 2025، ساعة ودقيقتان.",
+        "en": "Institute of Public Administration online training completion certificate, Ethrai: Big Data, 8 November 2025, 1 hour and 2 minutes."
+      },
+      "limit": {
+        "ar": "شهادة إكمال برنامج تدريبي قصير، لا مؤهل أكاديمي أو اعتماد تخصصي.",
+        "en": "Short training completion certificate, not an academic qualification or specialist accreditation."
+      }
+    },
+    {
+      "id": "E58",
+      "title": {
+        "ar": "مفاهيم وتطبيقات الذكاء الاصطناعي",
+        "en": "Concepts and Applications of Artificial Intelligence"
+      },
+      "scope": {
+        "ar": "شهادة إكمال برنامج تدريبي إلكتروني معتمد من معهد الإدارة العامة، عبر إثرائي: مفاهيم وتطبيقات الذكاء الاصطناعي، 29 ديسمبر 2025، 36 دقيقة.",
+        "en": "Institute of Public Administration online training completion certificate, Ethrai: Concepts and Applications of Artificial Intelligence, 29 December 2025, 36 minutes."
+      },
+      "limit": {
+        "ar": "شهادة إكمال برنامج تدريبي قصير، لا مؤهل أكاديمي أو اعتماد تخصصي.",
+        "en": "Short training completion certificate, not an academic qualification or specialist accreditation."
       }
     }
   ],

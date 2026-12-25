@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.5
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.6
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -405,3 +405,15 @@ The nationality printed on the original differs from that in official documents.
 Issuer emails containing the certificate text, verification code and link.
 
 Print copies of the original certificate emails, not separate verification portal PDFs.
+
+## E57 · Big Data
+
+Institute of Public Administration online training completion certificate, Ethrai: Big Data, 8 November 2025, 1 hour and 2 minutes.
+
+Short training completion certificate, not an academic qualification or specialist accreditation.
+
+## E58 · Concepts and Applications of Artificial Intelligence
+
+Institute of Public Administration online training completion certificate, Ethrai: Concepts and Applications of Artificial Intelligence, 29 December 2025, 36 minutes.
+
+Short training completion certificate, not an academic qualification or specialist accreditation.

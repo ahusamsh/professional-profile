@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.5
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.6
 
 Business and systems analysis · Process improvement
 
@@ -215,6 +215,14 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 **Statement of good behaviour and conduct** — Islamic University of Madinah · 27 February 2020
 
 **Academic excellence certificate: First intermediate grade (fifth place)** — Dar al-Hadith al-Madani · 1429–1430 AH
+
+**Big Data** — Institute of Public Administration – Ethrai · 8 November 2025, 1 hour and 2 minutes
+
+https://ethrai.sa/#!/certificate/1_60if0vqx20d696
+
+**Concepts and Applications of Artificial Intelligence** — Institute of Public Administration – Ethrai · 29 December 2025, 36 minutes
+
+https://ethrai.sa/#!/certificate/1_61imqjs7nvsud6
 
 ## Contact
 
