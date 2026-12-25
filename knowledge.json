@@ -2127,9 +2127,9 @@
       "ar": "ما أبرز نقاط قوته؟",
       "en": "What are his strengths?"
     },
-    "weaknesses": {
-      "ar": "ما نقاط الضعف؟",
-      "en": "What are his weaknesses?"
+    "impact": {
+      "ar": "ما أثر أعماله؟",
+      "en": "What is the impact of his work?"
     },
     "leadership": {
       "ar": "ما خبرته القيادية؟",
