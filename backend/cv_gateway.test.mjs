@@ -37,4 +37,12 @@ assert.equal((await handler(req({action:'ask',provider:'openai',lang:'en',questi
 assert.equal((await handler(req({action:'ask',provider:'local',lang:'ar',question:'ما تخصصه؟'},wh))).status,202);
 let worker=await handler(req({action:'claim'},{authorization:'Bearer '+pw}));
 assert.equal(worker.status,200);assert.equal((await worker.json()).job.context,'سيرة عامة');
-console.log('9 gateway assertions: origin, worker authentication, quota, input bounds, API isolation and local queue');
+const before=calls.length;
+assert.equal((await handler(req({action:'claim'},{authorization:'Bearer '+'f'.repeat(64)}))).status,403);
+assert.equal((await handler(req({action:'ask'}, {origin:'https://elsewhere.invalid'}))).status,403);
+assert.equal(calls.length,before);
+const isolated={...sandbox,Deno:{env:{get:n=>n==='OPENAI_API_KEY'?undefined:tokens[n]},serve:h=>handler=h}};
+vm.runInNewContext(f,isolated);
+assert.equal((await handler(req({action:'ask',provider:'openai',lang:'ar',question:'ما دوره؟'},wh))).status,503);
+assert.equal(calls.length,before);
+console.log('Gateway tests passed for origin, worker authentication, quota, input bounds, provider isolation and queue');

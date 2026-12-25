@@ -1,7 +1,7 @@
 """Compose local interview answers from the same localised record used for print."""
 def chat_model(k, tr):
     jobs = k['employment']
-    h, m = jobs.values()
+    h, m = jobs['haram'], jobs['muzn']
     cases = {c['id']: c for c in k['cases']}
     metrics = {r['id']: r for r in k['metrics']}
     skills = {s['id']: s['text'] for s in k['disciplines']}
@@ -15,6 +15,14 @@ def chat_model(k, tr):
         return (row['text'] + (' ' + row['detail'] if detail else '')).strip()
     def figures(*keys):
         return ' '.join(metrics['M'+str(key)]['description'] for key in keys)
+    def exam_periods():
+        columns = [metrics['M'+str(i)]['value'] for i in (18,19,20)]
+        rows = []
+        for period, (candidates,attended,passed) in zip(('1446','2026'),zip(*columns)):
+            label = tr('الفصل الثاني من عام 1446هـ','the second term of 1446 AH') if period=='1446' else tr('الفصل الأول من عام 2026م','the first term of 2026')
+            rows.append(tr(f'في {label} سُجّل {candidates} ترشيحًا، وحضر {attended} طالبًا، ونجح {passed} منهم.',
+                           f'In {label}, Muzn recorded {candidates} nominations, {attended} attendances and {passed} passes.'))
+        return '\n'.join(rows+[tr('قد يتكرر الطالب بين الفترتين.','Some students may appear in both periods.')])
     def studies(*indices):
         rows = k['education']
         return '\n\n'.join(' — '.join(rows[i][f] for f in ['title','school','status']) for i in indices)
@@ -36,7 +44,7 @@ def chat_model(k, tr):
     pilots = tr('من المشروعات قيد التطوير والاختبار','Projects in development and testing')+'\n'+case('20')+' '+k['projects'][0]['text']+' '+k['projects'][1]['text']
     a = {
         'about': k['name']+'\n'+start+' '+case('01')+' '+k['continuity']+'\n\n'+association+' '+foundation,
-        'intro': titles, 'current': titles+'\n\n'+h['summary'],
+        'intro': titles, 'current': history,
         'scope': history, 'career': history+'\n\n'+case('05'), 'since': start+' '+h['summary'],
         'numbers': work, 'haram': start+' '+case('01')+' '+figures(36)+'\n\n'+case('14')+' '+case('15')+'\n\n'+k['continuity'],
         'data': figures(35), 'volume': figures(35,36)+'\n\n'+figures(39,40,41)+' '+k['limits'],
@@ -45,18 +53,22 @@ def chat_model(k, tr):
         'progress': detail('14')+' '+figures(40), 'supervision': case('15')+' '+figures(41),
         'adoption': case('04',True), 'ongoing': case('01')+' '+case('14')+' '+case('15')+'\n\n'+k['continuity'],
         'continuity': k['continuity'], 'initiatives': pilots+'\n\n'+detail('20'),
-        'allProjects': case('01')+' '+case('14')+' '+case('15')+' '+k['continuity']+'\n\n'+pilots, 'assistant': case('20',True),
+        'allProjects': tr('أنظمة الاختبارات والتحضير والحصاد التعليمي والزيارات الإشرافية في حلقات المسجد النبوي.','Examinations, teacher attendance, learning progress and supervisory visits at the Prophet’s Mosque.')+' '+k['continuity']+'\n\n'+pilots, 'assistant': case('20',True),
         'ai': case('20',True)+' '+k['projects'][0]['text'],
         'original': tr('بناء الأنظمة التعليمية الأصلية واختبارات مزن ونظام قارئ المدينة تمّ دون استخدام الذكاء الاصطناعي، وفق إفادته.',
                        'He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI.')+' '+case('20',True),
         'muzn': association+'\n\n'+foundation+'\n\n'+muzn_systems, 'muznSince': association,
-        'department': foundation, 'muznExam': case('16')+'\n\n'+case('08'), 'ijazah': case('17')+'\n\n'+case('02',True),
+        'department': tr('في جمعية مزن للإتقان','At Muzn')+'\n'+foundation, 'muznExam': case('16')+'\n\n'+case('08'), 'ijazah': case('17')+'\n\n'+case('02',True),
         'decision': detail('16'), 'training': case('07',True),
-        'workload': figures(18,19,20)+' '+tr('قد يتكرر الطالب في الفترتين.','Students may appear in both periods.'),
+        'workload': exam_periods(),
         'qari': case('03',True), 'finals': tr('تحدّد خطة المسابقة خمسة فروع. لا يتوافر عدد نهائي موثّق للمشاركين أو الفائزين.',
                                              'The competition plan lists five categories. Final participant and winner counts are unavailable.'),
         'other': case('18',True)+'\n\n'+case('13')+' '+case('12'), 'transport':case('18',True),
         'inventory':case('13'), 'meals':case('12'), 'board':case('05',True), 'club':case('06')+' '+case('09'),
+        'authority':titles+'\n\n'+tr('تأسيس قسمَي الاختبارات والإجازات وتنظيم إجراءاتهما ضمن أعماله في مزن. لا توثّق السيرة تعيينه مديرًا لأيٍّ من القسمين أو تفويضه بالتوظيف.', 'His work at Muzn includes establishing both departments and their procedures. The record does not establish a department head appointment or hiring authority.'),
+        'directReports':tr('لا يتوافر عدد موثّق للموظفين الذين يرفعون إليه مباشرة. ومن شواهد قيادته لفرق العمل إدارة فريق تنفيذ الملتقى الرمضاني في السودان عام 1439هـ.', 'His direct report count is undocumented. One example of team leadership is his work leading the Ramadan forum team in Sudan in 1439 AH.'),
+        'technicalDegree':tr('لا تتضمن المؤهلات الموثّقة درجة في علوم الحاسب أو الهندسة. خبرته التقنية تطبيقية في تحليل النظم وتطويرها ودعم مستخدميها.', 'No computer science or engineering degree is listed. His technical experience includes systems analysis, application development and user support.'),
+        'projectSkills':case('03')+' '+case('10')+'\n\n'+cert(14),
         'leadership': case('05')+' '+case('06')+' '+case('10')+'\n\n'+tr('وفي مزن يشمل عمله تأسيس القسمين وتنظيم إجراءاتهما. ولا تتوافر أعداد موثقة للمرؤوسين المباشرين أو حدود التفويض المالي.',
             'At Muzn his work includes establishing both departments and their procedures. Direct report counts and delegated financial authority are undocumented.'),
         'strengths':strengths, 'skills':tr('تحليل الأعمال والنظم، وتحديد المتطلبات، وتطوير الإجراءات، وإعداد التقارير، ومتابعة التشغيل والدعم الفني.','Business and systems analysis, requirements definition, process improvement, reporting, operational follow-up and technical support.')+'\n\n'+skills['organisation'],

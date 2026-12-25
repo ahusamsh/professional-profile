@@ -62,6 +62,8 @@ for path in ['index.html','index-en.html','details.html','details-en.html']:
     assert person['jobTitle']==[j['role'][pages[path].lang] for j in k['employment'].values()]
     assert 'identity-signature.png' in html and 'data-view=' in html
     assert len(html.encode())<70000
+    assert not re.search(r'<(?:script|img)[^>]+src="(?:https?:|//)',html)
+    assert all(name not in html for name in ('get_ai_provider_runtime_configs','SUPABASE_SERVICE_ROLE_KEY'))
 assert b'tRNS' in Path('assets/identity-signature.png').read_bytes()
 manifest=load('ai/manifest.json')
 assert manifest['knowledge_release']==k['version']==load('ai/evaluation.json')['version']
@@ -83,6 +85,10 @@ assert [row['awarded'] for row in k['education']]==[False,False,False,True]
 assert len(k['certs'])==17
 assert [(metrics[f'M{i}']['value'],metrics[f'M{i}']['relation']) for i in range(35,43)]==[
  (394883,'exact'),(35000,'over'),(2200,'over'),(1548,'exact'),(50000,'over'),(57000,'over'),(6000,'over'),(4,'over')]
+for n in range(35,42):
+    m=metrics['M'+str(n)]
+    assert all(format(m['value'],',') in s for s in m['description'].values())
+assert all(len(metrics['M'+str(n)]['value'])==2 for n in range(18,21))
 backend=json.loads(read('backend/public-cv.ts').split('export const cv = ')[1].strip().rstrip(';'))
 for lang,suffix in [('ar',''),('en','-en')]:
     details=read('details'+suffix+'.html')

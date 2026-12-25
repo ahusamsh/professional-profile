@@ -1,6 +1,6 @@
 import { cv } from './public-cv.ts';
 const allowed = new Set(['https://ahusam.me','https://www.ahusam.me']);
-const workerHash = '__WORKER_HASH__';
+const workerHash = Deno.env.get('CV_WORKER_HASH')?.trim() || '__WORKER_HASH__';
 const enc = new TextEncoder();
 const uuid = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
 const mainKey = Deno.env.get('OPENAI_API_KEY')?.trim();
@@ -16,6 +16,7 @@ async function rpc(name, value={}) {
   return await res.json();
 }
 async function isWorker(req) {
+  if(!/^[a-f0-9]{64}$/.test(workerHash)) return false;
   const auth=req.headers.get('authorization') ?? '';
   if (!/^Bearer [a-f0-9]{64}$/.test(auth)) return false;
   const bytes=new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(auth.slice(7))));
@@ -47,7 +48,7 @@ async function openAICredential(){
   if(mainKey)return mainKey;
   // Reuse only the platform-wide, enabled official OpenAI credential from the
   // existing server-side provider registry. Never return the credential or provider records.
-  if(!service||!project)return null;
+  if(Deno.env.get('CV_ALLOW_PROVIDER_REGISTRY')!=='true'||!service||!project)return null;
   try{
     const r=await fetch(project+'/rest/v1/rpc/get_ai_provider_runtime_configs',{
       method:'POST',headers:{apikey:service,authorization:'Bearer '+service,'content-type':'application/json'},

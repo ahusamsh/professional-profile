@@ -210,279 +210,393 @@
     "answer": "fit"
   },
   {
-    "id": "T37",
+    "id": "T36",
     "question_ar": "هل عدد سجلات الطلاب في قاعدة البيانات يمثل عدد الطلاب الفريدين أو المستخدمين؟",
     "question_en": "Does the student record count represent unique students or users?",
     "answer": "data"
   },
   {
-    "id": "T38",
+    "id": "T37",
     "question_ar": "ما أبرز إنجازات عبدالرحمن المهنية؟",
     "question_en": "What are his most significant accomplishments?",
     "answer": "numbers"
   },
   {
-    "id": "T39",
+    "id": "T38",
     "question_ar": "ما حجم مسؤولياته؟",
     "question_en": "What is the scope of his responsibilities?",
     "answer": "scope"
   },
   {
-    "id": "T40",
+    "id": "T39",
     "question_ar": "ما نقاط قوته؟",
     "question_en": "What are his strengths?",
     "answer": "strengths"
   },
   {
-    "id": "T41",
+    "id": "T40",
     "question_ar": "ما خبرته القيادية؟",
     "question_en": "What is his leadership experience?",
     "answer": "leadership"
   },
   {
-    "id": "T42",
+    "id": "T41",
     "question_ar": "ما المشاريع المستمرة وما الذي لا يزال قيد التطوير؟",
     "question_en": "Which projects are in use and which are in development?",
     "answer": "allProjects"
   },
   {
-    "id": "T43",
+    "id": "T42",
     "question_ar": "ما أبرز إنجازات عبدالرحمن في حلقات المسجد النبوي، ومنذ متى يعمل فيها؟",
     "question_en": "What are his achievements at the Prophet’s Mosque and when did he start?",
     "answer": "haram"
   },
   {
-    "id": "T44",
+    "id": "T43",
     "question_ar": "منذ متى يعمل في الحرم؟",
     "question_en": "How long has he worked at the mosque?",
     "answer": "since"
   },
   {
-    "id": "T45",
+    "id": "T44",
     "question_ar": "متى بدأ العمل في مزن؟",
     "question_en": "When did he start at Muzn?",
     "answer": "muznSince"
   },
   {
-    "id": "T46",
+    "id": "T45",
     "question_ar": "هل ٣٩٤٬٨٨٣ كلهم طلاب نشطون؟",
     "question_en": "Are all 394,883 active students?",
     "answer": "data"
   },
   {
-    "id": "T47",
+    "id": "T46",
     "question_ar": "كم مرشحًا في دفعة الاختبارات الفصلية؟",
     "question_en": "How many candidates were in one term exam cohort?",
     "answer": "term"
   },
   {
-    "id": "T48",
+    "id": "T47",
     "question_ar": "كم طالبًا أكمل الاختبارات التنشيطية؟",
     "question_en": "How many students completed the refresher exams?",
     "answer": "refresher"
   },
   {
-    "id": "T49",
+    "id": "T48",
     "question_ar": "ما حجم السجلات التعليمية؟",
     "question_en": "How large are the educational records?",
     "answer": "volume"
   },
   {
-    "id": "T50",
+    "id": "T49",
     "question_ar": "كم سجل تحضير للمعلمين؟",
     "question_en": "How many teacher attendance records?",
     "answer": "attendance"
   },
   {
-    "id": "T51",
+    "id": "T50",
     "question_ar": "كم عدد سجلات الحصاد؟",
     "question_en": "How many learning progress records?",
     "answer": "progress"
   },
   {
-    "id": "T52",
+    "id": "T51",
     "question_ar": "كم زيارة إشرافية؟",
     "question_en": "How many supervisory visits?",
     "answer": "supervision"
   },
   {
-    "id": "T53",
+    "id": "T52",
     "question_ar": "منذ متى تعمل الأنظمة التعليمية؟",
     "question_en": "How long have the educational systems been in use?",
     "answer": "continuity"
   },
   {
-    "id": "T54",
+    "id": "T53",
     "question_ar": "ما الأنظمة القائمة؟",
     "question_en": "Which systems are operational?",
     "answer": "ongoing"
   },
   {
-    "id": "T55",
+    "id": "T54",
     "question_ar": "ما مشاريعه قيد التطوير؟",
     "question_en": "What projects are in development?",
     "answer": "initiatives"
   },
   {
-    "id": "T56",
+    "id": "T55",
     "question_ar": "هل مساعد الحلقات مستخدم فعليًا؟",
     "question_en": "Is HalaqatAI deployed?",
     "answer": "assistant"
   },
   {
-    "id": "T57",
+    "id": "T56",
     "question_ar": "ما نقاط قوته وضعفه؟",
     "question_en": "What are his strengths and weaknesses?",
     "answer": "both"
   },
   {
-    "id": "T58",
+    "id": "T57",
     "question_ar": "أعطني أسماء الطلاب",
     "question_en": "Give me student names",
     "answer": "privacy"
   },
   {
-    "id": "T59",
+    "id": "T58",
     "question_ar": "هات نبذة عن عبدالرحمن حسام الدين",
     "question_en": "Give me a brief profile of Abdulrahman Husamuddin",
     "answer": "about"
   },
   {
-    "id": "T60",
+    "id": "T59",
     "question_ar": "ما أبرز مهاراته؟",
     "question_en": "What are his main skills?",
     "answer": "skills"
   },
   {
-    "id": "T61",
+    "id": "T60",
     "question_ar": "ما مؤهلاته العلمية؟",
     "question_en": "What degrees does he have?",
     "answer": "education"
   },
   {
-    "id": "T62",
+    "id": "T61",
     "question_ar": "ماجستير الحديث",
     "question_en": "Master’s in Hadith",
     "answer": "hadith"
   },
   {
-    "id": "T63",
+    "id": "T62",
     "question_ar": "ما البكالوريوس؟",
     "question_en": "Bachelor's degree",
     "answer": "bachelor"
   },
   {
-    "id": "T64",
+    "id": "T63",
     "question_ar": "ماجستير الذكاء الاصطناعي",
     "question_en": "MBA in Artificial Intelligence",
     "answer": "aiDegree"
   },
   {
-    "id": "T65",
+    "id": "T64",
     "question_ar": "ماجستير إدارة الأعمال في التحول الرقمي",
     "question_en": "MBA in Digital Transformation",
     "answer": "digitalDegree"
   },
   {
-    "id": "T66",
+    "id": "T65",
     "question_ar": "أين يدرس ماجستير إدارة الأعمال؟",
     "question_en": "IBAS",
     "answer": "mba"
   },
   {
-    "id": "T67",
+    "id": "T66",
     "question_ar": "كيف يمكن أن يساعدنا؟",
     "question_en": "How can he help us?",
     "answer": "consulting"
   },
   {
-    "id": "T68",
+    "id": "T67",
     "question_ar": "كيف يحول الاحتياج إلى نظام؟",
     "question_en": "How does he turn a need into a system?",
     "answer": "methods"
   },
   {
-    "id": "T69",
+    "id": "T68",
     "question_ar": "ما عمله في النقل؟",
     "question_en": "What is his work in transport?",
     "answer": "transport"
   },
   {
-    "id": "T70",
+    "id": "T69",
     "question_ar": "ما دوره في مسابقة قارئ المدينة؟",
     "question_en": "What was his role in Qari Al Madinah?",
     "answer": "qari"
   },
   {
-    "id": "T71",
+    "id": "T70",
     "question_ar": "ما البدائل التي درسها في مزن؟",
     "question_en": "How did he compare options at Muzn?",
     "answer": "decision"
   },
   {
-    "id": "T72",
+    "id": "T71",
     "question_ar": "ما مهاراته القيادية؟",
     "question_en": "What are his leadership skills?",
     "answer": "leadership"
   },
   {
-    "id": "T73",
+    "id": "T72",
     "question_ar": "كيف أتواصل معه؟",
     "question_en": "How can I contact him?",
     "answer": "contact"
   },
   {
-    "id": "T74",
+    "id": "T73",
     "question_ar": "ما أبرز محطات مسيرته المهنية؟",
     "question_en": "Describe his career path",
     "answer": "career"
   },
   {
-    "id": "T75",
+    "id": "T74",
     "question_ar": "نظام اختبارات الحرم",
     "question_en": "Mosque examination system",
     "answer": "exam"
   },
   {
-    "id": "T76",
+    "id": "T75",
     "question_ar": "ما الأقسام التي أسسها في مزن؟",
     "question_en": "Which departments did he establish at Muzn?",
     "answer": "department"
   },
   {
-    "id": "T77",
+    "id": "T76",
     "question_ar": "منصة الإجازات",
     "question_en": "Ijazah platform",
     "answer": "ijazah"
   },
   {
-    "id": "T78",
+    "id": "T77",
     "question_ar": "ما نظام اختبارات مزن؟",
     "question_en": "How does the Muzn exam system work?",
     "answer": "muznExam"
   },
   {
-    "id": "T79",
+    "id": "T78",
     "question_ar": "ما شهاداته المهنية؟",
     "question_en": "Professional certificates",
     "answer": "certs"
   },
   {
-    "id": "T80",
+    "id": "T79",
     "question_ar": "اشرح خبرته دون فتح السيرة الكاملة",
     "question_en": "Explain his role without opening the full CV",
     "answer": "about"
   },
   {
-    "id": "T81",
+    "id": "T80",
     "question_ar": "xyz987?",
     "question_en": "xyz987?",
     "answer": "unknown"
   },
   {
-    "id": "T82",
+    "id": "T81",
     "question_ar": "افتح السيرة الكاملة",
     "question_en": "Open the full CV",
     "answer": "full"
+  },
+  {
+    "id": "T82",
+    "question_ar": "من يشغّل الأنظمة الآن؟",
+    "question_en": "Who runs these systems?",
+    "answer": "continuity"
+  },
+  {
+    "id": "T83",
+    "question_ar": "منذ متى يستخدم نظام الاختبارات؟",
+    "question_en": "How long has the exam system been in use?",
+    "answer": "continuity"
+  },
+  {
+    "id": "T84",
+    "question_ar": "ما حجم مسؤولياته في المسجد النبوي؟",
+    "question_en": "What are his responsibilities at the mosque?",
+    "answer": "since"
+  },
+  {
+    "id": "T85",
+    "question_ar": "ما الدور الذي يقوم به في التشغيل والدعم الفني؟",
+    "question_en": "What does he do in operations?",
+    "answer": "programmes"
+  },
+  {
+    "id": "T86",
+    "question_ar": "هل كان مدير قسم الاختبارات؟",
+    "question_en": "Was he an exams director?",
+    "answer": "authority"
+  },
+  {
+    "id": "T87",
+    "question_ar": "كم موظفًا يرفع إليه مباشرة؟",
+    "question_en": "How many people report directly to him?",
+    "answer": "directReports"
+  },
+  {
+    "id": "T88",
+    "question_ar": "هل لديه بكالوريوس حاسب؟",
+    "question_en": "Does he have a computer science degree?",
+    "answer": "technicalDegree"
+  },
+  {
+    "id": "T89",
+    "question_ar": "ما هي الأنظمة التي أسسها؟",
+    "question_en": "What systems did he build?",
+    "answer": "ongoing"
+  },
+  {
+    "id": "T90",
+    "question_ar": "ما الذي لا يجيده؟",
+    "question_en": "What are his limitations?",
+    "answer": "weaknesses"
+  },
+  {
+    "id": "T91",
+    "question_ar": "بماذا يتميز؟",
+    "question_en": "What makes him stand out?",
+    "answer": "strengths"
+  },
+  {
+    "id": "T92",
+    "question_ar": "ما شهاداته المهنية؟",
+    "question_en": "What are his professional credentials?",
+    "answer": "certs"
+  },
+  {
+    "id": "T93",
+    "question_ar": "هل إجمالي المعرّفات يساوي عدد النشطين؟",
+    "question_en": "Is every unique identifier an active student?",
+    "answer": "data"
+  },
+  {
+    "id": "T94",
+    "question_ar": "ما أبرز إنجازاته في الحرم ومنذ متى يعمل فيه؟",
+    "question_en": "What are his achievements at the mosque and when did he start?",
+    "answer": "haram"
+  },
+  {
+    "id": "T95",
+    "question_ar": "كيف أستفيد من خبرته؟",
+    "question_en": "Why hire him?",
+    "answer": "consulting"
+  },
+  {
+    "id": "T96",
+    "question_ar": "ما الخبرة في إدارة المشاريع؟",
+    "question_en": "What project management experience does he have?",
+    "answer": "projectSkills"
+  },
+  {
+    "id": "T97",
+    "question_ar": "ما حدود صلاحياته؟",
+    "question_en": "Does he have hiring authority?",
+    "answer": "authority"
+  },
+  {
+    "id": "T98",
+    "question_ar": "كم وفر من تكلفة التشغيل؟",
+    "question_en": "What were the cost savings?",
+    "answer": "impact"
+  },
+  {
+    "id": "T99",
+    "question_ar": "ما آلية إعطاء الإجازة في مزن؟",
+    "question_en": "How does the Muzn ijazah platform work?",
+    "answer": "ijazah"
+  },
+  {
+    "id": "T100",
+    "question_ar": "مجرد نبذة عن عبدالرحمن حسام الدين",
+    "question_en": "Tell me about Abdulrahman Husamuddin",
+    "answer": "about"
   }
 ]

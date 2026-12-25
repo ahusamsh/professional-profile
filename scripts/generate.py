@@ -63,7 +63,7 @@ class Edition:
         self.model=chat_model(k,tr)
         self.cases={c['id']:c for c in k['cases']}
         self.metrics={m['id']:m['description'] for m in k['metrics']}
-        self.h,self.m=k['employment'].values()
+        self.h,self.m=k['employment']['haram'],k['employment']['muzn']
         self.browse=tr('تصفح السيرة الذاتية','View full CV')
         self.sections=[('capabilities',tr('الاختصاصات','Expertise')),('work',tr('الخبرة المؤسسية','Experience')),
                        ('credentials',tr('المؤهلات والتدريب','Education and training')),('service',tr('العضويات والأعمال','Other work')),

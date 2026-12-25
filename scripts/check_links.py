@@ -24,6 +24,11 @@ with sync_playwright() as playwright:
         page=browser.new_page(java_script_enabled=False,service_workers='block')
         page.route('**/*',only_document)
         try:
+            if urlsplit(url).hostname=='ahusam.me':
+                # The published Claude page may navigate on load. Inspect its HTTP document first.
+                response=page.request.get(url,timeout=14000,max_redirects=0)
+                print(f'{label} · HTTP {response.status} · {urlsplit(url).path}',flush=True)
+                continue
             response=page.goto(url,timeout=14000,wait_until='commit')
             final=urlsplit(response.url)
             code=response.status

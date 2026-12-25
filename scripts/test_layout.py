@@ -57,6 +57,7 @@ def run(browser,origin,out,axe=None):
             if kind=='index':
                 page.get_by_role('button').filter(has_text='إنجازاته' if lang=='ar' else 'main achievements').first.click()
                 assert '35,000' in page.locator('#thread').inner_text()
+                if out:page.screenshot(path=out/f'answer-{lang}.png')
                 for q,check in [('عدد الطلاب','394,883'),('مؤهلاته','MBA'),('هل حصل على الماجستير؟','MBA'),('ما هو دورك في مزن؟','2024')]:
                     page.fill('#compose-input',q)
                     page.press('#compose-input','Enter')
@@ -64,9 +65,13 @@ def run(browser,origin,out,axe=None):
                 page.fill('#compose-input','<img onerror="1">')
                 page.press('#compose-input','Enter')
                 assert page.locator('#thread img').count()==0
-                if out:page.screenshot(path=out/f'answer-{lang}.png')
                 page.locator('.reset').click()
                 assert not page.locator('#thread').is_visible()
+                page.fill('#compose-input','ما حجم مسؤولياته في المسجد النبوي؟' if lang=='ar' else 'What are his responsibilities at the mosque?')
+                page.press('#compose-input','Enter')
+                assert '2015' in page.locator('#thread').inner_text()
+                assert page.locator('#thread a').count()==0
+                page.locator('.reset').click()
                 for i in (1,4,6,0):
                     page.locator(f'#tab-{i}').click()
                     assert page.locator(f'#sample-{i}').is_visible()
@@ -97,6 +102,9 @@ def run(browser,origin,out,axe=None):
     for slug,host in [('g','chatgpt.com'),('c','claude.ai')]:
         page.goto(origin+'/'+slug+'/')
         scan_accessibility(page,axe,errors)
+        for width in (320,390,768,1440):
+            page.set_viewport_size(dict(width=width,height=940))
+            assert page.evaluate('document.documentElement.scrollWidth - innerWidth')<=1
         context.grant_permissions(['clipboard-read','clipboard-write'],origin=origin)
         page.locator('#copy').click()
         expect(page.locator('#copy-status')).to_contain_text('تم نسخ')
@@ -117,7 +125,7 @@ def run(browser,origin,out,axe=None):
     fallback.close()
     context.close()
     assert not errors,errors
-    print('40 width checks, both UI languages, search, local interview, fallback, deep links and handoffs passed')
+    print('48 width checks, both UI languages, search, local interview, fallback, deep links and handoffs passed')
 
 if __name__=='__main__':
     args=argparse.ArgumentParser()

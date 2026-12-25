@@ -193,7 +193,9 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 بناء الأنظمة التعليمية الأصلية واختبارات مزن ونظام قارئ المدينة تمّ دون استخدام الذكاء الاصطناعي، وفق إفادته. تطوير واختبار مساعد يسترجع الإجابات من سجلات الحلقات في حدود صلاحية المستخدم. المشروع قيد الاختبار ولم يثبت تعميمه على فرق العمل.
 
-في الفصل الثاني لعام 1446هـ 476 ترشيحًا، وفي الفصل الأول لعام 2026م 439 ترشيحًا. في الفصل الثاني لعام 1446هـ 351 حالة حضور، وفي الفصل الأول لعام 2026م 358 حالة حضور. في الفصل الثاني لعام 1446هـ 266 حالة نجاح، وفي الفصل الأول لعام 2026م 336 حالة نجاح. قد يتكرر الطالب في الفترتين.
+في الفصل الثاني من عام 1446هـ سُجّل 476 ترشيحًا، وحضر 351 طالبًا، ونجح 266 منهم.
+في الفصل الأول من عام 2026م سُجّل 439 ترشيحًا، وحضر 358 طالبًا، ونجح 336 منهم.
+قد يتكرر الطالب بين الفترتين.
 
 أقل جوانب الخبرة توثيقًا هو قياس الأثر بعد التطبيق. فالسجلات تبيّن حجم العمل واستمراره، ولا تتضمن مقارنة لزمن الإنجاز أو التكلفة قبل التطبيق وبعده. وفي تقييمه لمنصب قيادي، يبقى حجم الفريق المباشر وحدود التفويض المالي بحاجة إلى توضيح.
 
@@ -371,7 +373,9 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI. Development and testing of an assistant that retrieves information from circle records within each user’s permissions. The project is being tested. A wider rollout has not been established.
 
-The second term of 1446 AH recorded 476 nominations. The first term of 2026 recorded 439 nominations. The second term of 1446 AH recorded 351 attendances. The first term of 2026 recorded 358 attendances. The second term of 1446 AH recorded 266 passes. The first term of 2026 recorded 336 passes. Students may appear in both periods.
+In the second term of 1446 AH, Muzn recorded 476 nominations, 351 attendances and 266 passes.
+In the first term of 2026, Muzn recorded 439 nominations, 358 attendances and 336 passes.
+Some students may appear in both periods.
 
 The least documented area is post-implementation impact. Records show scale and continuity, but there are no before-and-after measurements of time or cost. For a leadership role, direct team size and delegated financial authority also need clarification.
 
