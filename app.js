@@ -1,121 +1,80 @@
-'use strict';
-const doc = document;
-const en = doc.documentElement.lang === 'en';
-const tr = (ar, english) => en ? english : ar;
-const normalize = str => str.toLowerCase().normalize('NFKC').replace(/[\u064b-\u065f\u0670ـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
-const requested = new URLSearchParams(location.search).get('lang');
-if (['en', 'ar'].includes(requested) && requested !== doc.documentElement.lang) {
-  const target = new URL(doc.querySelector('.lang').href);
-  target.search = location.search;
-  target.hash = location.hash;
+import {normalise} from './assets/match.mjs';
+
+const doc=document;
+const lang=doc.documentElement.lang;
+const tr=(ar,en)=>lang==='ar'?ar:en;
+const locale=doc.querySelector('a.lang');
+const requested=new URLSearchParams(location.search).get('lang');
+if (requested===locale.hreflang) {
+  const target=new URL(locale.href);
+  target.hash=location.hash;
   location.replace(target);
 } else {
   doc.documentElement.classList.add('js');
-  const language = doc.querySelector('.lang');
-  const reveal = () => {
-    const el = doc.getElementById(location.hash.slice(1));
-    language.hash = el && doc.body.dataset.view === 'details' ? location.hash : (el ? el.id : '');
-    if (!el) return;
-    for (let node = el; node; node = node.parentElement) {
-      if (node.tagName === 'DETAILS') node.open = true;
-    }
-    el.scrollIntoView({block:'start'});
-  };
-  window.addEventListener('hashchange', reveal);
-  doc.addEventListener('click', event => {
-    const link = event.target.closest('a[href^="#"]');
-    if (link && link.hash && link.hash === location.hash) reveal();
-  });
-  let titleBeforePrint;
-  const preparePrint = () => {
-    if (titleBeforePrint === undefined) titleBeforePrint = doc.title;
-    doc.title = tr('مختصر السيرة الذاتية - عبدالرحمن حسام الدين الشيخ','CV summary - Abdulrahman Husamuddin Al-Sheikh');
-  };
-  window.addEventListener('beforeprint', preparePrint);
-  doc.querySelectorAll('[data-print]').forEach(button => button.onclick = async () => {
-    await doc.fonts?.ready;
-    await Promise.all(Array.from(doc.querySelectorAll('.cv-print-qr img'), image => image.decode().catch(() => {})));
-    preparePrint();
+  const samples=[...doc.querySelectorAll('.sample')];
+  const tabs=[...doc.querySelectorAll('.tabs a')];
+  const aliases={top:'main',about:'capabilities',featured:'work',journey:'work',cases:'work',record:'work',assistant:'search-form',
+    'role-2':'case-16','role-3':'case-03','role-4':'case-07','role-5':'case-05','role-6':'case-06','role-7':'case-09',
+    'role-8':'case-09','role-9':'case-10','role-10':'case-11','role-11':'case-12','other-achievements':'service',
+    'other-skills':'capabilities','ai-interview':'external-assistants'};
+  function show(which) {
+    samples.forEach((el,i)=>{
+      el.hidden=which!==i;
+      tabs[i].setAttribute('aria-current',String(which===i));
+    });
+  }
+  function reveal() {
+    const id=location.hash.slice(1);
+    locale.hash=id;
+    const node=doc.getElementById(id) || doc.getElementById(aliases[id]||'');
+    if (samples.length) show(Math.max(0,samples.indexOf(node)));
+    if (!node) return;
+    const group=node.closest('details');
+    if (group) group.open=true;
+    if (!samples.includes(node) || matchMedia('(max-width:940px)').matches) node.scrollIntoView({block:'start'});
+  }
+  window.addEventListener('hashchange',reveal);
+  tabs.forEach((tab,i)=>tab.addEventListener('click',ev=>{
+    if(ev.ctrlKey||ev.metaKey||ev.shiftKey) return;
+    ev.preventDefault();
+    history.replaceState(null,'',tab.hash);
+    show(i);
+    locale.hash=tab.hash;
+    if (matchMedia('(max-width:940px)').matches) samples[i].scrollIntoView({block:'nearest'});
+  }));
+  reveal();
+  doc.querySelector('[data-print]')?.addEventListener('click',async()=>{
+    await doc.fonts.ready;
+    await Promise.all([...doc.querySelectorAll('.print-only img')].map(el=>el.decode()));
     window.print();
   });
-  window.addEventListener('afterprint', () => {
-    if (titleBeforePrint !== undefined) doc.title = titleBeforePrint;
-    titleBeforePrint = undefined;
-  });
-  setupInterview();
-  setupSearch();
-  setupProjectFilter();
-  reveal();
-}
-function setupInterview() {
-  const config = doc.querySelector('#interview-config').dataset;
-  const topic = doc.querySelector('#topic');
-  topic.disabled = false;
-  const custom = doc.querySelector('#custom-question');
-  const questionText = () => custom.value.trim() || topic.value;
-  const links = Array.from(doc.querySelectorAll('[data-provider]'));
-  const message = () => [
-    config.prompt, config.reference, questionText()
-  ].filter(Boolean).join('\n');
-  function sync() {
-    for (const link of links) {
-      link.href = link.dataset.base + encodeURIComponent(message());
-    }
+  const lookup=doc.getElementById('search-form');
+  if(lookup){
+    const input=doc.getElementById('question');
+    const rows=[...doc.querySelectorAll('[data-record]')].map(el=>({
+      text:normalise(el.textContent),title:el.querySelector('h3,h4').textContent,id:el.id
+    }));
+    const search=()=>{
+      const words=normalise(input.value).split(' ').filter(Boolean);
+      const records=words.length?rows.filter(r=>words.every(w=>r.text.includes(w))):[];
+      const list=doc.getElementById('matches');
+      list.replaceChildren();
+      for(const r of records){
+        const li=doc.createElement('li'), a=doc.createElement('a');
+        a.href='#'+r.id;
+        a.textContent=r.title;
+        li.append(a);
+        list.append(li);
+      }
+      doc.getElementById('count').textContent=!words.length?'':records.length?
+        tr('عدد النتائج','Matches')+' · '+records.length:tr('لم نجد نتيجة.','No matches.');
+    };
+    input.addEventListener('input',search);
+    lookup.onsubmit=e=>{e.preventDefault();search();doc.querySelector('#matches a')?.focus()};
   }
-  custom.addEventListener('input', sync);
-  topic.addEventListener('change', () => {
-    custom.value = topic.value;
-    sync();
+  const custom=doc.getElementById('custom-question');
+  custom?.addEventListener('input',()=>{
+    const q=custom.value.trim()||custom.defaultValue;
+    for(const link of doc.querySelectorAll('[data-base]')) link.href=link.dataset.base+encodeURIComponent(custom.dataset.reference+'\n'+q);
   });
-  sync();
-}
-
-function setupProjectFilter() {
-  const input = doc.querySelector('#project-search');
-  if (!input) return;
-  const projects = Array.from(doc.querySelectorAll('.project'));
-  function filter() {
-    const terms = normalize(input.value.trim()).split(/\s+/).filter(Boolean);
-    let count = 0;
-    for (const item of projects) {
-      const content = normalize(item.textContent);
-      item.hidden = terms.some(term => !content.includes(term));
-      if (!item.hidden) count++;
-    }
-    doc.querySelector('#project-count').textContent = terms.length ? tr('المشاريع المطابقة','Matching projects')+' · '+count : '';
-  }
-  input.addEventListener('input',filter);
-  window.addEventListener('hashchange', () => {
-    const target=doc.getElementById(location.hash.slice(1));
-    if (target?.closest('.project[hidden]')) { input.value=''; filter(); target.scrollIntoView(); }
-  });
-}
-function setupSearch() {
-  const form = doc.querySelector('#search-form');
-  if (!form) return;
-
-  const records = [];
-  for (const node of doc.querySelectorAll('.expertise, #work > .career-row, #service .career-row, .project, #cases .fold, #sources .fold, .metric, .training, .qual, .skills li, #journey article, #evidence .fold-body > h3')) {
-    const title = node.querySelector('h3,h4,summary')?.textContent || node.textContent;
-    const id = node.id || ('record-' + records.length);
-    node.id = id;
-    const content = [node.id, ...Array.from(node.querySelectorAll('h3,h4,p,li,summary,strong'), el=>el.textContent), node.textContent].join(' ');
-    records.push({id, title, heading:normalize(title), text:normalize(content)});
-  }
-  form.onsubmit = event => {
-    event.preventDefault();
-    const words = normalize(doc.querySelector('#question').value.trim()).split(/\s+/).filter(Boolean);
-    const matches = words.length ? records.filter(row => words.every(word => row.text.includes(word))) : [];
-    matches.sort((a,b) => Number(words.every(w=>b.heading.includes(w))) - Number(words.every(w=>a.heading.includes(w))));
-    const list = doc.querySelector('#matches');
-    list.replaceChildren();
-    for (const row of matches) {
-      const li=doc.createElement('li'), link=doc.createElement('a');
-      link.href='#'+row.id;
-      link.textContent=row.title;
-      li.append(link);
-      list.append(li);
-    }
-    doc.querySelector('#count').textContent = matches.length ? tr('عدد النتائج','Results')+' · '+matches.length : tr('لم نجد نتيجة. جرّب اسم الجهة أو كلمة أقصر.','No matches. Try an organisation name or a shorter term.');
-  };
 }

@@ -1,0 +1,99 @@
+"""Render the release as a visitor would and check interactions without calling providers."""
+import argparse
+from pathlib import Path
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from threading import Thread
+from urllib.parse import urlsplit,parse_qs
+from playwright.sync_api import sync_playwright
+from print import chromium,ROOT
+
+class Static(SimpleHTTPRequestHandler):
+    def log_message(self,*_):
+        pass
+    def __init__(self,*args,**kwargs):
+        super().__init__(*args,directory=str(ROOT),**kwargs)
+def run(browser,origin,out):
+    errors=[]
+    context=browser.new_context()
+    page=context.new_page()
+    page.set_default_timeout(3500)
+    page.on('pageerror',lambda e: errors.append(str(e)))
+    page.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
+    page.on('response',lambda r: errors.append(str(r.url)) if r.status>=400 else None)
+    context.route('**/*',lambda route:route.continue_() if route.request.url.startswith(origin+'/') else route.abort())
+    for lang,suffix in [('ar',''),('en','-en')]:
+        for kind in ['index','details','card-'+lang,'ai/profile-'+lang,'ai/architecture'+('-ar' if lang=='ar' else '')]:
+            filename=kind+(suffix if kind in ('index','details') else '')+'.html'
+            page.goto(origin+'/'+filename)
+            page.evaluate('document.fonts.ready')
+            for width in [320,390,768,1440]:
+                page.set_viewport_size(dict(width=width,height=940))
+                overflow=page.evaluate('document.documentElement.scrollWidth - innerWidth')
+                print(filename,width,overflow,flush=True)
+                if overflow>1:errors.append(f'{filename} overflow {overflow}px at {width}px')
+                if out and width in [390,1440] and kind in ['index','details']:
+                    page.screenshot(path=out/f'{kind}-{lang}-{width}.png',full_page=kind=='index')
+            if kind=='index':
+                page.get_by_role('button').filter(has_text='إنجازاته' if lang=='ar' else 'main achievements').first.click()
+                assert '35,000' in page.locator('#thread').inner_text()
+                for q,check in [('عدد الطلاب','394,883'),('مؤهلاته','MBA'),('هل حصل على الماجستير؟','MBA'),('ما هو دورك في مزن؟','2024')]:
+                    page.fill('#compose-input',q)
+                    page.press('#compose-input','Enter')
+                    assert check in page.locator('#thread section').last.inner_text(),q
+                page.fill('#compose-input','<img onerror="1">')
+                page.press('#compose-input','Enter')
+                assert page.locator('#thread img').count()==0
+                if out:page.screenshot(path=out/f'answer-{lang}.png')
+                page.locator('.reset').click()
+                assert not page.locator('#thread').is_visible()
+                for i in (1,4,6,0):
+                    page.locator(f'#tab-{i}').click()
+                    assert page.locator(f'#sample-{i}').is_visible()
+                    assert page.locator('.sample:visible').count()==1
+            elif kind=='details':
+                page.fill('#question','EDYOU')
+                assert page.locator('#matches a').count()==5
+                page.locator('#matches a').first.click()
+                assert page.locator('#cert-0').is_visible()
+                page.fill('#question','xyzxyz')
+                assert page.locator('#matches a').count()==0
+                page.locator('#external-assistants summary').click()
+                page.fill('#custom-question','اختبار & سؤال؟')
+                for a in page.locator('[data-base]').all():
+                    assert parse_qs(urlsplit(a.get_attribute('href')).query)['q']==[f'https://ahusam.me/ai/interview-{lang}.md\nاختبار & سؤال؟']
+            elif kind.startswith('ai/architecture'):
+                page.wait_for_selector('#edges details')
+                page.click('#verify')
+                page.wait_for_function("document.getElementById('status').innerText.length>0")
+                assert page.locator('#status').inner_text().count('✓')==7
+    page.goto(origin+'/details.html?lang=en#case-08')
+    page.wait_for_url('**/details-en.html#case-08')
+    page.click('.lang')
+    page.wait_for_url('**/details.html#case-08')
+    for slug,host in [('g','chatgpt.com'),('c','claude.ai')]:
+        page.goto(origin+'/'+slug+'/')
+        uri=urlsplit(page.locator('h1 a').get_attribute('href'))
+        assert uri.hostname==host
+        assert parse_qs(uri.query)['q']==[page.locator('#prompt').input_value()]
+        if out:page.screenshot(path=out/f'{slug}.png')
+    fallback=browser.new_page(java_script_enabled=False)
+    fallback.goto(origin+'/index.html')
+    assert fallback.locator('#ask summary').first.is_visible()
+    fallback.close()
+    context.close()
+    assert not errors,errors
+    print('40 width checks, both UI languages, search, local interview, fallback, deep links and handoffs passed')
+
+if __name__=='__main__':
+    args=argparse.ArgumentParser()
+    args.add_argument('--screens',type=Path)
+    out=args.parse_args().screens
+    if out:out.mkdir(exist_ok=True,parents=True)
+    with ThreadingHTTPServer(('127.0.0.1',0),Static) as server, sync_playwright() as p:
+        Thread(target=server.serve_forever,daemon=True).start()
+        browser=chromium(p)
+        try:
+            run(browser,'http://127.0.0.1:'+str(server.server_port),out)
+        finally:
+            browser.close()
+            server.shutdown()

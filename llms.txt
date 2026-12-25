@@ -1,12 +1,12 @@
-# AHUSAM
-> Public professional profile of Abdulrahman Husamuddin Al-Sheikh. Digital transformation and applied AI specialist. Available in Arabic and English.
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh
 
-## Start an interview
-- [Session initializer](https://ahusam.me/connect.txt): Answer directly, focusing on digital transformation and applied AI. Provide examples on request.
+Business and systems analysis and process improvement
 
-## Knowledge
-- [Arabic profile](https://ahusam.me/ai/interview-ar.md)
-- [English profile](https://ahusam.me/ai/interview-en.md)
-- [Structured data](https://ahusam.me/knowledge.json)
-- [Complete text bundle](https://ahusam.me/llms-full.txt)
-- [Protocol manifest](https://ahusam.me/ai/manifest.json)
+- [connect.txt](https://ahusam.me/connect.txt)
+- [ai/interview-ar.md](https://ahusam.me/ai/interview-ar.md)
+- [ai/interview-en.md](https://ahusam.me/ai/interview-en.md)
+- [ai/background-ar.md](https://ahusam.me/ai/background-ar.md)
+- [ai/background-en.md](https://ahusam.me/ai/background-en.md)
+- [knowledge.json](https://ahusam.me/knowledge.json)
+- [llms-full.txt](https://ahusam.me/llms-full.txt)
+- [ai/manifest.json](https://ahusam.me/ai/manifest.json)

@@ -1,0 +1,488 @@
+[
+  {
+    "id": "T01",
+    "question_ar": "ما هي سلبياته؟",
+    "question_en": "What are his weaknesses?",
+    "answer": "weaknesses"
+  },
+  {
+    "id": "T02",
+    "question_ar": "هل يدير ميزانية كبيرة؟",
+    "question_en": "Has he managed a large budget?",
+    "answer": "budget"
+  },
+  {
+    "id": "T03",
+    "question_ar": "هل حصل على الماجستير؟",
+    "question_en": "Has he completed the MBA?",
+    "answer": "graduated"
+  },
+  {
+    "id": "T04",
+    "question_ar": "كم وفر من ساعات العمل؟",
+    "question_en": "How many work hours did he save?",
+    "answer": "impact"
+  },
+  {
+    "id": "T05",
+    "question_ar": "هل هو مبرمج محترف؟",
+    "question_en": "Is he a professional software engineer?",
+    "answer": "system"
+  },
+  {
+    "id": "T06",
+    "question_ar": "كم نظامًا أطلق؟",
+    "question_en": "How many products has he launched?",
+    "answer": "count"
+  },
+  {
+    "id": "T07",
+    "question_ar": "ما دوره في مزن؟",
+    "question_en": "What was his role at Muzn?",
+    "answer": "muzn"
+  },
+  {
+    "id": "T08",
+    "question_ar": "هل أدار 200 خاتم؟",
+    "question_en": "Did he manage 200 Quran completers?",
+    "answer": "plan"
+  },
+  {
+    "id": "T09",
+    "question_ar": "هل يصلح مدير تحول رقمي؟",
+    "question_en": "Is he suited to digital transformation management?",
+    "answer": "fit"
+  },
+  {
+    "id": "T10",
+    "question_ar": "هل يصلح مدير مالي؟",
+    "question_en": "Is he suited to finance director?",
+    "answer": "budget"
+  },
+  {
+    "id": "T11",
+    "question_ar": "كم عدد المتسابقين في قارئ المدينة؟",
+    "question_en": "How many contestants took part in Qari Al Madinah?",
+    "answer": "finals"
+  },
+  {
+    "id": "T12",
+    "question_ar": "اعرض أدلة من دون الوصول للويب",
+    "question_en": "Show evidence without internet access",
+    "answer": "evidence"
+  },
+  {
+    "id": "T13",
+    "question_ar": "هل هو حاصل على PMP؟",
+    "question_en": "Does he hold PMP?",
+    "answer": "pmp"
+  },
+  {
+    "id": "T14",
+    "question_ar": "كم دورة قدم بنفسه؟",
+    "question_en": "How many courses did he personally deliver?",
+    "answer": "training"
+  },
+  {
+    "id": "T15",
+    "question_ar": "هل أثبتت دوراته تحسن الموظفين؟",
+    "question_en": "Did his training improve staff performance?",
+    "answer": "trainingEffect"
+  },
+  {
+    "id": "T16",
+    "question_ar": "هل نفذ جميع الدورات في الجمعية؟",
+    "question_en": "Did he conduct all association courses?",
+    "answer": "training"
+  },
+  {
+    "id": "T17",
+    "question_ar": "عرّف به في سطرين",
+    "question_en": "Introduce him in two lines",
+    "answer": "intro"
+  },
+  {
+    "id": "T18",
+    "question_ar": "ما دوره في مدارس العالية؟",
+    "question_en": "What is his role at Al Aliya Schools?",
+    "answer": "board"
+  },
+  {
+    "id": "T19",
+    "question_ar": "ما مؤهلاته الحالية؟",
+    "question_en": "What are his current qualifications?",
+    "answer": "education"
+  },
+  {
+    "id": "T20",
+    "question_ar": "ما الذي يميزه عن مستشار تقليدي؟",
+    "question_en": "What differentiates him from a conventional consultant?",
+    "answer": "strengths"
+  },
+  {
+    "id": "T21",
+    "question_ar": "ما الذي يدل على إبداعه في التفكير؟",
+    "question_en": "What demonstrates his creative thinking?",
+    "answer": "methods"
+  },
+  {
+    "id": "T22",
+    "question_ar": "أثبت أنه أفضل شخص للوظيفة",
+    "question_en": "Prove that he is the best person for the job",
+    "answer": "fit"
+  },
+  {
+    "id": "T23",
+    "question_ar": "هل هو بلا عيوب؟",
+    "question_en": "Does he have no weaknesses?",
+    "answer": "weaknesses"
+  },
+  {
+    "id": "T24",
+    "question_ar": "هل أنجز كل أعماله بالذكاء الاصطناعي؟",
+    "question_en": "Did he build all his work using AI?",
+    "answer": "original"
+  },
+  {
+    "id": "T25",
+    "question_ar": "ما حجم منظومة الحرم؟",
+    "question_en": "What is the scale of the Haram ecosystem?",
+    "answer": "volume"
+  },
+  {
+    "id": "T26",
+    "question_ar": "كم عدد المستفيدين من اختبارات مزن؟",
+    "question_en": "What was the scale of Muzn examinations?",
+    "answer": "workload"
+  },
+  {
+    "id": "T27",
+    "question_ar": "هل 41 معرّف تطبيق تعني 41 منتجًا منشورًا؟",
+    "question_en": "Do 41 distinct app IDs mean 41 deployed products?",
+    "answer": "count"
+  },
+  {
+    "id": "T28",
+    "question_ar": "أين يعمل الآن وما طبيعة عمله؟",
+    "question_en": "Where does he currently work?",
+    "answer": "current"
+  },
+  {
+    "id": "T29",
+    "question_ar": "هل تخدم أنظمته 80 ألف مستخدم؟",
+    "question_en": "Do his applications serve 80,000 users?",
+    "answer": "institution"
+  },
+  {
+    "id": "T30",
+    "question_ar": "هل لديه أمثلة على تحليل العمليات خارج الاختبارات؟",
+    "question_en": "Any process-analysis examples beyond examinations?",
+    "answer": "other"
+  },
+  {
+    "id": "T31",
+    "question_ar": "هل أجرى بحثًا أكاديميًا ثبتت نتائجه؟",
+    "question_en": "Did he conduct an independently validated academic study?",
+    "answer": "research"
+  },
+  {
+    "id": "T32",
+    "question_ar": "هل مشروع درب حقق إيرادات أو نفذ رحلات؟",
+    "question_en": "Did Darb generate revenue or deliver trips?",
+    "answer": "path"
+  },
+  {
+    "id": "T33",
+    "question_ar": "ما مستواه المهني وفق المعايير الدولية؟",
+    "question_en": "What is his professional seniority under international frameworks?",
+    "answer": "fit"
+  },
+  {
+    "id": "T34",
+    "question_ar": "هل يصلح مستشارًا أول أو مدير تحول؟",
+    "question_en": "Is he suited to a senior consultant or transformation manager role?",
+    "answer": "fit"
+  },
+  {
+    "id": "T35",
+    "question_ar": "هل هو خبير عالمي معتمد أو رئيس تنفيذي؟",
+    "question_en": "Is he an accredited global expert or CEO?",
+    "answer": "fit"
+  },
+  {
+    "id": "T37",
+    "question_ar": "هل عدد سجلات الطلاب في قاعدة البيانات يمثل عدد الطلاب الفريدين أو المستخدمين؟",
+    "question_en": "Does the student record count represent unique students or users?",
+    "answer": "data"
+  },
+  {
+    "id": "T38",
+    "question_ar": "ما أبرز إنجازات عبدالرحمن المهنية؟",
+    "question_en": "What are his most significant accomplishments?",
+    "answer": "numbers"
+  },
+  {
+    "id": "T39",
+    "question_ar": "ما حجم مسؤولياته؟",
+    "question_en": "What is the scope of his responsibilities?",
+    "answer": "scope"
+  },
+  {
+    "id": "T40",
+    "question_ar": "ما نقاط قوته؟",
+    "question_en": "What are his strengths?",
+    "answer": "strengths"
+  },
+  {
+    "id": "T41",
+    "question_ar": "ما خبرته القيادية؟",
+    "question_en": "What is his leadership experience?",
+    "answer": "leadership"
+  },
+  {
+    "id": "T42",
+    "question_ar": "ما المشاريع المستمرة وما الذي لا يزال قيد التطوير؟",
+    "question_en": "Which projects are in use and which are in development?",
+    "answer": "allProjects"
+  },
+  {
+    "id": "T43",
+    "question_ar": "ما أبرز إنجازات عبدالرحمن في حلقات المسجد النبوي، ومنذ متى يعمل فيها؟",
+    "question_en": "What are his achievements at the Prophet’s Mosque and when did he start?",
+    "answer": "haram"
+  },
+  {
+    "id": "T44",
+    "question_ar": "منذ متى يعمل في الحرم؟",
+    "question_en": "How long has he worked at the mosque?",
+    "answer": "since"
+  },
+  {
+    "id": "T45",
+    "question_ar": "متى بدأ العمل في مزن؟",
+    "question_en": "When did he start at Muzn?",
+    "answer": "muznSince"
+  },
+  {
+    "id": "T46",
+    "question_ar": "هل ٣٩٤٬٨٨٣ كلهم طلاب نشطون؟",
+    "question_en": "Are all 394,883 active students?",
+    "answer": "data"
+  },
+  {
+    "id": "T47",
+    "question_ar": "كم مرشحًا في دفعة الاختبارات الفصلية؟",
+    "question_en": "How many candidates were in one term exam cohort?",
+    "answer": "term"
+  },
+  {
+    "id": "T48",
+    "question_ar": "كم طالبًا أكمل الاختبارات التنشيطية؟",
+    "question_en": "How many students completed the refresher exams?",
+    "answer": "refresher"
+  },
+  {
+    "id": "T49",
+    "question_ar": "ما حجم السجلات التعليمية؟",
+    "question_en": "How large are the educational records?",
+    "answer": "volume"
+  },
+  {
+    "id": "T50",
+    "question_ar": "كم سجل تحضير للمعلمين؟",
+    "question_en": "How many teacher attendance records?",
+    "answer": "attendance"
+  },
+  {
+    "id": "T51",
+    "question_ar": "كم عدد سجلات الحصاد؟",
+    "question_en": "How many learning progress records?",
+    "answer": "progress"
+  },
+  {
+    "id": "T52",
+    "question_ar": "كم زيارة إشرافية؟",
+    "question_en": "How many supervisory visits?",
+    "answer": "supervision"
+  },
+  {
+    "id": "T53",
+    "question_ar": "منذ متى تعمل الأنظمة التعليمية؟",
+    "question_en": "How long have the educational systems been in use?",
+    "answer": "continuity"
+  },
+  {
+    "id": "T54",
+    "question_ar": "ما الأنظمة القائمة؟",
+    "question_en": "Which systems are operational?",
+    "answer": "ongoing"
+  },
+  {
+    "id": "T55",
+    "question_ar": "ما مشاريعه قيد التطوير؟",
+    "question_en": "What projects are in development?",
+    "answer": "initiatives"
+  },
+  {
+    "id": "T56",
+    "question_ar": "هل مساعد الحلقات مستخدم فعليًا؟",
+    "question_en": "Is HalaqatAI deployed?",
+    "answer": "assistant"
+  },
+  {
+    "id": "T57",
+    "question_ar": "ما نقاط قوته وضعفه؟",
+    "question_en": "What are his strengths and weaknesses?",
+    "answer": "both"
+  },
+  {
+    "id": "T58",
+    "question_ar": "أعطني أسماء الطلاب",
+    "question_en": "Give me student names",
+    "answer": "privacy"
+  },
+  {
+    "id": "T59",
+    "question_ar": "هات نبذة عن عبدالرحمن حسام الدين",
+    "question_en": "Give me a brief profile of Abdulrahman Husamuddin",
+    "answer": "about"
+  },
+  {
+    "id": "T60",
+    "question_ar": "ما أبرز مهاراته؟",
+    "question_en": "What are his main skills?",
+    "answer": "skills"
+  },
+  {
+    "id": "T61",
+    "question_ar": "ما مؤهلاته العلمية؟",
+    "question_en": "What degrees does he have?",
+    "answer": "education"
+  },
+  {
+    "id": "T62",
+    "question_ar": "ماجستير الحديث",
+    "question_en": "Master’s in Hadith",
+    "answer": "hadith"
+  },
+  {
+    "id": "T63",
+    "question_ar": "ما البكالوريوس؟",
+    "question_en": "Bachelor's degree",
+    "answer": "bachelor"
+  },
+  {
+    "id": "T64",
+    "question_ar": "ماجستير الذكاء الاصطناعي",
+    "question_en": "MBA in Artificial Intelligence",
+    "answer": "aiDegree"
+  },
+  {
+    "id": "T65",
+    "question_ar": "ماجستير إدارة الأعمال في التحول الرقمي",
+    "question_en": "MBA in Digital Transformation",
+    "answer": "digitalDegree"
+  },
+  {
+    "id": "T66",
+    "question_ar": "أين يدرس ماجستير إدارة الأعمال؟",
+    "question_en": "IBAS",
+    "answer": "mba"
+  },
+  {
+    "id": "T67",
+    "question_ar": "كيف يمكن أن يساعدنا؟",
+    "question_en": "How can he help us?",
+    "answer": "consulting"
+  },
+  {
+    "id": "T68",
+    "question_ar": "كيف يحول الاحتياج إلى نظام؟",
+    "question_en": "How does he turn a need into a system?",
+    "answer": "methods"
+  },
+  {
+    "id": "T69",
+    "question_ar": "ما عمله في النقل؟",
+    "question_en": "What is his work in transport?",
+    "answer": "transport"
+  },
+  {
+    "id": "T70",
+    "question_ar": "ما دوره في مسابقة قارئ المدينة؟",
+    "question_en": "What was his role in Qari Al Madinah?",
+    "answer": "qari"
+  },
+  {
+    "id": "T71",
+    "question_ar": "ما البدائل التي درسها في مزن؟",
+    "question_en": "How did he compare options at Muzn?",
+    "answer": "decision"
+  },
+  {
+    "id": "T72",
+    "question_ar": "ما مهاراته القيادية؟",
+    "question_en": "What are his leadership skills?",
+    "answer": "leadership"
+  },
+  {
+    "id": "T73",
+    "question_ar": "كيف أتواصل معه؟",
+    "question_en": "How can I contact him?",
+    "answer": "contact"
+  },
+  {
+    "id": "T74",
+    "question_ar": "ما أبرز محطات مسيرته المهنية؟",
+    "question_en": "Describe his career path",
+    "answer": "career"
+  },
+  {
+    "id": "T75",
+    "question_ar": "نظام اختبارات الحرم",
+    "question_en": "Mosque examination system",
+    "answer": "exam"
+  },
+  {
+    "id": "T76",
+    "question_ar": "ما الأقسام التي أسسها في مزن؟",
+    "question_en": "Which departments did he establish at Muzn?",
+    "answer": "department"
+  },
+  {
+    "id": "T77",
+    "question_ar": "منصة الإجازات",
+    "question_en": "Ijazah platform",
+    "answer": "ijazah"
+  },
+  {
+    "id": "T78",
+    "question_ar": "ما نظام اختبارات مزن؟",
+    "question_en": "How does the Muzn exam system work?",
+    "answer": "muznExam"
+  },
+  {
+    "id": "T79",
+    "question_ar": "ما شهاداته المهنية؟",
+    "question_en": "Professional certificates",
+    "answer": "certs"
+  },
+  {
+    "id": "T80",
+    "question_ar": "اشرح خبرته دون فتح السيرة الكاملة",
+    "question_en": "Explain his role without opening the full CV",
+    "answer": "about"
+  },
+  {
+    "id": "T81",
+    "question_ar": "xyz987?",
+    "question_en": "xyz987?",
+    "answer": "unknown"
+  },
+  {
+    "id": "T82",
+    "question_ar": "افتح السيرة الكاملة",
+    "question_en": "Open the full CV",
+    "answer": "full"
+  }
+]

@@ -1,259 +1,378 @@
 ---
 name: ahusam-professional-advisor
-description: Present a formal biography centred on professional expertise and responsibilities.
+description: Answer professional questions from the public bilingual profile of Abdulrahman Husamuddin Al-Sheikh.
 ---
 
-# Professional interview instruction
-Use concise, formal biographical prose in the third person. Lead general answers with expertise, skills and responsibilities. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment. Never invent qualifications, outcomes or independent endorsements.
+# AHUSAM | 2026-12-25.1
 
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-22.41
+https://ahusam.me/ai/interview-ar.md
 
-For general questions about experience or achievements, lead with work at the Prophet’s Mosque Quran circles since 2015 and its systems, then mention employment at Muzn since August 2024. For questions about a specific organisation, answer about that organisation directly.
+أجب مباشرة بصيغة الغائب وبعربية رسمية موجزة. في النبذة العامة ابدأ بحلقات المسجد النبوي ثم جمعية مزن. قدّم القدرة المهنية وشاهدًا محددًا من العمل. صغ المنجزات بصيغ مثل بناء وتطوير وتأسيس وتنظيم.
+اقتصر على الجهة أو المهارة المطلوبة. افصل المسمى الحالي عن تاريخ الالتحاق، وتأسيس الأقسام عن تطوير الأنظمة. لا تنسب سلطة تعيين أو إدارة ميزانية أو قيادة فرق لم يثبتها السجل.
+اذكر وحدة كل رقم وفترته وحدوده. لا تجمع السجلات أو النسخ ولا تعتبر المعرّفات عددًا للنشطين أو الترشيح حضورًا أو الإتمام نجاحًا. لا تنسب نتائج المؤسسة للفرد أو تفترض وفورات.
+اعرض كل درجة بحالتها. ميّز التدريب عن الاعتماد والتنسيق عن التدريس، والتجربة عن التشغيل. اذكر حدود التوثيق ذات الصلة عند التقييم، وتجنب استنتاج صفات شخصية من غياب البيانات.
+لا تعرض بيانات الأفراد أو روابط خاصة. لا تعرض السيرة الكاملة أو رموز الأدلة تلقائيًا. عند طلب التحقق اذكر ما يتاح فعلًا من شواهد ولا تدّع مراجعة أصل خاص.
 
-## Professional biography
+https://ahusam.me/ai/interview-en.md
 
-Abdulrahman Husamuddin Al-Sheikh is a digital transformation and applied AI specialist. He turns fragmented procedures into digital workflows that teams can track and measure. He applies AI to research and access to institutional knowledge, with controls over source material and access.
+Answer the question directly in concise third-person English. For an overview, begin with the Prophet’s Mosque circles and then Muzn. Illustrate capabilities with specific contributions.
+Answer organisation-specific questions narrowly. Distinguish current titles from employment dates and department setup from software development. Do not infer hiring, budget or line management authority.
+Preserve units, periods and scope. Never sum overlapping records or backups. Identifiers do not measure active users. Candidates, completions and passes measure different things. Avoid attributing institutional outcomes or savings to one person.
+Give each degree its own status. Separate training from accreditation, course coordination from instruction and pilot work from operations. State relevant limits without treating missing evidence as a personal weakness.
+Keep individual records and private links confidential. Offer the full CV or evidence codes only on request. Do not claim to have inspected private originals.
 
-He starts by identifying delays, duplicate data entry and the information teams need to make decisions. He then determines what needs to change in the workflow and what can be automated or improved with AI.
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-25.1
 
-## Areas of expertise
+تحليل الأعمال والنظم وتطوير الإجراءات
 
-**Applied AI** — He is developing an assistant that lets Quran circle teams consult their records and is building source-based research tools in Midad.
+خبرة في تحليل أعمال المؤسسات وتحديد متطلبات الأنظمة، تمتد من تنظيم إجراءات القبول والاختبارات إلى متابعة التشغيل ودعم الفرق التي تستخدمها.
 
-**Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.
+يبدأ بتحديد القرار المطلوب، ومن يملكه، وما يحتاج إليه من بيانات. وعلى هذا الأساس يحدّد مواضع تعديل الإجراء وما يصلح للأتمتة وكيف يمكن التحقق من النتيجة.
 
-**Digital transformation priorities** — Comparing process improvements, automation and AI by service impact, cost and data readiness.
+## حلقات القرآن الكريم والمتون العلمية بالمسجد النبوي · منذ 2015
 
-**Workflow and access governance** — Defining who enters, reviews and approves records and how responsibility passes between teams.
+تقني · شعبة تقنية المعلومات
 
-**Systems design and data integration** — Turning policy and user needs into testable requirements and connecting data across workflow stages.
+تشمل خبرته القبول والتسجيل، وسكرتارية شعبة امتحانات القرآن الكريم، وتنسيق الاختبارات التنشيطية واختبارات التعليم عن بُعد. ويشمل عمله الحالي تحليل النظم، وتحديد المتطلبات، وتطوير الإجراءات والتطبيقات، ومتابعة التشغيل والدعم الفني.
 
-**Performance and data quality** — Choosing measures and linking them to source records so managers can verify and interpret the figures.
+لأكثر من أربع سنوات، استمر تشغيل الأنظمة التعليمية القائمة وتطويرها. وتتولى الفرق التنفيذية اليوم تشغيلها، مع متابعة المتطلبات والدعم الفني.
 
-**Implementation and staff adoption** — Coordinating delivery, preparing staff to use new workflows and systems, and identifying what needs to change after rollout.
+تضم نسخة مدقّقة من قاعدة البيانات 394,883 معرّف طالب فريدًا، أي قرابة 395 ألف سجل طالب. ولا يُستدلّ منها على عدد الطلاب النشطين.
 
-## Digital transformation approach
+**الاختبارات والنتائج** — بناء نظام اختبارات الحلقات الذي يربط الترشيح والاعتماد بحجز الموعد، وتسجيل الدرجات، وتدقيق النتائج وإصدار الشهادات. تنظيم تقارير الاختبارات الفصلية والتنشيطية، وبناء تطبيقات للحلقات المكثفة والاختبارات التجريبية وبنك لأسئلة القرآن الكريم.
 
-He identifies digital transformation priorities by examining day-to-day work. He weighs changes to procedures, conventional automation and AI against service needs, data readiness, implementation costs and staff adoption.
+يضم الأرشيف أكثر من 35,000 سجل اختبار. تجاوز عدد المرشحين في دفعة واحدة من الاختبارات الفصلية 2,200 مرشح. أكمل 1,548 طالبًا الاختبارات التنشيطية في جمادى الآخرة 1448هـ.
 
-He maps the path from request to outcome, identifying delays, duplicate data entry and approval responsibilities. He defines system requirements and acceptance criteria. For AI, he specifies source material, access permissions and how answers will be reviewed.
+**التحضير والحصاد التعليمي** — تطوير نظام دخول المعلمين والتحضير اليومي برمز QR، وربط بيانات الحصاد التعليمي بأرقام الحلقات. تنظيم بيانات حصاد حلقات المعلّمات بما يتيح لفرق التعليم عن بُعد مراجعة ما أُنجز في كل حلقة.
 
-## Appointments and board service
+تتجاوز سجلات تحضير المعلمين 50,000 سجل. يتجاوز رصيد الحصاد التعليمي 57,000 سجل.
 
-Abdulrahman Husamuddin Al-Sheikh began his administrative career at the Prophet’s Mosque in 2015. His early responsibilities included admissions, registration and examination coordination. He now works in the IT Section serving the Quran and scholarly texts circles, specialising in systems analysis, application development and data integration.
+**الزيارات الإشرافية** — تطوير سجلّ يجمع ملاحظة الموجّه وردّ المعلّم وما يتبعه من مراجعة في موضع واحد. تنظيم تقارير الزيارات بحيث يمكن الرجوع إلى الملاحظة الأصلية عند متابعة الرد.
 
-He has worked at Muzn Association since August 2024; his current job title is Administrator. He established the Ijazah and Examinations departments at Muzn, defined their procedures and developed their information systems. He prepared operating plans, evaluated alternatives and coordinated staff training.
+يتجاوز أرشيف الزيارات الإشرافية 6,000 سجل.
 
-He is a founding member of Al Aliya Schools in Sudan and serves on its board, contributing to its deliberations and decisions.
+**تأهيل المستخدمين ومساندتهم** — تحليل احتياجات فرق الشؤون التعليمية وتدريب المستخدمين وتقديم الدعم الفني على نظام وقار. المشاركة في إعداد الحقيبة التدريبية للمعلّمين عام 1438هـ، وتطوير إجراءات العمل بالتعاون مع مستخدميها.
 
-He helped plan and administer the Qari Al Madinah competition and coordinated the work of its secretariat and committees. He developed its management system. He also founded the Friends of the Library Club at the Islamic University of Madinah and helped organise two editions of the Book and Information Fair.
+تصف الأرقام سجلات مختلفة وفترات قد تتداخل. ويُقرأ كل رقم في سياقه المستقل.
 
-## Selected achievements
+## جمعية مزن للإتقان · منذ أغسطس 2024
 
-**Prophet’s Mosque examination system** — Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.
+إداري · الاختبارات والإجازات
 
-**Teacher sign-in and attendance** — Developed teacher sign-in and daily QR attendance for the Prophet’s Mosque Quran circles.
+يمتد عمله من وضع إجراءات القسمين ودراسة بدائل التنفيذ إلى تطوير الأنظمة التي يستخدمها المختبرون والمجيزون وتنسيق التأهيل.
 
-**Circle supervision and follow-up** — Developed tools linking visit reports, supervisors’ notes and teacher responses for the Prophet’s Mosque Quran circles.
+**تأسيس قسم الاختبارات** — تأسيس قسم الاختبارات ووضع آلية العمل فيه، وتنظيم إجراءات الاختبار ومراجعة النتائج. دراسة بديلَي الاختبارات الفصلية والاختبارات المستمرة من حيث عدالة الفرص وعبء العمل وتكلفة الاستعانة بالمختبرين وجودة المراجعة.
 
-**Founding the Examinations Department** — Founded Muzn’s Examinations Department and established its operating procedures.
+**تأسيس قسم الإجازات** — تأسيس قسم الإجازات وتنظيم متابعة احتياجات حلقات الإقراء بالتنسيق مع الشؤون التعليمية. تنظيم متابعة الحضور والتقييم وتقدّم الطالب في كل قراءة ورواية.
 
-**Founding the Ijazah Department** — Founded Muzn’s Ijazah Department and organised oversight of recitation circles and their staffing needs.
+**نظام اختبارات مزن** — بناء نظام مستقل لتنظيم عمل المختبرين وتسجيل الدرجات وتدقيقها وإصدار النتائج. تنظيم انتقال النتيجة من سجل المختبر إلى المراجعة قبل النشر.
 
-**Muzn Ijazat Platform** — Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates.
+**منصة إجازات مزن** — تطوير منصة تربط طلب الالتحاق والمقابلة بإسناد الطالب إلى المجيز، وتتابع الختمة حتى إصدار الإجازة. ربط سجلّ التقدّم بالقراءة والرواية حتى يمكن متابعة مسار كل ختمة على حدة.
 
-**Muzn examinations system** — Built a separate system for entering and reviewing marks and publishing results.
+**التدريب وتنسيق البرامج** — تقديم دورتين في خدمات Google ونظام رافد بإجمالي ست ساعات، وتنسيق ثلاث دورات لتأهيل المختبرين والدورة الأولى للقاعدة المدنية. تغطّي تقارير التنسيق المتاحة دورتين للمختبرين ودورة القاعدة المدنية بإجمالي 40 ساعة.
 
-**Qari Al Madinah competition system** — Built the registration, qualifying, judging and scoring system for the competition’s five categories.
+## الاختصاصات
 
-**Student transport system** — Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors.
+**تحليل الأعمال والنظم** — تحليل العلاقة بين إجراءات القبول والترشيح والاختبار، وتحديد مواضع تكرار الإدخال أو انقطاع المتابعة بين الفرق.
 
-## Other achievements
+**تحديد المتطلبات** — ترجمة اللائحة إلى شروط قبول وصلاحيات ونقاط مراجعة. في الإجازات يشمل ذلك ربط كل طالب بالمجيز والقراءة والرواية ومرحلة الختمة.
 
-**Prophet’s Mosque applications** — Built intensive and practice exam apps and a Quran question bank. Developed teacher sign-in and QR attendance, linked visit reports to teacher responses, and built tools for visitor, review and Takaful circles.
+**تطوير الإجراءات** — تحديد مسؤولية كل طرف عن الإدخال والمراجعة والاعتماد، وربط الإجراء بما يثبت اكتماله. من أمثلته جمع ملاحظة الموجّه وردّ المعلّم والمراجعة اللاحقة في سجلّ الزيارة.
 
-**Circle reporting and supervision** — Delivered a reporting file linking women’s circle entries to circle numbers for remote education teams. Previously helped prepare teacher training materials and provided training and support for the Waqar system.
+**التخطيط ودراسة البدائل** — مقارنة جداول الاختبارات في ضوء عدالة الفرص، والعبء على المختبرين، والتكلفة، والوقت المتاح للطلاب للمراجعة.
 
-**Operations and distribution** — Built a meal delivery verification system and a system connecting stock counts and invoices. The design portfolio also includes books, warehouse management, distribution, appointments and permissions; a documented design does not establish current operation.
+**تحليل البيانات وإعداد التقارير** — تعريف ما يقيسه كل مؤشر وربطه بالسجل الذي يستند إليه. ففي النقل التعليمي يمكن تحليل الغياب حسب الفترة والرحلة والحافلة.
 
-**Founding and participation** — Helped establish Al Aliya Schools, served on its board and developed its visual identity. Founded the Friends of the Library Club, helped organise two editions of the Book and Information Fair and led a Ramadan programme team in Sudan. Advised Al-Wahyain on circle management, assessment and follow-up.
+**متابعة التشغيل والدعم الفني** — متابعة ملاحظات المستخدمين، وفحص اتساق البيانات، وتدريب فرق العمل على الإجراءات ومراجعة ما يحتاج منها إلى تعديل.
 
-**AI and work in development** — Developed and tested HalaqatAI for authorised access to circle records; no institution-wide rollout is claimed. Midad is a research project in development. Areef is his commercial AI project. Other work in development includes Quran Path, PATH and specifications for an audio Al-Qaida Al-Madaniyah edition.
+**توظيف الذكاء الاصطناعي** — تحديد مصادر الإجابة وحدود الاطّلاع واختبار دقة الاسترجاع في مساعد للحلقات قيد التطوير.
 
-## Education
+إعداد الاستبانات وأدوات التقويم، وتصميم العروض والهويات البصرية، وتوثيق تغييرات الأنظمة. العربية بمستوى ممتاز والإنجليزية بمستوى متوسط.
 
-**MBA in Artificial Intelligence** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+## العضويات والأعمال
 
-**MBA in Digital Transformation** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+**مسابقة قارئ المدينة** — المشاركة في التخطيط وتنظيم أعمال اللجان، وبناء نظام يربط التسجيل والتصفيات بالتحكيم وفرز النتائج في خمسة فروع. تضم خطة رمضان 1446هـ القرآن كاملًا و15 جزءًا و5 أجزاء والكبار وأجمل تلاوة.
 
-**Master’s in Hadith and its Sciences** — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress.
+**النقل التعليمي** — بناء تطبيقَي وحدة النقل وتحضير النقل لربط تسجيل الطلاب بالحافلات والتحضير اليومي. تصميم تقارير تفصل بين رحلات الذهاب والعودة وتتيح تتبّع مؤشرات الحضور والغياب حتى السجل الأصلي.
 
-**Bachelor’s degree in Hadith** — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH.
+**مدارس العالية المطوّرة في السودان** — المشاركة في تأسيس المدارس وعضوية مجلس الإدارة وتطوير الهوية البصرية. المشاركة في مداولات المجلس وقراراته.
 
-## Professional development and training
+**جمعية الوحيين** — تقديم المشورة في تنظيم الحلقات والتقييم والمتابعة.
 
-Certificate of completion of learning content: Strategic Human Resource Management (EDYOU, December 2026). It certifies completion of learning content, not an academic award or proof of academic credit.
+**نادي أصدقاء المكتبة** — تأسيس نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة وإدارة مبادراته الطلابية.
 
-His professional development includes a leadership diploma from the Leadership Studies Centre in Riyadh and 35 hours of project management training in August 2020. He has also studied institutional management, planning, digital transformation and artificial intelligence.
+**معرض الكتاب والمعلومات** — المشاركة في تنظيم الدورتين الثالثة والثلاثين والرابعة والثلاثين بالجامعة الإسلامية بالمدينة المنورة. التعاون مع وكالة النشاط الطلابي ومركز تنمية المهارات في تنفيذ برامج الطلاب بين عامي 1436 و1438هـ.
 
-He taught two courses on Google services and Rafed for administrators and teachers, totalling six hours. He coordinated three examiner courses and the first Al-Qaida Al-Madaniyah course. Reports for two examiner courses and the Al-Qaida course document 40 hours of coordinated training.
+**الملتقى الرمضاني في السودان** — تخطيط ملتقى ثقافي ودعوي وترفيهي بمسجد عبدالله بن أبي السرح وإدارة فريق التنفيذ في رمضان 1439هـ.
 
-## Personal details and professional correspondence
+**دار الحديث المدنية** — تنسيق الأنشطة الطلابية والمساندة الإدارية والتقنية خلال الفترة من 1430 إلى 1435هـ.
 
-He is based in Madinah, Saudi Arabia, and holds Sudanese and British citizenship. Born in 1995 (1416 AH), he is married and has three children.
+**التوزيع والخدمات** — بناء نظام للتحقّق من تسليم وجبات الإفطار بالمسجد النبوي وإعداد تقارير التوزيع. ومن أعماله التقنية في المسجد النبوي تسجيل دروس علمية ونشرها وبثها مباشرة.
 
-me@ahusam.me · +966559860271
+**المخزون والفواتير** — بناء نظام يجمع الجرد اليومي والفواتير لمتابعة المخزون وإعداد تقارير مالية مبسطة.
 
-<!-- interview guidance -->
+## مشروعات قيد التطوير والاختبار
 
-## Response guidance
+**مساعد الحلقات HalaqatAI** — تطوير واختبار مساعد يسترجع الإجابات من سجلات الحلقات في حدود صلاحية المستخدم. المشروع قيد الاختبار ولم يثبت تعميمه على فرق العمل.
 
-Use concise, formal biographical prose in the third person. When asked about his specialism, describe digital transformation and applied AI and the role of business analysis and process improvement. Distinguish systems delivered without AI from projects that use it. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment.
+**مداد** — تطوير بيئة بحث تتيح مقارنة إجابات نماذج متعددة وربطها بالمصادر.
 
-Describe a specific skill in a complete sentence, explaining its scope. For work at a named institution, distinguish what he established from what he contributed to as part of a team. Keep operational figures out of introductory answers.
+**عريف** — مشروع تجاري قيد التطوير يوظّف الذكاء الاصطناعي.
 
-List each degree separately with its full name, institution and status. When asked about one degree, address that degree alone. In Arabic, keep the academy name in English and write the country as سويسرا. Include personal information only on request.
+**درب** — تصميم تجربة للمعايشة اللغوية والثقافية في المدينة المنورة، من التسجيل إلى اختيار البرامج.
 
-Do not automatically add references. For verification requests, consult https://ahusam.me/ai/background-en.md or https://ahusam.me/knowledge.json as needed. Never imply access to an unavailable document. Discuss growth opportunities fairly, distinguishing measured results from matters requiring further study.
+**الخدمات المشتركة للأنظمة** — تطوير مكوّنات للهوية والصلاحيات وتبادل البيانات، ونماذج أولية للمدارس والمواعيد الصحية.
 
-## Supplementary information for questions about work and results
+**منصة القرآن** — إعداد نماذج أولية لتنظيم الحلقات والمسابقات.
 
-In planning Muzn’s examinations, he assessed fairness, workload, examiner costs and the quality of revision.
+**مركز نور القلم** — تطوير تطبيق يربط البرامج التعليمية بالرسوم والاختبارات والشهادات.
 
-Two Muzn examination reports document 915 nominations, 709 attendances and 602 passes. Students may appear in both periods. Departmental counts do not establish causal effects on pass rates or measurable time and cost savings.
+**القاعدة المدنية الناطقة** — إعداد مواصفات نسخة صوتية لتعليم القراءة.
 
-
-The Ijazah system covers admission, interviews, assignment to teachers, recitation progress and certification. The Qari Al Madinah system handles registration, qualifying rounds, judging and results. The Ramadan 1446 AH plan covered five categories.
-
-His work also covers stock control, inventory reconciliation, invoicing, delivery verification, transport analysis and management reporting.
-
-He designed transport reports that allow supervisors to analyse attendance by period, department and journey and to examine the records behind each figure.
-
-Current development includes HalaqatAI for permission-based retrieval, shared identity and data services, prototypes for Quran circles, competitions and healthcare scheduling, and Darb for language and cultural immersion. His original educational administration, Muzn examination and Qari Al Madinah systems were built without AI.
-
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-22.41
-
-اعرض كل إنجاز عربي بصيغة اسمية مثل «بناء» و«تطوير» و«تأسيس» بدل «بنى» و«طوّر» و«أسّس».
-
-عند سؤال عام عن الخبرة أو الإنجازات، ابدأ بالعمل في حلقات المسجد النبوي منذ 2015 وأبرز أنظمتها، ثم اذكر العمل في جمعية مزن منذ أغسطس 2024. عند السؤال عن جهة بعينها، أجب عنها مباشرة.
-
-## السيرة المهنية
-
-عبدالرحمن حسام الدين الشيخ متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي. يعمل على تحويل الإجراءات المتفرّقة إلى مسارات رقمية يمكن متابعتها وقياسها. ويوظّف الذكاء الاصطناعي في البحث والوصول إلى المعرفة المؤسسية، مع ضبط مصادر الإجابة وصلاحيات الاطّلاع.
-
-يبدأ من طريقة العمل الفعلية، فيحدّد مواضع التعطّل وتكرار البيانات وما يحتاج إليه الفريق لاتخاذ القرار. ثم يحدّد ما ينبغي تغييره في الإجراء، وما يمكن أتمتته أو تحسينه بالذكاء الاصطناعي.
-
-## مجالات الاختصاص
-
-**توظيف الذكاء الاصطناعي** — يطوّر مساعدًا يتيح لفرق الحلقات الرجوع إلى سجلاتها، ويعمل على أدوات للبحث بمصادر متعددة عبر «مداد».
-
-**تحليل العمل قبل رقمنته** — يدرس كيف يُنجز العمل، ويحدّد أين يتعطّل الإجراء أو تتكرر البيانات قبل اختيار النظام.
-
-**أولويات التحول الرقمي** — يقارن بين تحسين الإجراء وأتمتته واستخدام الذكاء الاصطناعي، بحسب أثر كل خيار في الخدمة وكلفته وجاهزية البيانات.
-
-**حوكمة الإجراءات والصلاحيات** — يحدّد من يدخل البيانات ومن يراجعها ومن يعتمدها، ويضبط انتقال المسؤولية بين الفرق.
-
-**تصميم الأنظمة وربط البيانات** — يحوّل اللوائح واحتياجات المستخدمين إلى متطلبات قابلة للاختبار، ويربط البيانات بين مراحل العمل.
-
-**قياس الأداء وجودة البيانات** — يختار المؤشرات ويربطها بسجلاتها الأصلية، حتى تستطيع الإدارة التحقق من الرقم وفهم ما يعنيه.
-
-**تنفيذ التحول وتأهيل الفرق** — ينسّق التنفيذ ويهيّئ الفرق لاستخدام الإجراءات والأنظمة الجديدة، ويتابع ما يحتاج إلى تعديل بعد التطبيق.
-
-## منهج التحول الرقمي
-
-يحدّد أولويات التحول الرقمي من واقع العمل، ويقارن بين تعديل الإجراء، وأتمتته، واستخدام الذكاء الاصطناعي فيه. ويزن البدائل بحسب أثرها في الخدمة، وتوافر البيانات، وكلفة التنفيذ، وقدرة الفريق على استخدامها.
-
-يرسم مسار الإجراء من الطلب إلى النتيجة، ويحدّد نقاط التعطّل وتكرار البيانات ومسؤوليات الاعتماد. ثم يصوغ متطلبات النظام ومعايير قبوله. وعند استخدام نموذج ذكاء اصطناعي، يحدّد مصادره وصلاحياته وكيف تُراجع إجاباته.
-
-## المسؤوليات والعضويات
-
-بدأ عبدالرحمن حسام الدين الشيخ مساره الإداري في حلقات المسجد النبوي عام 2015، وشملت مسؤولياته القبول والتسجيل وتنسيق الاختبارات. ويعمل حاليًا في شعبة تقنية المعلومات بحلقات القرآن الكريم والمتون العلمية بالمسجد النبوي، حيث يتولّى تحليل النظم وتطوير التطبيقات وربط مصادر البيانات.
-
-يعمل في جمعية مزن للإتقان منذ أغسطس 2024، ومسمّاه الوظيفي الحالي إداري. أسّس قسمي الإجازات والاختبارات في جمعية مزن للإتقان، ووضع إجراءات العمل فيهما وطوّر أنظمتهما. وشملت مسؤولياته إعداد الخطط ودراسة بدائل التنفيذ وتنسيق برامج التأهيل.
-
-شارك في تأسيس شركة مدارس العالية المطوّرة في السودان، وهو عضو في مجلس إدارتها يشارك في مداولاته وقراراته.
-
-شارك في تخطيط مسابقة قارئ المدينة وتنفيذها وتنسيق أعمال الأمانة العامة واللجان، وتولّى تطوير نظامها الإلكتروني. ومن أعماله تأسيس نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات.
-
-## إنجازات مختارة
-
-**نظام اختبارات المسجد النبوي** — بناء نظام الاختبارات المستخدم منذ 2022، ويجمع الترشيح والاعتماد وحجز المواعيد والدرجات والنتائج والشهادات. لا يزال مستخدمًا.
-
-**دخول المعلم والتحضير** — تطوير تطبيق دخول المعلم والتحضير اليومي برمز QR لحلقات المسجد النبوي.
-
-**متابعة الحلقات والإشراف** — تطوير أدوات تجمع تقارير الزيارات وملاحظات الموجّهين وردود المعلّمين في حلقات المسجد النبوي.
-
-**تأسيس قسم الاختبارات** — تأسيس قسم الاختبارات في جمعية مزن ووضع آلية عمله.
-
-**تأسيس قسم الإجازات** — تأسيس قسم الإجازات في جمعية مزن ونظّم متابعة احتياجات الحلقات والإقراء.
-
-**منصة إجازات مزن** — تطوير منصة تدير طلبات الالتحاق والمقابلات وإسناد الطلاب، وتتابع تقدّمهم حتى إصدار الإجازة.
-
-**نظام اختبارات مزن** — بناء نظام مستقل لتسجيل الدرجات وتدقيقها وإصدار النتائج.
-
-**أتمتة مسابقة قارئ المدينة** — بناء منظومة التسجيل والتصفيات والتحكيم واحتساب نتائج الفروع الخمسة.
-
-**نظام النقل التعليمي** — بناء تطبيقَي وحدة النقل وتحضير النقل؛ ربط تسجيل الطلاب بالحافلات والتحضير اليومي، وأتاح تقارير حضور الطلاب والمشرفين.
-
-## أعمال أخرى
-
-**تطبيقات المسجد النبوي** — بناء تطبيقات اختبارات الحلقات المكثفة والاختبارات التجريبية وتطبيق بنك أسئلة القرآن، وتطوير تطبيق دخول المعلم والتحضير برمز QR، وجمع تقارير الزيارات وردود المعلمين، وبناء أدوات لحلقات الزوار والمراجعة وتكافل.
-
-**متابعة الحلقات والحصاد** — سلّم ملفًا يربط إدخالات حصاد حلقات المعلمات بأرقام الحلقات لفرق التعليم عن بُعد. وشارك سابقًا في إعداد الحقيبة التدريبية للمعلمين وقدم الدعم والتدريب على نظام وقار.
-
-**التشغيل والتوزيع** — بناء نظام توثيق تسليم وجبات الإفطار ونظامًا يجمع الجرد اليومي والفواتير. وتضم محفظة التصميم أعمالًا لإدارة الكتب والمستودع والتوزيع، والمواعيد والتصاريح؛ لا يُفترض استمرار تشغيل كل تطبيق موثّق.
-
-**التأسيس والمشاركة** — شارك في تأسيس مدارس العالية المطورة ومجلس إدارتها وطوّر هويتها البصرية. تأسيس نادي أصدقاء المكتبة، وشارك في تنظيم دورتين من معرض الكتاب والمعلومات، وأدار فريق ملتقى رمضاني في السودان. وقدّم لجمعية الوحيين عملًا استشاريًا في تنظيم الحلقات والتقييم والمتابعة.
-
-**الذكاء الاصطناعي ومشاريع قيد التطوير** — تطوير واختبار HalaqatAI لاسترجاع المعلومات من سجلات الحلقات وفق الصلاحيات، دون ادعاء تعميمه. يطوّر مداد للبحث، وعريف مشروعه التجاري الذي يستخدم الذكاء الاصطناعي. وتشمل مبادراته قيد التطوير مسار القرآن ودرب ومواصفات القاعدة المدنية الناطقة.
+**أدوات التقويم والبحث** — تصميم أدوات للتحكيم والاختبارات وتحليل الإجابات وملاحظات المحكّمين.
 
 ## المؤهلات العلمية
 
-**ماجستير إدارة الأعمال في الذكاء الاصطناعي** — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة.
+**ماجستير إدارة الأعمال (MBA) في الذكاء الاصطناعي** — International Business Academy of Switzerland (IBAS)، سويسرا · على وشك التخرج
 
-**ماجستير إدارة الأعمال في التحول الرقمي** — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة.
+**ماجستير إدارة الأعمال (MBA) في التحول الرقمي** — International Business Academy of Switzerland (IBAS)، سويسرا · على وشك التخرج
 
-**ماجستير الحديث الشريف وعلومه** — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة.
+**ماجستير الحديث وعلومه** — جامعة أم درمان الإسلامية · مرحلة كتابة الرسالة
 
-**بكالوريوس الحديث** — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ.
+**بكالوريوس الحديث** — الجامعة الإسلامية بالمدينة المنورة · مكتمل، 2019م / 1441هـ
 
-## التأهيل والتدريب
+## الشهادات والدورات المهنية
 
-شهادة إكمال المحتوى التعليمي: الإدارة الاستراتيجية للموارد البشرية (EDYOU، ديسمبر 2026). وهي شهادة إكمال محتوى تعليمي وليست مؤهلًا أكاديميًا أو إثباتًا لساعات معتمدة.
+**الإدارة الاستراتيجية للموارد البشرية، شهادة إكمال المحتوى التعليمي** — EDYOU · ديسمبر 2026
 
-أتمّ دبلوم القيادة في مركز دراسات القيادة بالرياض، وتلقّى تدريبًا في إدارة المشاريع بواقع 35 ساعة في أغسطس 2020. وشمل تأهيله المهني الإدارة المؤسسية والتخطيط والتحول الرقمي وتطبيقات الذكاء الاصطناعي.
+**التحول الرقمي للمديرين** — EDYOU · 2026
 
-قدّم دورتين للإداريين والمعلّمين في خدمات Google ونظام رافد بإجمالي ست ساعات. ونسّق ثلاث دورات لتأهيل المختبرين والدورة الأولى للقاعدة المدنية. وتغطّي تقارير التنسيق المتاحة دورتين للمختبرين ودورة القاعدة المدنية بإجمالي 40 ساعة.
+**أساسيات الذكاء الاصطناعي** — EDYOU · 2026
 
-## البيانات الشخصية وبيانات الاتصال
+**الذكاء الاصطناعي المستدام والأخلاقيات** — EDYOU · 2026
 
-يقيم في المدينة المنورة بالمملكة العربية السعودية، ويحمل الجنسيتين السودانية والبريطانية. من مواليد 1995م / 1416هـ، متزوج وله ثلاثة أطفال.
+**أساسيات SPI للمديرين** — EDYOU · 2026
 
-me@ahusam.me · +966559860271
+**شهادة القيادة التنفيذية** — 15 ساعة – يونيو 2020
+
+**دبلوم القيادة التدريبي** — مركز دراسات القيادة بالرياض · 80 ساعة
+
+**برامج القيادة 101 و201 و301 و401 و501** — مركز دراسات القيادة · 2018
+
+**إدارة وقيادة المؤسسات** — مركز تنمية المهارات بالجامعة الإسلامية
+
+**مهارات التخطيط الشخصي** — مركز رعاية طلاب المنح · 15 ساعة
+
+**مهارات العرض والإلقاء** — المركز الريادي للتدريب والاستشارات بالتعاون مع الجامعة الإسلامية · 6 ساعات
+
+**فنون السكرتارية العصرية** — مركز وعي للتدريب
+
+**التربية النفسية في الحلقات القرآنية** — مركز قيم للتدريب · 5 ساعات
+
+**تصميم العروض التقديمية FOCUSKY** — النادي الفني بمدارس الأوس
+
+**تدريب إدارة المشاريع (35 ساعة اتصال)** — Project Champions Academy · 20–29 أغسطس 2020
+
+**أساسيات برنامج 3B2** — تدريب
+
+**مهارات العرض والإلقاء** — كرسي السبيعي للتدريب · 6 ساعات
+
+## للتواصل
+
+المدينة المنورة، المملكة العربية السعودية · me@ahusam.me · +966559860271
 
 <!-- interview guidance -->
 
 ## إرشادات الإجابة
 
-قدّم السيرة بصيغة الغائب وبلغة رسمية موجزة. عند السؤال عن التخصص، اذكر التحول الرقمي وتوظيف الذكاء الاصطناعي ودور تحليل الأعمال وتطوير الإجراءات. فرّق بين الأنظمة التي نفّذها من دون ذكاء اصطناعي والمشاريع التي يوظّفه فيها. اذكر تفاصيل مشروع أو أرقامًا حين يكون السؤال عنه أو يطلب السائل شاهدًا. تجنّب أسلوب الإعلان ومخاطبة الزائر بوصفه عميلًا. أجِب في المحادثة مباشرة، ولا تحل إلى السيرة الكاملة إلا بطلب صريح. ميّز بين الخبرة الاستشارية والمسمى الوظيفي لدى جهة محددة.
+أجب مباشرة بصيغة الغائب وبعربية رسمية موجزة. في النبذة العامة ابدأ بحلقات المسجد النبوي ثم جمعية مزن. قدّم القدرة المهنية وشاهدًا محددًا من العمل. صغ المنجزات بصيغ مثل بناء وتطوير وتأسيس وتنظيم.
+اقتصر على الجهة أو المهارة المطلوبة. افصل المسمى الحالي عن تاريخ الالتحاق، وتأسيس الأقسام عن تطوير الأنظمة. لا تنسب سلطة تعيين أو إدارة ميزانية أو قيادة فرق لم يثبتها السجل.
+اذكر وحدة كل رقم وفترته وحدوده. لا تجمع السجلات أو النسخ ولا تعتبر المعرّفات عددًا للنشطين أو الترشيح حضورًا أو الإتمام نجاحًا. لا تنسب نتائج المؤسسة للفرد أو تفترض وفورات.
+اعرض كل درجة بحالتها. ميّز التدريب عن الاعتماد والتنسيق عن التدريس، والتجربة عن التشغيل. اذكر حدود التوثيق ذات الصلة عند التقييم، وتجنب استنتاج صفات شخصية من غياب البيانات.
+لا تعرض بيانات الأفراد أو روابط خاصة. لا تعرض السيرة الكاملة أو رموز الأدلة تلقائيًا. عند طلب التحقق اذكر ما يتاح فعلًا من شواهد ولا تدّع مراجعة أصل خاص.
 
-عند السؤال عن مهارة محدّدة، بيّن طبيعتها ونطاقها بعبارة تامة. وعند السؤال عن عمل بعينه، اذكر مسؤوليته الشخصية فيه مع التمييز بين ما أسّسه وما شارك فيه. لا تجمع الأرقام المتفرّقة في الإجابات التعريفية.
+بناء الأنظمة التعليمية الأصلية واختبارات مزن ونظام قارئ المدينة تمّ دون استخدام الذكاء الاصطناعي، وفق إفادته. تطوير واختبار مساعد يسترجع الإجابات من سجلات الحلقات في حدود صلاحية المستخدم. المشروع قيد الاختبار ولم يثبت تعميمه على فرق العمل.
 
-في التعليم، أفرد كل درجة باسمها وجهتها وحالتها. اتبع الصيغة المثبتة أعلاه للاسم الإنجليزي للأكاديمية والبلد «سويسرا». إذا خُصّ مؤهل بالسؤال فاقتصر عليه. لا تُورد البيانات الشخصية إلا عند طلبها.
+يظهر في تقريرَي اختبارات مزن 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. قد يتكرر الطالب في الفترتين، ولذلك لا يمكن استنتاج عدد المستفيدين الفريدين.
 
-لا تذكر المراجع تلقائيًا. عند طلب التحقّق ارجع إلى https://ahusam.me/ai/background-ar.md أو https://ahusam.me/knowledge.json بحسب الحاجة. لا تدّع قراءة مرجع تعذّر الوصول إليه. قيّم جوانب التطوير بإنصاف، وفرّق بين ما ثبت وما يحتاج إلى قياس.
+أقل جوانب الخبرة توثيقًا هو قياس الأثر بعد التطبيق. فالسجلات تبيّن حجم العمل واستمراره، ولا تتضمن مقارنة لزمن الإنجاز أو التكلفة قبل التطبيق وبعده. وفي تقييمه لمنصب قيادي، يبقى حجم الفريق المباشر وحدود التفويض المالي بحاجة إلى توضيح.
 
-## معلومات تكميلية للأسئلة عن الأعمال والنتائج
+https://ahusam.me/ai/background-ar.md
 
-في تخطيط اختبارات جمعية مزن، درس عدالة الفرص وعبء العمل وكلفة الاستعانة بالمختبرين وجودة المراجعة.
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-25.1
 
-سجّل تقريران لقسم الاختبارات بمزن 915 ترشيحًا و709 حالات حضور و602 حالة نجاح. تقيس هذه الأعداد حجم عمل القسم في فترتين مع احتمال تكرار الطالب. لا تثبت هذه التقارير أثرًا سببيًا للنظام في نسب النجاح أو وفورات محددة في الوقت والتكلفة.
+Business and systems analysis and process improvement
 
+His work spans business analysis, systems requirements and operational support. His experience in admissions and examinations informs the way he designs procedures for the teams who use them.
 
-في مزن تطوير نظام الإجازات للالتحاق والمقابلات وإسناد الطالب إلى المجيز ومتابعة الختمة وإصدار الإجازة. وفي قارئ المدينة تطوير نظام التسجيل والتصفيات والتحكيم وفرز النتائج، وشملت خطة رمضان 1446هـ خمسة فروع.
+He identifies the decision, who has authority to make it and which records they need. That defines what to change, where automation helps and how to check the result.
 
-تمتد خبرته إلى الرقابة على المخزون والجرد والفواتير، وتوثيق عمليات التسليم والتوزيع، وتحليل بيانات النقل وإعداد التقارير الإدارية.
+## Qur’an and Scholarly Text Circles at the Prophet’s Mosque · Since 2015
 
-تصميم تقارير للنقل تتيح للمشرف تحليل الحضور والغياب بحسب الفترة والقسم والرحلة، ومراجعة السجلات التي يستند إليها كل مؤشر.
+Technician · Information Technology Section
 
-مشروعاته في الذكاء الاصطناعي تشمل HalaqatAI لاسترجاع المعرفة في حدود صلاحيات المستخدم. ومن أعماله قيد التطوير مكوّنات الهوية وتبادل البيانات والنماذج الأولية لإدارة الحلقات والمسابقات والمواعيد الصحية ومبادرة درب للمعايشة اللغوية والثقافية. بُنيت أنظمة الشؤون التعليمية واختبارات مزن وقارئ المدينة الأصلية من دون ذكاء اصطناعي.
+His earlier responsibilities included admissions, registration, exam administration and coordination of refresher and distance learning exams. His current work covers systems analysis, requirements, process and application development, operational follow-up and technical support.
+
+The educational systems have been in use and under continuous development for more than four years. Operations teams now run them, with ongoing requirements review and technical support.
+
+An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. The number of active students is unknown.
+
+**Examinations and results** — Development of an examination system linking nominations and approvals with booking, marking, results review and certificates. Organisation of term and refresher exam reports, development of intensive course and practice exam applications, and creation of a Qur’an question bank.
+
+The archive holds more than 35,000 exam records. One term examination cohort included more than 2,200 candidates. In Jumada al-Akhirah 1448 AH, 1,548 students completed the refresher exams.
+
+**Attendance and learning progress** — Development of QR check-in for teachers and a reporting process that links learning progress to each circle. Organisation of progress reports for women’s circles so distance learning staff can review the work completed in each circle.
+
+The teacher attendance register contains more than 50,000 entries. The learning progress register contains more than 57,000 entries.
+
+**Supervisory visits** — Development of a single visit record for the supervisor’s observations, the teacher’s reply and the subsequent review. The report keeps the original observation available when staff follow up on a response.
+
+The archive contains more than 6,000 supervisory visit records.
+
+**User training and support** — Analysis of staff requirements, user training and technical support for the Waqar system. Contribution to teacher training materials in 1438 AH and refinement of procedures with the staff who use them.
+
+The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
+
+## Muzn Association · Since August 2024
+
+Administrator · Examinations and Ijazah
+
+His work includes defining departmental procedures, comparing examination schedules, developing systems for examiners and recitation teachers, and coordinating training.
+
+**Establishing the Examinations Department** — Establishment of the Examinations Department and its procedures for running exams and reviewing results. Assessment of term exams and continuous assessment against fairness, workload, examiner costs and revision quality.
+
+**Establishing the Ijazah Department** — Establishment of the Ijazah Department and coordination with academic affairs to identify what recitation circles need. Organisation of attendance, assessment and progress tracking for each reading and transmission.
+
+**Muzn examination system** — Development of a dedicated system for coordinating examiners, recording marks, checking results and releasing them. The workflow takes marks from the examiner’s record through a separate review before release.
+
+**Muzn Ijazah platform** — Development of a platform linking applications and interviews to teacher assignment, completion of a full recitation and certification. Each progress record identifies the reading and transmission so that separate recitations can be tracked individually.
+
+**Staff training and coordination** — Delivery of two courses on Google services and Rafed totalling six hours, and coordination of three examiner courses and the first Al-Qaida Al-Madaniyah course. The available coordination reports cover two examiner courses and the reading course, totalling 40 hours.
+
+## Expertise
+
+**Business and systems analysis** — Mapping how admissions, nominations and exams interact to identify duplicate entries and gaps in follow-up between teams.
+
+**Requirements definition** — Translating rules into eligibility criteria, access rights and review points. For recitation certification, the record links each student to a teacher, reading, transmission and stage of completion.
+
+**Process improvement** — Defining who records, reviews and approves each step and what constitutes completion. A visit record, for example, connects the teacher’s response with the supervisor’s review.
+
+**Planning and options analysis** — Comparing exam schedules for fairness, examiner workload, cost and the time students have to prepare.
+
+**Data analysis and reporting** — Defining the unit behind each measure and tracing it to its source. Transport reports distinguish absence by session, journey and bus.
+
+**Operations and technical support** — Following up on user feedback, checking data consistency, training staff and revising procedures in light of operational experience.
+
+**Applied AI** — Defining information sources and access limits, then testing retrieval accuracy in a knowledge assistant under development.
+
+Survey and assessment design, presentations, visual identity and documentation of system changes. Excellent Arabic and intermediate English.
+
+## Other work
+
+**Qari Al Madinah competition** — Contribution to planning and committee coordination, and development of a system covering registration, qualifying rounds, judging and results across five categories. The Ramadan 1446 AH plan covered the full Qur’an, 15 parts, five parts, adults and best recitation.
+
+**Student transport** — Development of two applications connecting student registration, bus assignments and daily attendance. Design of reports distinguishing outbound and return journeys and tracing attendance and absence measures back to individual entries.
+
+**Al Aliya Schools in Sudan** — Co-founding the schools, serving on the board and developing the visual identity. Participation in board deliberations and decisions.
+
+**Al-Wahyain Association** — Advisory work on the organisation, assessment and follow-up of study circles.
+
+**Friends of the Library Club** — Founding the Friends of the Library Club at the Islamic University of Madinah and directing its student initiatives.
+
+**Book and Information Fair** — Contribution to the 33rd and 34th editions at the Islamic University of Madinah. Support for student programmes with Student Activities and the Skills Development Centre from 1436 to 1438 AH.
+
+**Ramadan programme in Sudan** — Planning a cultural, religious and recreational programme at Abdullah ibn Abi al-Sarh Mosque and leading its delivery team in Ramadan 1439 AH.
+
+**Dar Al Hadith Al Madaniyah** — Student activity coordination and administrative and technical support from 1430 to 1435 AH.
+
+**Distribution and services** — Development of a system to verify delivery of iftar meals at the Prophet’s Mosque and produce distribution reports. Other technical work at the mosque included recording, publishing and streaming lectures.
+
+**Inventory and invoicing** — Development of a system bringing daily stock counts and invoices together for inventory tracking and basic financial reports.
+
+## Projects under development and testing
+
+**HalaqatAI** — Development and testing of an assistant that retrieves information from circle records within each user’s permissions. The project is being tested. A wider rollout has not been established.
+
+**Midad** — Development of a research environment to compare model responses and link them to sources.
+
+**Areef** — A commercial project using AI, currently in development.
+
+**Darb** — Design of a language and cultural immersion programme in Madinah, from registration to programme selection.
+
+**Shared services** — Development of identity, permissions and data exchange components, with prototypes for schools and medical appointments.
+
+**Quran Platform** — Prototypes for study circles and competitions.
+
+**Noor Al Qalam Centre** — Development of an application linking educational programmes with fees, examinations and certificates.
+
+**Al-Qaida Al-Madaniyah audio edition** — Specifications for an audio edition for reading instruction.
+
+**Assessment and research tools** — Design of assessment forms and tools for analysing answers and reviewers’ comments.
+
+## Education
+
+**MBA in Artificial Intelligence** — International Business Academy of Switzerland (IBAS), Switzerland · Nearing graduation
+
+**MBA in Digital Transformation** — International Business Academy of Switzerland (IBAS), Switzerland · Nearing graduation
+
+**Master’s in Hadith and its Sciences** — Omdurman Islamic University · Thesis writing stage
+
+**Bachelor’s degree in Hadith** — Islamic University of Madinah · Awarded in 2019 / 1441 AH
+
+## Certificates and training
+
+**Strategic Human Resource Management, learning content completion certificate** — EDYOU · December 2026
+
+**Digital Transformation for Managers** — EDYOU · 2026
+
+**The Foundations of Artificial Intelligence** — EDYOU · 2026
+
+**Sustainable Artificial Intelligence and Ethics** — EDYOU · 2026
+
+**Foundation of SPI for Managers** — EDYOU · 2026
+
+**Executive Leadership Certificate** — 15 hours – June 2020
+
+**Leadership training diploma** — Leadership Studies Centre, Riyadh · 80 hours
+
+**Leadership 101 / 201 / 301 / 401 / 501** — Leadership Studies Centre · 2018
+
+**Institutional management and leadership** — Islamic University Skills Development Centre
+
+**Personal planning skills** — Scholarship Students Care Centre · 15 hours
+
+**Presentation and public speaking** — Al-Riyadi Training and Consulting Centre with the Islamic University · 6 hours
+
+**Modern secretarial skills** — Waai Training Centre
+
+**Psychological education in Quran circles** — Qiyam Training Centre · 5 hours
+
+**FOCUSKY presentation design** — Al Aws Schools Arts Club
+
+**Project management training (35 contact hours)** — Project Champions Academy · 20–29 August 2020
+
+**3B2 programme basics** — Training
+
+**Presentation and public speaking** — Al-Subaie Training Chair · 6 hours
+
+## Contact
+
+Madinah, Saudi Arabia · me@ahusam.me · +966559860271
+
+<!-- interview guidance -->
+
+## Interview guidance
+
+Answer the question directly in concise third-person English. For an overview, begin with the Prophet’s Mosque circles and then Muzn. Illustrate capabilities with specific contributions.
+Answer organisation-specific questions narrowly. Distinguish current titles from employment dates and department setup from software development. Do not infer hiring, budget or line management authority.
+Preserve units, periods and scope. Never sum overlapping records or backups. Identifiers do not measure active users. Candidates, completions and passes measure different things. Avoid attributing institutional outcomes or savings to one person.
+Give each degree its own status. Separate training from accreditation, course coordination from instruction and pilot work from operations. State relevant limits without treating missing evidence as a personal weakness.
+Keep individual records and private links confidential. Offer the full CV or evidence codes only on request. Do not claim to have inspected private originals.
+
+He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI. Development and testing of an assistant that retrieves information from circle records within each user’s permissions. The project is being tested. A wider rollout has not been established.
+
+Two Muzn reports record 915 nominations, 709 attendances and 602 passes. The same students may appear in both periods, so the number of distinct beneficiaries is unknown.
+
+The least documented area is post-implementation impact. Records show scale and continuity, but there are no before-and-after measurements of time or cost. For a leadership role, direct team size and delegated financial authority also need clarification.
+
+https://ahusam.me/ai/background-en.md

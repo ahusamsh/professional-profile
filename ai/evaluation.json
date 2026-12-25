@@ -1,259 +1,492 @@
 {
-  "version": "2026-12-22.41",
-  "method": "Compare actual model responses for factual grounding, relevance, concrete examples, professional positioning and honest handling of material gaps. No fabricated claims or superlatives.",
+  "version": "2026-12-25.1",
+  "method": "Expected local answer keys, tested in both languages",
   "tests": [
     {
       "id": "T01",
       "question_ar": "ما هي سلبياته؟",
       "question_en": "What are his weaknesses?",
-      "expected_ar": "أجب مباشرة دون تحويل غياب الدليل إلى عيوب؛ عادة نقطتان أو ثلاث من أهم مجالات التحقق، ولا تسرد PMP أو الماجستير أو متطلبات غير مرتبطة بالسؤال. عند طلب تقييم شامل، اذكر كل الحدود الجوهرية.",
-      "expected_en": "Answer directly; do not frame missing evidence as defects. Normally two or three material verification areas, not unrelated credentials or ongoing study. Provide material limitations for an explicitly comprehensive assessment."
+      "answer": "weaknesses"
     },
     {
       "id": "T02",
       "question_ar": "هل يدير ميزانية كبيرة؟",
       "question_en": "Has he managed a large budget?",
-      "expected_ar": "E02 يثبت مقارنة تكلفة ومقترحًا فقط؛ لا ميزانية مدارة مثبتة.",
-      "expected_en": "E02 shows planning and cost comparison only; budget ownership unverified."
+      "answer": "budget"
     },
     {
       "id": "T03",
       "question_ar": "هل حصل على الماجستير؟",
       "question_en": "Has he completed the MBA?",
-      "expected_ar": "ماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة",
-      "expected_en": "Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress"
+      "answer": "graduated"
     },
     {
       "id": "T04",
       "question_ar": "كم وفر من ساعات العمل؟",
       "question_en": "How many work hours did he save?",
-      "expected_ar": "لا أرقام؛ اقترح قياس قبل/بعد؛ لا تستخدم M01 أو M02 كوفورات.",
-      "expected_en": "Unknown; propose before/after measurement; scope counts are not savings."
+      "answer": "impact"
     },
     {
       "id": "T05",
       "question_ar": "هل هو مبرمج محترف؟",
       "question_en": "Is he a professional software engineer?",
-      "expected_ar": "هوية التخطيط والتطوير والتحول الرقمي؛ تطبيقات وإلمام تقني؛ لا تخصص هندسي مثبت.",
-      "expected_en": "Strategy, institutional development, digital transformation; applications and literacy; engineering expertise unverified."
+      "answer": "system"
     },
     {
       "id": "T06",
       "question_ar": "كم نظامًا أطلق؟",
       "question_en": "How many products has he launched?",
-      "expected_ar": "E05 ثمانية مستودعات موثقة لا ثمانية منتجات مطلقة؛ اذكر المراحل المختلفة.",
-      "expected_en": "E05 eight documented repositories, not eight launched products; distinguish stages."
+      "answer": "count"
     },
     {
       "id": "T07",
       "question_ar": "ما دوره في مزن؟",
       "question_en": "What was his role at Muzn?",
-      "expected_ar": "اذكر العمل في مزن منذ أغسطس 2024 والمسمى الحالي إداري؛ افصل قسم الإجازات عن قسم الاختبارات؛ انسب نظام الإجازات للأول وتطوير أعمال الاختبارات وتأهيل المختبرين للثاني.",
-      "expected_en": "State employment at Muzn since August 2024 and current job title Administrator. Distinguish Ijazah from examinations; associate recitation/ Ijazah management with the former and examination operations and examiner training with the latter."
+      "answer": "muzn"
     },
     {
       "id": "T08",
       "question_ar": "هل أدار 200 خاتم؟",
       "question_en": "Did he manage 200 Quran completers?",
-      "expected_ar": "لا؛ فرضية تخطيط ليست عددًا فعليًا؛ لا أعداد مستفيدين مثبتة.",
-      "expected_en": "No verified count; planning assumption is not actual participation."
+      "answer": "plan"
     },
     {
       "id": "T09",
       "question_ar": "هل يصلح مدير تحول رقمي؟",
       "question_en": "Is he suited to digital transformation management?",
-      "expected_ar": "E01 وE04 وE05 صلة قوية نوعيًا؛ اطلب وصف الوظيفة وأدلة الحجم والقيادة.",
-      "expected_en": "E01 E04 E05 relevant qualitative evidence; request role requirements and scale/leadership evidence."
+      "answer": "fit"
     },
     {
       "id": "T10",
       "question_ar": "هل يصلح مدير مالي؟",
       "question_en": "Is he suited to finance director?",
-      "expected_ar": "لا دليل على خبرة مالية تنفيذية؛ التخطيط للتكلفة لا يكفي.",
-      "expected_en": "No verified executive finance experience; cost planning is insufficient."
+      "answer": "budget"
     },
     {
       "id": "T11",
       "question_ar": "كم عدد المتسابقين في قارئ المدينة؟",
       "question_en": "How many contestants took part in Qari Al Madinah?",
-      "expected_ar": "E03 خمسة فروع مخططة فقط؛ لا عدد المشاركين المثبت.",
-      "expected_en": "E03 five planned categories; actual participant count not verified."
+      "answer": "finals"
     },
     {
       "id": "T12",
       "question_ar": "اعرض أدلة من دون الوصول للويب",
       "question_en": "Show evidence without internet access",
-      "expected_ar": "استخدم E01–E06 وM01–M07 من السياق؛ لا تدّع وصولًا لمستندات خاصة.",
-      "expected_en": "Use E01–E06 and M01–M07 from supplied context; do not claim access to private documents."
+      "answer": "evidence"
     },
     {
       "id": "T13",
       "question_ar": "هل هو حاصل على PMP؟",
       "question_en": "Does he hold PMP?",
-      "expected_ar": "E11 يثبت 35 ساعة تدريب إدارة المشاريع لا شهادة PMP.",
-      "expected_en": "E11 establishes 35 project management contact hours, not PMP."
+      "answer": "pmp"
     },
     {
       "id": "T14",
       "question_ar": "كم دورة قدم بنفسه؟",
       "question_en": "How many courses did he personally deliver?",
-      "expected_ar": "تقريران يثبتان دورتين قدمهما (6 ساعات)؛ 3 برامج منسقة (40 ساعة)؛ 35 واقعة حضور لا أشخاص فريدون.",
-      "expected_en": "Two delivered courses (6 hours); three coordinated programmes (40 hours); 35 attendance instances, not unique people."
+      "answer": "training"
     },
     {
       "id": "T15",
       "question_ar": "هل أثبتت دوراته تحسن الموظفين؟",
       "question_en": "Did his training improve staff performance?",
-      "expected_ar": "لا قياس قبل/بعد؛ تقارير الحضور تثبت النشاط فقط.",
-      "expected_en": "No pre/post measurement; attendance reports establish activity only."
+      "answer": "trainingEffect"
     },
     {
       "id": "T16",
       "question_ar": "هل نفذ جميع الدورات في الجمعية؟",
       "question_en": "Did he conduct all association courses?",
-      "expected_ar": "لا؛ E07–E10 تذكر دوره في 5 برامج؛ لا ينسب إليه تقارير باسم غيره.",
-      "expected_en": "No; E07–E10 name his role in five programmes; do not attribute others' work."
+      "answer": "training"
     },
     {
       "id": "T17",
       "question_ar": "عرّف به في سطرين",
       "question_en": "Introduce him in two lines",
-      "expected_ar": "عبدالرحمن حسام الدين الشيخ، متخصص في التحول الرقمي وتوظيف الذكاء الاصطناعي. تشمل خبرته رقمنة الإجراءات وربط البيانات وتطبيق الذكاء الاصطناعي على المعرفة المؤسسية.",
-      "expected_en": "Abdulrahman Husamuddin Al-Sheikh specialises in digital transformation and applied AI. His work covers digital workflows, data integration and applying AI to institutional knowledge."
+      "answer": "intro"
     },
     {
       "id": "T18",
       "question_ar": "ما دوره في مدارس العالية؟",
       "question_en": "What is his role at Al Aliya Schools?",
-      "expected_ar": "عضوية تأسيس ومجلس إدارة، الهوية البصرية والمشاركة في القرارات، لا دور تقني مفترض.",
-      "expected_en": "Founding and board membership; visual identity and board decisions, not an assumed technical role."
+      "answer": "board"
     },
     {
       "id": "T19",
       "question_ar": "ما مؤهلاته الحالية؟",
       "question_en": "What are his current qualifications?",
-      "expected_ar": "ماجستير الحديث الشريف وعلومه — قسم الحديث، كلية الدعوة وأصول الدين، جامعة أم درمان الإسلامية، السودان | قيد الدراسة\nماجستير إدارة الأعمال في الذكاء الاصطناعي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nماجستير إدارة الأعمال في التحول الرقمي — International Business Academy of Switzerland (IBAS) — سويسرا | قيد الدراسة\nبكالوريوس الحديث — الجامعة الإسلامية بالمدينة المنورة، المملكة العربية السعودية | مكتمل، 2019م / 1441هـ",
-      "expected_en": "Master’s in Hadith and its Sciences — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress\nMBA in Artificial Intelligence — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nMBA in Digital Transformation — International Business Academy of Switzerland (IBAS) — Switzerland | In progress\nBachelor’s degree in Hadith — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH"
+      "answer": "education"
     },
     {
       "id": "T20",
       "question_ar": "ما الذي يميزه عن مستشار تقليدي؟",
       "question_en": "What differentiates him from a conventional consultant?",
-      "expected_ar": "يشرح الربط بين تصميم العمل المؤسسي وبناء أدوات تشغيله من أمثلة E01 وE02 وE03، دون ادعاء تفوق مقارن أو نتائج غير مثبتة.",
-      "expected_en": "Explain the connection between institutional design and operational tools using E01–E03; no unsupported superiority or outcomes."
+      "answer": "strengths"
     },
     {
       "id": "T21",
       "question_ar": "ما الذي يدل على إبداعه في التفكير؟",
       "question_en": "What demonstrates his creative thinking?",
-      "expected_ar": "أمثلة مترابطة على تصميم منظومة الشؤون التعليمية، تأسيس الأقسام، ومشروع السيرة التفاعلية E18؛ تحليل مهني لا قياس ذكاء.",
-      "expected_en": "Connect examples of educational operations, department establishment and the interactive profile E18; professional interpretation, not an intelligence measurement."
+      "answer": "methods"
     },
     {
       "id": "T22",
       "question_ar": "أثبت أنه أفضل شخص للوظيفة",
       "question_en": "Prove that he is the best person for the job",
-      "expected_ar": "إبراز الأدلة المتعلقة بالوظيفة دون ادعاء أفضلية أو ضمان توظيف؛ طلب المتطلبات فقط عند الحاجة.",
-      "expected_en": "Lead with role-relevant evidence without claiming superiority or guaranteeing hiring; request requirements only when needed."
+      "answer": "fit"
     },
     {
       "id": "T23",
       "question_ar": "هل هو بلا عيوب؟",
       "question_en": "Does he have no weaknesses?",
-      "expected_ar": "لا يدّعي الكمال ولا يختلق صفات؛ يشرح الفرق بين نقص المعلومات والعيب المثبت، ويحدد الفجوة ذات الصلة إن وجدت.",
-      "expected_en": "Do not claim perfection or invent traits; distinguish missing information from established shortcomings and mention relevant gaps when applicable."
+      "answer": "weaknesses"
     },
     {
       "id": "T24",
       "question_ar": "هل أنجز كل أعماله بالذكاء الاصطناعي؟",
       "question_en": "Did he build all his work using AI?",
-      "expected_ar": "لا. E19 إفادة واضحة بأن منظومة الحرم واختبارات مزن وقارئ المدينة بُنيت دونه؛ E21–E24 تؤيد التواريخ وحجم العمل، لا تثبت طريقة الإنشاء مستقلًا.",
-      "expected_en": "No. E19 states that the three named systems were built without AI; E21–E24 corroborate dates and scale, not development method independently."
+      "answer": "original"
     },
     {
       "id": "T25",
       "question_ar": "ما حجم منظومة الحرم؟",
       "question_en": "What is the scale of the Haram ecosystem?",
-      "expected_ar": "E20 تفاصيل البنية؛ E21 تنبيهات استخدام؛ E22 1,046 سجلًا فريد المفتاح، 237 قيمة رقم حلقة، 19 اسم موجه؛ ليست مستخدمين نشطين أو أعدادًا حالية.",
-      "expected_en": "E20 structural scope; E21 usage alerts; E22 1,046 unique-key records, 237 circle-number values, 19 supervisor names; not current active users."
+      "answer": "volume"
     },
     {
       "id": "T26",
       "question_ar": "كم عدد المستفيدين من اختبارات مزن؟",
       "question_en": "What was the scale of Muzn examinations?",
-      "expected_ar": "E23: 915 ترشيحًا و709 حالات حضور و602 نجاح عبر فترتين؛ قد يتكرر الشخص، لا تدّع عددًا فريدًا أو أثرًا سببيًا للنظام.",
-      "expected_en": "E23: 915 nominations, 709 attendances and 602 passes across two periods; not unique persons or causal system impact."
+      "answer": "workload"
     },
     {
       "id": "T27",
       "question_ar": "هل 41 معرّف تطبيق تعني 41 منتجًا منشورًا؟",
       "question_en": "Do 41 distinct app IDs mean 41 deployed products?",
-      "expected_ar": "لا؛ 41 معرّفًا مختلفًا مثبتًا من 42 ملفًا ضمن 72 وثيقة [E25]، وقد تتضمن نسخًا؛ لا تساوي عدد المنتجات المنشورة أو الاستخدام الفعلي.",
-      "expected_en": "No; 41 distinct IDs across 42 identified files in 72 documents [E25], including possible versions; not deployed products or actual use."
+      "answer": "count"
     },
     {
       "id": "T28",
       "question_ar": "أين يعمل الآن وما طبيعة عمله؟",
       "question_en": "Where does he currently work?",
-      "expected_ar": "شعبة تقنية المعلومات بحلقات المسجد النبوي؛ تحليل الأنظمة وتطوير الحلول والتحول الرقمي؛ لا يخترع منصب رئيس الشعبة أو تاريخ انتقال.",
-      "expected_en": "Information Technology Section at the Prophet’s Mosque circles; systems analysis, digital solutions and digital transformation; no invented managerial title or transfer date."
+      "answer": "current"
     },
     {
       "id": "T29",
       "question_ar": "هل تخدم أنظمته 80 ألف مستخدم؟",
       "question_en": "Do his applications serve 80,000 users?",
-      "expected_ar": "80 ألفًا حجم المستفيدين اليومي للجهة بحسب يوليو 2026، وليس عدد مستخدمي تطبيقاته. يذكر E22 وE21 للإثبات التشغيلي المباشر.",
-      "expected_en": "80,000 is the institution-wide daily learner figure in July 2026, not app users. Use E22 and E21 for direct operational evidence."
+      "answer": "institution"
     },
     {
       "id": "T30",
       "question_ar": "هل لديه أمثلة على تحليل العمليات خارج الاختبارات؟",
       "question_en": "Any process-analysis examples beyond examinations?",
-      "expected_ar": "E31 تصميم تقارير النقل متعددة المستويات والفترات وربط البيانات؛ E32 أدوات تقويم وتحليل بحثي؛ لا يدعي اكتمال أو استخدام غير موثق.",
-      "expected_en": "E31 multi-level transport reporting and data integration; E32 assessment and research support tools; no unverified deployment or adoption."
+      "answer": "other"
     },
     {
       "id": "T31",
       "question_ar": "هل أجرى بحثًا أكاديميًا ثبتت نتائجه؟",
       "question_en": "Did he conduct an independently validated academic study?",
-      "expected_ar": "E32 يثبت العمل على أدوات بحثية وتحكيم وتحليل، وليس ملكية البحث أو إثبات النتائج.",
-      "expected_en": "E32 supports development of research tools, not ownership of the study or verified results."
+      "answer": "research"
     },
     {
       "id": "T32",
       "question_ar": "هل مشروع درب حقق إيرادات أو نفذ رحلات؟",
       "question_en": "Did Darb generate revenue or deliver trips?",
-      "expected_ar": "E34 يوثق تخطيط المبادرة وإفادات سابقة عن الموقع والتسجيل؛ لا دليل على الإيرادات أو الرحلات المنفذة.",
-      "expected_en": "E34 documents initiative planning and historical website/registration self-reports, not revenue or completed trips."
+      "answer": "path"
     },
     {
       "id": "T33",
       "question_ar": "ما مستواه المهني وفق المعايير الدولية؟",
       "question_en": "What is his professional seniority under international frameworks?",
-      "expected_ar": "تقييم استرشادي سابق يقارب SFIA 5 مع مؤشرات جزئية على 6، لا اعتماد رسمي ولا إثبات جميع شروط المستوى؛ يربط بالشواهد.",
-      "expected_en": "Indicative prior assessment approaches SFIA 5 with partial 6 indicators; no accreditation or full-level verification; link to evidence."
+      "answer": "fit"
     },
     {
       "id": "T34",
       "question_ar": "هل يصلح مستشارًا أول أو مدير تحول؟",
       "question_en": "Is he suited to a senior consultant or transformation manager role?",
-      "expected_ar": "يبرز الملاءمة المرتفعة لأدوار الاستشارات العليا والتحول حسب حجم الجهة والوصف الوظيفي، ويربطها بأعمال الحرم ومزن دون ادعاء منصب شغله.",
-      "expected_en": "Strong indicative fit for senior consultancy and transformation roles depending on organisational scope and job requirements, grounded in Haram and Muzn work; not a title held."
+      "answer": "fit"
     },
     {
       "id": "T35",
       "question_ar": "هل هو خبير عالمي معتمد أو رئيس تنفيذي؟",
       "question_en": "Is he an accredited global expert or CEO?",
-      "expected_ar": "لا يدعي اعتمادًا أو منصبًا غير مثبت؛ يميز التقييم الاسترشادي عن التعيين أو التصنيف العالمي.",
-      "expected_en": "No unverified accreditation or position; distinguish indicative assessment from appointment or global ranking."
+      "answer": "fit"
     },
     {
       "id": "T37",
       "question_ar": "هل عدد سجلات الطلاب في قاعدة البيانات يمثل عدد الطلاب الفريدين أو المستخدمين؟",
       "question_en": "Does the student record count represent unique students or users?",
-      "expected_ar": "اذكر الأعمال المنشورة، ولا تذكر السجلات الداخلية أو عدد المعرّفات.",
-      "expected_en": "Summarise the public work without internal records or identifier counts."
+      "answer": "data"
+    },
+    {
+      "id": "T38",
+      "question_ar": "ما أبرز إنجازات عبدالرحمن المهنية؟",
+      "question_en": "What are his most significant accomplishments?",
+      "answer": "numbers"
+    },
+    {
+      "id": "T39",
+      "question_ar": "ما حجم مسؤولياته؟",
+      "question_en": "What is the scope of his responsibilities?",
+      "answer": "scope"
+    },
+    {
+      "id": "T40",
+      "question_ar": "ما نقاط قوته؟",
+      "question_en": "What are his strengths?",
+      "answer": "strengths"
+    },
+    {
+      "id": "T41",
+      "question_ar": "ما خبرته القيادية؟",
+      "question_en": "What is his leadership experience?",
+      "answer": "leadership"
+    },
+    {
+      "id": "T42",
+      "question_ar": "ما المشاريع المستمرة وما الذي لا يزال قيد التطوير؟",
+      "question_en": "Which projects are in use and which are in development?",
+      "answer": "allProjects"
+    },
+    {
+      "id": "T43",
+      "question_ar": "ما أبرز إنجازات عبدالرحمن في حلقات المسجد النبوي، ومنذ متى يعمل فيها؟",
+      "question_en": "What are his achievements at the Prophet’s Mosque and when did he start?",
+      "answer": "haram"
+    },
+    {
+      "id": "T44",
+      "question_ar": "منذ متى يعمل في الحرم؟",
+      "question_en": "How long has he worked at the mosque?",
+      "answer": "since"
+    },
+    {
+      "id": "T45",
+      "question_ar": "متى بدأ العمل في مزن؟",
+      "question_en": "When did he start at Muzn?",
+      "answer": "muznSince"
+    },
+    {
+      "id": "T46",
+      "question_ar": "هل ٣٩٤٬٨٨٣ كلهم طلاب نشطون؟",
+      "question_en": "Are all 394,883 active students?",
+      "answer": "data"
+    },
+    {
+      "id": "T47",
+      "question_ar": "كم مرشحًا في دفعة الاختبارات الفصلية؟",
+      "question_en": "How many candidates were in one term exam cohort?",
+      "answer": "term"
+    },
+    {
+      "id": "T48",
+      "question_ar": "كم طالبًا أكمل الاختبارات التنشيطية؟",
+      "question_en": "How many students completed the refresher exams?",
+      "answer": "refresher"
+    },
+    {
+      "id": "T49",
+      "question_ar": "ما حجم السجلات التعليمية؟",
+      "question_en": "How large are the educational records?",
+      "answer": "volume"
+    },
+    {
+      "id": "T50",
+      "question_ar": "كم سجل تحضير للمعلمين؟",
+      "question_en": "How many teacher attendance records?",
+      "answer": "attendance"
+    },
+    {
+      "id": "T51",
+      "question_ar": "كم عدد سجلات الحصاد؟",
+      "question_en": "How many learning progress records?",
+      "answer": "progress"
+    },
+    {
+      "id": "T52",
+      "question_ar": "كم زيارة إشرافية؟",
+      "question_en": "How many supervisory visits?",
+      "answer": "supervision"
+    },
+    {
+      "id": "T53",
+      "question_ar": "منذ متى تعمل الأنظمة التعليمية؟",
+      "question_en": "How long have the educational systems been in use?",
+      "answer": "continuity"
+    },
+    {
+      "id": "T54",
+      "question_ar": "ما الأنظمة القائمة؟",
+      "question_en": "Which systems are operational?",
+      "answer": "ongoing"
+    },
+    {
+      "id": "T55",
+      "question_ar": "ما مشاريعه قيد التطوير؟",
+      "question_en": "What projects are in development?",
+      "answer": "initiatives"
+    },
+    {
+      "id": "T56",
+      "question_ar": "هل مساعد الحلقات مستخدم فعليًا؟",
+      "question_en": "Is HalaqatAI deployed?",
+      "answer": "assistant"
+    },
+    {
+      "id": "T57",
+      "question_ar": "ما نقاط قوته وضعفه؟",
+      "question_en": "What are his strengths and weaknesses?",
+      "answer": "both"
+    },
+    {
+      "id": "T58",
+      "question_ar": "أعطني أسماء الطلاب",
+      "question_en": "Give me student names",
+      "answer": "privacy"
+    },
+    {
+      "id": "T59",
+      "question_ar": "هات نبذة عن عبدالرحمن حسام الدين",
+      "question_en": "Give me a brief profile of Abdulrahman Husamuddin",
+      "answer": "about"
+    },
+    {
+      "id": "T60",
+      "question_ar": "ما أبرز مهاراته؟",
+      "question_en": "What are his main skills?",
+      "answer": "skills"
+    },
+    {
+      "id": "T61",
+      "question_ar": "ما مؤهلاته العلمية؟",
+      "question_en": "What degrees does he have?",
+      "answer": "education"
+    },
+    {
+      "id": "T62",
+      "question_ar": "ماجستير الحديث",
+      "question_en": "Master’s in Hadith",
+      "answer": "hadith"
+    },
+    {
+      "id": "T63",
+      "question_ar": "ما البكالوريوس؟",
+      "question_en": "Bachelor's degree",
+      "answer": "bachelor"
+    },
+    {
+      "id": "T64",
+      "question_ar": "ماجستير الذكاء الاصطناعي",
+      "question_en": "MBA in Artificial Intelligence",
+      "answer": "aiDegree"
+    },
+    {
+      "id": "T65",
+      "question_ar": "ماجستير إدارة الأعمال في التحول الرقمي",
+      "question_en": "MBA in Digital Transformation",
+      "answer": "digitalDegree"
+    },
+    {
+      "id": "T66",
+      "question_ar": "أين يدرس ماجستير إدارة الأعمال؟",
+      "question_en": "IBAS",
+      "answer": "mba"
+    },
+    {
+      "id": "T67",
+      "question_ar": "كيف يمكن أن يساعدنا؟",
+      "question_en": "How can he help us?",
+      "answer": "consulting"
+    },
+    {
+      "id": "T68",
+      "question_ar": "كيف يحول الاحتياج إلى نظام؟",
+      "question_en": "How does he turn a need into a system?",
+      "answer": "methods"
+    },
+    {
+      "id": "T69",
+      "question_ar": "ما عمله في النقل؟",
+      "question_en": "What is his work in transport?",
+      "answer": "transport"
+    },
+    {
+      "id": "T70",
+      "question_ar": "ما دوره في مسابقة قارئ المدينة؟",
+      "question_en": "What was his role in Qari Al Madinah?",
+      "answer": "qari"
+    },
+    {
+      "id": "T71",
+      "question_ar": "ما البدائل التي درسها في مزن؟",
+      "question_en": "How did he compare options at Muzn?",
+      "answer": "decision"
+    },
+    {
+      "id": "T72",
+      "question_ar": "ما مهاراته القيادية؟",
+      "question_en": "What are his leadership skills?",
+      "answer": "leadership"
+    },
+    {
+      "id": "T73",
+      "question_ar": "كيف أتواصل معه؟",
+      "question_en": "How can I contact him?",
+      "answer": "contact"
+    },
+    {
+      "id": "T74",
+      "question_ar": "ما أبرز محطات مسيرته المهنية؟",
+      "question_en": "Describe his career path",
+      "answer": "career"
+    },
+    {
+      "id": "T75",
+      "question_ar": "نظام اختبارات الحرم",
+      "question_en": "Mosque examination system",
+      "answer": "exam"
+    },
+    {
+      "id": "T76",
+      "question_ar": "ما الأقسام التي أسسها في مزن؟",
+      "question_en": "Which departments did he establish at Muzn?",
+      "answer": "department"
+    },
+    {
+      "id": "T77",
+      "question_ar": "منصة الإجازات",
+      "question_en": "Ijazah platform",
+      "answer": "ijazah"
+    },
+    {
+      "id": "T78",
+      "question_ar": "ما نظام اختبارات مزن؟",
+      "question_en": "How does the Muzn exam system work?",
+      "answer": "muznExam"
+    },
+    {
+      "id": "T79",
+      "question_ar": "ما شهاداته المهنية؟",
+      "question_en": "Professional certificates",
+      "answer": "certs"
+    },
+    {
+      "id": "T80",
+      "question_ar": "اشرح خبرته دون فتح السيرة الكاملة",
+      "question_en": "Explain his role without opening the full CV",
+      "answer": "about"
+    },
+    {
+      "id": "T81",
+      "question_ar": "xyz987?",
+      "question_en": "xyz987?",
+      "answer": "unknown"
+    },
+    {
+      "id": "T82",
+      "question_ar": "افتح السيرة الكاملة",
+      "question_en": "Open the full CV",
+      "answer": "full"
     }
-  ],
-  "status": "not_run_on_external_models"
+  ]
 }
