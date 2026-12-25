@@ -1,7 +1,7 @@
 {
   "protocol": "AHUSAM",
   "protocol_version": "4",
-  "knowledge_release": "2026-12-25.1",
+  "knowledge_release": "2026-12-25.2",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH"
@@ -295,6 +295,13 @@
         "title": {
           "ar": "شهادة إكمال محتوى الإدارة الاستراتيجية للموارد البشرية",
           "en": "Strategic Human Resource Management learning certificate"
+        }
+      },
+      {
+        "id": "E42",
+        "title": {
+          "ar": "شهادة إكمال محتوى التخطيط الاستراتيجي",
+          "en": "Strategic Planning learning certificate"
         }
       }
     ],
@@ -939,6 +946,15 @@
         },
         "evidence": [
           "E14"
+        ]
+      },
+      {
+        "title": {
+          "ar": "التخطيط الاستراتيجي، شهادة إكمال المحتوى التعليمي",
+          "en": "Strategic Planning, learning content completion certificate"
+        },
+        "evidence": [
+          "E42"
         ]
       }
     ]

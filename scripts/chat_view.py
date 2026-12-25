@@ -76,7 +76,7 @@ def home_view(page, data):
 <header><div class="headgroup"><button class="icon js-only" id="menu" aria-label="{tr('قائمة المحادثة','Chat menu')}" aria-controls="sidebar" aria-expanded="false">{icon('panel')}</button>
 <span class="assistant-title">{heading}</span>
 <button class="icon js-only mobile-reset" aria-label="{new}" title="{new}">{icon('new')}</button></div>
-<div class="actions"><a class="full" target="_blank" rel="noopener noreferrer" href="{page.full}">{page.browse}{icon('out')}</a>
+<div class="actions"><a class="lang certificate-nav" href="{page.full}#certificates">{icon('award')}{tr('الشهادات','Certificates')}</a><a class="full" target="_blank" rel="noopener noreferrer" href="{page.full}">{page.browse}{icon('out')}</a>
 <a class="lang" href="{alt}" lang="{page.alt}" hreflang="{page.alt}">{icon('globe')}{lang}</a></div></header>
 <div id="ask" tabindex="-1">
 <div class="welcome"><h1>{page.signature(label=page.lang=='ar')}{name}</h1>

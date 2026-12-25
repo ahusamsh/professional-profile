@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-25.1
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-25.2
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -315,3 +315,9 @@ No independent measurement of financial or time savings.
 EDYOU certificate listed in the professional record, December 2026.
 
 Completion of learning content. It does not establish academic credit or a degree.
+
+## E42 · Strategic Planning learning certificate
+
+EDYOU certificate issued 25 December 2026 and independently verifiable on the issuer's website.
+
+Completion of learning content, not academic credit or a degree.

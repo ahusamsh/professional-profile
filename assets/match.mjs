@@ -78,6 +78,7 @@ export function route(question, previous='') {
   if (has(/لغات|انجليزي|لغته|languages?|english level/)) return 'languages';
   if (has(/pmp|تدريب اداره المشاريع|project management training/)) return 'pmp';
   if (has(/الموارد البشريه|strategic human resource/)) return 'edyouHR';
+  if (has(/(?:شهاده|edyou).{0,30}التخطيط الاستراتيجي|التخطيط الاستراتيجي.{0,30}شهاده|strategic planning.{0,30}certificate|certificate.{0,30}strategic planning/)) return 'edyouPlanning';
   if (has(/(?:دورات|الدورات|شهادات).{0,20}(?:حصل|مهني|تلقا|التحق|تدريبي)|edyou|شهادا?ته المهنيه|دبلوم|professional credentials|certificat(?:es|ions)|training (?:received|courses completed)|courses did he (?:take|complete)/)) return 'certs';
   if (has(/بحث.{0,15}اكاديمي|البحث العلمي|تحكيم البحث|academic (?:study|research)|research (?:study|results|tools)/)) return 'research';
   if (has(/بكالوريوس.{0,10}(?:حاس|هندس)/)) return 'technicalDegree';

@@ -3,7 +3,7 @@ name: ahusam-professional-advisor
 description: Answer professional questions from the public bilingual profile of ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH.
 ---
 
-# AHUSAM | 2026-12-25.1
+# AHUSAM | 2026-12-25.2
 
 https://ahusam.me/ai/interview-ar.md
 
@@ -21,7 +21,7 @@ Preserve units, periods and scope. Never sum overlapping records or backups. Ide
 Give each degree its own status. Separate training from accreditation, course coordination from instruction and pilot work from operations. State relevant limits without treating missing evidence as a personal weakness.
 Keep individual records and private links confidential. Offer the full CV or evidence codes only on request. Do not claim to have inspected private originals.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-25.1
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-25.2
 
 تحليل الأعمال والنظم وتطوير الإجراءات
 
@@ -143,15 +143,25 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 ## الشهادات والدورات المهنية
 
-**الإدارة الاستراتيجية للموارد البشرية، شهادة إكمال المحتوى التعليمي** — EDYOU · ديسمبر 2026
+**الإدارة الاستراتيجية للموارد البشرية، شهادة إكمال المحتوى التعليمي** — EDYOU · 24 ديسمبر 2026
 
-**التحول الرقمي للمديرين** — EDYOU · 2026
+https://edyoutech.net/verify/EDYOU-XYQT-WZZ7
 
-**أساسيات الذكاء الاصطناعي** — EDYOU · 2026
+**التحول الرقمي للمديرين** — EDYOU · 5 أكتوبر 2026
 
-**الذكاء الاصطناعي المستدام والأخلاقيات** — EDYOU · 2026
+https://edyoutech.net/verify/EDYOU-QBSY-XH5W
 
-**أساسيات SPI للمديرين** — EDYOU · 2026
+**أساسيات الذكاء الاصطناعي** — EDYOU · 17 أكتوبر 2026
+
+https://edyoutech.net/verify/EDYOU-FQHZ-HXLV
+
+**الذكاء الاصطناعي المستدام والأخلاقيات** — EDYOU · 11 نوفمبر 2026
+
+https://edyoutech.net/verify/EDYOU-YSXB-VCQR
+
+**أساسيات SPI للمديرين** — EDYOU · 6 أكتوبر 2026
+
+https://edyoutech.net/verify/EDYOU-2K2N-R3YK
 
 **شهادة القيادة التنفيذية** — 15 ساعة – يونيو 2020
 
@@ -176,6 +186,10 @@ Keep individual records and private links confidential. Offer the full CV or evi
 **أساسيات برنامج 3B2** — تدريب
 
 **مهارات العرض والإلقاء** — كرسي السبيعي للتدريب · 6 ساعات
+
+**التخطيط الاستراتيجي، شهادة إكمال المحتوى التعليمي** — EDYOU · 25 ديسمبر 2026
+
+https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 ## للتواصل
 
@@ -203,7 +217,7 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 https://ahusam.me/ai/background-ar.md
 
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-25.1
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-25.2
 
 Business and systems analysis · Process improvement
 
@@ -325,15 +339,25 @@ Survey and assessment design, presentations, visual identity and documentation o
 
 ## Certificates and training
 
-**Strategic Human Resource Management, learning content completion certificate** — EDYOU · December 2026
+**Strategic Human Resource Management, learning content completion certificate** — EDYOU · 24 December 2026
 
-**Digital Transformation for Managers** — EDYOU · 2026
+https://edyoutech.net/verify/EDYOU-XYQT-WZZ7
 
-**The Foundations of Artificial Intelligence** — EDYOU · 2026
+**Digital Transformation for Managers** — EDYOU · 5 October 2026
 
-**Sustainable Artificial Intelligence and Ethics** — EDYOU · 2026
+https://edyoutech.net/verify/EDYOU-QBSY-XH5W
 
-**Foundation of SPI for Managers** — EDYOU · 2026
+**The Foundations of Artificial Intelligence** — EDYOU · 17 October 2026
+
+https://edyoutech.net/verify/EDYOU-FQHZ-HXLV
+
+**Sustainable Artificial Intelligence and Ethics** — EDYOU · 11 November 2026
+
+https://edyoutech.net/verify/EDYOU-YSXB-VCQR
+
+**Foundation of SPI for Managers** — EDYOU · 6 October 2026
+
+https://edyoutech.net/verify/EDYOU-2K2N-R3YK
 
 **Executive Leadership Certificate** — 15 hours – June 2020
 
@@ -358,6 +382,10 @@ Survey and assessment design, presentations, visual identity and documentation o
 **3B2 programme basics** — Training
 
 **Presentation and public speaking** — Al-Subaie Training Chair · 6 hours
+
+**Strategic Planning, learning content completion certificate** — EDYOU · 25 December 2026
+
+https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 ## Contact
 
