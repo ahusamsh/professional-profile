@@ -1,31 +1,51 @@
-.cv-print-summary{display:none}
-@media print {
-  @page{size:A4;margin:16mm 17mm 15mm}
-  html{color-scheme:light}
-  html,body{margin:0!important;background:#fff!important;font:10.5pt/1.5 var(--identity-type),sans-serif;color:#202733}
-  [data-view="details"] main{display:block;width:auto;max-width:none;margin:0;padding:0}
-  [data-view="details"] main>:not(.cv-print-summary){display:none!important}
-  [data-view="details"] .cv-print-summary{display:block}
-  .cv-print-page{box-sizing:border-box;min-height:246mm;display:flex;flex-direction:column;align-items:stretch;padding:0;margin:0}
-  .cv-print-page+.cv-print-page{break-before:page}
-  .cv-print-name{border-block-start:1.3mm solid var(--identity-ink);padding-block-start:4mm}
-  .cv-print-name h2{font:700 24pt/1.25 var(--identity-type),sans-serif;color:var(--identity-ink);margin:0 0 2mm}
-  .cv-print-name p{font-size:12pt;font-weight:700;color:var(--identity-accent);margin:0}
-  .cv-print-contact{display:flex;align-items:center;flex-wrap:wrap;gap:1mm 5mm;font-size:9pt;margin:3mm 0 10mm}
-  .cv-print-contact a,.cv-print-folio a{color:var(--identity-ink)!important;text-underline-offset:2pt}
-  .cv-print-section-title{font:700 14pt/1.3 var(--identity-type),sans-serif;color:var(--identity-ink);border-block-end:1px solid var(--identity-rule);padding-block-end:1.8mm;margin:5mm 0 3mm;break-after:avoid}
-  .cv-print-lead{color:var(--identity-accent);font-weight:700;margin:0 0 3mm}
-  .cv-print-item{margin:0 0 2.5mm;break-inside:avoid}
-  .cv-print-item h3{font:700 10.8pt/1.35 var(--identity-type),sans-serif;color:var(--identity-ink);margin:0 0 .3mm}
-  .cv-print-item p{font-size:10.5pt;line-height:1.5;margin:0;color:#252b35}
-  .cv-print-kicker{color:var(--identity-accent);font-size:10.5pt;font-weight:700;border-block-start:1.3mm solid var(--identity-ink);padding:3mm 0 1mm}
-  .cv-print-end{margin-block-start:auto;padding-block-start:4mm;break-inside:avoid}
-  .cv-print-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2mm;border-block-start:1px solid var(--identity-rule);padding:2mm 0 3mm;break-inside:avoid}
-  .cv-print-qr{display:flex;align-items:center;gap:1.5mm;min-width:0;color:var(--identity-ink)!important;text-decoration:none}
-  .cv-print-qr img{width:19mm;height:19mm;flex:none}
-  .cv-print-qr strong,.cv-print-qr bdi{display:block}
-  .cv-print-qr strong{font-size:9pt;font-weight:700}
-  .cv-print-qr bdi{font-size:8pt;direction:ltr;unicode-bidi:isolate}
-  .cv-print-folio{display:flex;justify-content:space-between;align-items:center;border-block-start:1px solid var(--identity-rule);padding-block-start:2mm;font-size:9pt;color:var(--identity-ink)}
-  .cv-print-folio span:last-child{direction:ltr;unicode-bidi:isolate}
+.print-only{display:none}
+@page{size:A4;margin:0}
+@media print{
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  body,html{background:white;font:10.45pt/1.57 var(--type);color:#14243B;margin:0}
+  [lang=en] body{line-height:1.47}
+  body>:not(main),main>:not(.print-only){display:none!important}
+  .print-only{display:block}
+  .sheet{width:210mm;min-height:296mm;padding:13mm 16mm 11mm;display:flex;flex-direction:column}
+  .sheet+.sheet{break-before:page}
+  .pr-title,.pr-running,.folio,.degree{display:flex;align-items:center;gap:2mm;justify-content:space-between}
+  .pr-title{font:700 13pt/1.35 var(--display)}
+  .pr-title .signature{width:95mm}
+  [lang=en] .pr-title .signature{width:72mm}
+  [lang=en] .pr-title div{text-wrap:balance;max-width:80mm;text-align:end;font-size:16pt}
+  .pr-contact{margin:3mm 0 4mm;justify-content:space-between;gap:0;font-size:9.2pt;padding-block:2mm;border-block:1px solid var(--rule)}
+  .sheet h2{font-size:15.5pt;color:var(--accent);margin-bottom:1mm}
+  .sheet h3{font-size:13.5pt;border-bottom:1px solid var(--rule);padding-bottom:1mm;margin:4mm 0 1.5mm}
+  .sheet h4,.pr-role,.pr-row,.degree{font-size:10.4pt;line-height:1.54}
+  .sheet h4{font-weight:700;margin-bottom:.2mm;color:var(--ink)}
+  .pr-role,.pr-running,.degree strong{font-weight:bold;color:var(--accent)}
+  .pr-role{margin-bottom:1mm}
+  .pr-highlight{border-inline-start:2pt solid var(--accent);padding:1.4mm 3mm;margin:2.5mm 0 0;background:#F7F5EF;font-weight:bold}
+  .pr-row{margin-top:2.3mm;break-inside:avoid}
+  .sheet:first-child .pr-row{margin-top:3mm}
+  .sheet p{text-wrap:pretty}
+  .pr-limit{border-inline-start:2pt solid var(--rule);padding-inline-start:3mm;margin-top:4mm;font-size:10pt;color:var(--muted)}
+  .bottom{margin-top:auto;padding-top:2mm}
+  .codes{display:grid;grid-template-columns:1.12fr 1fr 1fr;gap:2mm;border-top:1px solid var(--rule);padding-block:2mm}
+  .codes a,.codes strong{display:flex;align-items:center;gap:1.5mm;text-decoration:none}
+  .codes .code{width:22mm;height:22mm;flex:none}
+  .codes .logo{width:4mm;height:4mm}
+  .codes strong{font-size:9pt}
+  .codes .short{display:block;font-size:8.8pt}
+  .folio,.pr-running{border-top:1px solid var(--ink);padding-top:2.5mm;font-size:9pt}
+  .pr-running{font-size:10.5pt}
+  .sheet .degree{flex-wrap:nowrap;align-items:center;margin:0;padding:1.5mm 0}
+  .degree p,.degree strong{font-size:9.2pt;line-height:1.35;margin:0}
+  .degree strong{white-space:nowrap}
+  .short-training{font-size:9.8pt}
+  .sheet+.sheet .pr-row{margin-top:1.9mm}
+  [lang=en] .sheet h4,[lang=en] .pr-row{line-height:1.39}
+}
+
+/* The approved accent stays restrained on paper and the page size stays A4. */
+@media print{
+ .pr-title,.pr-running{box-shadow:0 -1.3mm 0 var(--ink)}
+ .sheet h3{border-inline-start:2pt solid var(--teal);padding-inline-start:2.2mm}
+ .pr-highlight{border-inline-start-color:var(--teal);background:var(--pale)}
+ .codes{border-top-color:var(--teal)}
 }

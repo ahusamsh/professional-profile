@@ -1,0 +1,21 @@
+name: Verify published profile
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: verify-public-profile
+  cancel-in-progress: true
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compare the public files with the release after GitHub Pages updates
+        run: python3 -B scripts/verify_pages.py

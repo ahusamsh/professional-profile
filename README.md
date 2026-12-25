@@ -1,22 +1,48 @@
 # AHUSAM
 
-Bilingual digital transformation and applied AI profile and evidence catalogue for Abdulrahman Husamuddin Al-Sheikh. The published site is served from this repository on GitHub Pages at https://ahusam.me.
+The Arabic and English professional profile at [ahusam.me](https://ahusam.me/) is a static site. Each language includes a two-page A4 CV, an interactive card, a downloadable vCard and an 85.6 × 53.98 mm card PDF with one side per page. Print at actual size.
 
-## Build and verify
+## Authoring
 
-Requires Node.js and Python 3. No npm dependencies or build-time network access.
+| Source | Responsibility |
+| --- | --- |
+| `knowledge.json` | Bilingual employment, skills, achievements, project status, education, training, public contact details, metric units and scope, evidence summaries, provider URLs and QR prompts |
+| `scripts/build_chat.py` | Interview answers assembled from the same record, including the limits on what an interviewer can infer |
+| `assets/match.mjs` and `assets/chat-shell.js` | Local question routing, follow-ups and rendering using text nodes |
+| `scripts/generate.py` | Home, detailed CV, card and QR pages, search and print markup, structured metadata, public references, evidence graph, advisor package and gateway context |
+| `scripts/card-art.mjs`, `assets/card.css` and `assets/card.js` | Vector linework, two-sided print layout and the digital card with share and contact controls |
+| `scripts/questions.json` | Bilingual regression scenarios, built into `ai/evaluation.json` |
+| `scripts/print.py` and `assets/*css` | Print layout in Chrome, PDF generation and comparison with the checked-in files |
+
+Edit the sources, update the release version and regenerate the derived files. Keep individual records, credentials and internal links private. Attach an evidence ID and the measurement scope to each new claim. The source catalogue contains descriptions, not copies of restricted records.
+
+## Build and review
+
+Node.js 20 or later and Python 3.12 are sufficient to rebuild the static text, test the local interview and verify the committed files. The site needs an HTTP origin for modules and the evidence guide.
 
 ```sh
 node scripts/build.mjs
-python3 scripts/verify.py
+python3 -B scripts/verify.py
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Commit the generated HTML with its sources. The home page and detailed record are available in Arabic and English. Older language query URLs continue to work. The print view uses the current language. JavaScript adds local search, deep-link expansion and assistant handoffs.
+The PDF and browser checks use Chrome, Playwright and PyMuPDF. Set `CHROMIUM_BIN` to an installed browser or install the matching Playwright Chromium. The QR decoder requires the ZBar system library, available as `libzbar0` on Linux.
 
-## Content
+```sh
+python3 -m pip install playwright==1.56.0 pymupdf==1.26.6
+node scripts/build.mjs --pdf
+python3 -B scripts/verify.py --pdf
+python3 -B scripts/test_layout.py --screens review
+```
 
-- `knowledge.json` contains bilingual cases, qualifications, source descriptions, indicators and their limits.
-- `scripts/experience.json` contains the bilingual career record. The build script generates the detailed CV, reference pages, text bundle and professional-advisor package. It runs `scripts/build_chat.py` for both home pages. Chat answers are selected locally by `assets/chat-shell.js`.
-- `connect.txt`, the language-specific Markdown briefs, the complete text bundle and the professional-advisor reference are public interview entry points. Update them together when evidence changes. Keep private records outside the repository.
-- `ai/manifest.json` maps claims and indicators to evidence. `ai/evaluation.json` contains expected behaviour for interview questions. The checks validate structure and exercise the local question matcher in both languages. Model responses depend on the external provider.
-- The Arabic typography uses locally hosted subsets of Noto Sans Arabic. See `assets/font-license.txt`.
+Use `python3 -B scripts/print.py --check` in the same browser and font environment to compare the committed PDFs against the rendered pages without overwriting them. This checks page text, links and pixels while ignoring timestamps. The layout test accepts `--axe PATH_TO_AXE_MIN_JS`. It intercepts external navigation to test the exact handoff URLs without sending a message.
+
+An optional `python3 -B scripts/check_links.py` requests the public landing documents separately. It performs anonymous GET requests with page scripts disabled. A sign-in challenge or denied request leaves the provider session unverified.
+
+## Delivery
+
+The review workflow runs on the review branch or on manual dispatch. The `ahusam-me` artifact is a complete static release for the site root. The `professional-profile` artifact contains print proofs and browser screenshots. GitHub Pages publishes the main branch. A separate job runs `scripts/verify_pages.py` after a push to main and compares the public files with the merged tree. The Arabic [review notes](scripts/review-ar.md) describe the evidence limits.
+
+The default interview runs entirely on the visitor’s device. An external assistant receives a question only after a visitor follows its link. The optional server gateway in `backend/` is outside the static bundle. It requires a configured `CV_WORKER_HASH` or the deployment-time hash substitution for worker operations. It uses `OPENAI_API_KEY` for the model. Access to the platform-wide provider registry requires an explicit `CV_ALLOW_PROVIDER_REGISTRY=true` setting. Gateway tests use isolated doubles.
+
+Arabic type uses the existing local Noto Sans Arabic subsets. See [font-license.txt](assets/font-license.txt).

@@ -1,124 +1,179 @@
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-22.41
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-25.1
 
-For general questions about experience or achievements, lead with work at the Prophet’s Mosque Quran circles since 2015 and its systems, then mention employment at Muzn since August 2024. For questions about a specific organisation, answer about that organisation directly.
+Business and systems analysis · Process improvement
 
-## Professional biography
+His work combines requirements analysis, process design and operational support. It includes building examination and supervision systems for the Prophet’s Mosque circles and establishing the Examinations and Ijazah Departments at Muzn.
 
-Abdulrahman Husamuddin Al-Sheikh is a digital transformation and applied AI specialist. He turns fragmented procedures into digital workflows that teams can track and measure. He applies AI to research and access to institutional knowledge, with controls over source material and access.
+His analysis starts with the decision, who can make it and what evidence they need. In examinations, this means defining who nominates candidates, who approves each nomination and how results are checked before certification.
 
-He starts by identifying delays, duplicate data entry and the information teams need to make decisions. He then determines what needs to change in the workflow and what can be automated or improved with AI.
+## Qur’an and Scholarly Text Circles at the Prophet’s Mosque · Since 2015
 
-## Areas of expertise
+Technician · Information Technology Section
 
-**Applied AI** — He is developing an assistant that lets Quran circle teams consult their records and is building source-based research tools in Midad.
+His experience includes admissions, registration, exam administration and coordination of refresher and distance learning exams. His current responsibilities include systems analysis, requirements definition, process and application development, operational support and troubleshooting.
 
-**Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.
+The educational systems have been in use and under continuous development for more than four years. Operations teams now run them. Abdulrahman reviews their requirements and provides technical support.
 
-**Digital transformation priorities** — Comparing process improvements, automation and AI by service impact, cost and data readiness.
+An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. This count does not measure active enrolment.
 
-**Workflow and access governance** — Defining who enters, reviews and approves records and how responsibility passes between teams.
+**Examinations and results** — Development of an examination system linking nominations and approvals with booking, marking, results review and certificates. Organisation of term and refresher exam reports, development of intensive course and practice exam applications, and creation of a Qur’an question bank.
 
-**Systems design and data integration** — Turning policy and user needs into testable requirements and connecting data across workflow stages.
+The archive holds more than 35,000 exam records. One term examination cohort included more than 2,200 candidates. In Jumada al-Akhirah 1448 AH, 1,548 students completed the refresher exams.
 
-**Performance and data quality** — Choosing measures and linking them to source records so managers can verify and interpret the figures.
+**Attendance and learning progress** — Development of QR check-in for teachers and a reporting process that links learning progress to each circle. Organisation of progress reports for women’s circles so distance learning staff can review the work completed in each circle.
 
-**Implementation and staff adoption** — Coordinating delivery, preparing staff to use new workflows and systems, and identifying what needs to change after rollout.
+The teacher attendance register contains more than 50,000 entries. The learning progress register contains more than 57,000 entries.
 
-## Digital transformation approach
+**Supervisory visits** — Development of a single visit record for the supervisor’s observations, the teacher’s reply and the subsequent review. The report keeps the original observation available when staff follow up on a response.
 
-He identifies digital transformation priorities by examining day-to-day work. He weighs changes to procedures, conventional automation and AI against service needs, data readiness, implementation costs and staff adoption.
+The archive contains more than 6,000 supervisory visit records.
 
-He maps the path from request to outcome, identifying delays, duplicate data entry and approval responsibilities. He defines system requirements and acceptance criteria. For AI, he specifies source material, access permissions and how answers will be reviewed.
+**User training and support** — Analysis of staff requirements, user training and technical support for the Waqar system. Contribution to teacher training materials in 1438 AH and refinement of procedures with the staff who use them.
 
-## Appointments and board service
+The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
-Abdulrahman Husamuddin Al-Sheikh began his administrative career at the Prophet’s Mosque in 2015. His early responsibilities included admissions, registration and examination coordination. He now works in the IT Section serving the Quran and scholarly texts circles, specialising in systems analysis, application development and data integration.
+## Muzn Association · Since August 2024
 
-He has worked at Muzn Association since August 2024; his current job title is Administrator. He established the Ijazah and Examinations departments at Muzn, defined their procedures and developed their information systems. He prepared operating plans, evaluated alternatives and coordinated staff training.
+Administrator · Examinations and Ijazah
 
-He is a founding member of Al Aliya Schools in Sudan and serves on its board, contributing to its deliberations and decisions.
+His work includes defining departmental procedures, comparing examination schedules, developing systems for examiners and recitation teachers, and coordinating training.
 
-He helped plan and administer the Qari Al Madinah competition and coordinated the work of its secretariat and committees. He developed its management system. He also founded the Friends of the Library Club at the Islamic University of Madinah and helped organise two editions of the Book and Information Fair.
+**Establishing the Examinations Department** — Establishment of the Examinations Department and its procedures for running exams and reviewing results. Assessment of term exams and continuous assessment against fairness, workload, examiner costs and revision quality.
 
-## Selected achievements
+**Establishing the Ijazah Department** — Establishment of the Ijazah Department and coordination with academic affairs to identify what recitation circles need. Organisation of attendance, assessment and progress tracking for each reading and transmission.
 
-**Prophet’s Mosque examination system** — Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.
+**Muzn examination system** — Development of a dedicated system for coordinating examiners, recording marks, checking results and releasing them. The workflow takes marks from the examiner’s record through a separate review before release.
 
-**Teacher sign-in and attendance** — Developed teacher sign-in and daily QR attendance for the Prophet’s Mosque Quran circles.
+**Muzn Ijazah platform** — Development of a platform linking applications and interviews to teacher assignment, completion of a full recitation and certification. Each progress record identifies the reading and transmission so that separate recitations can be tracked individually.
 
-**Circle supervision and follow-up** — Developed tools linking visit reports, supervisors’ notes and teacher responses for the Prophet’s Mosque Quran circles.
+**Staff training and coordination** — Delivery of two courses on Google services and Rafed totalling six hours, and coordination of three examiner courses and the first Al-Qaida Al-Madaniyah course. The available coordination reports cover two examiner courses and the reading course, totalling 40 hours.
 
-**Founding the Examinations Department** — Founded Muzn’s Examinations Department and established its operating procedures.
+## Expertise
 
-**Founding the Ijazah Department** — Founded Muzn’s Ijazah Department and organised oversight of recitation circles and their staffing needs.
+**Business and systems analysis** — Mapping how admissions, nominations and exams interact to identify duplicate entries and gaps in follow-up between teams.
 
-**Muzn Ijazat Platform** — Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates.
+**Requirements definition** — Translating rules into eligibility criteria, access rights and review points. For recitation certification, the record links each student to a teacher, reading, transmission and stage of completion.
 
-**Muzn examinations system** — Built a separate system for entering and reviewing marks and publishing results.
+**Process improvement** — Defining who records, reviews and approves each step and what constitutes completion. A visit record, for example, connects the teacher’s response with the supervisor’s review.
 
-**Qari Al Madinah competition system** — Built the registration, qualifying, judging and scoring system for the competition’s five categories.
+**Planning and options analysis** — Comparing exam schedules for fairness, examiner workload, cost and the time students have to prepare.
 
-**Student transport system** — Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors.
+**Data analysis and reporting** — Defining the unit behind each measure and tracing it to its source. Transport reports distinguish absence by session, journey and bus.
 
-## Other achievements
+**Operations and technical support** — Following up on user feedback, checking data consistency, training staff and revising procedures in light of operational experience.
 
-**Prophet’s Mosque applications** — Built intensive and practice exam apps and a Quran question bank. Developed teacher sign-in and QR attendance, linked visit reports to teacher responses, and built tools for visitor, review and Takaful circles.
+**Applied AI** — Defining information sources and access limits, then testing retrieval accuracy in a knowledge assistant under development.
 
-**Circle reporting and supervision** — Delivered a reporting file linking women’s circle entries to circle numbers for remote education teams. Previously helped prepare teacher training materials and provided training and support for the Waqar system.
+Survey and assessment design, presentations, visual identity and documentation of system changes. Excellent Arabic and intermediate English.
 
-**Operations and distribution** — Built a meal delivery verification system and a system connecting stock counts and invoices. The design portfolio also includes books, warehouse management, distribution, appointments and permissions; a documented design does not establish current operation.
+## Other work
 
-**Founding and participation** — Helped establish Al Aliya Schools, served on its board and developed its visual identity. Founded the Friends of the Library Club, helped organise two editions of the Book and Information Fair and led a Ramadan programme team in Sudan. Advised Al-Wahyain on circle management, assessment and follow-up.
+**Qari Al Madinah competition** — Contribution to planning and committee coordination, and development of a system covering registration, qualifying rounds, judging and results across five categories. The Ramadan 1446 AH plan covered the full Qur’an, 15 parts, five parts, adults and best recitation.
 
-**AI and work in development** — Developed and tested HalaqatAI for authorised access to circle records; no institution-wide rollout is claimed. Midad is a research project in development. Areef is his commercial AI project. Other work in development includes Quran Path, PATH and specifications for an audio Al-Qaida Al-Madaniyah edition.
+**Student transport** — Development of two applications connecting student registration, bus assignments and daily attendance. Design of reports distinguishing outbound and return journeys and tracing attendance and absence measures back to individual entries.
+
+**Al Aliya Schools in Sudan** — Co-founding the schools, serving on the board and developing the visual identity. Participation in board deliberations and decisions.
+
+**Al-Wahyain Association** — Advisory work on the organisation, assessment and follow-up of study circles.
+
+**Friends of the Library Club** — Founding the Friends of the Library Club at the Islamic University of Madinah and directing its student initiatives.
+
+**Book and Information Fair** — Contribution to the 33rd and 34th editions at the Islamic University of Madinah. Support for student programmes with Student Activities and the Skills Development Centre from 1436 to 1438 AH.
+
+**Ramadan programme in Sudan** — Planning a cultural, religious and recreational programme at Abdullah ibn Abi al-Sarh Mosque and leading its delivery team in Ramadan 1439 AH.
+
+**Dar Al Hadith Al Madaniyah** — Student activity coordination and administrative and technical support from 1430 to 1435 AH.
+
+**Distribution and services** — Development of a system to verify delivery of iftar meals at the Prophet’s Mosque and produce distribution reports. Other technical work at the mosque included recording, publishing and streaming lectures.
+
+**Inventory and invoicing** — Development of a system bringing daily stock counts and invoices together for inventory tracking and basic financial reports.
+
+## Projects under development and testing
+
+**HalaqatAI** — Development and testing of an assistant that retrieves information from circle records within each user’s permissions. The project is being tested. A wider rollout has not been established.
+
+**Midad** — Development of a research environment to compare model responses and link them to sources.
+
+**Areef** — A commercial project using AI, currently in development.
+
+**Darb** — Design of a language and cultural immersion programme in Madinah, from registration to programme selection.
+
+**Shared services** — Development of identity, permissions and data exchange components, with prototypes for schools and medical appointments.
+
+**Quran Platform** — Prototypes for study circles and competitions.
+
+**Noor Al Qalam Centre** — Development of an application linking educational programmes with fees, examinations and certificates.
+
+**Al-Qaida Al-Madaniyah audio edition** — Specifications for an audio edition for reading instruction.
+
+**Assessment and research tools** — Design of assessment forms and tools for analysing answers and reviewers’ comments.
 
 ## Education
 
-**MBA in Artificial Intelligence** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+**MBA in Artificial Intelligence** — International Business Academy of Switzerland (IBAS), Switzerland · Nearing graduation
 
-**MBA in Digital Transformation** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+**MBA in Digital Transformation** — International Business Academy of Switzerland (IBAS), Switzerland · Nearing graduation
 
-**Master’s in Hadith and its Sciences** — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress.
+**Master’s in Hadith and its Sciences** — Omdurman Islamic University · Thesis writing stage
 
-**Bachelor’s degree in Hadith** — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH.
+**Bachelor’s degree in Hadith** — Islamic University of Madinah · Awarded in 2019 / 1441 AH
 
-## Professional development and training
+## Certificates and training
 
-Certificate of completion of learning content: Strategic Human Resource Management (EDYOU, December 2026). It certifies completion of learning content, not an academic award or proof of academic credit.
+**Strategic Human Resource Management, learning content completion certificate** — EDYOU · December 2026
 
-His professional development includes a leadership diploma from the Leadership Studies Centre in Riyadh and 35 hours of project management training in August 2020. He has also studied institutional management, planning, digital transformation and artificial intelligence.
+**Digital Transformation for Managers** — EDYOU · 2026
 
-He taught two courses on Google services and Rafed for administrators and teachers, totalling six hours. He coordinated three examiner courses and the first Al-Qaida Al-Madaniyah course. Reports for two examiner courses and the Al-Qaida course document 40 hours of coordinated training.
+**The Foundations of Artificial Intelligence** — EDYOU · 2026
 
-## Personal details and professional correspondence
+**Sustainable Artificial Intelligence and Ethics** — EDYOU · 2026
 
-He is based in Madinah, Saudi Arabia, and holds Sudanese and British citizenship. Born in 1995 (1416 AH), he is married and has three children.
+**Foundation of SPI for Managers** — EDYOU · 2026
 
-me@ahusam.me · +966559860271
+**Executive Leadership Certificate** — 15 hours – June 2020
+
+**Leadership training diploma** — Leadership Studies Centre, Riyadh · 80 hours
+
+**Leadership 101 / 201 / 301 / 401 / 501** — Leadership Studies Centre · 2018
+
+**Institutional management and leadership** — Islamic University Skills Development Centre
+
+**Personal planning skills** — Scholarship Students Care Centre · 15 hours
+
+**Presentation and public speaking** — Al-Riyadi Training and Consulting Centre with the Islamic University · 6 hours
+
+**Modern secretarial skills** — Waai Training Centre
+
+**Psychological education in Quran circles** — Qiyam Training Centre · 5 hours
+
+**FOCUSKY presentation design** — Al Aws Schools Arts Club
+
+**Project management training (35 contact hours)** — Project Champions Academy · 20–29 August 2020
+
+**3B2 programme basics** — Training
+
+**Presentation and public speaking** — Al-Subaie Training Chair · 6 hours
+
+## Contact
+
+Madinah, Saudi Arabia · me@ahusam.me · +966559860271
 
 <!-- interview guidance -->
 
-## Response guidance
+## Interview guidance
 
-Use concise, formal biographical prose in the third person. When asked about his specialism, describe digital transformation and applied AI and the role of business analysis and process improvement. Distinguish systems delivered without AI from projects that use it. Reserve projects and figures for specific questions or requests for evidence. Avoid sales language and rhetorical openings. Answer within the conversation and offer the full CV only on explicit request. Distinguish consulting expertise from a formal appointment.
+Answer the question directly in concise third-person English. For an overview, begin with the Prophet’s Mosque circles and then Muzn. Illustrate capabilities with specific contributions.
+Answer organisation-specific questions narrowly. Distinguish current titles from employment dates and department setup from software development. Do not infer hiring, budget or line management authority.
+Preserve units, periods and scope. Never sum overlapping records or backups. Identifiers do not measure active users. Candidates, completions and passes measure different things. Avoid attributing institutional outcomes or savings to one person.
+Give each degree its own status. Separate training from accreditation, course coordination from instruction and pilot work from operations. State relevant limits without treating missing evidence as a personal weakness.
+Keep individual records and private links confidential. Offer the full CV or evidence codes only on request. Do not claim to have inspected private originals.
 
-Describe a specific skill in a complete sentence, explaining its scope. For work at a named institution, distinguish what he established from what he contributed to as part of a team. Keep operational figures out of introductory answers.
+He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI. Development and testing of an assistant that retrieves information from circle records within each user’s permissions. The project is being tested. A wider rollout has not been established.
 
-List each degree separately with its full name, institution and status. When asked about one degree, address that degree alone. In Arabic, keep the academy name in English and write the country as سويسرا. Include personal information only on request.
+In the second term of 1446 AH, Muzn recorded 476 nominations, 351 attendances and 266 passes.
+In the first term of 2026, Muzn recorded 439 nominations, 358 attendances and 336 passes.
+Some students may appear in both periods.
 
-Do not automatically add references. For verification requests, consult https://ahusam.me/ai/background-en.md or https://ahusam.me/knowledge.json as needed. Never imply access to an unavailable document. Discuss growth opportunities fairly, distinguishing measured results from matters requiring further study.
+The least documented area is post-implementation impact. Records show scale and continuity, but there are no before-and-after measurements of time or cost. For a leadership role, direct team size and delegated financial authority also need clarification.
 
-## Supplementary information for questions about work and results
-
-In planning Muzn’s examinations, he assessed fairness, workload, examiner costs and the quality of revision.
-
-Two Muzn examination reports document 915 nominations, 709 attendances and 602 passes. Students may appear in both periods. Departmental counts do not establish causal effects on pass rates or measurable time and cost savings.
-
-
-The Ijazah system covers admission, interviews, assignment to teachers, recitation progress and certification. The Qari Al Madinah system handles registration, qualifying rounds, judging and results. The Ramadan 1446 AH plan covered five categories.
-
-His work also covers stock control, inventory reconciliation, invoicing, delivery verification, transport analysis and management reporting.
-
-He designed transport reports that allow supervisors to analyse attendance by period, department and journey and to examine the records behind each figure.
-
-Current development includes HalaqatAI for permission-based retrieval, shared identity and data services, prototypes for Quran circles, competitions and healthcare scheduling, and Darb for language and cultural immersion. His original educational administration, Muzn examination and Qari Al Madinah systems were built without AI.
+https://ahusam.me/ai/background-en.md

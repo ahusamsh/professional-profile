@@ -16,7 +16,7 @@ async function initialise() {
     const selected=graph.claims.find(item=>item.id===selector.value);
     const output=document.createDocumentFragment();
     const status=document.createElement('p');
-    status.textContent=selected.status[lang];
+    status.textContent=catalogue.cases.find(c=>'C'+c.id===selected.id).text[lang];
     output.append(status);
     for(const id of selected.evidence){
       const evidence=graph.sources.find(item=>item.id===id);
@@ -25,12 +25,12 @@ async function initialise() {
       const summary=document.createElement('summary');
       summary.textContent=evidence.title[lang];
       item.append(summary);
-      for(const key of ['supports_','limits_']){
+      for(const key of ['scope','limit']){
         const p=document.createElement('p');
-        p.textContent=source[key+lang];
+        p.textContent=source[key][lang];
         item.append(p);
       }
-      if(source.url){
+      if(source.url && new URL(source.url).protocol==='https:'){
         const link=document.createElement('a');
         link.href=source.url;
         link.textContent=tr('قراءة المصدر المنشور','Read published source');
@@ -49,7 +49,7 @@ async function initialise() {
       const ids=new Set(data.sources.map(x=>x.id));
       const checks=[
         [tr('رقم النسخة','Release'),data.version===manifest.knowledge_release],
-        [tr('ملفات الأعمال','Cases'),graph.claims.length===data.cases.length&&graph.claims.every((c,i)=>c.id==='C'+data.cases[i][0])],
+        [tr('ملفات الأعمال','Cases'),graph.claims.length===data.cases.length&&graph.claims.every((c,i)=>c.id==='C'+data.cases[i].id)],
         [tr('فهرس المصادر','Source catalogue'),graph.sources.length===ids.size&&graph.sources.every(s=>ids.has(s.id))],
         [tr('المؤشرات','Indicators'),graph.metrics.length===data.metrics.length&&data.metrics.every(m=>graph.metrics.some(g=>g.id===m.id&&g.evidence.includes(m.source)))],
         [tr('روابط الأدلة','Evidence links'),[...graph.claims,...graph.metrics].every(c=>c.evidence.length&&c.evidence.every(id=>ids.has(id)))],

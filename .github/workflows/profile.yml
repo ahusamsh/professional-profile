@@ -1,0 +1,47 @@
+name: Bilingual profile review
+on:
+  push:
+    branches: ['review/institutional-profile-*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.56.0 pymupdf==1.26.6
+      - run: npm install --ignore-scripts --no-save --prefix "$RUNNER_TEMP/qa" axe-core@4.10.3
+      - run: node scripts/build.mjs && git diff --exit-code
+      - run: python -B scripts/print.py
+      - run: python -B scripts/verify.py
+      - if: always()
+        run: python -B scripts/test_layout.py --screens review --axe "$RUNNER_TEMP/qa/node_modules/axe-core/axe.min.js"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: professional-profile
+          retention-days: 3
+          path: |
+            *.pdf
+            review/*.png
+      - name: Assemble the static release
+        run: |
+          mkdir -p "$RUNNER_TEMP/site"
+          cp -R .nojekyll CNAME *.html *.pdf *.vcf *.txt *.xml app.js assets g c ai knowledge.json skills "$RUNNER_TEMP/site/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ahusam-me
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+          path: ${{ runner.temp }}/site
+      - name: Inspect public landing pages without scripts or sign-in
+        if: github.event_name == 'workflow_dispatch'
+        run: python -B scripts/check_links.py

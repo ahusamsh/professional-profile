@@ -1,101 +1,317 @@
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-22.41
+# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-25.1
 
-For general questions about experience or achievements, lead with work at the Prophet’s Mosque Quran circles since 2015 and its systems, then mention employment at Muzn since August 2024. For questions about a specific organisation, answer about that organisation directly.
+The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
-## Professional biography
+Only aggregate figures are available. Individual records, identifiers and internal links are private.
 
-Abdulrahman Husamuddin Al-Sheikh is a digital transformation and applied AI specialist. He turns fragmented procedures into digital workflows that teams can track and measure. He applies AI to research and access to institutional knowledge, with controls over source material and access.
+**M35** An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. This count does not measure active enrolment. [E37]
 
-He starts by identifying delays, duplicate data entry and the information teams need to make decisions. He then determines what needs to change in the workflow and what can be automated or improved with AI.
+**M36** The archive holds more than 35,000 exam records. [E38]
 
-## Areas of expertise
+**M37** One term examination cohort included more than 2,200 candidates. [E38]
 
-**Applied AI** — He is developing an assistant that lets Quran circle teams consult their records and is building source-based research tools in Midad.
+**M38** In Jumada al-Akhirah 1448 AH, 1,548 students completed the refresher exams. [E38]
 
-**Workflow analysis** — Examining how work is done and identifying delays or duplicate data entry before selecting a system.
+**M39** The teacher attendance register contains more than 50,000 entries. [E39]
 
-**Digital transformation priorities** — Comparing process improvements, automation and AI by service impact, cost and data readiness.
+**M40** The learning progress register contains more than 57,000 entries. [E39]
 
-**Workflow and access governance** — Defining who enters, reviews and approves records and how responsibility passes between teams.
+**M41** The archive contains more than 6,000 supervisory visit records. [E39]
 
-**Systems design and data integration** — Turning policy and user needs into testable requirements and connecting data across workflow stages.
+**M01** 6 · Educational workstreams · Teachers, guidance and follow-up, exams, visitors and recitation correction, teacher follow-up, competition circles. [E01]
 
-**Performance and data quality** — Choosing measures and linking them to source records so managers can verify and interpret the figures.
+**M02** 10 · Categories for recording marks in the specification. The exam count is separate. [E01]
 
-**Implementation and staff adoption** — Coordinating delivery, preparing staff to use new workflows and systems, and identifying what needs to change after rollout.
+**M03** 2 · Muzn departments covering examinations and recitation certification. [E06]
 
-## Digital transformation approach
+**M04** 3 · Examiner preparation courses · Three courses coordinated according to the profile owner. E07 contains reports for two of them. [E06]
 
-He identifies digital transformation priorities by examining day-to-day work. He weighs changes to procedures, conventional automation and AI against service needs, data readiness, implementation costs and staff adoption.
+**M05** 5 · Qari Al Madinah categories · Full Quran, 15 parts, 5 parts, adults, best recitation. [E03]
 
-He maps the path from request to outcome, identifying delays, duplicate data entry and approval responsibilities. He defines system requirements and acceptance criteria. For AI, he specifies source material, access permissions and how answers will be reviewed.
+**M06** 8 · Repositories listed in October 2026. The inventory gives no count of operational products. [E05]
 
-## Appointments and board service
+**M07** 5 · Years coordinating activities · Dar Al Hadith Al Madaniyah, according to prior CV. [E04]
 
-Abdulrahman Husamuddin Al-Sheikh began his administrative career at the Prophet’s Mosque in 2015. His early responsibilities included admissions, registration and examination coordination. He now works in the IT Section serving the Quran and scholarly texts circles, specialising in systems analysis, application development and data integration.
+**M08** 2 · Examiner courses with reports · Two of the three owner-reported courses. Do not add these to M04. [E07]
 
-He has worked at Muzn Association since August 2024; his current job title is Administrator. He established the Ijazah and Examinations departments at Muzn, defined their procedures and developed their information systems. He prepared operating plans, evaluated alternatives and coordinated staff training.
+**M09** 3 · Coordinated programmes with reports · Two examiner courses and first Al-Qaida course. 40 programme hours and 23 attendance instances, not unique people. [E07]
 
-He is a founding member of Al Aliya Schools in Sudan and serves on its board, contributing to its deliberations and decisions.
+**M10** 2 · Courses delivered on Google services and Rafed over six hours. [E08]
 
-He helped plan and administer the Qari Al Madinah competition and coordinated the work of its secretariat and committees. He developed its management system. He also founded the Friends of the Library Club at the Islamic University of Madinah and helped organise two editions of the Book and Information Fair.
+**M11** 46 · Programme hours, including 40 hours of coordination and six hours of instruction. [E07]
 
-## Selected achievements
+**M12** 35 · Attendance records across five programmes. Some participants may appear more than once. [E07]
 
-**Prophet’s Mosque examination system** — Built the examination system in use since 2022, covering nominations, approvals, booking, marks, results and certificates. It remains in use.
+**M13** 35 · Contact hours of project management training in August 2020. No PMP credential is documented. [E11]
 
-**Teacher sign-in and attendance** — Developed teacher sign-in and daily QR attendance for the Prophet’s Mosque Quran circles.
+**M18** The second term of 1446 AH recorded 476 nominations. The first term of 2026 recorded 439 nominations. [E23]
 
-**Circle supervision and follow-up** — Developed tools linking visit reports, supervisors’ notes and teacher responses for the Prophet’s Mosque Quran circles.
+**M19** The second term of 1446 AH recorded 351 attendances. The first term of 2026 recorded 358 attendances. [E23]
 
-**Founding the Examinations Department** — Founded Muzn’s Examinations Department and established its operating procedures.
+**M20** The second term of 1446 AH recorded 266 passes. The first term of 2026 recorded 336 passes. [E23]
 
-**Founding the Ijazah Department** — Founded Muzn’s Ijazah Department and organised oversight of recitation circles and their staffing needs.
+**M29** 80,000+ · Daily learners at Prophet’s Mosque circles · July 2026. [E26]
 
-**Muzn Ijazat Platform** — Developed the platform for applications, interviews, student assignment, progress tracking and issuing recitation certificates.
+**M30** 1,500+ · Teachers across the circles · July 2026. [E26]
 
-**Muzn examinations system** — Built a separate system for entering and reviewing marks and publishing results.
+**M31** 3,000 · Educational circles · 2025. [E27]
 
-**Qari Al Madinah competition system** — Built the registration, qualifying, judging and scoring system for the competition’s five categories.
+**M32** 170 · Nationalities · 2025. [E27]
 
-**Student transport system** — Built the transport administration and attendance apps, linking student registration to bus assignments, daily attendance and reports for students and supervisors.
+**M33** 1,200,000 · Pilgrim and Umrah beneficiaries · 2025. [E27]
 
-## Other achievements
+**M34** 200,000 · Certificates issued · 2025. [E27]
 
-**Prophet’s Mosque applications** — Built intensive and practice exam apps and a Quran question bank. Developed teacher sign-in and QR attendance, linked visit reports to teacher responses, and built tools for visitor, review and Takaful circles.
+**M42** The educational systems have been in use and under continuous development for more than four years. Operations teams now run them. Abdulrahman reviews their requirements and provides technical support. [E36]
 
-**Circle reporting and supervision** — Delivered a reporting file linking women’s circle entries to circle numbers for remote education teams. Previously helped prepare teacher training materials and provided training and support for the Waqar system.
+## E01 · Workflow development and automation with Google Workspace
 
-**Operations and distribution** — Built a meal delivery verification system and a system connecting stock counts and invoices. The design portfolio also includes books, warehouse management, distribution, appointments and permissions; a documented design does not establish current operation.
+Six areas of educational work covering progress, attendance, observations, visits, examinations and certificates.
 
-**Founding and participation** — Helped establish Al Aliya Schools, served on its board and developed its visual identity. Founded the Friends of the Library Club, helped organise two editions of the Book and Information Fair and led a Ramadan programme team in Sudan. Advised Al-Wahyain on circle management, assessment and follow-up.
+Does not establish usage statistics, savings or live operation of every function.
 
-**AI and work in development** — Developed and tested HalaqatAI for authorised access to circle records; no institution-wide rollout is claimed. Midad is a research project in development. Areef is his commercial AI project. Other work in development includes Quran Path, PATH and specifications for an audio Al-Qaida Al-Madaniyah edition.
+## E02 · Muzn 1447 AH examination plan
 
-## Education
+Comparison of term exams and continuous assessment in terms of fairness, workload, examiner costs and revision time.
 
-**MBA in Artificial Intelligence** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+Proposals and estimates, not adopted decisions, actual expenditure or results.
 
-**MBA in Digital Transformation** — International Business Academy of Switzerland (IBAS) — Switzerland | In progress.
+## E03 · Qari Al Madinah competition plan, Ramadan 1446 AH
 
-**Master’s in Hadith and its Sciences** — Department of Hadith, Faculty of Da’wah and Fundamentals of Religion, Omdurman Islamic University, Sudan | In progress.
+Five competition categories and procedures for committees, registration, qualifying rounds, judging, results and awards.
 
-**Bachelor’s degree in Hadith** — Islamic University of Madinah, Saudi Arabia | Completed in 2019 / 1441 AH.
+Documents design and planned scope, not participation counts, prizes actually paid or final results.
 
-## Professional development and training
+## E04 · Earlier professional CV – October 2026 copy
 
-Certificate of completion of learning content: Strategic Human Resource Management (EDYOU, December 2026). It certifies completion of learning content, not an academic award or proof of academic credit.
+Professional experience since 1436 AH, five earlier years of activity coordination, examinations, systems work and training.
 
-His professional development includes a leadership diploma from the Leadership Studies Centre in Riyadh and 35 hours of project management training in August 2020. He has also studied institutional management, planning, digital transformation and artificial intelligence.
+Current job titles and employment dates follow the owner’s latest update.
 
-He taught two courses on Google services and Rafed for administrators and teachers, totalling six hours. He coordinated three examiner courses and the first Al-Qaida Al-Madaniyah course. Reports for two examiner courses and the Al-Qaida course document 40 hours of coordinated training.
+## E05 · Project documentation report – 24 October 2026
 
-## Personal details and professional correspondence
+Eight repositories documented. Change policy, changelog and review templates. Development governance, not production operation.
 
-He is based in Madinah, Saudi Arabia, and holds Sudanese and British citizenship. Born in 1995 (1416 AH), he is married and has three children.
+Does not establish product completion, live deployment, operational testing or adoption.
 
-me@ahusam.me · +966559860271
+## E06 · Statement on department setup and training
 
-## Projects in development
+Establishment of the examinations and Ijazah departments, coordination of three examiner courses and participation in Qari Al Madinah.
 
-Areef is a commercial project in development that uses AI. No product details are public here. Midad is a research workspace in development. HalaqatAI was tested; no organisation-wide rollout is claimed.
+A description of scope. It establishes neither delegated authority nor a financial outcome.
+
+## E07 · Two examiner qualification reports – 1446 AH
+
+First: 26–27/03/1446 AH, 8 hours and 6 attendees out of 7 targeted. Second: 14–25/06/1446 AH, 20 hours and 7 attendees out of 8 targeted. Both name Abdulrahman as coordinator. Topics: examiner skills, ethics, regulations and practice.
+
+Reports establish coordination of two courses, not delivery. The third is owner-reported (E06), with its report not located this round. Attendance is not unique people or measured later competence.
+
+## E08 · Google services course report – 15 October 2024
+
+Names Abdulrahman as instructor of a four-hour course, attended by 7 administrators out of 7 targeted. Personal data protection, Google Sheets, Docs, Forms, Drive, sharing and Office file conversion.
+
+Attendance and content report, not an assessment of competence or subsequent performance.
+
+## E09 · Rafed course report – 8 September 2024
+
+Names Abdulrahman as instructor of a two-hour course, with five attendees out of five targeted supervisors and teachers. Permissions, circles, supervisors, practical training and reports.
+
+Does not attribute other courses naming different instructors to him.
+
+## E10 · First Al-Qaida Al-Madaniyah course report – September 2024
+
+Names Abdulrahman as coordinator, 24–26 September 2024, 12 hours, 10 attendees out of 13 targeted. Reading and teaching methodology.
+
+Coordination is not instruction or proof of learning impact. The second course names another coordinator.
+
+## E11 · Project management training certificate – Project Champions Academy
+
+35 contact hours of project management instruction aligned with PMBOK learning objectives, 20–29 August 2020.
+
+Not PMP certification or a professional credential issued by PMI. No PMP exam pass claimed.
+
+## E12 · Training and leadership completion notices
+
+EDYOU completion emails: digital transformation (5 Oct 2026), SPI (6 Oct), AI foundations (17 Oct), sustainable AI and ethics (11 Nov). Leadership certificate emails for 201, 301, 401, 501 and diploma in June 2018. Executive leadership emails June/July 2020. Leadership 101 appears in the earlier CV and owner correction [E14, E15].
+
+Dates are email dates. Completion courses are not academic awards or professional accreditations. Not all leadership attachments were reviewed.
+
+## E13 · Project portfolio context documents – December 2026 review
+
+Documents for Muzn, Quran circles and competition management, a shared institutional product core, school and healthcare systems, Midad describe design and development scope.
+
+Documentation review, not code testing, deployment or proof of commercial use. No private repository links or internal implementation details.
+
+## E14 · Earlier CVs (2020 and 2025–2026 copies)
+
+Dar Al Hadith activity coordination and computer support. Friends of the Library Club. Student activities and skills centre. 33rd and 34th book fairs. Ramadan gathering and delivery team in Sudan in 1439 AH. Lecture broadcasting. Teacher preparation materials in 1438 AH. Iftar meal documentation system. Inventory, stocktaking and invoicing system. Leadership 101. 3B2 basics.
+
+Owner-authored CVs. Do not independently establish impact or current operation.
+
+## E15 · Memberships and studies
+
+Co-founding Al Aliya Schools, board service, Leadership 101 and two separate MBA courses of study at IBAS as reported by the profile owner.
+
+A description of scope. It establishes neither delegated authority nor a financial outcome.
+
+## E16 · Nationality information
+
+Nationality: Sudanese.
+
+Publication is limited to nationality at the owner's request. The application and its other details remain unpublished.
+
+## E17 · British nationality
+
+British nationality in addition to Sudanese nationality.
+
+As stated by the owner. British citizenship documents have not been independently reviewed.
+
+## E18 · Professional website
+
+A bilingual professional record, a local interview and public briefs for external assistants.
+
+Link retrieval and prompt handling depend on the service and sign-in state.
+
+## E19 · Development method of earlier systems
+
+The educational affairs ecosystem at the Prophet's Mosque, Muzn examination system and Qari Al Madinah competition system were built without AI, according to the owner. Distinguish them from later AI-assisted projects.
+
+Dated records support existence of the apps. Non-use of AI is the owner's statement, not an independent audit or a claim that they predate AI globally.
+
+## E20 · Application inventory
+
+Design scope of the education, attendance, supervision, examination and competition applications. An inventory cannot establish how many went live.
+
+A description of scope. It establishes neither delegated authority nor a financial outcome.
+
+## E21 · System use records
+
+Dated usage notifications.
+
+The notices document use on their dates. Duration comes from the owner’s update.
+
+## E22 · Follow-up records
+
+An archived example of follow-up and assessment.
+
+A description of scope. It establishes neither delegated authority nor a financial outcome.
+
+## E23 · Muzn semester examination reports
+
+The reports cover the second term of 1446 AH and the first term of 2026. Each distinguishes nominations, attendance and passes.
+
+Individuals may appear in both periods. These reports do not establish system adoption or its effect on results.
+
+## E24 · Qari Al Madinah app creation notices — March 2025
+
+Creation notices dated 3–13 March 2025 for first and second stages, five-, ten-, twenty-part and complete-Quran categories. A final-stage app appears in the inventory.
+
+Establishes multiple stage/category apps, not final contestant or judge counts or deployment of every version.
+
+## E25 · Application inventory by identifier
+
+Application structure. Identifiers remain private.
+
+Identifiers may refer to prototypes or multiple versions of an application.
+
+## E26 · Prophet’s Mosque circles scale — July 2026
+
+More than 80,000 daily learners and more than 1,500 teachers, reported 29 July 2026.
+
+These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him.
+
+https://www.al-madina.com/article/999007/طيبة/أمير-منطقة-المدينة-المنورة-يزور-حلقات-تحفيظ-القرآن-الكريم-والمتون-العلمية-في-المسجد-النبوي
+
+## E27 · Prophet’s Mosque circles statistics for 2025
+
+Over 71,000 daily learners, 3,000 circles, 1,500 teachers, 170 nationalities, 1.2 million pilgrim and Umrah beneficiaries, 200,000 certificates. 200,000 new students and over 8,335 Quran memorisation completions, reported 7 January 2026 for 2025.
+
+These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him. Do not sum potentially overlapping categories.
+
+https://al-jazirah.com.sa/2026/20260109/ln8.htm
+
+## E28 · Institutional scale in 2024
+
+On 30 December 2024: over 60,000 daily learners, 1,300 teachers, 160 nationalities and 16 languages.
+
+These are institution-wide scale indicators, not direct users of his applications or individual achievements attributed to him.
+
+https://www.spa.gov.sa/N2235429
+
+## E29 · Current Information Technology Section assignment
+
+Systems analysis, requirements definition, process and application development, operational follow-up and technical support.
+
+No managerial title, transfer date or formal authority is inferred.
+
+## E30 · Educational systems development
+
+Accounts of attendance, examinations and certificate design and the testing of a local knowledge assistant.
+
+A description of scope. It establishes neither delegated authority nor a financial outcome.
+
+## E31 · Educational transport reporting design
+
+Conversations dated 29 October–10 November 2025 document design of driver and student reporting: date filters, inbound/outbound separation, attendance, lateness, absence and substitutes, drill-down from aggregate indicators to detailed records, and joins across students, buses and supervisors. On 30 April 2026 he discussed analysis by period, educational section and bus.
+
+Conversation evidence establishes requirements and work on prototypes/reports with AI assistance at this stage. Not completion or deployment of every report. Original datasets were not inspected. Do not present conversation-summary counts as verified.
+
+## E32 · Research assessment, validation and analytics tools
+
+Development work between October 2025 and April 2026 on digital expert-validation tools for hadith-text comprehension skills and reading self-perception dimensions, student assessment forms and data capture. Code dated 20 April 2026 describes an analytical dashboard combining four text tests and two expert surveys, covering scores, response distributions and reviewer notes. On 22 April 2026 he discussed attendance analysis for a 35-session course and certificate eligibility criteria.
+
+AI-assisted tool design and development, not ownership of the academic research, validated instruments, established outcomes or final deployment. No researcher/student names, data links or original items are disclosed.
+
+## E33 · Ijazah procedures
+
+Coordination with academic affairs, instructor records, attendance and assessment procedures.
+
+A description of scope. It establishes neither delegated authority nor a financial outcome.
+
+## E34 · Darb educational and cultural immersion initiative
+
+Between April and June 2026 he worked on an Arabic-language and cultural immersion initiative in Madinah, combining learning programmes and supporting services, beneficiary journey design, identity/content, bilingual website, initial registration and institutional outreach. On 23 April he reported website publication and domain linkage. On 28 May he reported registration had started.
+
+Initiative development and marketing stage. Historical website/registration reports do not establish delivered trips, revenue or current regulatory status. Internal commercial planning remains unpublished.
+
+## E35 · IBAS admission letter — 19 March 2026
+
+Admission to the Master of Business Administration (Global Pathway) at IBAS, Switzerland, with majors in Artificial Intelligence and Digital Transformation. Blended studies began on 16 September 2025.
+
+The letter documents admission and commencement. The owner reports the two programmes and current status. The letter does not confirm graduation or equivalency.
+
+## E36 · Owner update of 25 December 2026
+
+Current job titles, employment start dates, continuity of educational systems and status of each qualification.
+
+Continuity applies to the established educational systems. Employment start dates do not date an appointment to the present title.
+
+## E37 · Summary of an audited database snapshot
+
+Distinct student identifiers in a single snapshot, as supplied by the profile owner.
+
+Exclude backups. The count does not establish current enrolment. Source records are private.
+
+## E38 · Exam archive and cohort summary
+
+Archive, term nomination and refresher exam completion counts supplied by the profile owner.
+
+Different units and periods preclude aggregation or calculation of a pass rate.
+
+## E39 · Educational reporting summary
+
+Teacher attendance, progress and visit record counts supplied by the profile owner.
+
+Records may overlap. They do not count distinct individuals.
+
+## E40 · Published professional record
+
+Transport applications and advisory work at Al-Wahyain.
+
+No independent measurement of financial or time savings.
+
+## E41 · Strategic Human Resource Management learning certificate
+
+EDYOU certificate listed in the professional record, December 2026.
+
+Completion of learning content. It does not establish academic credit or a degree.

@@ -1,7 +1,15 @@
-# Professional profile and interview references
+# Public interview references
 
-The Arabic and English home pages answer questions locally. They need no external model. A full CV opens on an explicit click. Visitors can optionally send a question and a link to the relevant public interview brief to one of four external assistants from the detailed CV.
+Update the bilingual record in [knowledge.json](../knowledge.json) and run `node scripts/build.mjs` from the repository root. The build keeps the visitor interview, public briefs and optional gateway context in step.
 
-Edit the two interview briefs and supporting archives here alongside the public record in `knowledge.json`. Each HTML reference shows the profile text above the interview guidance marker. The build embeds the full briefs in the text bundle and the professional advisor package. The archive preserves source scopes and distinctions between a proposal, a delivered system and the volume of work within a department.
+| Resource | Purpose |
+| --- | --- |
+| [Arabic brief](interview-ar.md) and [English brief](interview-en.md) | Professional record and interview guidance, with the limits of the evidence |
+| [Arabic background](background-ar.md) and [English background](background-en.md) | Definitions, reporting periods and descriptions of supporting records |
+| [Manifest](manifest.json) | Relationships between contributions, education, metrics and public descriptions of sources |
+| [Evaluation](evaluation.json) | Arabic and English questions with the expected local answer keys |
+| [Arabic guide](architecture-ar.html) and [English guide](architecture.html) | Interactive evidence catalogue and seven file consistency checks |
 
-Run `node scripts/build.mjs` and `python3 scripts/verify.py` at the repository root. Verification includes the bilingual matcher, follow-up questions and consistent academic status. The separate browser-based evidence guide checks the case and source graph. External assistants control retrieval, sign-in and response wording.
+The full text bundle is [llms-full.txt](../llms-full.txt). Independent totals and overlapping populations must remain separate. Never infer current enrolment from student identifiers, graduation from admission, or delegated authority from department formation. A source description does not provide access to a private original.
+
+The mobile gateways retain the approved Arabic Markdown link and one-line question. A user can copy it if an assistant does not prefill its composer. Authentication, retrieval and the wording of an external answer remain with the provider.

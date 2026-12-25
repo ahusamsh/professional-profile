@@ -1,257 +1,20 @@
 {
-  "protocol": "AH/1",
-  "protocol_version": "1.0",
-  "knowledge_release": "2026-12-22.41",
+  "protocol": "AHUSAM",
+  "protocol_version": "4",
+  "knowledge_release": "2026-12-25.1",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
-    "en": "Abdulrahman Husamuddin Al-Sheikh",
-    "nationality": {
-      "ar": "سودانية وبريطانية",
-      "en": "Sudanese and British",
-      "evidence": [
-        "E16",
-        "E17"
-      ]
-    }
+    "en": "Abdulrahman Husamuddin Al-Sheikh"
   },
   "visibility": "public",
   "entrypoint": "../connect.txt",
-  "resources": {
-    "arabic": "interview-ar.md",
-    "english": "interview-en.md",
-    "structured": "../knowledge.json",
-    "bundle": "../llms-full.txt",
-    "evaluation": "evaluation.json",
-    "discovery": "architecture.html"
-  },
-  "transport": {
-    "chatgpt": "Optional URL prefill with the relevant ahusam.me interview brief and visitor question.",
-    "claude": "Optional URL prefill with the relevant ahusam.me interview brief and visitor question.",
-    "perplexity": "Optional URL prefill with the relevant ahusam.me interview brief and visitor question.",
-    "grok": "Optional URL prefill with the relevant ahusam.me interview brief and visitor question."
-  },
   "graph": {
-    "claims": [
-      {
-        "id": "C01",
-        "title": {
-          "ar": "من ترشيح الطالب إلى إصدار الشهادة",
-          "en": "From nomination to certificate"
-        },
-        "status": {
-          "ar": "تنفيذ وخبرة تشغيلية",
-          "en": "Implementation & operations"
-        },
-        "evidence": [
-          "E01",
-          "E19",
-          "E21",
-          "E22",
-          "E20",
-          "E26",
-          "E27",
-          "E28",
-          "E29",
-          "E30"
-        ]
-      },
-      {
-        "id": "C02",
-        "title": {
-          "ar": "تأسيس قسم الإجازات وتنظيم مسار الطالب",
-          "en": "Setting up the Ijazah Department"
-        },
-        "status": {
-          "ar": "تأسيس وتطوير مستمر",
-          "en": "Established; ongoing development"
-        },
-        "evidence": [
-          "E06",
-          "E13",
-          "E15",
-          "E33"
-        ]
-      },
-      {
-        "id": "C03",
-        "title": {
-          "ar": "تنظيم التسجيل والتحكيم واحتساب النتائج",
-          "en": "Registration, judging and results"
-        },
-        "status": {
-          "ar": "تنفيذ",
-          "en": "Implemented"
-        },
-        "evidence": [
-          "E03",
-          "E19",
-          "E24",
-          "E06",
-          "E20"
-        ]
-      },
-      {
-        "id": "C04",
-        "title": {
-          "ar": "تحليل احتياجات المستخدمين وتدريبهم",
-          "en": "Requirements analysis and user training"
-        },
-        "status": {
-          "ar": "خبرة إدارية",
-          "en": "Administrative experience"
-        },
-        "evidence": [
-          "E04",
-          "E14"
-        ]
-      },
-      {
-        "id": "C05",
-        "title": {
-          "ar": "تأسيس مدارس العالية والمشاركة في حوكمتها",
-          "en": "Al Aliya Schools and board governance"
-        },
-        "status": {
-          "ar": "عضوية تأسيس ومجلس الإدارة",
-          "en": "Founding and board membership"
-        },
-        "evidence": [
-          "E14",
-          "E15"
-        ]
-      },
-      {
-        "id": "C06",
-        "title": {
-          "ar": "تأسيس نادي أصدقاء المكتبة",
-          "en": "Founding the Friends of the Library Club"
-        },
-        "status": {
-          "ar": "خبرة تأسيسية",
-          "en": "Founding experience"
-        },
-        "evidence": [
-          "E14"
-        ]
-      },
-      {
-        "id": "C07",
-        "title": {
-          "ar": "تدريب الفرق وتأهيل المختبرين",
-          "en": "Staff training and examiner preparation"
-        },
-        "status": {
-          "ar": "موثق بتقارير البرامج",
-          "en": "Programme reports"
-        },
-        "evidence": [
-          "E07",
-          "E10"
-        ]
-      },
-      {
-        "id": "C08",
-        "title": {
-          "ar": "اختيار آلية الاختبارات وبناء نظام النتائج",
-          "en": "Exam scheduling and results management"
-        },
-        "status": {
-          "ar": "تأسيس وتنفيذ",
-          "en": "Establishment and implementation"
-        },
-        "evidence": [
-          "E19",
-          "E23",
-          "E02",
-          "E06",
-          "E07",
-          "E14",
-          "E15",
-          "E20"
-        ]
-      },
-      {
-        "id": "C09",
-        "title": {
-          "ar": "تنظيم معرض الكتاب والمعلومات",
-          "en": "Organising the Book and Information Fair"
-        },
-        "status": {
-          "ar": "مشاركة",
-          "en": "Participation"
-        },
-        "evidence": [
-          "E14"
-        ]
-      },
-      {
-        "id": "C10",
-        "title": {
-          "ar": "تخطيط ملتقى رمضاني وإدارة فريقه",
-          "en": "Planning a Ramadan gathering"
-        },
-        "status": {
-          "ar": "تنفيذ",
-          "en": "Delivery"
-        },
-        "evidence": [
-          "E14"
-        ]
-      },
-      {
-        "id": "C11",
-        "title": {
-          "ar": "تنسيق الأنشطة والمساندة الإدارية",
-          "en": "Student activities and administration"
-        },
-        "status": {
-          "ar": "خبرة سابقة",
-          "en": "Earlier experience"
-        },
-        "evidence": [
-          "E14",
-          "E15"
-        ]
-      },
-      {
-        "id": "C12",
-        "title": {
-          "ar": "التحقق من تسليم وجبات الإفطار",
-          "en": "Verifying iftar meal deliveries"
-        },
-        "status": {
-          "ar": "مشروع سابق",
-          "en": "Earlier project"
-        },
-        "evidence": [
-          "E14"
-        ]
-      },
-      {
-        "id": "C13",
-        "title": {
-          "ar": "ربط الجرد اليومي بالفواتير",
-          "en": "Connecting stock counts and invoices"
-        },
-        "status": {
-          "ar": "مشروع سابق",
-          "en": "Earlier project"
-        },
-        "evidence": [
-          "E14"
-        ]
-      }
-    ],
     "sources": [
       {
         "id": "E01",
         "title": {
           "ar": "تطوير وأتمتة الأعمال باستخدام Google Workspace",
-          "en": "Google Workspace work development and automation"
-        },
-        "type": {
-          "ar": "وثيقة نطاق عمل أصلية",
-          "en": "Original scope document"
+          "en": "Workflow development and automation with Google Workspace"
         }
       },
       {
@@ -259,10 +22,6 @@
         "title": {
           "ar": "خطة الاختبارات لعام 1447هـ – مزن",
           "en": "Muzn 1447 AH examination plan"
-        },
-        "type": {
-          "ar": "وثيقة تخطيط أصلية",
-          "en": "Original planning document"
         }
       },
       {
@@ -270,10 +29,6 @@
         "title": {
           "ar": "مسابقة قارئ المدينة المنورة – رمضان 1446هـ",
           "en": "Qari Al Madinah competition plan, Ramadan 1446 AH"
-        },
-        "type": {
-          "ar": "وثيقة تنظيمية أصلية",
-          "en": "Original organisation plan"
         }
       },
       {
@@ -281,10 +36,6 @@
         "title": {
           "ar": "السيرة الذاتية المهنية السابقة – نسخة أكتوبر 2026",
           "en": "Earlier professional CV – October 2026 copy"
-        },
-        "type": {
-          "ar": "إفادة ذاتية مكتوبة",
-          "en": "Written self-report"
         }
       },
       {
@@ -292,21 +43,13 @@
         "title": {
           "ar": "تقرير توثيق المشاريع – 24 أكتوبر 2026",
           "en": "Project documentation report – 24 October 2026"
-        },
-        "type": {
-          "ar": "تقرير توثيق ومراجعة مستودعات",
-          "en": "Repository documentation review"
         }
       },
       {
         "id": "E06",
         "title": {
-          "ar": "إفادات صاحب الملف الحالية",
-          "en": "Current profile-owner statements"
-        },
-        "type": {
-          "ar": "إفادة صاحب الملف",
-          "en": "Owner statements"
+          "ar": "إفادة عن التأسيس والتدريب",
+          "en": "Statement on department setup and training"
         }
       },
       {
@@ -314,10 +57,6 @@
         "title": {
           "ar": "تقريرا تأهيل المختبرين الأول والثاني – 1446هـ",
           "en": "Two examiner qualification reports – 1446 AH"
-        },
-        "type": {
-          "ar": "تقارير برامج تسمي المنسق",
-          "en": "Programme reports naming the coordinator"
         }
       },
       {
@@ -325,21 +64,13 @@
         "title": {
           "ar": "تقرير دورة استخدام خدمات قوقل – 15 أكتوبر 2024",
           "en": "Google services course report – 15 October 2024"
-        },
-        "type": {
-          "ar": "تقرير برنامج يسمي المقدم",
-          "en": "Programme report naming the instructor"
         }
       },
       {
         "id": "E09",
         "title": {
           "ar": "تقرير دورة رافد – جامع الخندق – 8 سبتمبر 2024",
-          "en": "Rafid course report – 8 September 2024"
-        },
-        "type": {
-          "ar": "تقرير برنامج يسمي المقدم",
-          "en": "Programme report naming the instructor"
+          "en": "Rafed course report – 8 September 2024"
         }
       },
       {
@@ -347,10 +78,6 @@
         "title": {
           "ar": "تقرير دورة القاعدة المدنية الأولى – سبتمبر 2024",
           "en": "First Al-Qaida Al-Madaniyah course report – September 2024"
-        },
-        "type": {
-          "ar": "تقرير برنامج يسمي المنسق",
-          "en": "Programme report naming the coordinator"
         }
       },
       {
@@ -358,21 +85,13 @@
         "title": {
           "ar": "شهادة إتمام تدريب إدارة المشاريع – Project Champions Academy",
           "en": "Project management training certificate – Project Champions Academy"
-        },
-        "type": {
-          "ar": "شهادة إتمام تدريب تمت مراجعة نصها",
-          "en": "Training completion certificate, text reviewed"
         }
       },
       {
         "id": "E12",
         "title": {
-          "ar": "رسائل إتمام التدريب والقيادة – البريد الشخصي",
-          "en": "Training completion and leadership emails"
-        },
-        "type": {
-          "ar": "رسائل شهادات وإتمام",
-          "en": "Certificate and completion emails"
+          "ar": "إشعارات إكمال برامج التدريب والقيادة",
+          "en": "Training and leadership completion notices"
         }
       },
       {
@@ -380,10 +99,6 @@
         "title": {
           "ar": "وثائق سياق محفظة المشاريع – مراجعة ديسمبر 2026",
           "en": "Project portfolio context documents – December 2026 review"
-        },
-        "type": {
-          "ar": "مراجعة وثائق سبعة مستودعات",
-          "en": "Review of seven repository context documents"
         }
       },
       {
@@ -391,21 +106,13 @@
         "title": {
           "ar": "السير الذاتية السابقة (2020 ونسخ 2025–2026)",
           "en": "Earlier CVs (2020 and 2025–2026 copies)"
-        },
-        "type": {
-          "ar": "سجل مهني ذاتي",
-          "en": "Owner-authored career records"
         }
       },
       {
         "id": "E15",
         "title": {
-          "ar": "تصحيحات صاحب السيرة – 2 ديسمبر 2026",
-          "en": "Owner’s profile corrections – 2 December 2026"
-        },
-        "type": {
-          "ar": "إفادة حديثة",
-          "en": "Current owner statement"
+          "ar": "إفادة عن العضويات والدراسة",
+          "en": "Memberships and studies"
         }
       },
       {
@@ -413,10 +120,6 @@
         "title": {
           "ar": "بيانات الجنسية",
           "en": "Nationality information"
-        },
-        "type": {
-          "ar": "إفادة صاحب الملف في نموذج تسجيل",
-          "en": "Owner's application form statement"
         }
       },
       {
@@ -424,21 +127,13 @@
         "title": {
           "ar": "الجنسية البريطانية",
           "en": "British nationality"
-        },
-        "type": {
-          "ar": "إفادة صاحب الملف",
-          "en": "Owner statement"
         }
       },
       {
         "id": "E18",
         "title": {
-          "ar": "الموقع المهني التفاعلي AH/1",
-          "en": "AH/1 interactive professional profile"
-        },
-        "type": {
-          "ar": "مشروع عام قابل للفحص",
-          "en": "Inspectable public project"
+          "ar": "الموقع المهني",
+          "en": "Professional website"
         }
       },
       {
@@ -446,58 +141,34 @@
         "title": {
           "ar": "منهج إنجاز الأنظمة السابقة",
           "en": "Development method of earlier systems"
-        },
-        "type": {
-          "ar": "إفادة مباشرة من صاحب الملف",
-          "en": "Owner statement"
         }
       },
       {
         "id": "E20",
         "title": {
-          "ar": "جرد وتحليل تطبيقات the application platform",
-          "en": "the application platform application inventory and analysis"
-        },
-        "type": {
-          "ar": "تقرير مراجعة محلي لملفات التطبيقات",
-          "en": "Local app-file review report"
+          "ar": "جرد بنية التطبيقات",
+          "en": "Application inventory"
         }
       },
       {
         "id": "E21",
         "title": {
-          "ar": "إشعارات the application platform المؤرخة",
-          "en": "Dated the application platform service notices"
-        },
-        "type": {
-          "ar": "مراسلات خدمة أصلية",
-          "en": "Original service emails"
-        },
-        "ar": "توثيق تشغيلي",
-        "en": "Operational documentation"
+          "ar": "شواهد استخدام الأنظمة",
+          "en": "System use records"
+        }
       },
       {
         "id": "E22",
         "title": {
-          "ar": "تصدير the application platform للتقييم والمتابعة — 21 يوليو 2024",
-          "en": "the application platform supervision and evaluation export — 21 July 2024"
-        },
-        "type": {
-          "ar": "تحليل تجميعي لتصدير أصلي",
-          "en": "Aggregate analysis of original export"
-        },
-        "ar": "توثيق تشغيلي",
-        "en": "Operational documentation"
+          "ar": "سجلات المتابعة",
+          "en": "Follow-up records"
+        }
       },
       {
         "id": "E23",
         "title": {
           "ar": "تقريرا الاختبارات الفصلية بمزن",
           "en": "Muzn semester examination reports"
-        },
-        "type": {
-          "ar": "تقارير تشغيلية أصلية",
-          "en": "Original operational reports"
         }
       },
       {
@@ -505,81 +176,48 @@
         "title": {
           "ar": "رسائل إنشاء تطبيقات قارئ المدينة — مارس 2025",
           "en": "Qari Al Madinah app creation notices — March 2025"
-        },
-        "type": {
-          "ar": "مراسلات the application platform أصلية",
-          "en": "Original the application platform emails"
         }
       },
       {
         "id": "E25",
         "title": {
-          "ar": "التقرير الشامل لمحفظة the application platform والقائمة النهائية — 16 يوليو 2026",
-          "en": "Comprehensive the application platform portfolio report and final inventory — 16 July 2026"
-        },
-        "type": {
-          "ar": "تقرير شامل وقائمة CSV مستخرجة من وثائق التطبيقات",
-          "en": "Comprehensive report and CSV inventory of app documentation"
-        },
-        "ar": "توثيق تشغيلي",
-        "en": "Operational documentation"
+          "ar": "جرد التطبيقات بالمعرّفات",
+          "en": "Application inventory by identifier"
+        }
       },
       {
         "id": "E26",
         "title": {
           "ar": "حجم حلقات المسجد النبوي — يوليو 2026",
           "en": "Prophet’s Mosque circles scale — July 2026"
-        },
-        "type": {
-          "ar": "خبر منشور عن زيارة أمير المدينة",
-          "en": "Published coverage of the Madinah governor’s visit"
-        },
-        "url": "https://www.al-madina.com/article/999007/طيبة/أمير-منطقة-المدينة-المنورة-يزور-حلقات-تحفيظ-القرآن-الكريم-والمتون-العلمية-في-المسجد-النبوي"
+        }
       },
       {
         "id": "E27",
         "title": {
           "ar": "إحصاءات حلقات المسجد النبوي لعام 2025",
           "en": "Prophet’s Mosque circles statistics for 2025"
-        },
-        "type": {
-          "ar": "خبر وكالة الأنباء السعودية، منشور عبر اتحاد وكالات الأنباء العربية",
-          "en": "Saudi Press Agency report republished by FANA"
-        },
-        "url": "https://al-jazirah.com.sa/2026/20260109/ln8.htm"
+        }
       },
       {
         "id": "E28",
         "title": {
           "ar": "حجم الحلقات في 2024",
           "en": "Institutional scale in 2024"
-        },
-        "type": {
-          "ar": "وكالة الأنباء السعودية",
-          "en": "Saudi Press Agency"
-        },
-        "url": "https://www.spa.gov.sa/N2235429"
+        }
       },
       {
         "id": "E29",
         "title": {
           "ar": "العمل الحالي في شعبة تقنية المعلومات",
           "en": "Current Information Technology Section assignment"
-        },
-        "type": {
-          "ar": "إفادة صاحب الملف ووصف مهام وظيفية معدّ محليًا",
-          "en": "Owner statement and locally prepared job-duties document"
         }
       },
       {
         "id": "E30",
         "title": {
-          "ar": "شواهد زمنية على الخبرة في الأنظمة التعليمية",
-          "en": "Dated evidence of educational systems experience"
-        },
-        "type": {
-          "ar": "إفادات صاحب الملف في أرشيف محادثاته",
-          "en": "Owner statements in conversation archive"
+          "ar": "مراحل تطوير الأنظمة التعليمية",
+          "en": "Educational systems development"
         }
       },
       {
@@ -587,10 +225,6 @@
         "title": {
           "ar": "تصميم تقارير منظومة النقل التعليمي",
           "en": "Educational transport reporting design"
-        },
-        "type": {
-          "ar": "متطلبات تشغيلية وأمثلة كود في أرشيف المحادثات",
-          "en": "Operational requirements and code examples in conversation archive"
         }
       },
       {
@@ -598,21 +232,13 @@
         "title": {
           "ar": "أدوات التقويم والتحكيم والتحليل البحثي",
           "en": "Research assessment, validation and analytics tools"
-        },
-        "type": {
-          "ar": "متطلبات وأكواد تطبيقات في أرشيف المحادثات",
-          "en": "Requirements and application code in conversation archive"
         }
       },
       {
         "id": "E33",
         "title": {
-          "ar": "المسؤولية التشغيلية لقسم الإجازات",
-          "en": "Operational responsibility for Ijazah department"
-        },
-        "type": {
-          "ar": "إفادات ومتطلبات مراسلات إدارية مؤرخة",
-          "en": "Dated self-reports and administrative drafting requirements"
+          "ar": "تنظيم إجراءات الإجازات",
+          "en": "Ijazah procedures"
         }
       },
       {
@@ -620,10 +246,6 @@
         "title": {
           "ar": "مبادرة درب للتعليم والمعايشة الثقافية",
           "en": "Darb educational and cultural immersion initiative"
-        },
-        "type": {
-          "ar": "مواد تخطيطية وإفادات عن تطوير المنصة",
-          "en": "Planning materials and platform-development self-reports"
         }
       },
       {
@@ -631,14 +253,359 @@
         "title": {
           "ar": "خطاب القبول في IBAS — 19 مارس 2026",
           "en": "IBAS admission letter — 19 March 2026"
-        },
-        "type": {
-          "ar": "خطاب قبول رسمي",
-          "en": "Official admission letter"
+        }
+      },
+      {
+        "id": "E36",
+        "title": {
+          "ar": "تحديث صاحب السيرة في 25 ديسمبر 2026",
+          "en": "Owner update of 25 December 2026"
+        }
+      },
+      {
+        "id": "E37",
+        "title": {
+          "ar": "ملخص نسخة مدقّقة من قاعدة البيانات",
+          "en": "Summary of an audited database snapshot"
+        }
+      },
+      {
+        "id": "E38",
+        "title": {
+          "ar": "ملخص أرشيف الاختبارات ودفعاتها",
+          "en": "Exam archive and cohort summary"
+        }
+      },
+      {
+        "id": "E39",
+        "title": {
+          "ar": "ملخص سجلات المتابعة التعليمية",
+          "en": "Educational reporting summary"
+        }
+      },
+      {
+        "id": "E40",
+        "title": {
+          "ar": "السجل المهني المنشور",
+          "en": "Published professional record"
+        }
+      },
+      {
+        "id": "E41",
+        "title": {
+          "ar": "شهادة إكمال محتوى الإدارة الاستراتيجية للموارد البشرية",
+          "en": "Strategic Human Resource Management learning certificate"
         }
       }
     ],
+    "claims": [
+      {
+        "id": "C01",
+        "title": {
+          "ar": "الاختبارات والنتائج",
+          "en": "Examinations and results"
+        },
+        "evidence": [
+          "E01",
+          "E19",
+          "E20",
+          "E21",
+          "E29",
+          "E36",
+          "E38"
+        ],
+        "metrics": [
+          "M36",
+          "M37",
+          "M38"
+        ]
+      },
+      {
+        "id": "C14",
+        "title": {
+          "ar": "التحضير والحصاد التعليمي",
+          "en": "Attendance and learning progress"
+        },
+        "evidence": [
+          "E01",
+          "E20",
+          "E22",
+          "E39"
+        ],
+        "metrics": [
+          "M39",
+          "M40"
+        ]
+      },
+      {
+        "id": "C15",
+        "title": {
+          "ar": "الزيارات الإشرافية",
+          "en": "Supervisory visits"
+        },
+        "evidence": [
+          "E01",
+          "E22",
+          "E39"
+        ],
+        "metrics": [
+          "M41"
+        ]
+      },
+      {
+        "id": "C04",
+        "title": {
+          "ar": "تأهيل المستخدمين ومساندتهم",
+          "en": "User training and support"
+        },
+        "evidence": [
+          "E04",
+          "E14",
+          "E29"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C16",
+        "title": {
+          "ar": "تأسيس قسم الاختبارات",
+          "en": "Establishing the Examinations Department"
+        },
+        "evidence": [
+          "E02",
+          "E06",
+          "E15"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C17",
+        "title": {
+          "ar": "تأسيس قسم الإجازات",
+          "en": "Establishing the Ijazah Department"
+        },
+        "evidence": [
+          "E06",
+          "E15",
+          "E33"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C08",
+        "title": {
+          "ar": "نظام اختبارات مزن",
+          "en": "Muzn examination system"
+        },
+        "evidence": [
+          "E02",
+          "E06",
+          "E19",
+          "E20",
+          "E23"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C02",
+        "title": {
+          "ar": "منصة إجازات مزن",
+          "en": "Muzn Ijazah platform"
+        },
+        "evidence": [
+          "E06",
+          "E13",
+          "E33"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C07",
+        "title": {
+          "ar": "التدريب وتنسيق البرامج",
+          "en": "Staff training and coordination"
+        },
+        "evidence": [
+          "E06",
+          "E07",
+          "E08",
+          "E09",
+          "E10"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C03",
+        "title": {
+          "ar": "مسابقة قارئ المدينة",
+          "en": "Qari Al Madinah competition"
+        },
+        "evidence": [
+          "E03",
+          "E06",
+          "E19",
+          "E24"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C18",
+        "title": {
+          "ar": "النقل التعليمي",
+          "en": "Student transport"
+        },
+        "evidence": [
+          "E31",
+          "E40"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C05",
+        "title": {
+          "ar": "مدارس العالية المطوّرة في السودان",
+          "en": "Al Aliya Schools in Sudan"
+        },
+        "evidence": [
+          "E14",
+          "E15"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C19",
+        "title": {
+          "ar": "جمعية الوحيين",
+          "en": "Al-Wahyain Association"
+        },
+        "evidence": [
+          "E40"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C06",
+        "title": {
+          "ar": "نادي أصدقاء المكتبة",
+          "en": "Friends of the Library Club"
+        },
+        "evidence": [
+          "E14"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C09",
+        "title": {
+          "ar": "معرض الكتاب والمعلومات",
+          "en": "Book and Information Fair"
+        },
+        "evidence": [
+          "E14"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C10",
+        "title": {
+          "ar": "الملتقى الرمضاني في السودان",
+          "en": "Ramadan programme in Sudan"
+        },
+        "evidence": [
+          "E14"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C11",
+        "title": {
+          "ar": "دار الحديث المدنية",
+          "en": "Dar Al Hadith Al Madaniyah"
+        },
+        "evidence": [
+          "E04",
+          "E14"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C12",
+        "title": {
+          "ar": "التوزيع والخدمات",
+          "en": "Distribution and services"
+        },
+        "evidence": [
+          "E14"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C13",
+        "title": {
+          "ar": "المخزون والفواتير",
+          "en": "Inventory and invoicing"
+        },
+        "evidence": [
+          "E14"
+        ],
+        "metrics": []
+      },
+      {
+        "id": "C20",
+        "title": {
+          "ar": "مساعد الحلقات HalaqatAI",
+          "en": "HalaqatAI"
+        },
+        "evidence": [
+          "E13",
+          "E30"
+        ],
+        "metrics": []
+      }
+    ],
     "metrics": [
+      {
+        "id": "M35",
+        "evidence": [
+          "E37"
+        ]
+      },
+      {
+        "id": "M36",
+        "evidence": [
+          "E38"
+        ]
+      },
+      {
+        "id": "M37",
+        "evidence": [
+          "E38"
+        ]
+      },
+      {
+        "id": "M38",
+        "evidence": [
+          "E38"
+        ]
+      },
+      {
+        "id": "M39",
+        "evidence": [
+          "E39"
+        ]
+      },
+      {
+        "id": "M40",
+        "evidence": [
+          "E39"
+        ]
+      },
+      {
+        "id": "M41",
+        "evidence": [
+          "E39"
+        ]
+      },
       {
         "id": "M01",
         "evidence": [
@@ -770,67 +737,222 @@
         "evidence": [
           "E27"
         ]
+      },
+      {
+        "id": "M42",
+        "evidence": [
+          "E36"
+        ]
       }
     ],
-    "portfolio_evidence": [
+    "education": [
       {
         "title": {
-          "ar": "تقارير منظومة النقل التعليمي",
-          "en": "Educational transport reporting"
+          "ar": "ماجستير إدارة الأعمال (MBA) في الذكاء الاصطناعي",
+          "en": "MBA in Artificial Intelligence"
         },
         "evidence": [
-          "E31",
-          "E20"
+          "E15",
+          "E35",
+          "E36"
         ]
       },
       {
         "title": {
-          "ar": "أدوات التقويم والتحليل البحثي",
-          "en": "Research assessment and analytics"
+          "ar": "ماجستير إدارة الأعمال (MBA) في التحول الرقمي",
+          "en": "MBA in Digital Transformation"
         },
         "evidence": [
-          "E32"
+          "E15",
+          "E35",
+          "E36"
         ]
       },
       {
         "title": {
-          "ar": "درب | PATH",
-          "en": "Darb | PATH"
+          "ar": "ماجستير الحديث وعلومه",
+          "en": "Master’s in Hadith and its Sciences"
         },
         "evidence": [
-          "E34"
+          "E36"
+        ]
+      },
+      {
+        "title": {
+          "ar": "بكالوريوس الحديث",
+          "en": "Bachelor’s degree in Hadith"
+        },
+        "evidence": [
+          "E36"
+        ]
+      },
+      {
+        "title": {
+          "ar": "الإدارة الاستراتيجية للموارد البشرية، شهادة إكمال المحتوى التعليمي",
+          "en": "Strategic Human Resource Management, learning content completion certificate"
+        },
+        "evidence": [
+          "E41"
+        ]
+      },
+      {
+        "title": {
+          "ar": "التحول الرقمي للمديرين",
+          "en": "Digital Transformation for Managers"
+        },
+        "evidence": [
+          "E12"
+        ]
+      },
+      {
+        "title": {
+          "ar": "أساسيات الذكاء الاصطناعي",
+          "en": "The Foundations of Artificial Intelligence"
+        },
+        "evidence": [
+          "E12"
+        ]
+      },
+      {
+        "title": {
+          "ar": "الذكاء الاصطناعي المستدام والأخلاقيات",
+          "en": "Sustainable Artificial Intelligence and Ethics"
+        },
+        "evidence": [
+          "E12"
+        ]
+      },
+      {
+        "title": {
+          "ar": "أساسيات SPI للمديرين",
+          "en": "Foundation of SPI for Managers"
+        },
+        "evidence": [
+          "E12"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة القيادة التنفيذية",
+          "en": "Executive Leadership Certificate"
+        },
+        "evidence": [
+          "E12"
+        ]
+      },
+      {
+        "title": {
+          "ar": "دبلوم القيادة التدريبي",
+          "en": "Leadership training diploma"
+        },
+        "evidence": [
+          "E12"
+        ]
+      },
+      {
+        "title": {
+          "ar": "برامج القيادة 101 و201 و301 و401 و501",
+          "en": "Leadership 101 / 201 / 301 / 401 / 501"
+        },
+        "evidence": [
+          "E12",
+          "E14",
+          "E15"
+        ]
+      },
+      {
+        "title": {
+          "ar": "إدارة وقيادة المؤسسات",
+          "en": "Institutional management and leadership"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "title": {
+          "ar": "مهارات التخطيط الشخصي",
+          "en": "Personal planning skills"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "title": {
+          "ar": "مهارات العرض والإلقاء",
+          "en": "Presentation and public speaking"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "title": {
+          "ar": "فنون السكرتارية العصرية",
+          "en": "Modern secretarial skills"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "title": {
+          "ar": "التربية النفسية في الحلقات القرآنية",
+          "en": "Psychological education in Quran circles"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "title": {
+          "ar": "تصميم العروض التقديمية FOCUSKY",
+          "en": "FOCUSKY presentation design"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "title": {
+          "ar": "تدريب إدارة المشاريع (35 ساعة اتصال)",
+          "en": "Project management training (35 contact hours)"
+        },
+        "evidence": [
+          "E11"
+        ]
+      },
+      {
+        "title": {
+          "ar": "أساسيات برنامج 3B2",
+          "en": "3B2 programme basics"
+        },
+        "evidence": [
+          "E14"
+        ]
+      },
+      {
+        "title": {
+          "ar": "مهارات العرض والإلقاء",
+          "en": "Presentation and public speaking"
+        },
+        "evidence": [
+          "E14"
         ]
       }
     ]
   },
-  "invariants": [
-    "Every listed claim and metric references an existing evidence ID.",
-    "The bilingual briefs and bundle identify the same knowledge release.",
-    "No private source documents, keys or user session data are required.",
-    "Evidence links indicate provenance, not independent authentication."
-  ],
-  "discovery": {
-    "note": "The discovery route is an optional reading path, not an access control.",
-    "next": "architecture.html"
-  },
-  "interview_role": "Evidence-grounded professional record assistant",
-  "transport_verification": {
-    "scope": "Historical user-reported trials and static link checks; not a guarantee of external account-specific access",
-    "chatgpt": "prior user test reported working",
-    "claude": "user provided a substantive answer after the rendered GitHub URL trial; new guidance not yet externally tested",
-    "perplexity": "external answer unverified",
-    "grok": "external answer unverified",
-    "gemini": "clipboard handoff only; external answer unverified"
-  },
-  "professional_assessment": {
-    "basis_release": "2026-12-02.24",
-    "kind": "historical indicative reading, limitations only; not a rank or certification",
-    "framework": "https://sfia-online.org/en/sfia-9/responsibilities",
-    "location": "included in both source archives and knowledge.json",
-    "render_on_cv": false
-  },
-  "answer_priority": {
-    "ar": "عند سؤال عام عن الخبرة أو الإنجازات، ابدأ بالعمل في حلقات المسجد النبوي منذ 2015 وأبرز أنظمتها، ثم اذكر العمل في جمعية مزن منذ أغسطس 2024. عند السؤال عن جهة بعينها، أجب عنها مباشرة.",
-    "en": "For general questions about experience or achievements, lead with work at the Prophet’s Mosque Quran circles since 2015 and its systems, then mention employment at Muzn since August 2024. For questions about a specific organisation, answer about that organisation directly."
+  "resources": {
+    "arabic": "interview-ar.md",
+    "english": "interview-en.md",
+    "structured": "../knowledge.json",
+    "bundle": "../llms-full.txt",
+    "evaluation": "evaluation.json",
+    "discovery": "architecture.html",
+    "evidence": [
+      "background-ar.md",
+      "background-en.md"
+    ]
   }
 }
