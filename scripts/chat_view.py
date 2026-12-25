@@ -35,7 +35,7 @@ def home_view(page, data):
     alt = 'index-en.html' if page.lang=='ar' else 'index.html'
     lang = tr('English','العربية')
     nav = [
-        ('about','person',tr('نبذة عن عبدالرحمن','About Abdulrahman')),
+        ('about','person',tr('نبذة عن عبدالرحمن','About Abdelrahman')),
         ('scope','work',tr('الخبرة المهنية','Experience')),
         ('numbers','award',tr('الإنجازات','Achievements')),
         ('skills','skills',tr('المهارات','Skills')),
@@ -87,7 +87,7 @@ def home_view(page, data):
 <div class="dock js-only"><button type="button" id="latest" class="icon" aria-label="{tr('آخر رد','Latest answer')}" hidden>{icon('up')}</button>
 <form id="compose-form">
 <label class="sr-only" for="compose-input">{tr('سؤالك عن السيرة الذاتية','Ask about the CV')}</label>
-<textarea id="compose-input" rows="1" maxlength="900" enterkeyhint="send" autocomplete="off" placeholder="{tr('ما الذي تودّ معرفته عن عبدالرحمن؟','What would you like to know about Abdulrahman?')}" aria-describedby="privacy" dir="{page.direction}"></textarea>
+<textarea id="compose-input" rows="1" maxlength="900" enterkeyhint="send" autocomplete="off" placeholder="{tr('ما الذي تودّ معرفته عن عبدالرحمن؟','What would you like to know about Abdelrahman?')}" aria-describedby="privacy" dir="{page.direction}"></textarea>
 <div class="tools"><button type="button" id="suggest" aria-haspopup="dialog" aria-controls="suggestions">{icon('tips')}{suggestions}</button>
 <button type="button" id="instant" class="icon" hidden title="{tr('إظهار الرد كاملًا','Show full reply')}" aria-label="{tr('إظهار الرد كاملًا','Show full reply')}">{icon('skip')}</button>
 <button class="icon" id="send" type="submit" aria-label="{tr('إرسال السؤال','Send question')}" disabled>{icon('up')}</button></div></form>
@@ -102,3 +102,4 @@ def home_view(page, data):
 <button class="icon" aria-label="{close}" id="dismiss">{icon('close')}</button></div><div class="choices">{prompts}</div></dialog>
 <template id="reply-tools">{icon('spark')}{icon('copy')}{icon('check')}{icon('chat')}</template>
 <script type="application/json" id="chat-data">{data}</script></main></div>'''
+

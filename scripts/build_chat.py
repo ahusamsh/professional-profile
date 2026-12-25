@@ -57,10 +57,10 @@ def chat_model(k, tr):
                   'At the Prophet’s Mosque, exam teams can trace a nomination through to certification. Supervisors can review their observation and the teacher’s response in one record.')
     a = {
         'identity':tr('أنا مساعد السيرة المهنية لعبدالرحمن حسام الدين. أختار الإجابة من معلومات سيرته المنشورة وأراعي سياق السؤال السابق. تعمل المحادثة على جهازك، ولا تتصل بنموذج خارجي.',
-                      'I’m Abdulrahman’s CV assistant. I select answers from his published profile and use your previous question for context. The chat runs on your device without calling an external model.'),
+                      'I’m Abdelrahman’s CV assistant. I select answers from his published profile and use your previous question for context. The chat runs on your device without calling an external model.'),
         'source':tr('مصدر إجاباتي هو السيرة المهنية المنشورة لعبدالرحمن حسام الدين. تستند أرقام العمل إلى ملخّصات السجلات والتقارير التي اعتمدها. تبقى السجلات الأصلية وبيانات الأفراد خاصة.',
-                    'My answers come from Abdulrahman’s published CV. The figures are based on his approved summaries of records and reports. The underlying records and personal data remain private.'),
-        'hello':tr('أهلًا بك. يمكنني الإجابة عن خبرات عبدالرحمن ومشروعاته ومؤهلاته. ما الذي تودّ معرفته؟','Welcome. I can answer questions about Abdulrahman’s experience, projects and education. What would you like to know?'),
+                    'My answers come from Abdelrahman’s published CV. The figures are based on his approved summaries of records and reports. The underlying records and personal data remain private.'),
+        'hello':tr('أهلًا بك. يمكنني الإجابة عن خبرات عبدالرحمن ومشروعاته ومؤهلاته. ما الذي تودّ معرفته؟','Welcome. I can answer questions about Abdelrahman’s experience, projects and education. What would you like to know?'),
         'thanks':tr('على الرحب والسعة.','You’re welcome.'),
         'outcomes':outcomes+'\n\n'+figures(36,38,41)+'\n\n'+k['continuity'],
         'about': overview,
@@ -75,7 +75,7 @@ def chat_model(k, tr):
         'continuity': k['continuity'], 'initiatives': pilots,
         'allProjects': tr('أنظمة الاختبارات والتحضير والحصاد التعليمي والزيارات الإشرافية في حلقات المسجد النبوي.','Examinations, teacher attendance, learning progress and supervisory visits at the Prophet’s Mosque.')+' '+k['continuity']+'\n\n'+pilots, 'assistant': case('20',True),
         'ai':tr('في مشروع HalaqatAI، يحدّد عبدالرحمن السجلات التي يمكن للمساعد الرجوع إليها، ويختبر دقة الإجابة والتزامها بصلاحيات السائل.',
-                'For HalaqatAI, Abdulrahman defines which records the assistant may use, then tests answer accuracy and access controls.')+' '+detail('20')+'\n\n'+k['projects'][0]['title']+' — '+k['projects'][0]['text']+' '+tr('المشروع قيد التطوير.','The project is in development.'),
+                'For HalaqatAI, Abdelrahman defines which records the assistant may use, then tests answer accuracy and access controls.')+' '+detail('20')+'\n\n'+k['projects'][0]['title']+' — '+k['projects'][0]['text']+' '+tr('المشروع قيد التطوير.','The project is in development.'),
         'original': tr('بناء الأنظمة التعليمية الأصلية واختبارات مزن ونظام قارئ المدينة تمّ دون استخدام الذكاء الاصطناعي، وفق إفادته.',
                        'He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI.')+' '+case('20',True),
         'muzn': association+'\n\n'+foundation+'\n\n'+muzn_systems, 'muznSince': association,
@@ -121,7 +121,7 @@ def chat_model(k, tr):
         'evidence':case('01')+' '+figures(36,38)+' '+tr('الأرقام معتمدة من صاحب السيرة. أصول السجلات خاصة.','The figures were supplied by the profile owner. The underlying records are private.'),
         'privacy':tr('المتاح أرقام إجمالية فقط. بيانات الأفراد ومعرّفاتهم وروابط العمل الداخلية خاصة.',
                      'Only aggregate figures are available. Individual records, identifiers and internal links are private.'),
-        'unknown':tr('أجيب عن سيرة عبدالرحمن حسام الدين فقط. جرّب سؤالًا عن دوره في الحرم أو مزن، أو عن مشروع أو مؤهل بعينه.','I can answer questions about Abdulrahman’s CV. Try asking about his work at the Prophet’s Mosque or Muzn, a specific project or a qualification.'),
+        'unknown':tr('أجيب عن سيرة عبدالرحمن حسام الدين فقط. جرّب سؤالًا عن دوره في الحرم أو مزن، أو عن مشروع أو مؤهل بعينه.','I can answer questions about Abdelrahman’s CV. Try asking about his work at the Prophet’s Mosque or Muzn, a specific project or a qualification.'),
         'full':tr('تصفح السيرة الذاتية','View full CV'), **skills
     }
     a["both"] = strengths+"\n\n"+a["weaknesses"]
