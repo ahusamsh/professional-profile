@@ -53,7 +53,12 @@ def chat_model(k, tr):
     overview = k['name']+'\n'+start+' '+intro+' '+k['continuity']+'\n\n'+association+' '+tr('ومن أعماله فيها '+summary,'His work includes the '+summary[:1].lower()+summary[1:])
     pilots = tr('من المشروعات قيد التطوير والاختبار','Projects in development and testing')+'\n'+entries(
         named('20'),*(j['title']+' — '+j['text'] for j in k['projects'][:2]))
+    outcomes = tr('في حلقات المسجد النبوي، يستطيع فريق الاختبارات تتبّع الترشيح حتى إصدار الشهادة، ويستطيع المشرف مراجعة ملاحظته وردّ المعلّم عليها في سجل واحد.',
+                  'At the Prophet’s Mosque, exam teams can trace a nomination through to certification. Supervisors can review their observation and the teacher’s response in one record.')
     a = {
+        'hello':tr('أهلًا بك. يمكنني الإجابة عن خبرات عبدالرحمن ومشروعاته ومؤهلاته. ما الذي تودّ معرفته؟','Welcome. I can answer questions about Abdulrahman’s experience, projects and education. What would you like to know?'),
+        'thanks':tr('على الرحب والسعة.','You’re welcome.'),
+        'outcomes':outcomes+'\n\n'+figures(36,38,41)+'\n\n'+k['continuity'],
         'about': overview,
         'intro': titles, 'current': history,
         'scope': history, 'career': history+'\n\n'+named('05'), 'since': start+' '+h['summary'],
@@ -65,7 +70,8 @@ def chat_model(k, tr):
         'adoption': case('04',True), 'ongoing': case('01')+' '+case('14')+' '+case('15')+'\n\n'+k['continuity'],
         'continuity': k['continuity'], 'initiatives': pilots,
         'allProjects': tr('أنظمة الاختبارات والتحضير والحصاد التعليمي والزيارات الإشرافية في حلقات المسجد النبوي.','Examinations, teacher attendance, learning progress and supervisory visits at the Prophet’s Mosque.')+' '+k['continuity']+'\n\n'+pilots, 'assistant': case('20',True),
-        'ai': named('20',True)+'\n\n'+k['projects'][0]['title']+' — '+k['projects'][0]['text'],
+        'ai':tr('في مشروع HalaqatAI، يحدّد عبدالرحمن السجلات التي يمكن للمساعد الرجوع إليها، ويختبر دقة الإجابة والتزامها بصلاحيات السائل.',
+                'For HalaqatAI, Abdulrahman defines which records the assistant may use, then tests answer accuracy and access controls.')+' '+detail('20')+'\n\n'+k['projects'][0]['title']+' — '+k['projects'][0]['text']+' '+tr('المشروع قيد التطوير.','The project is in development.'),
         'original': tr('بناء الأنظمة التعليمية الأصلية واختبارات مزن ونظام قارئ المدينة تمّ دون استخدام الذكاء الاصطناعي، وفق إفادته.',
                        'He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI.')+' '+case('20',True),
         'muzn': association+'\n\n'+foundation+'\n\n'+muzn_systems, 'muznSince': association,
@@ -84,14 +90,14 @@ def chat_model(k, tr):
             'لا يتوافر توثيق لعدد المرؤوسين المباشرين أو حدود التفويض المالي.',
             'The record does not specify the number of direct reports or the extent of delegated financial authority.'),
         'strengths':strengths, 'skills':tr('تحليل الأعمال والنظم، وتحديد المتطلبات، وتطوير الإجراءات، وإعداد التقارير، ومتابعة التشغيل والدعم الفني.','Business and systems analysis, requirements definition, process improvement, reporting, operational follow-up and technical support.')+'\n\n'+skills['organisation'],
-        'weaknesses':tr('أقل جوانب الخبرة توثيقًا هو قياس الأثر بعد التطبيق. فالسجلات تبيّن حجم العمل واستمراره، ولا تتضمن مقارنة لزمن الإنجاز أو التكلفة قبل التطبيق وبعده. وفي تقييمه لمنصب قيادي، يبقى حجم الفريق المباشر وحدود التفويض المالي بحاجة إلى توضيح.',
-            'The least documented area is post-implementation impact. Records show scale and continuity, but there are no before-and-after measurements of time or cost. For a leadership role, direct team size and delegated financial authority also need clarification.'),
+        'weaknesses':tr('لا تكفي السيرة وحدها للحكم على نقطة ضعف شخصية. ولتقييم أسلوبه في العمل، يمكن سؤاله عن إجراء لم ينجح في تطبيقه الأول، وكيف عدّله بعد ملاحظات المستخدمين.',
+            'The CV alone cannot establish a personal weakness. A useful interview question is which process needed revision after its first rollout and how he responded to user feedback.'),
         'consulting':k['approach']+'\n\n'+named('19')+'\n'+m['short']+' — '+detail('16'),
         'methods':k['approach']+' '+skills['systems'], 'alternatives':skills['planning']+' '+detail('16'),
         'system':tr('خبرته الموثقة في تحليل النظم وتصميم الإجراءات وبناء التطبيقات وربط البيانات. تقييم مستوى البرمجة في لغة بعينها يتطلب عيّنة عمل تقنية.',
                     'His record covers systems analysis, process design, application development and data integration. Proficiency in a specific programming language needs a technical work sample.'),
         'impact':tr('لا توجد مقارنة موثقة لوقت العمل أو التكلفة قبل التطبيق وبعده تسمح بتحديد مقدار الوفر.',
-                    'There are no documented before-and-after time or cost measurements from which to calculate savings.')+' '+k['continuity'],
+                    'There are no documented before-and-after time or cost measurements from which to calculate savings.')+' '+outcomes,
         'budget':tr('تشمل خبرته دراسة تكلفة المختبرين وتقارير المخزون والفواتير. لا يتوافر سند لإدارة ميزانية كبيرة أو لشغل منصب مدير مالي.',
                     'His experience includes examiner cost comparisons and stock and invoice reports. The record does not establish budget ownership or a finance director appointment.'),
         'fit':tr('تدعم خبرته في تحليل المتطلبات وتأسيس الأقسام وتشغيل الأنظمة أدوار تطوير الأعمال والتحول الرقمي. ويتطلب تقييم الملاءمة القيادية تحديد الصلاحيات والميزانية وحجم الفريق. لا توثّق السيرة رتبة دولية أو منصب رئيس تنفيذي.',
@@ -113,7 +119,7 @@ def chat_model(k, tr):
         'evidence':case('01')+' '+figures(36,38)+' '+tr('الأرقام معتمدة من صاحب السيرة. أصول السجلات خاصة.','The figures were supplied by the profile owner. The underlying records are private.'),
         'privacy':tr('المتاح أرقام إجمالية فقط. بيانات الأفراد ومعرّفاتهم وروابط العمل الداخلية خاصة.',
                      'Only aggregate figures are available. Individual records, identifiers and internal links are private.'),
-        'unknown':tr('لا تتوافر في السجل المهني معلومات كافية للإجابة عن هذا السؤال.','The professional record does not contain enough information to answer this question.'),
+        'unknown':tr('أجيب عن سيرة عبدالرحمن حسام الدين فقط. جرّب سؤالًا عن دوره في الحرم أو مزن، أو عن مشروع أو مؤهل بعينه.','I can answer questions about Abdulrahman’s CV. Try asking about his work at the Prophet’s Mosque or Muzn, a specific project or a qualification.'),
         'full':tr('تصفح السيرة الذاتية','View full CV'), **skills
     }
     a["both"] = strengths+"\n\n"+a["weaknesses"]

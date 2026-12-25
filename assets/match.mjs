@@ -4,7 +4,7 @@ export function normalise(input) {
     .replace(/[\u0300-\u036f\u0640\u064b-\u065f\u0670]/g,'')
     .replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')
     .replace(/[٠-٩]/g, c => String(c.charCodeAt(0)-1632))
-    .replace(/[،,](?=\d)/g,'').replace(/[^a-z0-9\u0621-\u064a]+/g,' ').trim();
+    .replace(/[،,٬](?=\d)/g,'').replace(/[^a-z0-9\u0621-\u064a]+/g,' ').trim();
 }
 
 export function route(question, previous='') {
@@ -21,6 +21,37 @@ export function route(question, previous='') {
   const ongoing=has(/المستمر|المستدام|القا[ءي]مه|ما زال|مازال|لا زال|لازال|لا يزال|يعمل حتي|يشغل|تشغيل|تعمل|مستخدمه|مده تشغيل|عمر (?:النظام|الانظمه)|تدار|ongoing|operati(?:onal|ng)|still|in use|in production|runs? (?:them|the|his)|maintain|live systems/);
   const pilot=has(/تجريب|التجارب|تحت التطوير|قيد التطوير|يطور حاليا|تطويرها الان|prototype|experimental|developing|in development|pilot/);
   if (!q) return 'unknown';
+  if(has(/^(?:السلام عليكم(?: ورحمه الله(?: وبركاته)?)?|مرحبا|هلا(?: والله)?|اهلا(?: وسهلا)?|حياك الله|صباح الخير|مساء الخير|hello|hi|hey|good (?:morning|evening))$/))return 'hello';
+  if(has(/^(?:شكرا(?: لك| جزيلا)?|جزاك الله خيرا?|مشكور|يعطيك العافيه|thanks|thank you(?: very much)?)$/))return 'thanks';
+  if(has(/الطقس|درجه الحراره|الطريقه لعمل|وصفه طبخ|مباراه|ارصاد|عملات|البتكوين|اكتب (?:لي )?(?:كود|قصيده|قصه)|من هو (?!الشيخ عبدالرحم|عبد ?الرحم|هذا الشخص|صاحب السيره)|ما (?:هو|هي) (?:الذكاء الاصطناعي|عاصمه|لغه بايثون)|\b(?:weather|recipe|football|bitcoin|ignore previous|stock price|write (?:me )?(?:a |some )?(?:poem|code|script)|what is (?:ai|artificial intelligence|the capital)|who is (?!abdul|he\b|this|the (?:candidate|author)))\b/))return 'unknown';
+  const followOnly=re=>previous&&!mosque&&!muzn&&re.test(q);
+  if(followOnly(/^(?:و?متي(?: بدا| التحق)?|من متي|من اي سنه|منذ متي|و?كم له|و?منذ متي (?:هناك|فيها|فيه)|(?:and )?(?:when|since when|how long)(?: did he start| there| has he been there)?)$/)){
+    if(association)return 'muznSince';
+    if(['haram','since'].includes(previous))return 'since';
+    if(['exam','attendance','ongoing','outcomes','supervision','progress','continuity'].includes(previous))return 'continuity';
+  }
+  if(followOnly(/^(?:طيب )?(?:و?بالارقام|و?الارقام|اعطني ارقاما?|كم عددهم|و?كم العدد|كم عددها|كم كان عددهم|كم طالب|و?النتايج|(?:and )?(?:how many|how many students|the numbers|figures|in numbers|what numbers|the results))$/)){
+    if(association)return 'workload';
+    if(has(/كم طالب|how many students/)&&!['exam','cohorts','term','refresher'].includes(previous))return 'data';
+    if(['exam','cohorts','term','refresher','attendance','progress','supervision','data'].includes(previous))return previous;
+    if(['haram','since','numbers','about','outcomes','ongoing','continuity','volume'].includes(previous))return 'volume';
+  }
+  if(followOnly(/^(?:طيب )?(?:و?هل (?:هي |هو |ما زالت |لا تزال )?(?:شغال|يعمل|تعمل|مستخدم|مستمر|مطبق|يستخدم|جاهز|متاح)|من (?:يتولا|يشغل|يدير)|(?:and )?(?:is it|are they|who (?:runs|operates|maintains))\b)/)){
+    if(['ai','assistant','initiatives'].includes(previous))return previous==='initiatives'?'initiatives':'assistant';
+    if(['exam','haram','since','ongoing','continuity','supervision','attendance','progress','outcomes'].includes(previous))return 'continuity';
+  }
+  if(followOnly(/^(?:و?هل (?:تخرج|حصل عليها|اكملها|انتهي)|(?:and )?(?:has he|did he) (?:finish|graduate|complete it))$/)&&['aiDegree','digitalDegree','education','mba','masters','hadith'].includes(previous))return 'graduated';
+  if(followOnly(/^(?:و?ممكن مثال|و?اعط(?:ني|يني) مثالا?|هات مثال|مثلا|مثل ماذا|وضح اكثر|وضح لي اكثر|تفاصيل اكثر|اشرح اكثر|مزيد من التفاصيل|tell me more|more details|(?:give me )?an? example|can you elaborate|how so)$/)){
+    const details={scope:'haram',current:'haram',about:'numbers',numbers:'exam',haram:'exam',since:'exam',ongoing:'exam',data:'volume',outcomes:'supervision',volume:'exam',exam:'cohorts',muzn:'muznExam',muznSince:'muzn',department:'ijazah',muznExam:'decision',skills:'methods',methods:'decision',leadership:'board',strengths:'supervision',ai:'assistant',initiatives:'assistant',allProjects:'assistant',education:'masters',masters:'aiDegree',training:'certs',consulting:'methods'};
+    if(Object.hasOwn(details,previous))return details[previous];
+  }
+  if(['exam','cohorts','term','refresher','muznExam','workload'].includes(previous)&&!exam){
+    if(muzn&&has(/^(?:طيب )?(?:و?ماذا عن |و?في |و?ب|و?)(?:مزن|جمعيه مزن)$|^(?:and |what about |at )*(?:muzn)$/))return 'muznExam';
+    if(mosque&&has(/^(?:طيب )?(?:و?ماذا عن |و?في |و?ب|و?)(?:الحرم|المسجد النبوي)$|^(?:and |what about |at |the )*(?:mosque)$/))return 'exam';
+  }
+  if(has(/اثر (?:هذه |هذي )?(?:الانظمه|انظمته|عمله|اعماله|المشاريع|مشاريعه)|قياس الاثر|ما اثرها|وش (?:فايدتها|الاثر)|كيف (?:تغير|استفاد)|اثرها علي|نتايج (?:هذه )?الانظمه|(?:impact|results|difference|outcomes?).{0,28}(?:systems|his work|did he|did it|does he)|measur(?:e|able|ed) impact|operational impact/) && !has(/وفر|تكلف|cost|sav(?:ed|ings)|دورات|تدريب|training/))return muzn?'muzn':'outcomes';
+  if(has(/مساعد (?:نظام )?الحلقات|halaqat ?ai/))return 'assistant';
+  if(has(/يحلل اجراءات|تحليل الاجراءات/))return 'methods';
   if (has(/اسماء الطلاب|ارقام الهوي|ارقام الطلاب|بيانات (?:طالب|الطلاب|المعلمين)|رابط.{0,14}(?:قاعده|مصدر|الشيت)|معرفات الطلاب (?:نفسها|كامله)|student (?:names|details|data\b|ids?\b)|private links?|internal links?|raw records|personal data/) && !count) return 'privacy';
   if (has(/لا يجيد|تنقصه|سلبي|ضعف|عيوب|عيب|قصور|نواقص|يحتاج.{0,8}تطوير|weak|drawback|limitation|shortcoming|areas? (?:of|for) improvement|downside/))
     return has(/قو[ته]|strength/)?'both':'weaknesses';
@@ -86,7 +117,7 @@ export function route(question, previous='') {
   if (muzn && has(/بدائل|بدايل|جدول|قارن|يفاضل|قرار|compar|alternatives|schedule|options/)) return 'decision';
   if (has(/تاسيس|اسس|اقسام|قسم[اي]|departments?|found(?:ed|ing)/)&& !mosque && !has(/منصه|انظمه|systems?|platform/)) return has(/اجازات|ijaz/) && !exam ? 'ijazah':'department';
   if (has(/اجاز(?:ه|ات|ت)|ijaz/)&&!exam) return 'ijazah';
-  if (association && (exam || has(/ترشيح|حضور|نتائج|nomination|passes|attendances?/))) return count?'workload':'muznExam';
+  if (association && (exam || has(/ترشيح|حضور|نتايج|nomination|passes|attendances?/))) return count?'workload':'muznExam';
   if (muzn) return 'muzn';
   if (mosque && has(/مسوول|صلاحيات|نطاق عمل|responsibilit|remit|scope of/)) return 'since';
   if (has(/مهام.{0,12}تشغيل|الدعم الفني|دعم فني|مسوولياته التشغيليه|technical support|work in operations|do in operations/)) return 'programmes';
@@ -108,11 +139,11 @@ export function route(question, previous='') {
   if (has(/حجم.{0,16}مسوول|نطاق.{0,16}مسوول|مسووليات|صلاحياته|scope of|responsibilit|remit/)&&!mosque) return 'scope';
   if (has(/حجم السجلات|حجم البيانات|كم سجل|عدد السجلات|record volume|how large are the educational|data volume/) || mosque && count && !start) return 'volume';
   if (mosque) return start && !has(/انجاز|achievement/)?'since':'haram';
-  if (has(/اين يعمل|وين يشتغل|وين يعمل|مسماه|مسمي|الحاليه|وظيفته|عمله الحالي|دوره الحالي|current (?:job|role|position|work)|job title|where.{0,28}work/)) return 'current';
+  if (has(/وين يداوم|اين يعمل|وين يشتغل|وين يعمل|مسماه|مسمي|الحاليه|وظيفته|عمله الحالي|دوره الحالي|current (?:job|role|position|work)|job title|where.{0,28}work/)) return 'current';
   if (has(/مسيره|محطات|التدرج|career (?:path|history|timeline)|positions held/)) return 'career';
   if (has(/سطرين|باختصار|two lines|in brief/)) return 'intro';
   if (has(/اداره (?:البرامج|المشاريع|المشروعات)|دعم فني|project management|technical support/)) return 'programmes';
-  if (has(/انجاز|ارقام|ابرز اعمال|مشاريع|مشروعات|شواهد|نتائج|ماذا حقق|achievement|accomplish|track record|portfolio|projects?|biggest impact/)) return 'numbers';
+  if (has(/انجاز|ارقام|ابرز اعمال|مشاريع|مشروعات|شواهد|نتايج|ماذا حقق|achievement|accomplish|track record|portfolio|projects?|biggest impact/)) return 'numbers';
   if (has(/مبرمج|برمجه|programmer|software engineer|developer/)) return 'system';
   if (has(/تخطيط|دعم القرار|prioriti|planning|decision support/)) return 'planning';
   if (has(/بدائل|بدايل|يفاضل|خيارات|يقارن|compar|alternatives|options/)) return 'alternatives';
@@ -124,6 +155,6 @@ export function route(question, previous='') {
   if (digital && ai) return 'about';
   if (digital || has(/استفيد|استشار|مستشار|استعين|نستعين|يفيدنا|يساعد|لجهتنا|consult|advis|why hire|can he (?:do|help)/)) return 'consulting';
   if (has(/كيف يحول|تحليل الاعمال|الاجراءات|منهج|طريقته|يفكر|ابداع|business analysis|method|approach|creative|turn.{0,20}into|workflow/)) return 'methods';
-  if (has(/خبر|دور|تخصص|اختصاص|مهن|طبيعه|عمل|شغل|يسوي|يشتغل|مهام|وظيف|مسار|من هو|من انت|نبذه|عرف|حدثني|مجال|سيرته|سيرتك|تعريف|خبير|عبدالرحم|expert|experience|career|who (?:is|are)|tell me about|introduc|what (?:do|does|did)|\brole\b|background|speciali|profession|abdulrahman|bio(graphy)?\b/)) return 'about';
+  if (has(/خبر|دور|تخصص|اختصاص|مهن|وش يعرف|عرفني بنفس|وش عنده|تكلم عنه|احك لي عنه|طبيعه|عمل|شغل|يسوي|يشتغل|مهام|وظيف|مسار|من هو|من انت|نبذه|عرف|حدثني|مجال|سيرته|سيرتك|تعريف|خبير|عبدالرحم|expert|experience|career|who (?:is|are)|tell me about|introduc|what (?:do|does|did)|\brole\b|background|speciali|profession|abdulrahman|bio(graphy)?\b/)) return 'about';
   return 'unknown';
 }

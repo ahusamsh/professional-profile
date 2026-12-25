@@ -2174,6 +2174,62 @@
     "contact": {
       "ar": "كيف أتواصل معه؟",
       "en": "How can I contact him?"
+    },
+    "about": {
+      "ar": "من هو عبدالرحمن حسام الدين؟",
+      "en": "Who is Abdulrahman Husamuddin?"
+    },
+    "ai": {
+      "ar": "كيف يوظّف الذكاء الاصطناعي؟",
+      "en": "How does he use AI?"
+    },
+    "outcomes": {
+      "ar": "ما أثر الأنظمة التعليمية؟",
+      "en": "What results do the educational systems show?"
+    },
+    "continuity": {
+      "ar": "من يشغّل الأنظمة اليوم؟",
+      "en": "Who runs the systems today?"
+    },
+    "muznExam": {
+      "ar": "كيف تُنظّم اختبارات مزن؟",
+      "en": "How are exams organised at Muzn?"
+    },
+    "workload": {
+      "ar": "كم عدد المرشحين لاختبارات مزن؟",
+      "en": "How many nominations did Muzn record for exams?"
+    },
+    "ijazah": {
+      "ar": "كيف تعمل منصة الإجازات في مزن؟",
+      "en": "How does the Muzn Ijazah platform work?"
+    },
+    "assistant": {
+      "ar": "ما دور مساعد الحلقات؟",
+      "en": "What does HalaqatAI do?"
+    },
+    "aiDegree": {
+      "ar": "ما وضع ماجستير الذكاء الاصطناعي؟",
+      "en": "What is the status of the MBA in AI?"
+    },
+    "methods": {
+      "ar": "كيف يحلّل إجراءات العمل؟",
+      "en": "How does he approach business analysis?"
+    },
+    "certs": {
+      "ar": "ما شهاداته المهنية؟",
+      "en": "What professional certificates does he have?"
+    },
+    "cohorts": {
+      "ar": "كم بلغ عدد المرشحين للفصلية والمتمّين للتنشيطية؟",
+      "en": "How many term exam candidates and refresher completions were there?"
+    },
+    "attendance": {
+      "ar": "كيف يتابع تحضير المعلمين؟",
+      "en": "How does teacher attendance work?"
+    },
+    "supervision": {
+      "ar": "ما الذي يوثّقه سجل الزيارات الإشرافية؟",
+      "en": "What is in the supervisory visit record?"
     }
   }
 }

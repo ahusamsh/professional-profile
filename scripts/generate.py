@@ -4,6 +4,7 @@ from html import escape as esc
 from pathlib import Path
 from urllib.parse import quote
 from build_chat import chat_model
+from chat_view import home_view
 
 ROOT=Path(__file__).resolve().parents[1]
 def load(path):
@@ -75,8 +76,9 @@ class Edition:
         pair={self.lang:route,self.alt:other}
         title=self.name+' | '+title
         description=self.name+' · '+k['focus']+' · '+self.h['short']+' '+self.h['since']+' · '+self.m['short']+' '+self.m['since']
-        style_revision=revision+('-portrait4' if kind=='card' else '-identity3')
-        script_revision=style_revision if kind=='card' else revision
+        suffix={'card':'-portrait4','home':'-chat2'}.get(kind,'-identity3')
+        style_revision=revision+suffix
+        script_revision=style_revision if kind in ('card','home') else revision
         css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={style_revision}">' for s in ['identity',*styles])
         files=''.join(f'<script type="module" src="{root}{f}?v={script_revision}"></script>' for f in scripts)
         metadata='<meta name="robots" content="noindex,follow">'
@@ -126,45 +128,9 @@ class Edition:
         return f'''<footer class="wrap" id="contact"><h2>{tr('للتواصل','Contact')}</h2>
 <div class="contact">{self.contact_links()}</div>
 <div class="endlinks">{link('card-'+self.lang+'.html',tr('البطاقة المهنية','Business card'))}{link('ai/profile-'+self.lang+'.html',tr('المرجع المهني','Profile reference'))}{link('#main',tr('أعلى الصفحة','Back to top'))}</div></footer>'''
-    def desk(self):
-        tr=self.tr
-        lines=''.join(f'<button type="button" data-topic="{key}"><span>{esc(q)}</span><span class="arrow" aria-hidden="true">↗</span></button>' for key,q in list(self.k['questions'].items())[:7])
-        return f'''<section id="ask" class="desk" aria-labelledby="desk-title">
-<div class="topline"><h2 id="desk-title">{tr('اسأل عن السيرة','Ask about his work')}</h2><button class="reset js-only" type="button" hidden>{tr('محادثة جديدة','New conversation')}</button></div>
-<div class="js-only"><form id="compose-form"><label class="sr-only" for="compose-input">{tr('سؤالك','Your question')}</label>
-<input id="compose-input" type="text" maxlength="900" required autocomplete="off" placeholder="{tr('اكتب سؤالك هنا','Type your question')}" aria-describedby="privacy">
-<button type="submit">{tr('اسأل','Ask')}</button></form>
-<small id="privacy">{tr('الإجابات من السيرة المنشورة. يبقى سؤالك على جهازك.','Answers come from this profile. Questions stay on your device.')}</small>
-<div id="thread" role="log" aria-live="polite" aria-relevant="additions" tabindex="0" aria-label="{tr('المحادثة','Conversation')}" hidden></div>
-<div class="question-list">{lines}</div></div>
-<noscript>{''.join(f'<details><summary>{esc(q)}</summary><p>{esc(self.model["answers"][key])}</p></details>' for key,q in list(self.k['questions'].items())[:7])}</noscript>
-<script type="application/json" id="chat-data">{js(self.model)}</script></section>'''
-    def evidence(self):
-        tr=self.tr
-        tabs,panels=[],[]
-        for i,d in enumerate(self.k['disciplines']):
-            c=self.cases[d['case']]
-            n=f'{i+1:02}'
-            tabs.append(f'<a id="tab-{i}" href="#sample-{i}"><span dir="ltr">{n}</span>{esc(d["title"])}</a>')
-            metric=next((self.metrics[m] for m in c['metrics']),'')
-            panels.append(f'''<article id="sample-{i}" class="sample">
-<small>{esc(d['title'])}</small><h3>{esc(c['title'])}</h3><p>{esc(d['text'])}</p>
-<p class="proof">{esc(metric or c['text'])}</p>
-{link(self.full+'#case-'+c['id'],tr('السياق والمسؤوليات','Role and context'),'text-link')}</article>''')
-        return f'''<section class="wrap evidence" id="capabilities"><h2>{tr('الاختصاصات وشواهدها','Expertise in practice')}</h2>
-<div class="index-grid"><div class="tabs">{''.join(tabs)}</div><div class="samples">{''.join(panels)}</div></div></section>'''
     def home_page(self):
-        tr,k=self.tr,self.k
-        line=lambda j:f'''<div class="posting"><div><strong>{esc(j['org'])}</strong><span>{j['role']} · {j['unit']}</span></div><bdi>{j['since']}</bdi></div>'''
-        hero=f'''<div class="wrap opening"><section class="intro"><h1>{self.signature(label=self.lang=='ar')}{tr('','<span>'+self.name+'</span>')}</h1>
-<h2>{esc(k['focus']).replace(' · ', '<br>')}</h2><p>{esc(k['lead'])}</p>
-<div class="posts">{line(self.h)}{line(self.m)}</div>
-<div class="actions">{link(self.full,self.browse,'primary')}{link(self.pdf,tr('السيرة في صفحتين','Two-page CV'),'text-link')}</div></section>{self.desk()}</div>'''
-        band=f'''<section class="band"><div class="wrap band-content"><div><h2>{tr('الأنظمة التعليمية في المسجد النبوي','Educational systems at the Prophet’s Mosque')}</h2>
-<p>{k['continuity']}</p></div><div class="band-proof"><p>{esc(self.cases['01']['text'])}</p>
-<p>{self.metrics['M36']} {self.metrics['M38']}</p>{link(self.full+'#work',tr('نطاق العمل والأرقام','Scope and figures'),'text-link')}</div></div></section>'''
-        body=self.header()+f'<main id="main" tabindex="-1">{hero}{band}{self.evidence()}</main>'+self.footer()
-        write(self.home,self.frame(k['focus'],body,'home',self.home,page_stub('index',self.alt),scripts=['app.js','assets/chat-shell.js'],styles=['site','chat-shell'],index=True))
+        body=home_view(self,js(self.model))
+        write(self.home,self.frame(self.k['focus'],body,'home',self.home,page_stub('index',self.alt),scripts=['assets/chat-shell.js'],styles=['chat-shell'],index=True))
     def case_page(self,row):
         level="h4" if row["id"] in self.h["cases"]+self.m["cases"] else "h3"
         metric=''.join(f'<li>{esc(self.metrics[x])}</li>' for x in row['metrics'])

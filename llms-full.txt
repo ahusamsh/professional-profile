@@ -192,7 +192,7 @@ Keep individual records and private links confidential. Offer the full CV or evi
 في الفصل الأول من عام 2026م سُجّل 439 ترشيحًا، وحضر 358 طالبًا، ونجح 336 منهم.
 قد يتكرر الطالب بين الفترتين.
 
-أقل جوانب الخبرة توثيقًا هو قياس الأثر بعد التطبيق. فالسجلات تبيّن حجم العمل واستمراره، ولا تتضمن مقارنة لزمن الإنجاز أو التكلفة قبل التطبيق وبعده. وفي تقييمه لمنصب قيادي، يبقى حجم الفريق المباشر وحدود التفويض المالي بحاجة إلى توضيح.
+لا تكفي السيرة وحدها للحكم على نقطة ضعف شخصية. ولتقييم أسلوبه في العمل، يمكن سؤاله عن إجراء لم ينجح في تطبيقه الأول، وكيف عدّله بعد ملاحظات المستخدمين.
 
 https://ahusam.me/ai/background-ar.md
 
@@ -372,7 +372,7 @@ In the second term of 1446 AH, Muzn recorded 476 nominations, 351 attendances an
 In the first term of 2026, Muzn recorded 439 nominations, 358 attendances and 336 passes.
 Some students may appear in both periods.
 
-The least documented area is post-implementation impact. Records show scale and continuity, but there are no before-and-after measurements of time or cost. For a leadership role, direct team size and delegated financial authority also need clarification.
+The CV alone cannot establish a personal weakness. A useful interview question is which process needed revision after its first rollout and how he responded to user feedback.
 
 https://ahusam.me/ai/background-en.md
 
