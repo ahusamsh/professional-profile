@@ -114,7 +114,7 @@ class Edition:
         tr=self.tr
         return f'''<footer class="wrap" id="contact"><h2>{tr('للتواصل','Contact')}</h2>
 <div class="contact">{self.contact_links()}</div>
-<div class="endlinks">{link(self.card,tr('البطاقة المهنية','Business card'))}{link('ai/profile-'+self.lang+'.html',tr('المرجع المهني','Profile reference'))}{link('#main',tr('أعلى الصفحة','Back to top'))}</div></footer>'''
+<div class="endlinks">{link('card-'+self.lang+'.html',tr('البطاقة المهنية','Business card'))}{link('ai/profile-'+self.lang+'.html',tr('المرجع المهني','Profile reference'))}{link('#main',tr('أعلى الصفحة','Back to top'))}</div></footer>'''
     def desk(self):
         tr=self.tr
         lines=''.join(f'<button type="button" data-topic="{key}"><span>{esc(q)}</span><span class="arrow" aria-hidden="true">↗</span></button>' for key,q in list(self.k['questions'].items())[:7])
@@ -257,12 +257,67 @@ class Edition:
 <div class="bottom">{foot(2)}</div></section></div>'''
     def card_page(self):
         k,tr=self.k,self.tr
-        name=f'<span>{esc(self.name)}</span>' if self.lang=='en' else ''
-        body=f'''<main class="business-card"><div class="card-head"><div>{self.signature(label=not name)}{name}</div><a href="{base}" dir="ltr">AHUSAM<span>.</span></a></div>
-<h1>{esc(k['focus'])}</h1><p>{esc(k['specialty'])}</p>
-<div class="card-contact">{self.contact_links()}</div>
-{self.codes(True)}</main>'''
-        write('card-'+self.lang+'.html',self.frame(tr('البطاقة المهنية','Business card'),body,'card','','',styles=['card']))
+        pdf=self.card
+        slug='card-'+self.lang+'.html'
+        other='card-'+self.alt+'.html'
+        phone=self.contact['phone']
+        formatted=f'{phone[:4]} {phone[4:6]} {phone[6:9]} {phone[9:]}'
+        mail=self.contact['email']
+        vcf='ahusam-'+self.lang+'.vcf'
+        # vCard 3.0, with only public fields and native line endings for phone import.
+        fields=['BEGIN:VCARD','VERSION:3.0','FN:'+self.name,'N:;'+self.name+';;;',
+                'TEL;TYPE=CELL:'+phone,'EMAIL;TYPE=INTERNET:'+mail,'URL:'+base,'END:VCARD']
+        (ROOT/vcf).write_bytes(('\r\n'.join(fields)+'\r\n').encode('utf-8'))
+        icons={
+            'save':'M12 4v11m-5-5 5 5 5-5M4 15v5h16v-5',
+            'contact':'M15 21v-2a6 6 0 0 0-12 0v2M21 7v6m-3-3h6M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',
+            'turn':'M4 9a9 7 0 1 1 0 6M4 4v5h5',
+            'share':'M7 9v12h14V9h-3M14 14V2m-4 4 4-4 4 4',
+            'phone':'M7 3H4Q2 3 3 8Q6 19 17 21Q21 22 21 19V16L16 14L14 16Q10 14 8 10L10 8Z',
+            'mail':'M2 5h20v14H2zM2 6l10 8L22 6'
+        }
+        def icon(key):
+            return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{icons[key]}"/></svg>'
+        def assistant(key,title,logo):
+            return f'''<a class="assistant" href="{k['qr'][key]}" dir="ltr">
+<img class="code" src="assets/cv-qr-{key}.svg" alt="">
+<strong><img src="assets/{logo}.svg" alt="">{title}</strong></a>'''
+        primary=k['qr']['card']
+        domain=primary.split('://')[1]
+        face=f'''<section class="face recto">
+<img alt="" class="engraving" src="assets/card-engraving.svg">
+<h1>{self.signature(label=self.lang=='ar')}<span lang="en" dir="ltr" aria-hidden="{'true' if self.lang=='ar' else 'false'}">{esc(source['name']['en'])}</span></h1>
+<p class="discipline">{esc(k['focus'])}</p>
+<p class="practice">{esc(k['specialty'])}</p>
+<a class="domain" dir="ltr" href="{base}">{domain}</a>
+</section>'''
+        reverse=f'''<section class="face verso" id="reverse">
+<img alt="" class="engraving" src="assets/card-portal.svg">
+<a class="principal" href="{primary}"><img class="code" alt="" src="assets/cv-qr-card.svg">
+<strong>{tr('تصفح السيرة الذاتية','View the CV')}</strong>
+<bdi dir="ltr">{domain}</bdi></a>
+<div class="interview">
+<h2>{tr('اسأل عن خبرتي','Ask about my work')}</h2>
+<div class="channels">{assistant('chatgpt','ChatGPT','openai')}{assistant('claude','Claude','claude')}</div>
+</div>
+<div class="reach" dir="ltr">
+<a href="tel:{phone}">{icon('phone')}{formatted}</a>
+<a href="mailto:{mail}">{icon('mail')}{mail}</a>
+</div></section>'''
+        title=tr('البطاقة المهنية','Business card')
+        body=f'''<header class="card-bar">
+<a href="{self.home}" class="mark" dir="ltr">AHUSAM<span>.</span></a>
+<a href="{self.full}">{self.browse}</a><a href="{other}" class="lang" lang="{self.alt}" hreflang="{self.alt}">{tr('English','العربية')}</a>
+</header><main>
+<div class="stage"><div class="business-card">{face}{reverse}</div></div>
+<div class="tools">
+<button type="button" class="js-only" id="turn" aria-controls="reverse" aria-pressed="false">{icon('turn')}<span>{tr('اقلب البطاقة','Flip card')}</span></button>
+<a href="{vcf}" download>{icon('contact')}{tr('حفظ جهة الاتصال','Save contact')}</a>
+<a href="{pdf}" download>{icon('save')}{tr('بطاقة PDF','PDF card')}</a>
+<button type="button" class="js-only" id="share">{icon('share')}{tr('مشاركة','Share')}</button>
+</div>
+<p id="notice" role="status"></p></main>'''
+        write(slug,self.frame(title,body,'card','','',scripts=['assets/card.js'],styles=['card']))
     def references(self):
         tr,k=self.tr,self.k
         lines=[f"# AHUSAM | {self.name} | {revision}",'',k['focus'],'',k['lead'],'',k['approach']]

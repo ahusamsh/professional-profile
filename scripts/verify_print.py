@@ -45,12 +45,12 @@ def verify_files(k):
             size=(85.6,53.98) if card else (210,297)
             name=f'{stem}-{lang}.pdf'
             with fitz.open(name) as doc:
-                assert len(doc)==(1 if card else 2),name
+                assert len(doc)==2,name
                 for page in doc:
                     mm=[d*25.4/72 for d in (page.rect.width,page.rect.height)]
                     assert all(abs(a-b)<.05 for a,b in zip(mm,size)),(name,mm)
                     links={link.get('uri') for link in page.get_links()}
-                    assert links==(expected_links if page.number==0 else {qr['site']}),(name,links)
+                    assert links==(expected_links if page.number==int(card) else {qr['site']}),(name,links)
                     text=page.get_text()
                     if not card:
                         assert len(text)>1050,(name,len(text))
@@ -61,7 +61,7 @@ def verify_files(k):
                                     assert number in text,(name,number)
                         else:
                             assert 'MBA' in text and '2024' in text,name
-                    if page.number:continue
+                    if page.number!=int(card):continue
                     for dpi in (200,300,450):
                         p=page.get_pixmap(dpi=dpi,colorspace=fitz.csGRAY)
                         result=read(p.samples,p.width,p.height)

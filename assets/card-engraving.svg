@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="856" height="540" viewBox="0 0 856 540" fill="none">
+<defs><path d="M128 0C125.44 25.46 234.56 55.34 222.65 92.23C204.99 126.73 106.71 70.69 90.51 90.51C70.69 106.71 126.73 204.99 92.23 222.65C55.34 234.56 25.46 125.44 0 128C-25.46 125.44 -55.34 234.56 -92.23 222.65C-126.73 204.99 -70.69 106.71 -90.51 90.51C-106.71 70.69 -204.99 126.73 -222.65 92.23C-234.56 55.34 -125.44 25.46 -128 0C-125.44 -25.46 -234.56 -55.34 -222.65 -92.23C-204.99 -126.73 -106.71 -70.69 -90.51 -90.51C-70.69 -106.71 -126.73 -204.99 -92.23 -222.65C-55.34 -234.56 -25.46 -125.44 0 -128C25.46 -125.44 55.34 -234.56 92.23 -222.65C126.73 -204.99 70.69 -106.71 90.51 -90.51C106.71 -70.69 204.99 -126.73 222.65 -92.23C234.56 -55.34 125.44 -25.46 128 0Z" id="bloom"/><path d="M81.3 33.68C72.98 49.18 137.11 98.8 119.5 119.5C98.8 137.11 49.18 72.98 33.68 81.3C16.83 86.38 27.09 166.81 0 169C-27.09 166.81 -16.83 86.38 -33.68 81.3C-49.18 72.98 -98.8 137.11 -119.5 119.5C-137.11 98.8 -72.98 49.18 -81.3 33.68C-86.38 16.83 -166.81 27.09 -169 0C-166.81 -27.09 -86.38 -16.83 -81.3 -33.68C-72.98 -49.18 -137.11 -98.8 -119.5 -119.5C-98.8 -137.11 -49.18 -72.98 -33.68 -81.3C-16.83 -86.38 -27.09 -166.81 0 -169C27.09 -166.81 16.83 -86.38 33.68 -81.3C49.18 -72.98 98.8 -137.11 119.5 -119.5C137.11 -98.8 72.98 -49.18 81.3 -33.68C86.38 -16.83 166.81 -27.09 169 0C166.81 27.09 86.38 16.83 81.3 33.68Z" id="heart"/><g id="engraving" stroke="#567ba8" stroke-width="1.1">
+<use xlink:href="#bloom" transform="rotate(0) scale(1.03)"/>
+<use xlink:href="#bloom" transform="rotate(1.13) scale(1.02)"/>
+<use xlink:href="#bloom" transform="rotate(2.25) scale(1)"/>
+<use xlink:href="#bloom" transform="rotate(3.38) scale(0.99)"/>
+<use xlink:href="#bloom" transform="rotate(4.5) scale(0.98)"/>
+<use xlink:href="#bloom" transform="rotate(5.63) scale(0.97)"/>
+<use xlink:href="#bloom" transform="rotate(6.75) scale(0.95)"/>
+<use xlink:href="#bloom" transform="rotate(7.88) scale(0.94)"/>
+<use xlink:href="#bloom" transform="rotate(9) scale(0.93)"/>
+<use xlink:href="#bloom" transform="rotate(10.13) scale(0.91)"/>
+<use xlink:href="#bloom" transform="rotate(11.25) scale(0.9)"/>
+<use xlink:href="#bloom" transform="rotate(12.38) scale(0.89)"/>
+<use xlink:href="#bloom" transform="rotate(13.5) scale(0.87)"/>
+<use xlink:href="#bloom" transform="rotate(14.63) scale(0.86)"/>
+<use xlink:href="#bloom" transform="rotate(15.75) scale(0.85)"/>
+<use xlink:href="#bloom" transform="rotate(16.88) scale(0.84)"/>
+<use xlink:href="#bloom" transform="rotate(18) scale(0.82)"/>
+<use xlink:href="#bloom" transform="rotate(19.13) scale(0.81)"/>
+<use xlink:href="#bloom" transform="rotate(20.25) scale(0.8)"/>
+<use xlink:href="#bloom" transform="rotate(21.38) scale(0.78)"/><g stroke="#be9261" stroke-width="1.3">
+<use xlink:href="#heart" transform="rotate(0) scale(1.04)"/>
+<use xlink:href="#heart" transform="rotate(-1.9) scale(1.02)"/>
+<use xlink:href="#heart" transform="rotate(-3.8) scale(1)"/>
+<use xlink:href="#heart" transform="rotate(-5.7) scale(0.98)"/>
+<use xlink:href="#heart" transform="rotate(-7.6) scale(0.96)"/>
+<use xlink:href="#heart" transform="rotate(-9.5) scale(0.94)"/>
+<use xlink:href="#heart" transform="rotate(-11.4) scale(0.91)"/>
+<use xlink:href="#heart" transform="rotate(-13.3) scale(0.89)"/>
+</g><g stroke="#edcb93" stroke-width="1.8">
+<use xlink:href="#bloom" transform="rotate(-1) scale(1.08)"/><use xlink:href="#heart" transform="rotate(3) scale(1.09)"/>
+</g><g stroke="#385577" stroke-width="1.8">
+<use xlink:href="#heart" transform="rotate(0) scale(0.67)"/>
+<use xlink:href="#heart" transform="rotate(1.88) scale(0.65)"/>
+<use xlink:href="#heart" transform="rotate(3.75) scale(0.64)"/>
+<use xlink:href="#heart" transform="rotate(5.63) scale(0.62)"/>
+<use xlink:href="#heart" transform="rotate(7.5) scale(0.61)"/>
+<use xlink:href="#heart" transform="rotate(9.38) scale(0.59)"/>
+<use xlink:href="#heart" transform="rotate(11.25) scale(0.57)"/>
+<use xlink:href="#heart" transform="rotate(13.13) scale(0.56)"/>
+<use xlink:href="#heart" transform="rotate(15) scale(0.54)"/>
+<use xlink:href="#heart" transform="rotate(16.88) scale(0.53)"/>
+<use xlink:href="#heart" transform="rotate(18.75) scale(0.51)"/>
+<use xlink:href="#heart" transform="rotate(20.63) scale(0.49)"/>
+</g>
+</g><g id="trace">
+<path d="M-15 310 C191 103 141 -12 428 -14" stroke="#dfb37b" stroke-width="1.55"/>
+<path d="M-15 298.69 C180.46 110.08 143.15 -5.46 437.69 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 287.38 C169.92 117.15 145.31 1.08 447.38 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 276.08 C159.38 124.23 147.46 7.62 457.08 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 264.77 C148.85 131.31 149.62 14.15 466.77 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 253.46 C138.31 138.38 151.77 20.69 476.46 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 242.15 C127.77 145.46 153.92 27.23 486.15 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 230.85 C117.23 152.54 156.08 33.77 495.85 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 219.54 C106.69 159.62 158.23 40.31 505.54 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 208.23 C96.15 166.69 160.38 46.85 515.23 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 196.92 C85.62 173.77 162.54 53.38 524.92 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 185.62 C75.08 180.85 164.69 59.92 534.62 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 174.31 C64.54 187.92 166.85 66.46 544.31 -14" stroke="#4c6b94" stroke-width="1.05"/>
+<path d="M-15 163 C54 195 169 73 554 -14" stroke="#dfb37b" stroke-width="1.55"/>
+</g><g id="seal">
+<g stroke="#e8bc83" stroke-width="5.3">
+<use xlink:href="#bloom" transform="rotate(22.5) scale(.85)"/><use xlink:href="#heart" transform="rotate(0) scale(0.91)"/>
+<use xlink:href="#heart" transform="rotate(11.25) scale(0.83)"/>
+<use xlink:href="#heart" transform="rotate(22.5) scale(0.75)"/>
+<use xlink:href="#heart" transform="rotate(33.75) scale(0.67)"/>
+<use xlink:href="#heart" transform="rotate(45) scale(0.59)"/>
+</g><path d="M-38 0L0 -38L38 0L0 38Z" fill="#efc88f"/>
+</g></defs><path d="M0 0H856V540H0z" fill="#152745"/><g id="edge">
+<use xlink:href="#trace" transform="translate(-18 -6) scale(.92 .89)"/><use xlink:href="#engraving" transform="translate(-22 -26) rotate(4) scale(.82 .75)"/>
+</g><use xlink:href="#edge" transform="translate(856 540) rotate(180)"/><use xlink:href="#seal" transform="translate(428 67) scale(.15)"/>
+</svg>

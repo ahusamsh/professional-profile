@@ -89,6 +89,30 @@ def run(browser,origin,out,axe=None):
                     page.locator(f'#tab-{i}').click()
                     assert page.locator(f'#sample-{i}').is_visible()
                     assert page.locator('.sample:visible').count()==1
+            elif kind.startswith('card-'):
+                for width in (320,390,768,1440):
+                    page.set_viewport_size(dict(width=width,height=900))
+                    assert page.locator('.recto').is_visible()
+                    if out and width in (390,1440):
+                        page.screenshot(path=out/f'card-{lang}-{width}-front.png')
+                    page.locator('#turn').click()
+                    page.evaluate("Promise.all(document.getAnimations().map(a=>a.finished))")
+                    expect(page.locator('#turn')).to_have_attribute('aria-pressed','true')
+                    assert page.locator('.verso .code').count()==3
+                    assert page.locator('.recto').evaluate('el=>el.inert')
+                    assert page.evaluate('document.documentElement.scrollWidth-innerWidth')<=1
+                    if out and width in (390,1440):
+                        page.screenshot(path=out/f'card-{lang}-{width}-back.png')
+                    if width==390:
+                        scan_accessibility(page,axe,errors)
+                        for item in page.locator('.verso a').all():
+                            item.click(trial=True)
+                    page.keyboard.press('Escape')
+                    page.evaluate("Promise.all(document.getAnimations().map(a=>a.finished))")
+                with page.expect_download() as dl:
+                    page.locator('a[href$=".vcf"]').click()
+                assert dl.value.suggested_filename==f'ahusam-{lang}.vcf'
+                assert Path(dl.value.path()).read_bytes()==(ROOT/f'ahusam-{lang}.vcf').read_bytes()
             elif kind=='details':
                 page.fill('#question','EDYOU')
                 assert page.locator('#matches a').count()==5

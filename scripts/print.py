@@ -16,11 +16,11 @@ def render(browser,lang,card):
     filename='card-'+lang if card else 'details'+('-en' if lang=='en' else '')
     page.goto((ROOT/(filename+'.html')).as_uri())
     page.evaluate('document.fonts.ready')
-    for i in page.locator('.business-card' if card else '.sheet').all():
-        print(stem,i.evaluate("e => [e.offsetHeight,e.scrollHeight,e.querySelector('.bottom,.codes').offsetTop]"))
+    for i in page.locator('.face' if card else '.sheet').all():
+        print(stem,i.evaluate("e => [e.offsetHeight,e.scrollHeight,e.querySelector('.bottom')?.offsetTop]"))
     doc=fitz.open(stream=page.pdf(print_background=True,prefer_css_page_size=True,tagged=True),filetype='pdf')
     page.close()
-    assert len(doc)==(1 if card else 2), (stem,len(doc))
+    assert len(doc)==2, (stem,len(doc))
     # Chromium rounds the physical paper size. Set the exact bank-card / A4 trim.
     w,h=(85.6,53.98) if card else (210,297)
     for sheet in doc:
