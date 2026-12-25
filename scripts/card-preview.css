@@ -1,0 +1,15 @@
+/* Compose both real sides of the portrait card for social link previews. */
+body{
+  width:1200px;height:630px;overflow:hidden;
+  background:radial-gradient(ellipse at 68% 0%,#fffefa 0%,#f4f2eb 42%,#c5d6ce 100%);
+}
+.card-bar,.tools,#notice,.present{display:none!important}
+main,.business-card{width:338px;padding:0;margin:0}
+.stage{max-width:none}
+main{position:absolute;left:0;top:0}
+.face{
+  position:absolute;
+  box-shadow:0 2px 0 #a4aaa2,0 4px 4px #1d24332e,0 12px 14px -5px #17264044,0 36px 36px -18px #21273866;
+}
+.recto{top:42px;left:621px;transform:rotate(4deg)}
+.face.verso{top:52px;left:236px;margin:0;transform:rotate(-4deg)}

@@ -96,6 +96,25 @@ def run(browser,origin,out,axe=None):
                     assert page.locator('.recto').is_visible()
                     if out and width in (390,1440):
                         page.screenshot(path=out/f'card-{lang}-{width}-front.png')
+                    if width in (320,390):
+                        page.locator('.present').click()
+                        expect(page.locator('#show-qr')).to_be_visible()
+                        expect(page.locator('#turn')).to_have_attribute('aria-pressed','false')
+                        for i,button in enumerate(page.locator('.qr-choices button').all()):
+                            button.click()
+                            expect(button).to_have_attribute('aria-pressed','true')
+                            src=page.locator('.verso .code').nth(i).get_attribute('src')
+                            href=page.locator('.verso a').nth(i).get_attribute('href')
+                            assert page.locator('.qr-link img').get_attribute('src')==src
+                            assert page.locator('.qr-link').get_attribute('href')==href
+                            assert page.locator('#show-qr').evaluate('e=>e.scrollWidth<=e.clientWidth+1')
+                            if width==390 and i==1:
+                                scan_accessibility(page,axe,errors)
+                                if out:page.screenshot(path=out/f'present-{lang}.png')
+                        if width==390:page.keyboard.press('Escape')
+                        else:page.locator('#dismiss').click()
+                        expect(page.locator('#show-qr')).not_to_be_visible()
+                        expect(page.locator('.present')).to_be_focused()
                     page.locator('#turn').click()
                     page.evaluate("Promise.all(document.getAnimations().map(a=>a.finished))")
                     expect(page.locator('#turn')).to_have_attribute('aria-pressed','true')

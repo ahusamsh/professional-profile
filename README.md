@@ -1,6 +1,6 @@
 # AHUSAM
 
-The Arabic and English professional profile at [ahusam.me](https://ahusam.me/) is a static site. Each language includes a two-page A4 CV, an interactive card, a downloadable vCard and an 85.6 × 53.98 mm card PDF with one side per page. Print at actual size.
+The Arabic and English professional profile at [ahusam.me](https://ahusam.me/) is a static site. Each language includes a two-page A4 CV, an interactive card, a downloadable vCard and a portrait 53.98 × 85.6 mm card PDF with one side per page. Print at actual size.
 
 ## Authoring
 
@@ -10,7 +10,7 @@ The Arabic and English professional profile at [ahusam.me](https://ahusam.me/) i
 | `scripts/build_chat.py` | Interview answers assembled from the same record, including the limits on what an interviewer can infer |
 | `assets/match.mjs` and `assets/chat-shell.js` | Local question routing, follow-ups and rendering using text nodes |
 | `scripts/generate.py` | Home, detailed CV, card and QR pages, search and print markup, structured metadata, public references, evidence graph, advisor package and gateway context |
-| `scripts/card-art.mjs`, `assets/card.css` and `assets/card.js` | Vector linework, two-sided print layout and the digital card with share and contact controls |
+| `scripts/card-art.mjs`, `assets/card.css` and `assets/card.js` | Two-sided print layout and the digital card with QR presentation, sharing and contact controls |
 | `scripts/questions.json` | Bilingual regression scenarios, built into `ai/evaluation.json` |
 | `scripts/print.py` and `assets/*css` | Print layout in Chrome, PDF generation and comparison with the checked-in files |
 
@@ -35,7 +35,7 @@ python3 -B scripts/verify.py --pdf
 python3 -B scripts/test_layout.py --screens review
 ```
 
-Use `python3 -B scripts/print.py --check` in the same browser and font environment to compare the committed PDFs against the rendered pages without overwriting them. This checks page text, links and pixels while ignoring timestamps. The layout test accepts `--axe PATH_TO_AXE_MIN_JS`. It intercepts external navigation to test the exact handoff URLs without sending a message.
+Use `python3 -B scripts/print.py --check` in the same browser and font environment to compare the committed PDFs against the rendered pages without overwriting them. This checks page text, links and pixels while ignoring timestamps. The same command checks both link previews, which use the print artwork and `scripts/card-preview.css` to show both sides on a single image. The layout test accepts `--axe PATH_TO_AXE_MIN_JS`. It intercepts external navigation to test the exact handoff URLs without sending a message.
 
 An optional `python3 -B scripts/check_links.py` requests the public landing documents separately. It performs anonymous GET requests with page scripts disabled. A sign-in challenge or denied request leaves the provider session unverified.
 

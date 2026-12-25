@@ -1,6 +1,7 @@
 """Print the same HTML that visitors see. No site or provider requests are made."""
 from pathlib import Path
 import os, shutil, sys
+from tempfile import TemporaryDirectory
 from playwright.sync_api import sync_playwright
 import fitz
 
@@ -40,10 +41,33 @@ def render(browser,lang,card):
     else:
         doc.save(destination,garbage=4,deflate=True,no_new_id=True)
     doc.close()
+def share_preview(browser,lang):
+    # Isolate the offline, script-free print document from the interactive site.
+    page=browser.new_page(java_script_enabled=False,offline=True,viewport={'width':1200,'height':630})
+    markup=(ROOT/f'card-{lang}.html').read_text(encoding='utf-8')
+    with TemporaryDirectory(dir=ROOT) as tmp:
+        document=Path(tmp)/'share.html'
+        sheet='<link rel="stylesheet" href="../scripts/card-preview.css">'
+        document.write_text(markup.replace('href="assets/','href="../assets/').replace(
+            'src="assets/','src="../assets/').replace('</head>',sheet+'</head>'),encoding='utf-8')
+        page.goto(document.as_uri())
+        page.evaluate('document.fonts.ready')
+    for face in page.locator('.face').all():
+        box=face.bounding_box()
+        assert 0<box['x']<1200-box['width'] and 0<box['y']<630-box['height'], box
+    image=page.screenshot()
+    page.close()
+    destination=ROOT/f'assets/card-{lang}.png'
+    if '--check' in sys.argv:
+        assert destination.read_bytes()==image, (lang,'outdated share preview')
+    else:
+        destination.write_bytes(image)
+
 if __name__=='__main__':
     with sync_playwright() as p:
         browser=chromium(p)
         for lang in ['ar','en']:
             for card in [False,True]:
                 render(browser,lang,card)
+            share_preview(browser,lang)
         browser.close()

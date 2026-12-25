@@ -17,9 +17,9 @@ function showBack(back) {
 const flip=()=>showBack(!card.classList.contains('turned'));
 turn.addEventListener('click',flip);
 card.addEventListener('click',e=>{
-  if(!e.target.closest('a')&&!window.getSelection()?.toString()) flip();
+  if(!e.target.closest('a,button')&&!window.getSelection()?.toString()) flip();
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape')showBack(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dialog.open)showBack(false)});
 share.addEventListener('click',async()=>{
   const url=new URL(location.pathname,location.origin).href;
   try {
@@ -33,5 +33,31 @@ share.addEventListener('click',async()=>{
     if(error.name!=='AbortError') notice.textContent=url;
   }
 });
+// Read the approved artwork and destination from the corresponding printed link.
+const dialog=document.getElementById('show-qr');
+const present=document.querySelector('.present');
+const choices=[...dialog.querySelectorAll('.qr-choices button')];
+const links=verso.querySelectorAll('.principal,.assistant');
+const enlarged=dialog.querySelector('.qr-link');
+function selectCode(index) {
+  const link=links[index];
+  choices.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+  enlarged.setAttribute('href',link.getAttribute('href'));
+  enlarged.querySelector('img').setAttribute('src',link.querySelector('.code').getAttribute('src'));
+  enlarged.querySelector('span').textContent=link.querySelector('strong').textContent;
+}
+choices.forEach((button,i)=>button.addEventListener('click',()=>selectCode(i)));
+present.addEventListener('click',()=>{
+  selectCode(0);
+  dialog.showModal();
+  choices[0].focus();
+});
+document.getElementById('dismiss').addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',event=>{
+  if(event.target!==dialog)return;
+  const box=dialog.getBoundingClientRect();
+  if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
+});
+if(typeof dialog.showModal!=='function')present.hidden=true;
 root.classList.add('js');
 showBack(location.hash==='#reverse');
