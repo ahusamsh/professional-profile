@@ -706,5 +706,11 @@
     "question_ar": "كم عدد سنوات خبرته؟",
     "question_en": "How many years of experience does he have?",
     "answer": "intro"
+  },
+  {
+    "id": "T-CERT-SP",
+    "question_ar": "هل لديه شهادة التخطيط الاستراتيجي؟",
+    "question_en": "Does he have a Strategic Planning certificate?",
+    "answer": "edyouPlanning"
   }
 ]

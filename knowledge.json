@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-25.1",
+  "version": "2026-12-25.2",
   "url": "https://ahusam.me/",
   "name": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
@@ -1042,12 +1042,13 @@
         "en": "EDYOU"
       },
       "date": {
-        "ar": "ديسمبر 2026",
-        "en": "December 2026"
+        "ar": "24 ديسمبر 2026",
+        "en": "24 December 2026"
       },
       "evidence": [
         "E41"
-      ]
+      ],
+      "verification_url": "https://edyoutech.net/verify/EDYOU-XYQT-WZZ7"
     },
     {
       "title": {
@@ -1059,11 +1060,22 @@
         "en": "EDYOU"
       },
       "date": {
-        "ar": "2026",
-        "en": "2026"
+        "ar": "5 أكتوبر 2026",
+        "en": "5 October 2026"
       },
       "evidence": [
         "E12"
+      ],
+      "verification_url": "https://edyoutech.net/verify/EDYOU-QBSY-XH5W",
+      "documents": [
+        {
+          "path": "assets/certificates/edyou-digital-transformation.jpg",
+          "pdf": "assets/certificates/edyou-digital-transformation.pdf",
+          "label": {
+            "ar": "شهادة التحول الرقمي للمديرين",
+            "en": "Digital Transformation for Managers certificate"
+          }
+        }
       ]
     },
     {
@@ -1076,12 +1088,13 @@
         "en": "EDYOU"
       },
       "date": {
-        "ar": "2026",
-        "en": "2026"
+        "ar": "17 أكتوبر 2026",
+        "en": "17 October 2026"
       },
       "evidence": [
         "E12"
-      ]
+      ],
+      "verification_url": "https://edyoutech.net/verify/EDYOU-FQHZ-HXLV"
     },
     {
       "title": {
@@ -1093,12 +1106,13 @@
         "en": "EDYOU"
       },
       "date": {
-        "ar": "2026",
-        "en": "2026"
+        "ar": "11 نوفمبر 2026",
+        "en": "11 November 2026"
       },
       "evidence": [
         "E12"
-      ]
+      ],
+      "verification_url": "https://edyoutech.net/verify/EDYOU-YSXB-VCQR"
     },
     {
       "title": {
@@ -1110,12 +1124,13 @@
         "en": "EDYOU"
       },
       "date": {
-        "ar": "2026",
-        "en": "2026"
+        "ar": "6 أكتوبر 2026",
+        "en": "6 October 2026"
       },
       "evidence": [
         "E12"
-      ]
+      ],
+      "verification_url": "https://edyoutech.net/verify/EDYOU-2K2N-R3YK"
     },
     {
       "title": {
@@ -1132,6 +1147,16 @@
       },
       "evidence": [
         "E12"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/executive-2020.jpg",
+          "pdf": "assets/certificates/executive-2020.pdf",
+          "label": {
+            "ar": "شهادة القيادة التنفيذية",
+            "en": "Executive Leadership certificate"
+          }
+        }
       ]
     },
     {
@@ -1149,6 +1174,16 @@
       },
       "evidence": [
         "E12"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/leadership-diploma.jpg",
+          "pdf": "assets/certificates/leadership-diploma.pdf",
+          "label": {
+            "ar": "دبلوم القيادة",
+            "en": "Leadership diploma"
+          }
+        }
       ]
     },
     {
@@ -1168,6 +1203,40 @@
         "E12",
         "E14",
         "E15"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/leadership-201.jpg",
+          "pdf": "assets/certificates/leadership-201.pdf",
+          "label": {
+            "ar": "القيادة 201",
+            "en": "Leadership 201"
+          }
+        },
+        {
+          "path": "assets/certificates/leadership-301.jpg",
+          "pdf": "assets/certificates/leadership-301.pdf",
+          "label": {
+            "ar": "القيادة 301",
+            "en": "Leadership 301"
+          }
+        },
+        {
+          "path": "assets/certificates/leadership-401.jpg",
+          "pdf": "assets/certificates/leadership-401.pdf",
+          "label": {
+            "ar": "القيادة 401",
+            "en": "Leadership 401"
+          }
+        },
+        {
+          "path": "assets/certificates/leadership-501.jpg",
+          "pdf": "assets/certificates/leadership-501.pdf",
+          "label": {
+            "ar": "القيادة 501",
+            "en": "Leadership 501"
+          }
+        }
       ]
     },
     {
@@ -1287,6 +1356,16 @@
       },
       "evidence": [
         "E11"
+      ],
+      "documents": [
+        {
+          "path": "assets/certificates/project-management.jpg",
+          "pdf": "assets/certificates/project-management.pdf",
+          "label": {
+            "ar": "شهادة إدارة المشاريع",
+            "en": "Project Management certificate"
+          }
+        }
       ]
     },
     {
@@ -1322,6 +1401,24 @@
       "evidence": [
         "E14"
       ]
+    },
+    {
+      "title": {
+        "ar": "التخطيط الاستراتيجي، شهادة إكمال المحتوى التعليمي",
+        "en": "Strategic Planning, learning content completion certificate"
+      },
+      "issuer": {
+        "ar": "EDYOU",
+        "en": "EDYOU"
+      },
+      "date": {
+        "ar": "25 ديسمبر 2026",
+        "en": "25 December 2026"
+      },
+      "evidence": [
+        "E42"
+      ],
+      "verification_url": "https://edyoutech.net/verify/EDYOU-SJ3W-DEMC"
     }
   ],
   "projects": [
@@ -2047,6 +2144,21 @@
       "limit": {
         "ar": "إكمال محتوى تعليمي دون إثبات ساعات معتمدة أو درجة أكاديمية.",
         "en": "Completion of learning content. It does not establish academic credit or a degree."
+      }
+    },
+    {
+      "id": "E42",
+      "title": {
+        "ar": "شهادة إكمال محتوى التخطيط الاستراتيجي",
+        "en": "Strategic Planning learning certificate"
+      },
+      "scope": {
+        "ar": "شهادة EDYOU صادرة في 25 ديسمبر 2026، وقابلة للتحقق على موقع الجهة.",
+        "en": "EDYOU certificate issued 25 December 2026 and independently verifiable on the issuer's website."
+      },
+      "limit": {
+        "ar": "إكمال محتوى تعليمي دون إثبات ساعات معتمدة أو درجة أكاديمية.",
+        "en": "Completion of learning content, not academic credit or a degree."
       }
     }
   ],

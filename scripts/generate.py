@@ -118,7 +118,7 @@ class Edition:
         first=link((self.home if details else '')+'#ask',tr('اسأل عن السيرة','Ask a question'))
         return f'''<a class="skip" href="#main">{tr('انتقل إلى المحتوى','Skip to content')}</a>
 <header class="wrap mast"><a class="mark" href="{self.home}" aria-label="{self.name}" dir="ltr">AHUSAM<span>.</span></a>
-<nav aria-label="{tr('الرئيسية','Main navigation')}">{first}{link('card-'+self.lang+'.html',tr('البطاقة','Card'),'card-nav')}{link(self.pdf,tr('نسخة PDF','PDF CV'),'pdf')}{link('#contact',tr('للتواصل','Contact'),'contact-nav')}
+<nav aria-label="{tr('الرئيسية','Main navigation')}">{first}{link('card-'+self.lang+'.html',tr('البطاقة','Card'),'card-nav')}{link(self.pdf,tr('نسخة PDF','PDF CV'),'pdf')}{link('#certificates',tr('معرض الشهادات','Certificates'),'text-link')}{link('#contact',tr('للتواصل','Contact'),'contact-nav')}
 <a class="lang" lang="{self.alt}" hreflang="{self.alt}" href="{page_stub('details' if details else 'index',self.alt)}">{tr('English','العربية')}</a></nav></header>'''
     def contact_links(self):
         c=self.contact
@@ -157,8 +157,23 @@ class Edition:
         el='h4' if printable else 'h3'
         return f'''<div class="degree" id="{'print' if printable else 'degree'}-{i}" {'' if printable else 'data-record'}><div><{el}>{esc(row['title'])}</{el}><p>{school}</p></div><strong>{row['status']}</strong></div>'''
     def education(self):
-        certs=''.join(f'''<li data-record id="cert-{i}"><h4>{esc(c['title'])}</h4><p>{esc(' · '.join(filter(None,[c['issuer'],c['date']])))}</p></li>''' for i,c in enumerate(self.k['certs']))
-        return ''.join(self.degree(i) for i in range(4))+f'''<details id="training"><summary>{self.tr('الشهادات والدورات المهنية','Certificates and training')}</summary><ul class="certs">{certs}</ul></details>'''
+        tr=self.tr
+        items=[]
+        for i in [len(self.k['certs'])-1,*range(len(self.k['certs'])-1)]:
+            c=self.k['certs'][i]
+            docs=c.get('documents',[])
+            preview=''.join(f'<a class="certificate-scan" href="{esc(d.get("pdf",d["path"]))}" target="_blank" rel="noopener noreferrer"><img src="{esc(d["path"])}" alt="{esc(d["label"])}" loading="lazy"><span>{esc(d["label"])}</span></a>' for d in docs)
+            verify=c.get('verification_url')
+            if verify:
+                verify_link=f'<a class="certificate-verify" href="{esc(verify)}" target="_blank" rel="noopener noreferrer">{tr("عرض الشهادة الأصلية والتحقق","View & verify original certificate")}</a>'
+            else:
+                verify_link=''
+            missing=tr('لم تتوفر نسخة للنشر بعد','Copy not yet available for publication') if not docs and not verify else ''
+            listed=' · '.join(filter(None,[c['issuer'],c['date']]))
+            badge=tr('إكمال محتوى تعليمي','Learning content completion') if c['issuer']=='EDYOU' else tr('تأهيل مهني','Professional training')
+            items.append(f'<li class="certificate-card" data-record id="cert-{i}"><small class="certificate-badge">{badge}</small>{preview}<h4>{esc(c["title"])}</h4><p>{esc(listed)}</p>{verify_link}<small>{missing}</small></li>')
+        certs=''.join(items)
+        return ''.join(self.degree(i) for i in range(4))+f'<section id="certificates"><span id="training"></span><h3>{tr("معرض الشهادات","Certificate gallery")}</h3><p class="muted">{tr("النسخ المتاحة وروابط التحقق من الجهات المصدرة. شهادات EDYOU تثبت إكمال المحتوى التعليمي، ولا تعني منح درجة أكاديمية.","Available certificates and issuer verification links. EDYOU certificates record learning content completion, not an academic award.")}</p><ul class="certificate-grid">{certs}</ul></section>'
     def handoff(self):
         tr=self.tr
         ref=base+'ai/interview-'+self.lang+'.md'
@@ -342,6 +357,7 @@ class Edition:
         h2(tr('الشهادات والدورات المهنية','Certificates and training'))
         for c in k['certs']:
             pair(c['title'],' · '.join(filter(None,[c['issuer'],c['date']])) or tr('تدريب','Training'))
+            if c.get('verification_url'): lines.extend(['',c['verification_url']])
         h2(tr('للتواصل','Contact'))
         lines.extend(['',self.contact['location_'+self.lang]+' · '+self.contact['email']+' · '+self.contact['phone']])
         reference='\n'.join(lines)

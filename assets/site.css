@@ -141,3 +141,11 @@ details[open] summary{padding-bottom:.4rem}
  .full-heading h1{font-size:1.55rem;line-height:1.6}
 }
 @media screen and (forced-colors:active){.full-heading{background-image:none}}
+
+.certificate-grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-block:1.25rem}
+.certificate-card{min-width:0;border:1px solid var(--rule);background:var(--sheet);padding:1rem;border-radius:6px;display:flex;flex-direction:column;align-items:start;gap:.5rem}
+.certificate-card h4{font-size:1rem;margin:0;line-height:1.5}.certificate-card p{margin:0;color:var(--muted);font-size:.85rem}
+.certificate-badge{font-weight:bold;color:var(--accent)}.certificate-scan{width:100%;display:block;text-decoration:none;color:var(--ink);font-size:.8rem}
+.certificate-scan img{display:block;width:100%;height:auto;max-height:220px;object-fit:contain;border:1px solid var(--rule);margin-block:.25rem}
+.certificate-verify{margin-block-start:auto;display:inline-block;padding:.5rem .65rem;border:1px solid var(--rule);border-radius:4px;font-size:.85rem;font-weight:bold;text-decoration:none}
+@media(max-width:620px){.certificate-grid{grid-template-columns:1fr}}

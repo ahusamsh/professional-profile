@@ -61,7 +61,7 @@ for path in ['index.html','index-en.html','details.html','details-en.html']:
     person=json.loads(html.split('type="application/ld+json">')[1].split('</script>')[0])
     assert person['jobTitle']==[j['role'][pages[path].lang] for j in k['employment'].values()]
     assert 'identity-signature.png' in html and 'data-view=' in html
-    assert len(html.encode())<70000
+    assert len(html.encode())<73000
     assert not re.search(r'<(?:script|img)[^>]+src="(?:https?:|//)',html)
     assert all(name not in html for name in ('get_ai_provider_runtime_configs','SUPABASE_SERVICE_ROLE_KEY'))
 assert b'tRNS' in Path('assets/identity-signature.png').read_bytes()
@@ -82,7 +82,8 @@ metrics={m['id']:m for m in k['metrics']}
 for row in g['claims']:
     assert all(metrics[i]['source'] in row['evidence'] for i in row['metrics'])
 assert [row['awarded'] for row in k['education']]==[False,False,False,True]
-assert len(k['certs'])==17
+assert len(k['certs'])==18
+assert k['certs'][-1]['verification_url'].endswith('EDYOU-SJ3W-DEMC')
 assert [(metrics[f'M{i}']['value'],metrics[f'M{i}']['relation']) for i in range(35,43)]==[
  (394883,'exact'),(35000,'over'),(2200,'over'),(1548,'exact'),(50000,'over'),(57000,'over'),(6000,'over'),(4,'over')]
 for n in range(35,42):
