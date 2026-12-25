@@ -22,7 +22,7 @@ def render(browser,lang,card):
     page.close()
     assert len(doc)==2, (stem,len(doc))
     # Chromium rounds the physical paper size. Set the exact bank-card / A4 trim.
-    w,h=(85.6,53.98) if card else (210,297)
+    w,h=(53.98,85.6) if card else (210,297)
     for sheet in doc:
         sheet.set_mediabox(fitz.Rect(0,0,w*72/25.4,h*72/25.4))
     meta=doc.metadata

@@ -42,7 +42,7 @@ def verify_files(k):
         for stem in ('cv','card'):
             card=stem=='card'
             expected=sorted([qr['card' if card else 'site'],qr['chatgpt'],qr['claude']])
-            size=(85.6,53.98) if card else (210,297)
+            size=(53.98,85.6) if card else (210,297)
             name=f'{stem}-{lang}.pdf'
             with fitz.open(name) as doc:
                 assert len(doc)==2,name
