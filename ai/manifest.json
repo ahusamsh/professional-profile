@@ -1,7 +1,7 @@
 {
   "protocol": "AHUSAM",
   "protocol_version": "4",
-  "knowledge_release": "2026-12-26.1",
+  "knowledge_release": "2026-12-26.2",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH"
@@ -338,6 +338,27 @@
           "ar": "السجل الأكاديمي وشهادة معادلة البكالوريوس",
           "en": "Academic record and degree equivalency certificate"
         }
+      },
+      {
+        "id": "E48",
+        "title": {
+          "ar": "شهادة الدورة الصيفية المكثفة في المسجد النبوي",
+          "en": "Prophet’s Mosque intensive summer programme certificate"
+        }
+      },
+      {
+        "id": "E49",
+        "title": {
+          "ar": "شهادة تقدير من جمعية مزن",
+          "en": "Muzn recognition certificate"
+        }
+      },
+      {
+        "id": "E50",
+        "title": {
+          "ar": "شهادات المسجد النبوي: الدورة الثالثة وإعداد المعلمين",
+          "en": "Prophet’s Mosque certificates: third intensive programme and teacher preparation"
+        }
       }
     ],
     "claims": [
@@ -403,7 +424,9 @@
         "evidence": [
           "E04",
           "E14",
-          "E29"
+          "E29",
+          "E46",
+          "E50"
         ],
         "metrics": []
       },
@@ -1115,6 +1138,42 @@
         },
         "evidence": [
           "E47"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: الدورة الصيفية المكثفة لعام 1445هـ",
+          "en": "Recognition: Intensive summer programme, 1445 AH"
+        },
+        "evidence": [
+          "E48"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: الإسهام في إنجاح الدورة الصيفية لحفظ ومراجعة القرآن",
+          "en": "Recognition: Contribution to the summer Quran memorisation and review programme"
+        },
+        "evidence": [
+          "E49"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: الدورة المكثفة الثالثة لحفظ القرآن الكريم",
+          "en": "Recognition: Third intensive Quran memorisation programme"
+        },
+        "evidence": [
+          "E50"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تقدير: إعداد حقيبة برنامج إعداد المعلمين",
+          "en": "Recognition: Preparation of teacher development programme materials"
+        },
+        "evidence": [
+          "E50"
         ]
       }
     ]

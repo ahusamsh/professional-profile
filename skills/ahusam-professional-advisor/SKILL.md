@@ -3,7 +3,7 @@ name: ahusam-professional-advisor
 description: Answer professional questions from the public bilingual profile of ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH.
 ---
 
-# AHUSAM | 2026-12-26.1
+# AHUSAM | 2026-12-26.2
 
 https://ahusam.me/ai/interview-ar.md
 
@@ -21,7 +21,7 @@ Preserve units, periods and scope. Never sum overlapping records or backups. Ide
 Give each degree its own status. Separate training from accreditation, course coordination from instruction and pilot work from operations. State relevant limits without treating missing evidence as a personal weakness.
 Keep individual records and private links confidential. Offer the full CV or evidence codes only on request. Do not claim to have inspected private originals.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.1
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.2
 
 تحليل الأعمال والنظم وتطوير الإجراءات
 
@@ -217,6 +217,14 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 **شهادة تقويم ومعادلة بكالوريوس الحديث الشريف** — وزارة التعليم العالي والبحث العلمي، السودان · 6 يوليو 2022
 
+**شهادة تقدير: الدورة الصيفية المكثفة لعام 1445هـ** — حلقات القرآن الكريم والمتون العلمية بالمسجد النبوي · 1445هـ
+
+**شهادة تقدير: الإسهام في إنجاح الدورة الصيفية لحفظ ومراجعة القرآن** — جمعية مزن للإتقان بالمدينة المنورة · 1448هـ
+
+**شهادة تقدير: الدورة المكثفة الثالثة لحفظ القرآن الكريم** — قسم القرآن الكريم بالمسجد النبوي · 1436هـ
+
+**شهادة تقدير: إعداد حقيبة برنامج إعداد المعلمين** — قسم القرآن الكريم بالمسجد النبوي · 1438هـ
+
 ## للتواصل
 
 المدينة المنورة، المملكة العربية السعودية · me@ahusam.me · +966559860271
@@ -243,7 +251,7 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 https://ahusam.me/ai/background-ar.md
 
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.1
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.2
 
 Business and systems analysis · Process improvement
 
@@ -438,6 +446,14 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 **Recognition: Cultural forum participation** — Dar al-Hadith al-Madani · First term, 1433–1434 AH
 
 **Hadith bachelor’s degree equivalency certificate** — Ministry of Higher Education and Scientific Research, Sudan · 6 July 2022
+
+**Recognition: Intensive summer programme, 1445 AH** — Quran and Classical Texts Circles, Prophet’s Mosque · 1445 AH
+
+**Recognition: Contribution to the summer Quran memorisation and review programme** — Muzn Association for Itqan, Madinah · 1448 AH
+
+**Recognition: Third intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1436 AH
+
+**Recognition: Preparation of teacher development programme materials** — Quran Department, Prophet’s Mosque · 1438 AH
 
 ## Contact
 

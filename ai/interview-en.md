@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.1
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.2
 
 Business and systems analysis · Process improvement
 
@@ -193,6 +193,14 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 **Recognition: Cultural forum participation** — Dar al-Hadith al-Madani · First term, 1433–1434 AH
 
 **Hadith bachelor’s degree equivalency certificate** — Ministry of Higher Education and Scientific Research, Sudan · 6 July 2022
+
+**Recognition: Intensive summer programme, 1445 AH** — Quran and Classical Texts Circles, Prophet’s Mosque · 1445 AH
+
+**Recognition: Contribution to the summer Quran memorisation and review programme** — Muzn Association for Itqan, Madinah · 1448 AH
+
+**Recognition: Third intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1436 AH
+
+**Recognition: Preparation of teacher development programme materials** — Quran Department, Prophet’s Mosque · 1438 AH
 
 ## Contact
 
