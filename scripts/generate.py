@@ -105,7 +105,7 @@ class Edition:
         first=link((self.home if details else '')+'#ask',tr('اسأل عن السيرة','Ask a question'))
         return f'''<a class="skip" href="#main">{tr('انتقل إلى المحتوى','Skip to content')}</a>
 <header class="wrap mast"><a class="mark" href="{self.home}" aria-label="{self.name}" dir="ltr">AHUSAM<span>.</span></a>
-<nav aria-label="{tr('الرئيسية','Main navigation')}">{first}{link(self.pdf,tr('نسخة PDF','PDF CV'),'pdf')}{link('#contact',tr('للتواصل','Contact'),'contact-nav')}
+<nav aria-label="{tr('الرئيسية','Main navigation')}">{first}{link('card-'+self.lang+'.html',tr('البطاقة','Card'),'card-nav')}{link(self.pdf,tr('نسخة PDF','PDF CV'),'pdf')}{link('#contact',tr('للتواصل','Contact'),'contact-nav')}
 <a class="lang" lang="{self.alt}" hreflang="{self.alt}" href="{page_stub('details' if details else 'index',self.alt)}">{tr('English','العربية')}</a></nav></header>'''
     def contact_links(self):
         c=self.contact
@@ -213,10 +213,9 @@ class Edition:
 <details id="personal"><summary>{tr('بيانات التعريف','Personal details')}</summary><p>{esc(personal)}</p></details>
 {self.handoff()}</div></div>{self.print_layout()}</main>'''+self.footer()
         write(self.full,self.frame(tr('السيرة المهنية','Professional CV'),body,'details',self.full,page_stub('details',self.alt),scripts=['app.js'],styles=['site','cv-print'],index=True))
-    def codes(self,card=False):
+    def codes(self):
         links=[]
-        for key,label,icon in [('site',self.tr('تصفح السيرة الذاتية','View the CV'),''),('chatgpt','ChatGPT','openai'),('claude','Claude','claude')]:
-            code='card' if key=='site' and card else key
+        for code,label,icon in [('site',self.tr('تصفح السيرة الذاتية','View the CV'),''),('chatgpt','ChatGPT','openai'),('claude','Claude','claude')]:
             url=self.k['qr'][code]
             logo=f'<img class="logo" src="assets/{icon}.svg" alt="">' if icon else ''
             links.append(f'''<a href="{url}"><img class="code" alt="" src="assets/cv-qr-{code}.svg">

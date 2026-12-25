@@ -19,6 +19,7 @@ body{margin:0;color:#172946;background:var(--paper)}
 .verso{background:#faf5eb;color:#142747}
 .principal{position:absolute;width:36%;left:1.4%;top:19.1%;flex-direction:column;color:#fff7eb;line-height:1.5}
 .principal .code{width:73.7%}
+.principal strong,.principal bdi{background-color:#152745}
 .principal strong{font-size:3.3cqw;margin-top:1.3cqw}
 .principal bdi{font:3.12cqw/1.2 Georgia,serif;letter-spacing:.13cqw;color:#efc790}
 .interview{position:absolute;inset:0 4.6% 34.4% 45.6%}
@@ -43,8 +44,8 @@ body{margin:0;color:#172946;background:var(--paper)}
 }
 @media screen{
   body{min-height:100svh;background:radial-gradient(ellipse at 52% 40%,#fffdf8,#f1ebdf);display:flex;flex-direction:column}
-  .card-bar{display:flex;align-items:center;gap:1.3rem;padding:1.2rem 0;margin:0 auto;width:min(92%,1040px);border-bottom:1px solid #c6bcac;font-size:.95rem;font-weight:bold}
-  .mark{font:700 1rem Georgia,serif;letter-spacing:.16em;margin-inline-end:auto}
+  .card-bar{display:flex;flex-wrap:wrap;align-items:center;gap:1.3rem;padding:1.2rem 0;margin:0 auto;width:min(92%,1040px);border-bottom:1px solid #c6bcac;font-size:.95rem;font-weight:bold}
+  .card-bar .mark{font:700 1rem Georgia,serif;letter-spacing:.16em;margin-inline-end:auto}
   .mark span{color:#a13c2d}
   .lang{font-weight:400}
   main{width:min(92%,700px);margin:auto;padding:2.3rem 0 1rem}
@@ -66,7 +67,7 @@ body{margin:0;color:#172946;background:var(--paper)}
   #notice{min-height:1.75rem;text-align:center;color:var(--accent);font-size:.9rem}
   @media(max-width:660px){
     .card-bar{font-size:.82rem;gap:1rem}
-    .mark{font-size:.86rem;letter-spacing:.09em}
+    .card-bar .mark{font-size:.86rem;letter-spacing:.09em}
     .tools{display:grid;grid-template-columns:1fr 1fr;gap:.55rem .4rem;margin:2rem auto .8rem;max-width:400px}
     .tools a,.js .tools button.js-only:not([hidden]){font-size:.85rem}
     .tools #turn{padding:.5rem}

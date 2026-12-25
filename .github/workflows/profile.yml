@@ -18,7 +18,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install playwright==1.56.0 pymupdf==1.26.6
       - run: npm install --ignore-scripts --no-save --prefix "$RUNNER_TEMP/qa" axe-core@4.10.3
-      - run: node scripts/build.mjs && git diff --exit-code -- '*.html' 'ai/*.md' '*.txt' 'backend/public-cv.ts' 'ai/*.json'
+      - run: node scripts/build.mjs && git diff --exit-code
       - run: python -B scripts/print.py
       - run: python -B scripts/verify.py
       - if: always()

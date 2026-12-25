@@ -93,6 +93,15 @@ backend=json.loads(read('backend/public-cv.ts').split('export const cv = ')[1].s
 for lang,suffix in [('ar',''),('en','-en')]:
     details=read('details'+suffix+'.html')
     home=read('index'+suffix+'.html')
+    card=f'card-{lang}.html'
+    vcf=f'ahusam-{lang}.vcf'
+    assert card in pages['index'+suffix+'.html'].links and card in pages['details'+suffix+'.html'].links
+    assert {vcf,f'card-{lang}.pdf',k['qr']['card'],k['qr']['chatgpt'],k['qr']['claude']}<=set(pages[card].links)
+    contact=k['public_contact']
+    name=k['name'][lang]
+    fields=['BEGIN:VCARD','VERSION:3.0','FN:'+name,'N:;'+name+';;;',
+            'TEL;TYPE=CELL:'+contact['phone'],'EMAIL;TYPE=INTERNET:'+contact['email'],'URL:'+base,'END:VCARD','']
+    assert Path(vcf).read_bytes().decode().split('\r\n')==fields
     visible,summary=details.split('<div class="print-only">')
     assert summary.count('class="sheet"')==2
     brief=read(f'ai/interview-{lang}.md').strip()
@@ -123,7 +132,7 @@ for slug,host,path in [('g','chatgpt.com','/'),('c','claude.ai','/new')]:
     assert prompt in read(file) and 'id="copy"' in read(file)
 for f in [*pages,'knowledge.json','llms.txt','llms-full.txt','connect.txt','backend/public-cv.ts',*Path('ai').glob('*.md')]:
     assert not re.search(r'\.supabase\.co|docs\.google\.com|drive\.google\.com|qm\.edu\.sa|(?:19|20)\d\d-\d\d-\d\dT\d\d:|over —|أكثر من —', read(f),re.I),f
-assert not re.search(r'fetch\(|\.innerHTML|localStorage|sessionStorage|XMLHttpRequest',read('assets/chat-shell.js')+read('assets/match.mjs')+read('app.js'))
+assert not re.search(r'fetch\(|\.innerHTML|localStorage|sessionStorage|XMLHttpRequest',read('assets/chat-shell.js')+read('assets/match.mjs')+read('app.js')+read('assets/card.js'))
 print(len(sources),'source descriptions,',len(g['claims']),'contributions and',len(metrics),'metrics verified')
 subprocess.run(['node','scripts/verify_chat.mjs'],check=True)
 subprocess.run(['node','backend/cv_gateway.test.mjs'],check=True)

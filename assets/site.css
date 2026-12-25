@@ -3,7 +3,7 @@
 .skip:focus{inset:1rem auto auto 1rem;width:auto;height:auto;z-index:2;background:#fff;padding:.5em}
 .mast,.mast nav,.actions,.contact,.endlinks,.providers,.byline,.topline,.pr-contact{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem 1.6rem}
 .mast{justify-content:space-between;border-bottom:1px solid var(--ink);padding-block:1.15rem;font-size:.93rem;font-weight:bold}
-.mark,.card-head>a{font:700 1.04rem/1 Georgia,serif;letter-spacing:.17em}
+.mark{font:700 1.04rem/1 Georgia,serif;letter-spacing:.17em}
 .mark span,.kicker,.byline,.chapter h2 span,.tabs span,.directory span,.sample small,.reset{color:var(--accent)}
 .mast a,.actions a,.providers a,.directory a,.tabs a{text-decoration:none}
 .mast a:not(.mark),.directory a,.tabs a,.endlinks a,.text-link,.providers a{padding-block:.4rem}
@@ -98,4 +98,10 @@ details[open] summary{padding-bottom:.4rem}
  .chapter{margin-top:2.5rem}
  footer{display:grid;justify-items:start;padding:1.5rem 0}
  .lookup input{max-width:100%}
+}
+@media(max-width:370px){
+ .mast nav{gap:.48rem}
+ .mast .lang{padding-inline-start:.48rem}
+ .mast{font-size:.8rem}
+ .mark{font-size:.8rem}
 }

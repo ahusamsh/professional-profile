@@ -113,6 +113,13 @@ def run(browser,origin,out,axe=None):
                     page.locator('a[href$=".vcf"]').click()
                 assert dl.value.suggested_filename==f'ahusam-{lang}.vcf'
                 assert Path(dl.value.path()).read_bytes()==(ROOT/f'ahusam-{lang}.vcf').read_bytes()
+                if page.evaluate("typeof navigator.share !== 'function'"):
+                    context.grant_permissions(['clipboard-read','clipboard-write'],origin=origin)
+                    page.locator('#share').click()
+                    expect(page.locator('#notice')).to_contain_text('نُسخ' if lang=='ar' else 'copied')
+                    assert page.evaluate('navigator.clipboard.readText()')==origin+'/'+filename
+                page.locator('.recto .signature').click()
+                expect(page.locator('#turn')).to_have_attribute('aria-pressed','true')
             elif kind=='details':
                 page.fill('#question','EDYOU')
                 assert page.locator('#matches a').count()==5
@@ -159,6 +166,11 @@ def run(browser,origin,out,axe=None):
     fallback=browser.new_page(java_script_enabled=False)
     fallback.goto(origin+'/index.html')
     assert fallback.locator('#ask summary').first.is_visible()
+    for lang in ('ar','en'):
+        fallback.goto(origin+'/card-'+lang+'.html')
+        assert fallback.locator('.recto').is_visible() and fallback.locator('.verso').is_visible()
+        assert not fallback.locator('#turn').is_visible() and not fallback.locator('#share').is_visible()
+        assert fallback.locator('.verso').bounding_box()['y']>fallback.locator('.recto').bounding_box()['y']
     fallback.close()
     context.close()
     assert not errors,errors
