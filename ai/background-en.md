@@ -1,4 +1,4 @@
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-25.1
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-25.1
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -62,7 +62,7 @@ Only aggregate figures are available. Individual records, identifiers and intern
 
 **M34** 200,000 · Certificates issued · 2025. [E27]
 
-**M42** The educational systems have been in use and under continuous development for more than four years. Operations teams now run them. Abdulrahman reviews their requirements and provides technical support. [E36]
+**M42** The educational systems have been in use and under continuous development for more than four years. Operations teams now run them. Abdelrahman reviews their requirements and provides technical support. [E36]
 
 ## E01 · Workflow development and automation with Google Workspace
 
@@ -102,25 +102,25 @@ A description of scope. It establishes neither delegated authority nor a financi
 
 ## E07 · Two examiner qualification reports – 1446 AH
 
-First: 26–27/03/1446 AH, 8 hours and 6 attendees out of 7 targeted. Second: 14–25/06/1446 AH, 20 hours and 7 attendees out of 8 targeted. Both name Abdulrahman as coordinator. Topics: examiner skills, ethics, regulations and practice.
+First: 26–27/03/1446 AH, 8 hours and 6 attendees out of 7 targeted. Second: 14–25/06/1446 AH, 20 hours and 7 attendees out of 8 targeted. Both name Abdelrahman as coordinator. Topics: examiner skills, ethics, regulations and practice.
 
 Reports establish coordination of two courses, not delivery. The third is owner-reported (E06), with its report not located this round. Attendance is not unique people or measured later competence.
 
 ## E08 · Google services course report – 15 October 2024
 
-Names Abdulrahman as instructor of a four-hour course, attended by 7 administrators out of 7 targeted. Personal data protection, Google Sheets, Docs, Forms, Drive, sharing and Office file conversion.
+Names Abdelrahman as instructor of a four-hour course, attended by 7 administrators out of 7 targeted. Personal data protection, Google Sheets, Docs, Forms, Drive, sharing and Office file conversion.
 
 Attendance and content report, not an assessment of competence or subsequent performance.
 
 ## E09 · Rafed course report – 8 September 2024
 
-Names Abdulrahman as instructor of a two-hour course, with five attendees out of five targeted supervisors and teachers. Permissions, circles, supervisors, practical training and reports.
+Names Abdelrahman as instructor of a two-hour course, with five attendees out of five targeted supervisors and teachers. Permissions, circles, supervisors, practical training and reports.
 
 Does not attribute other courses naming different instructors to him.
 
 ## E10 · First Al-Qaida Al-Madaniyah course report – September 2024
 
-Names Abdulrahman as coordinator, 24–26 September 2024, 12 hours, 10 attendees out of 13 targeted. Reading and teaching methodology.
+Names Abdelrahman as coordinator, 24–26 September 2024, 12 hours, 10 attendees out of 13 targeted. Reading and teaching methodology.
 
 Coordination is not instruction or proof of learning impact. The second course names another coordinator.
 
