@@ -298,7 +298,7 @@ class Edition:
         face=f'''<section class="face recto">
 <img alt="" class="engraving" src="assets/card-engraving.svg">
 <h1>{self.signature(label=self.lang=='ar')}<span lang="en" dir="ltr" aria-hidden="{'true' if self.lang=='ar' else 'false'}">{esc(source['name']['en'])}</span></h1>
-<p class="discipline">{esc(k['focus'])}</p>
+<p class="discipline">{esc(k['focus']).replace(' · ','<br>')}</p>
 <p class="practice">{esc(k['specialty'])}</p>
 <button type="button" class="present js-only" aria-haspopup="dialog" aria-controls="show-qr">{icon('qr')}{tr('عرض رمز للمسح','Show a QR code')}</button>
 <a class="domain" dir="ltr" href="{base}">{domain}</a>

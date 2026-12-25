@@ -69,3 +69,11 @@ def verify_files(k):
                         scans+=len(result)
                 print(name,len(doc),'page(s), dimensions and clickable links passed')
     print(scans,'QR decodes at 200, 300 and 450 dpi matched the approved URLs')
+    for lang in ('ar','en'):
+        preview=fitz.Pixmap(f'assets/card-{lang}.png')
+        if preview.alpha:
+            preview=fitz.Pixmap(preview,0)
+        gray=fitz.Pixmap(fitz.csGRAY,preview)
+        assert (gray.width,gray.height)==(1200,630)
+        assert read(gray.samples,gray.width,gray.height)==sorted([qr['card'],qr['chatgpt'],qr['claude']])
+    print('6 QR decodes from the two link previews matched the card destinations')

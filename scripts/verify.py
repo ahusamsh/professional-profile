@@ -94,6 +94,9 @@ for lang,suffix in [('ar',''),('en','-en')]:
     details=read('details'+suffix+'.html')
     home=read('index'+suffix+'.html')
     card=f'card-{lang}.html'
+    assert f'property="og:image" content="{base}assets/card-{lang}.png"' in read(card)
+    assert Path(f'assets/card-{lang}.png').read_bytes()[:8]==b'\x89PNG\r\n\x1a\n'
+    assert k['question']['ar'] not in read(card)
     vcf=f'ahusam-{lang}.vcf'
     assert card in pages['index'+suffix+'.html'].links and card in pages['details'+suffix+'.html'].links
     assert {vcf,f'card-{lang}.pdf',k['qr']['card'],k['qr']['chatgpt'],k['qr']['claude']}<=set(pages[card].links)

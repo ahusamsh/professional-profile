@@ -42,8 +42,8 @@ const enlarged=dialog.querySelector('.qr-link');
 function selectCode(index) {
   const link=links[index];
   choices.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
-  enlarged.href=link.href;
-  enlarged.querySelector('img').src=link.querySelector('.code').src;
+  enlarged.setAttribute('href',link.getAttribute('href'));
+  enlarged.querySelector('img').setAttribute('src',link.querySelector('.code').getAttribute('src'));
   enlarged.querySelector('span').textContent=link.querySelector('strong').textContent;
 }
 choices.forEach((button,i)=>button.addEventListener('click',()=>selectCode(i)));
