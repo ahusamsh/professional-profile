@@ -173,7 +173,7 @@ class Edition:
         tr,k=self.tr,self.k
         side=''.join(f'<a href="#{key}"><span dir="ltr">{i:02}</span>{esc(label)}</a>' for i,(key,label) in enumerate(self.sections,1))
         section=lambda i,body:f'''<section class="chapter" id="{self.sections[i][0]}"><h2><span dir="ltr">{i+1:02}</span>{self.sections[i][1]}</h2>{body}</section>'''
-        competencies=''.join(f'''<article id="skill-{s['id']}" data-record><h3>{esc(s['title'])}</h3><p>{esc(s['text'])}</p>{link('#case-'+s['case'],self.cases[s['case']]['title'],'text-link')}</article>''' for s in k['disciplines'])
+        competencies=''.join(f'''<article id="skill-{s['id']}" data-record><h3>{esc(s['title'])}</h3><p>{esc(s['text'])}</p></article>''' for s in k['disciplines'])
         skills=f'''<div class="disciplines">{competencies}</div><p>{esc(k['otherSkills'])} {esc(k['languages'])}</p>'''
         job=self.job(self.h,0)+f'<small>{k["limits"]}</small>'+self.job(self.m,1)
         service=''.join(self.case_page(c) for c in k['cases'] if c['group']=='service')
