@@ -3,7 +3,7 @@ name: ahusam-professional-advisor
 description: Answer professional questions from the public bilingual profile of ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH.
 ---
 
-# AHUSAM | 2026-12-26.5
+# AHUSAM | 2026-12-26.6
 
 https://ahusam.me/ai/interview-ar.md
 
@@ -21,7 +21,7 @@ Preserve units, periods and scope. Never sum overlapping records or backups. Ide
 Give each degree its own status. Separate training from accreditation, course coordination from instruction and pilot work from operations. State relevant limits without treating missing evidence as a personal weakness.
 Keep individual records and private links confidential. Offer the full CV or evidence codes only on request. Do not claim to have inspected private originals.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.5
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.6
 
 تحليل الأعمال والنظم وتطوير الإجراءات
 
@@ -239,6 +239,14 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 **شهادة تفوق دراسي: الصف الأول المتوسط (الترتيب الخامس)** — دار الحديث المدنية · 1429–1430هـ
 
+**البيانات الضخمة** — معهد الإدارة العامة – إثرائي · 8 نوفمبر 2025، ساعة ودقيقتان
+
+https://ethrai.sa/#!/certificate/1_60if0vqx20d696
+
+**مفاهيم وتطبيقات الذكاء الاصطناعي** — معهد الإدارة العامة – إثرائي · 29 ديسمبر 2025، 36 دقيقة
+
+https://ethrai.sa/#!/certificate/1_61imqjs7nvsud6
+
 ## للتواصل
 
 المدينة المنورة، المملكة العربية السعودية · me@ahusam.me · +966559860271
@@ -265,7 +273,7 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 https://ahusam.me/ai/background-ar.md
 
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.5
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.6
 
 Business and systems analysis · Process improvement
 
@@ -482,6 +490,14 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 **Statement of good behaviour and conduct** — Islamic University of Madinah · 27 February 2020
 
 **Academic excellence certificate: First intermediate grade (fifth place)** — Dar al-Hadith al-Madani · 1429–1430 AH
+
+**Big Data** — Institute of Public Administration – Ethrai · 8 November 2025, 1 hour and 2 minutes
+
+https://ethrai.sa/#!/certificate/1_60if0vqx20d696
+
+**Concepts and Applications of Artificial Intelligence** — Institute of Public Administration – Ethrai · 29 December 2025, 36 minutes
+
+https://ethrai.sa/#!/certificate/1_61imqjs7nvsud6
 
 ## Contact
 
