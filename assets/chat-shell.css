@@ -23,11 +23,13 @@
 .question-list button{display:flex;text-align:start;align-items:center;justify-content:space-between;gap:.7rem;width:100%;min-height:45px;font-size:.96rem;border-top:1px solid var(--rule);padding:.45em 0}
 .arrow{font:1.15rem Arial,sans-serif;color:var(--accent)}
 [dir=rtl] .arrow{transform:scaleX(-1)}
-#thread{overflow:auto;max-height:23rem;margin-top:1rem;padding:.3rem .4rem;scrollbar-width:thin}
-#thread section+section{margin-top:1rem;border-top:1px solid var(--rule);padding-top:1rem}
-#thread h3{font-size:.98rem;color:var(--accent)}
-#thread p,.desk noscript p{margin-top:.5em;white-space:pre-line;unicode-bidi:plaintext}
-#thread:not([hidden])+.question-list button:nth-child(n+4){display:none}
+#thread{margin-block:1.25rem;scroll-margin-top:1.75rem}
+.opening:has(#thread:not([hidden])){align-items:start}
+#previous-questions{font-size:.93rem}
+#previous-questions summary{color:var(--muted);padding-block:.55rem}
+#previous-questions section+section{margin-top:1rem;border-top:1px solid var(--rule);padding-top:1rem}
+.desk h3{font-size:1rem;color:var(--accent)}
+.desk section p,.desk noscript p{margin-top:.5em;white-space:pre-line;unicode-bidi:plaintext}
 .band{background:var(--ink);color:var(--paper);padding-block:clamp(2rem,4vw,3.5rem)}
 .band h2,.evidence h2{font:700 clamp(1.45rem,2.3vw,1.92rem)/1.55 var(--display);margin-bottom:.6em}
 .band a:hover,.band a:focus-visible{color:#fff;outline-color:#fff}

@@ -57,16 +57,29 @@ def run(browser,origin,out,axe=None):
             if kind=='index':
                 page.get_by_role('button').filter(has_text='إنجازاته' if lang=='ar' else 'main achievements').first.click()
                 assert '35,000' in page.locator('#thread').inner_text()
-                if out:page.screenshot(path=out/f'answer-{lang}.png')
+                for width in (390,1440):
+                    page.set_viewport_size(dict(width=width,height=940))
+                    assert page.evaluate('document.documentElement.scrollWidth - innerWidth')<=1
+                    assert page.locator('#thread').evaluate('e=>e.scrollHeight<=e.clientHeight+1')
+                    assert '2024' in page.locator('#thread').inner_text()
+                scan_accessibility(page,axe,errors)
+                if out:page.locator('.opening').screenshot(path=out/f'answer-{lang}.png')
                 for q,check in [('عدد الطلاب','394,883'),('مؤهلاته','MBA'),('هل حصل على الماجستير؟','MBA'),('ما هو دورك في مزن؟','2024')]:
                     page.fill('#compose-input',q)
                     page.press('#compose-input','Enter')
                     assert check in page.locator('#thread section').last.inner_text(),q
+                assert page.locator('#thread section').count()==1
+                assert page.locator('#previous-questions section').count()==4
+                page.locator('#previous-questions summary').click()
+                assert '35,000' in page.locator('#previous-questions').inner_text()
+                page.locator('#previous-questions summary').click()
                 page.fill('#compose-input','<img onerror="1">')
                 page.press('#compose-input','Enter')
                 assert page.locator('#thread img').count()==0
                 page.locator('.reset').click()
                 assert not page.locator('#thread').is_visible()
+                assert page.locator('#previous-questions section').count()==0
+                assert not page.locator('#previous-questions').is_visible()
                 page.fill('#compose-input','ما حجم مسؤولياته في المسجد النبوي؟' if lang=='ar' else 'What are his responsibilities at the mosque?')
                 page.press('#compose-input','Enter')
                 assert '2015' in page.locator('#thread').inner_text()
