@@ -41,7 +41,7 @@ class Page(HTMLParser):
         for name in ['href','src']:
             if name in a:self.links.append(a[name])
         assert not any(key.startswith('on') for key in a)
-pages={str(p):Page(p) for p in Path('.').rglob('*.html') if not p.parts[0].startswith('.')}
+pages={p.as_posix():Page(p) for p in Path('.').rglob('*.html') if not p.parts[0].startswith('.')}
 k=load('knowledge.json')
 base=k['url']
 for path,p in pages.items():

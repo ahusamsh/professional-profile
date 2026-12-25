@@ -75,7 +75,7 @@ class Edition:
         pair={self.lang:route,self.alt:other}
         title=self.name+' | '+title
         description=self.name+' · '+k['focus']+' · '+self.h['short']+' '+self.h['since']+' · '+self.m['short']+' '+self.m['since']
-        css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={revision}">' for s in ['identity',*styles])
+        css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={revision}-identity2">' for s in ['identity',*styles])
         files=''.join(f'<script type="module" src="{root}{f}?v={revision}"></script>' for f in scripts)
         metadata='<meta name="robots" content="noindex,follow">'
         if index:
@@ -94,7 +94,7 @@ class Edition:
         return f'''<!doctype html>
 <html lang="{self.lang}" dir="{self.direction}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#F8F2E7">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#14243B">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>{esc(title)}</title><meta name="description" content="{esc(description)}">
 {metadata}

@@ -2,7 +2,7 @@
 @page{size:A4;margin:0}
 @media print{
   *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
-  body,html{background:white;font:10.45pt/1.57 var(--type);color:#202d45;margin:0}
+  body,html{background:white;font:10.45pt/1.57 var(--type);color:#14243B;margin:0}
   [lang=en] body{line-height:1.47}
   body>:not(main),main>:not(.print-only){display:none!important}
   .print-only{display:block}
@@ -20,7 +20,7 @@
   .sheet h4{font-weight:700;margin-bottom:.2mm;color:var(--ink)}
   .pr-role,.pr-running,.degree strong{font-weight:bold;color:var(--accent)}
   .pr-role{margin-bottom:1mm}
-  .pr-highlight{border-inline-start:2pt solid var(--accent);padding:1.4mm 3mm;margin:2.5mm 0 0;background:#f6f3ed;font-weight:bold}
+  .pr-highlight{border-inline-start:2pt solid var(--accent);padding:1.4mm 3mm;margin:2.5mm 0 0;background:#F7F5EF;font-weight:bold}
   .pr-row{margin-top:2.3mm;break-inside:avoid}
   .sheet:first-child .pr-row{margin-top:3mm}
   .sheet p{text-wrap:pretty}
@@ -40,4 +40,12 @@
   .short-training{font-size:9.8pt}
   .sheet+.sheet .pr-row{margin-top:1.9mm}
   [lang=en] .sheet h4,[lang=en] .pr-row{line-height:1.39}
+}
+
+/* The approved accent stays restrained on paper and the page size stays A4. */
+@media print{
+ .pr-title,.pr-running{box-shadow:0 -1.3mm 0 var(--ink)}
+ .sheet h3{border-inline-start:2pt solid var(--teal);padding-inline-start:2.2mm}
+ .pr-highlight{border-inline-start-color:var(--teal);background:var(--pale)}
+ .codes{border-top-color:var(--teal)}
 }

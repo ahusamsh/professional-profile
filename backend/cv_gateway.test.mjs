@@ -7,7 +7,7 @@ const tokens={SUPABASE_URL:'https://test.invalid',SUPABASE_SERVICE_ROLE_KEY:'tes
 const calls=[];
 const online=true;
 let budget=true;
-const f=fs.readFileSync('backend/index.ts','utf8').replace(/^import .*\n/,'').replace('__WORKER_HASH__',hash);
+const f=fs.readFileSync('backend/index.ts','utf8').replace(/^import .*\r?\n/,'').replace('__WORKER_HASH__',hash);
 let handler;
 const sandbox={Deno:{env:{get:n=>tokens[n]},serve:h=>handler=h},fetch:async(url,opts)=>{
  calls.push({url,opts});

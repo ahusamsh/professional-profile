@@ -1,6 +1,6 @@
 @font-face{font-family:Profile;src:url(arabic-Regular.woff) format("woff");font-weight:400;font-display:swap;unicode-range:U+0600-06FF}
 @font-face{font-family:Profile;src:url(arabic-Bold.woff) format("woff");font-weight:700;font-display:swap;unicode-range:U+0600-06FF}
-:root{--paper:#F8F2E7;--ink:#243456;--accent:#A83B2C;--muted:#4E5C70;--rule:#CBC2B4;--pale:#E9EDF4;--sheet:#fffcf6;--type:Profile,"Noto Sans Arabic",Arial,sans-serif;--display:Profile,Georgia,"Times New Roman",serif;color-scheme:light}
+:root{--paper:#F7F5EF;--ink:#14243B;--accent:#196965;--teal:#278B87;--teal-light:#69B6A9;--muted:#526477;--rule:#CBD5D0;--pale:#E5ECE7;--sheet:#FFFFFF;--type:Profile,"Noto Sans Arabic",Arial,sans-serif;--display:Profile,Georgia,"Times New Roman",serif;color-scheme:light}
 *{box-sizing:border-box}
 body{font:1rem/1.87 var(--type);background:var(--paper);color:var(--ink);margin:0;overflow-wrap:anywhere}
 :lang(en) body{line-height:1.6}
@@ -17,5 +17,5 @@ button{background:none;border:none;padding:0}
 .js .js-only:not([hidden]){display:revert!important}
 :focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 :target{scroll-margin-top:1.4rem}
-::selection{background:#f1c5ad;color:#162644}
+::selection{background:#D4E7E1;color:#14243B}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

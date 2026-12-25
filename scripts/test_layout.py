@@ -8,6 +8,7 @@ from playwright.sync_api import sync_playwright, expect
 from print import chromium,ROOT
 
 class Static(SimpleHTTPRequestHandler):
+    extensions_map={**SimpleHTTPRequestHandler.extensions_map,".mjs":"text/javascript",".js":"text/javascript"}
     def log_message(self,*_):
         pass
     def __init__(self,*args,**kwargs):
@@ -152,7 +153,7 @@ def run(browser,origin,out,axe=None):
         context.grant_permissions(['clipboard-read','clipboard-write'],origin=origin)
         page.locator('#copy').click()
         expect(page.locator('#copy-status')).to_contain_text('تم نسخ')
-        assert page.evaluate('navigator.clipboard.readText()')==page.locator('#prompt').input_value()
+        assert page.evaluate('navigator.clipboard.readText()').replace('\r\n','\n')==page.locator('#prompt').input_value()
         uri=urlsplit(page.locator('h1 a').get_attribute('href'))
         assert uri.hostname==host
         assert parse_qs(uri.query)['q']==[page.locator('#prompt').input_value()]
