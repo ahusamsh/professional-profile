@@ -159,7 +159,7 @@ class Edition:
     def education(self):
         tr=self.tr
         items=[]
-        featured=[31,18,19,34,20,21,33,32,39,30,17]
+        featured=[31,18,19,34,20,21,33,32,39,30,40,17]
         order=[i for i in featured if i<len(self.k['certs'])]+[i for i in range(len(self.k['certs'])) if i not in featured]
         for i in order:
             c=self.k['certs'][i]

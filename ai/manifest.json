@@ -1,7 +1,7 @@
 {
   "protocol": "AHUSAM",
   "protocol_version": "4",
-  "knowledge_release": "2026-12-26.3",
+  "knowledge_release": "2026-12-26.4",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH"
@@ -379,6 +379,13 @@
         "title": {
           "ar": "وثيقة البكالوريوس من الجامعة الإسلامية",
           "en": "Islamic University bachelor’s degree certificate"
+        }
+      },
+      {
+        "id": "E54",
+        "title": {
+          "ar": "إفادة حسن السيرة والسلوك من الجامعة الإسلامية",
+          "en": "Islamic University statement of good behaviour and conduct"
         }
       }
     ],
@@ -1242,6 +1249,15 @@
         },
         "evidence": [
           "E53"
+        ]
+      },
+      {
+        "title": {
+          "ar": "إفادة حسن السيرة والسلوك",
+          "en": "Statement of good behaviour and conduct"
+        },
+        "evidence": [
+          "E54"
         ]
       }
     ]

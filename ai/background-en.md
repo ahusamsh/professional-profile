@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.3
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.4
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -387,3 +387,9 @@ Photographic copy provided by the profile owner; no online verification link.
 Degree conferred on 9 January 2020 (14 Jumada al-Awwal 1441 AH), GPA 3.96/5, Very Good.
 
 Photographic copy provided by the profile owner; no online verification link.
+
+## E54 · Islamic University statement of good behaviour and conduct
+
+Statement from the Deanship of Admission and Registration dated 27 February 2020, confirming graduation in the first semester of 1441 AH and no recorded misconduct during study.
+
+Photographic copy with authentication-sticker numbers redacted in the public view.
