@@ -69,6 +69,27 @@ def run(browser,origin,out,axe=None):
                 page.locator('#starters [data-topic=numbers]').click()
                 expect(page.locator('#thread .reply')).to_contain_text('35,000')
                 assert '2024' in page.locator('#thread').inner_text()
+                links=page.locator('#thread .reply-actions .continue-assistant')
+                expect(links).to_have_count(2)
+                assert not outgoing
+                for i,(host,logo) in enumerate([('chatgpt.com','openai.svg'),('claude.ai','claude.svg')]):
+                    link=links.nth(i)
+                    expect(link).to_be_visible()
+                    href=link.get_attribute('href')
+                    assert urlsplit(href).hostname==host
+                    assert link.locator('img').get_attribute('src')=='assets/'+logo
+                    prompt=parse_qs(urlsplit(href).query)['q'][0]
+                    assert 'https://ahusam.me/ai/interview-'+lang+'.md' in prompt
+                    assert '35,000' in prompt
+                    assert (page.locator('#thread .question').inner_text() in prompt)
+                    with page.expect_popup() as opened:
+                        link.click()
+                    popup=opened.value
+                    popup.wait_for_load_state()
+                    assert urlsplit(popup.url).hostname==host
+                    popup.close()
+                assert len(outgoing)==2
+                outgoing.clear()
                 for width in (1440,390):
                     page.set_viewport_size(dict(width=width,height=840))
                     assert page.evaluate('document.documentElement.scrollWidth - innerWidth')<=1
@@ -110,6 +131,9 @@ def run(browser,origin,out,axe=None):
                 first=len(page.locator('#thread .reply').last.inner_text())
                 ask('اختصر الرد' if ar else 'Summarise', 'مزن' if ar else 'Muzn')
                 assert len(page.locator('#thread .reply').last.inner_text())<first
+                original=page.locator('#thread .question').nth(page.locator('#thread .question').count()-2).inner_text()
+                continuation=parse_qs(urlsplit(page.locator('#thread .continue-assistant').last.get_attribute('href')).query)['q'][0]
+                assert original in continuation
                 page.locator('#thread .variant').last.click()
                 expect(page.locator('#thread .reply').last).to_contain_text('35,000')
                 page.set_viewport_size(dict(width=360,height=480))
@@ -129,9 +153,9 @@ def run(browser,origin,out,axe=None):
                 for q,check in [('عدد الطلاب','394,883'),('مؤهلاته','MBA'),('هل حصل على الماجستير؟','MBA'),('ما هو دورك في مزن؟','2024')]:
                     ask(q,check)
                 ask('<img onerror="1">','فقط' if ar else 'CV')
-                assert page.locator('#thread img').count()==0
+                assert page.locator('#thread .reply img').count()==0
                 ask('ما حجم مسؤولياته في المسجد النبوي؟' if ar else 'What are his responsibilities at the mosque?', '2015')
-                assert page.locator('#thread a').count()==0
+                assert page.locator('#thread .reply a').count()==0
                 page.locator('.reset').click()
                 page.emulate_media(reduced_motion='no-preference')
                 page.locator('#starters [data-topic=numbers]').click()
