@@ -12,7 +12,7 @@
   .pr-title{font:700 13pt/1.35 var(--display)}
   .pr-title .signature{width:95mm}
   [lang=en] .pr-title .signature{width:72mm}
-  [lang=en] .pr-title div{text-wrap:balance;max-width:80mm;text-align:end;font-size:16pt}
+  [lang=en] .pr-title div{text-wrap:balance;max-width:94mm;text-align:end;font-size:12pt}
   .pr-contact{margin:3mm 0 4mm;justify-content:space-between;gap:0;font-size:9.2pt;padding-block:2mm;border-block:1px solid var(--rule)}
   .sheet h2{font-size:15.5pt;color:var(--accent);margin-bottom:1mm}
   .sheet h3{font-size:13.5pt;border-bottom:1px solid var(--rule);padding-bottom:1mm;margin:4mm 0 1.5mm}

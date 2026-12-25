@@ -1,6 +1,6 @@
 ---
 name: ahusam-professional-advisor
-description: Answer professional questions from the public bilingual profile of Abdulrahman Husamuddin Al-Sheikh.
+description: Answer professional questions from the public bilingual profile of ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH.
 ---
 
 # AHUSAM | 2026-12-25.1
@@ -203,7 +203,7 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 https://ahusam.me/ai/background-ar.md
 
-# AHUSAM | Abdulrahman Husamuddin Al-Sheikh | 2026-12-25.1
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-25.1
 
 Business and systems analysis · Process improvement
 
@@ -217,7 +217,7 @@ Technician · Information Technology Section
 
 His experience includes admissions, registration, exam administration and coordination of refresher and distance learning exams. His current responsibilities include systems analysis, requirements definition, process and application development, operational support and troubleshooting.
 
-The educational systems have been in use and under continuous development for more than four years. Operations teams now run them. Abdulrahman reviews their requirements and provides technical support.
+The educational systems have been in use and under continuous development for more than four years. Operations teams now run them. Abdelrahman reviews their requirements and provides technical support.
 
 An audited database snapshot contains 394,883 unique student identifiers, or about 395,000 student records. This count does not measure active enrolment.
 

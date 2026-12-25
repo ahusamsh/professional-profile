@@ -76,7 +76,7 @@ class Edition:
         pair={self.lang:route,self.alt:other}
         title=self.name+' | '+title
         description=self.name+' · '+k['focus']+' · '+self.h['short']+' '+self.h['since']+' · '+self.m['short']+' '+self.m['since']
-        suffix={'card':'-portrait4','home':'-chat3'}.get(kind,'-identity3')
+        suffix={'card':'-portrait5','home':'-chat4'}.get(kind,'-identity4')
         style_revision=revision+suffix
         script_revision=style_revision if kind in ('card','home') else revision
         css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={style_revision}">' for s in ['identity',*styles])
@@ -181,7 +181,8 @@ class Edition:
         lookup=f'''<form class="lookup js-only" id="search-form"><label for="question">{tr('البحث في السيرة','Search the CV')}</label>
 <input type="search" id="question" maxlength="150" placeholder="{tr('مهارة أو جهة أو مؤهل','Skill, employer or degree')}">
 <small id="count" role="status"></small><ul id="matches"></ul></form>'''
-        intro=f'''<div class="full-heading">{self.signature(label=False)}<h1>{esc(self.name)}</h1>
+        heading=(f'<h1>{self.signature()}</h1>' if self.lang=='ar' else self.signature(label=False)+f'<h1>{esc(self.name)}</h1>')
+        intro=f'''<div class="full-heading">{heading}
 <p class="byline">{esc(k['focus'])}</p><p>{esc(k['approach'])}</p>
 <div class="actions">{link(self.pdf,tr('نسخة PDF','PDF CV'),'primary')}<button class="text-link js-only" type="button" data-print>{tr('طباعة السيرة','Print CV')}</button>{link(self.home+'#ask',tr('محادثة السيرة','Ask a question'),'text-link')}</div></div>'''
         personal=' · '.join(self.contact[field+'_'+self.lang] for field in ['location','nationality','birth','marital_status'])
@@ -213,7 +214,7 @@ class Edition:
         overview=tr('تحليل متطلبات العمل وتطوير الإجراءات وربط البيانات وإعداد التقارير، مع متابعة التشغيل والدعم الفني وتدريب المستخدمين.',
                     'Business requirements, process design, data integration and reporting, backed by operational support and user training.')
         return f'''<div class="print-only">
-<section class="sheet"><div class="pr-title">{self.signature(label=False)}<div>{esc(self.name)}</div></div>
+<section class="sheet"><div class="pr-title">{self.signature(label=self.lang=='ar')}{"" if self.lang=='ar' else f'<div>{esc(self.name)}</div>'}</div>
 <div class="pr-contact">{self.contact_links()}<bdi>{self.contact['location_'+self.lang]}</bdi></div>
 <h2>{esc(k['focus'])}</h2><p>{overview}</p>
 {head(self.h)}<p>{esc(self.h['summary'])}</p><p class="pr-highlight">{k['continuity']}</p>
@@ -367,7 +368,8 @@ class Edition:
         def shell(filename,other,title,content,scripts=()):
             header=f'''<header class="mast"><a href="../{self.home}">{self.signature('../')}</a>
 <nav>{link('../'+self.full,self.browse)}{link(other,tr('English','العربية'),'lang')}</nav></header>'''
-            body=f'<main class="reference wrap">{header}<h1>{esc(title)}</h1>{content}</main>'
+            heading=f'<h1 class="sr-only">{esc(title)}</h1>' if self.lang=='ar' and title==self.name else f'<h1>{esc(title)}</h1>'
+            body=f'<main class="reference wrap">{header}{heading}{content}</main>'
             write('ai/'+filename,self.frame(title,body,'reference','','',root='../',scripts=scripts,styles=['site']))
         body=[link(arch,tr('دليل الشواهد','Evidence guide'),'text-link')]
         for line in reference.splitlines()[1:]:
@@ -415,7 +417,7 @@ write('llms.txt','# AHUSAM | '+source['name']['en']+'\n\n'+source['focus']['en']
     f'- [{path}]({base}{path})' for path in ['connect.txt','ai/interview-ar.md','ai/interview-en.md','ai/background-ar.md','ai/background-en.md','knowledge.json','llms-full.txt','ai/manifest.json']))
 write('skills/ahusam-professional-advisor/SKILL.md','''---
 name: ahusam-professional-advisor
-description: Answer professional questions from the public bilingual profile of Abdulrahman Husamuddin Al-Sheikh.
+description: Answer professional questions from the public bilingual profile of ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH.
 ---
 
 '''+intro+'\n\n'+'\n\n'.join(briefs.values()))

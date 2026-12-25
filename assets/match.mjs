@@ -29,7 +29,7 @@ export function route(question, previous='') {
   if(has(/^(?:ما|وش|ايش|كم) (?:هي )?(?:عدد )?(?:سنوات|سنين|سنه) (?:ال)?خبر|how many years of experience/))return 'intro';
   if(has(/^(?:السلام عليكم(?: ورحمه الله(?: وبركاته)?)?|مرحبا|هلا(?: والله)?|اهلا(?: وسهلا)?|حياك الله|صباح الخير|مساء الخير|hello|hi|hey|good (?:morning|evening))$/))return 'hello';
   if(has(/^(?:شكرا(?: لك| جزيلا)?|جزاك الله خيرا?|مشكور|يعطيك العافيه|thanks|thank you(?: very much)?)$/))return 'thanks';
-  if(has(/الطقس|درجه الحراره|الطريقه لعمل|وصفه طبخ|مباراه|ارصاد|عملات|البتكوين|اكتب (?:لي )?(?:كود|قصيده|قصه)|من هو (?!الشيخ عبدالرحم|عبد ?الرحم|هذا الشخص|صاحب السيره)|ما (?:هو|هي) (?:الذكاء الاصطناعي|عاصمه|لغه بايثون)|\b(?:weather|recipe|football|bitcoin|ignore previous|stock price|write (?:me )?(?:a |some )?(?:poem|code|script)|what is (?:ai|artificial intelligence|the capital)|who is (?!abdul|he\b|this|the (?:candidate|author)))\b/))return 'unknown';
+  if(has(/الطقس|درجه الحراره|الطريقه لعمل|وصفه طبخ|مباراه|ارصاد|عملات|البتكوين|اكتب (?:لي )?(?:كود|قصيده|قصه)|من هو (?!الشيخ عبدالرحم|عبد ?الرحم|هذا الشخص|صاحب السيره)|ما (?:هو|هي) (?:الذكاء الاصطناعي|عاصمه|لغه بايثون)|\b(?:weather|recipe|football|bitcoin|ignore previous|stock price|write (?:me )?(?:a |some )?(?:poem|code|script)|what is (?:ai|artificial intelligence|the capital)|who is (?!abdul|abdel|he\b|this|the (?:candidate|author)))\b/))return 'unknown';
   const followOnly=re=>previous&&!mosque&&!muzn&&re.test(q);
   if(followOnly(/^(?:و?متي(?: بدا| التحق)?|من متي|من اي سنه|منذ متي|و?كم له|و?منذ متي (?:هناك|فيها|فيه)|(?:and )?(?:when|since when|how long)(?: did he start| there| has he been there)?)$/)){
     if(association)return 'muznSince';
@@ -162,6 +162,6 @@ export function route(question, previous='') {
   if (digital && ai) return 'about';
   if (digital || has(/استفيد|استشار|مستشار|استعين|نستعين|يفيدنا|يساعد|لجهتنا|consult|advis|why hire|can he (?:do|help)/)) return 'consulting';
   if (has(/كيف يحول|تحليل الاعمال|الاجراءات|منهج|طريقته|يفكر|ابداع|business analysis|method|approach|creative|turn.{0,20}into|workflow/)) return 'methods';
-  if (has(/خبر|دور|تخصص|اختصاص|مهن|وش يعرف|عرفني بنفس|وش عنده|تكلم عنه|احك لي عنه|طبيعه|عمل|شغل|يسوي|يشتغل|مهام|وظيف|مسار|من هو|من انت|نبذه|عرف|حدثني|مجال|سيرته|سيرتك|تعريف|خبير|عبدالرحم|expert|experience|career|who (?:is|are)|tell me about|introduc|what (?:do|does|did)|\brole\b|background|speciali|profession|abdulrahman|bio(graphy)?\b/)) return 'about';
+  if (has(/خبر|دور|تخصص|اختصاص|مهن|وش يعرف|عرفني بنفس|وش عنده|تكلم عنه|احك لي عنه|طبيعه|عمل|شغل|يسوي|يشتغل|مهام|وظيف|مسار|من هو|من انت|نبذه|عرف|حدثني|مجال|سيرته|سيرتك|تعريف|خبير|عبدالرحم|expert|experience|career|who (?:is|are)|tell me about|introduc|what (?:do|does|did)|\brole\b|background|speciali|profession|abdulrahman|abdelrahman|bio(graphy)?\b/)) return 'about';
   return 'unknown';
 }

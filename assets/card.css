@@ -8,7 +8,7 @@ body{margin:0;color:#14243B;background:var(--paper)}
 .recto{background:#14243B;color:#F7F5EF}
 .recto h1{margin:0}
 .recto .signature{position:absolute;top:18%;width:88%;max-width:none;left:6%;filter:brightness(0) invert(96%)}
-.recto h1 span{position:absolute;top:37%;width:90%;left:5%;color:#C7DDDA;font:500 4.1cqw/1.35 var(--type)}
+.recto h1 span{position:absolute;top:35.5%;width:88%;left:6%;color:#C7DDDA;font:500 3.5cqw/1.35 var(--type);text-wrap:balance}
 .recto p,.domain{position:absolute;width:88%;left:6%;margin:0}
 .discipline{top:48%;text-wrap:balance;font-size:6.2cqw;font-weight:bold;line-height:1.35}
 .practice{top:61%;font-size:5.2cqw;color:#DCEAE6;line-height:1.55}
