@@ -4,7 +4,7 @@ Business and systems analysis · Process improvement
 
 His work combines requirements analysis, process design and operational support. It includes building examination and supervision systems for the Prophet’s Mosque circles and establishing the Examinations and Ijazah Departments at Muzn.
 
-His analysis starts with the decision, who can make it and what evidence they need. In examinations, this means defining who nominates candidates, who approves each nomination and how results are checked before certification.
+His approach begins with the business problem, objectives, needs and stakeholders, then evaluates alternatives and designs solutions that can be implemented, monitored and measured.
 
 ## Qur’an and Scholarly Text Circles at the Prophet’s Mosque · Since 2015
 
@@ -50,19 +50,19 @@ His work includes defining departmental procedures, comparing examination schedu
 
 ## Expertise
 
-**Business and systems analysis** — Mapping how admissions, nominations and exams interact to identify duplicate entries and gaps in follow-up between teams.
+**Business and systems analysis** — Diagnosing organisational problems, analysing workflows, system integration and overlapping roles, and identifying opportunities for improvement.
 
-**Requirements definition** — Translating rules into eligibility criteria, access rights and review points. For recitation certification, the record links each student to a teacher, reading, transmission and stage of completion.
+**Requirements definition** — Translating business needs and policies into clear functional requirements, business rules, access responsibilities and criteria for validating solutions.
 
-**Process improvement** — Defining who records, reviews and approves each step and what constitutes completion. A visit record, for example, connects the teacher’s response with the supervisor’s review.
+**Process improvement** — Redesigning and simplifying workflows, clarifying responsibilities and controls, and organising review and approval mechanisms for consistency and quality.
 
-**Planning and options analysis** — Comparing exam schedules for fairness, examiner workload, cost and the time students have to prepare.
+**Planning and options analysis** — Evaluating alternatives against objectives, feasibility, cost, risk and available resources.
 
-**Data analysis and reporting** — Defining the unit behind each measure and tracing it to its source. Transport reports distinguish absence by session, journey and bus.
+**Data analysis and reporting** — Organising data, validating its quality, and developing indicators and reports that support decisions and performance measurement.
 
-**Operations and technical support** — Following up on user feedback, checking data consistency, training staff and revising procedures in light of operational experience.
+**Operations and technical support** — Supporting the transition from design to operations, monitoring performance and stability, resolving issues, training users and improving procedures.
 
-**Applied AI** — Defining information sources and access limits, then testing retrieval accuracy in a knowledge assistant under development.
+**Applied AI** — Identifying opportunities to apply AI to business improvement, organising knowledge and its sources, and designing access mechanisms and evaluating output accuracy.
 
 Survey and assessment design, presentations, visual identity and documentation of system changes. Excellent Arabic and intermediate English.
 

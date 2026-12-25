@@ -18,8 +18,8 @@
     "en": "His work combines requirements analysis, process design and operational support. It includes building examination and supervision systems for the Prophet’s Mosque circles and establishing the Examinations and Ijazah Departments at Muzn."
   },
   "approach": {
-    "ar": "يبدأ تحليل العمل بتحديد القرار، وصاحب الصلاحية، والبيانات اللازمة له. ومن ذلك تحديد من يرشّح الطالب للاختبار، ومن يعتمد الترشيح، وكيف تُراجع النتيجة قبل إصدار الشهادة.",
-    "en": "His analysis starts with the decision, who can make it and what evidence they need. In examinations, this means defining who nominates candidates, who approves each nomination and how results are checked before certification."
+    "ar": "يبدأ تحليل العمل بفهم المشكلة والأهداف وتحديد الاحتياجات والأطراف المعنية، ثم دراسة البدائل وتصميم حلول قابلة للتطبيق والمتابعة والقياس.",
+    "en": "His approach begins with the business problem, objectives, needs and stakeholders, then evaluates alternatives and designs solutions that can be implemented, monitored and measured."
   },
   "public_contact": {
     "nationality_ar": "سوداني، بريطاني",
@@ -119,8 +119,8 @@
         "en": "Business and systems analysis"
       },
       "text": {
-        "ar": "تحليل العلاقة بين إجراءات القبول والترشيح والاختبار، وتحديد مواضع تكرار الإدخال أو انقطاع المتابعة بين الفرق.",
-        "en": "Mapping how admissions, nominations and exams interact to identify duplicate entries and gaps in follow-up between teams."
+        "ar": "تشخيص المشكلات المؤسسية، وتحليل تدفق العمل وتكامل الأنظمة وتداخل الأدوار، وتحديد فرص التحسين.",
+        "en": "Diagnosing organisational problems, analysing workflows, system integration and overlapping roles, and identifying opportunities for improvement."
       },
       "case": "01"
     },
@@ -131,8 +131,8 @@
         "en": "Requirements definition"
       },
       "text": {
-        "ar": "ترجمة اللائحة إلى شروط قبول وصلاحيات ونقاط مراجعة. في الإجازات يشمل ذلك ربط كل طالب بالمجيز والقراءة والرواية ومرحلة الختمة.",
-        "en": "Translating rules into eligibility criteria, access rights and review points. For recitation certification, the record links each student to a teacher, reading, transmission and stage of completion."
+        "ar": "تحويل الاحتياجات والسياسات إلى متطلبات وظيفية واضحة، وتحديد قواعد العمل والصلاحيات ومعايير التحقق من ملاءمة الحلول.",
+        "en": "Translating business needs and policies into clear functional requirements, business rules, access responsibilities and criteria for validating solutions."
       },
       "case": "02"
     },
@@ -143,8 +143,8 @@
         "en": "Process improvement"
       },
       "text": {
-        "ar": "تحديد مسؤولية كل طرف عن الإدخال والمراجعة والاعتماد، وربط الإجراء بما يثبت اكتماله. من أمثلته جمع ملاحظة الموجّه وردّ المعلّم والمراجعة اللاحقة في سجلّ الزيارة.",
-        "en": "Defining who records, reviews and approves each step and what constitutes completion. A visit record, for example, connects the teacher’s response with the supervisor’s review."
+        "ar": "إعادة تصميم مسارات العمل وتبسيطها، وتنظيم المسؤوليات والضوابط وآليات المراجعة والاعتماد لتحقيق الاتساق والجودة.",
+        "en": "Redesigning and simplifying workflows, clarifying responsibilities and controls, and organising review and approval mechanisms for consistency and quality."
       },
       "case": "15"
     },
@@ -155,8 +155,8 @@
         "en": "Planning and options analysis"
       },
       "text": {
-        "ar": "مقارنة جداول الاختبارات في ضوء عدالة الفرص، والعبء على المختبرين، والتكلفة، والوقت المتاح للطلاب للمراجعة.",
-        "en": "Comparing exam schedules for fairness, examiner workload, cost and the time students have to prepare."
+        "ar": "تحليل البدائل والمفاضلة بينها وفق الأهداف والجدوى والتكلفة والمخاطر والموارد المتاحة.",
+        "en": "Evaluating alternatives against objectives, feasibility, cost, risk and available resources."
       },
       "case": "16"
     },
@@ -167,8 +167,8 @@
         "en": "Data analysis and reporting"
       },
       "text": {
-        "ar": "تعريف ما يقيسه كل مؤشر وربطه بالسجل الذي يستند إليه. ففي النقل التعليمي يمكن تحليل الغياب حسب الفترة والرحلة والحافلة.",
-        "en": "Defining the unit behind each measure and tracing it to its source. Transport reports distinguish absence by session, journey and bus."
+        "ar": "تنظيم البيانات والتحقق من جودتها، وبناء المؤشرات والتقارير التي تدعم القرار وقياس الأداء.",
+        "en": "Organising data, validating its quality, and developing indicators and reports that support decisions and performance measurement."
       },
       "case": "18"
     },
@@ -179,8 +179,8 @@
         "en": "Operations and technical support"
       },
       "text": {
-        "ar": "متابعة ملاحظات المستخدمين، وفحص اتساق البيانات، وتدريب فرق العمل على الإجراءات ومراجعة ما يحتاج منها إلى تعديل.",
-        "en": "Following up on user feedback, checking data consistency, training staff and revising procedures in light of operational experience."
+        "ar": "تنظيم انتقال الحلول إلى التشغيل، ومتابعة أدائها واستقرارها، ومعالجة المشكلات وتأهيل المستخدمين وتطوير الإجراءات.",
+        "en": "Supporting the transition from design to operations, monitoring performance and stability, resolving issues, training users and improving procedures."
       },
       "case": "04"
     },
@@ -191,8 +191,8 @@
         "en": "Applied AI"
       },
       "text": {
-        "ar": "تحديد مصادر الإجابة وحدود الاطّلاع واختبار دقة الاسترجاع في مساعد للحلقات قيد التطوير.",
-        "en": "Defining information sources and access limits, then testing retrieval accuracy in a knowledge assistant under development."
+        "ar": "تحديد فرص توظيف الذكاء الاصطناعي في تطوير الأعمال، وتنظيم المعرفة ومصادرها، وتصميم آليات الوصول إليها وتقييم دقة المخرجات.",
+        "en": "Identifying opportunities to apply AI to business improvement, organising knowledge and its sources, and designing access mechanisms and evaluating output accuracy."
       },
       "case": "20"
     }

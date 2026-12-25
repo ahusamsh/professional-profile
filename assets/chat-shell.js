@@ -27,7 +27,7 @@ const element=(tag,cls='',value='')=>{
   return node;
 };
 const exact=new Map(Object.entries(model.questions).map(([id,q])=>[normalise(q),id]));
-let previous='',pending=null,sidebarOnDesktop=true;
+let previous='',previousQuestion='',pending=null,sidebarOnDesktop=true;
 function setSidebar(open,focus=false){
   side.hidden=!open;
   shade.hidden=!(open&&mobile.matches);
@@ -149,6 +149,35 @@ function copyControl(text,body){
   });
   return btn;
 }
+// Prepare the current exchange locally. Only an explicit link click opens the provider.
+function continueControls(question,text){
+  const source='https://ahusam.me/ai/interview-'+lang+'.md';
+  const prompt=[
+    source,
+    tr('السؤال: ','Question: ')+question,
+    tr('الرد السابق: ','Previous answer: ')+text,
+    tr('أكمل الإجابة اعتمادًا على المرجع والسياق أعلاه.','Continue the answer using the reference and context above.')
+  ].join('\n\n');
+  return [
+    ['ChatGPT','https://chatgpt.com/','openai'],
+    ['Claude','https://claude.ai/new','claude']
+  ].map(([name,url,logo])=>{
+    const link=element('a','continue-assistant');
+    const img=element('img');
+    img.src='assets/'+logo+'.svg';
+    img.alt='';
+    img.width=15;
+    img.height=15;
+    link.append(img,element('span','',tr('أكمل في '+name,'Continue in '+name)));
+    const destination=new URL(url);
+    destination.searchParams.set('q',prompt);
+    link.href=destination.href;
+    link.target='_blank';
+    link.rel='noopener noreferrer';
+    link.title=tr('فتح '+name+' مع السؤال والرد الحالي','Open '+name+' with the current question and answer');
+    return link;
+  });
+}
 const follow={
   about:['numbers','skills','education'],numbers:['impact','exam','muzn'],haram:['exam','volume','continuity'],
   exam:['cohorts','continuity','supervision'],volume:['exam','attendance','continuity'],data:['volume','exam'],
@@ -170,13 +199,13 @@ function nextChoices(id){
   }
   more.hidden=!more.childElementCount;
 }
-function ask(q,id,brief=false){
+function ask(q,id,brief=false,sourceQuestion=q){
   if(!q)return;
   pending?.();
   if(dialog.open)dialog.close();
   if(mobile.matches&&!side.hidden)closeSide();
   if(!Object.hasOwn(model.answers,id))id='unknown';
-  if(!['hello','thanks','unknown','privacy'].includes(id))previous=id;
+  if(!['hello','thanks','unknown','privacy'].includes(id)){previous=id;previousQuestion=sourceQuestion;}
   main.classList.add('active');
   pane.hidden=false;
   more.hidden=true;
@@ -213,11 +242,12 @@ function ask(q,id,brief=false){
       const title=brief?tr('تفاصيل أكثر','More detail'):tr('اختصر الرد','Summarise');
       const toggle=element('button','variant',title);
       toggle.addEventListener('click',()=>{
-        ask(title,id,!brief);
+        ask(title,id,!brief,sourceQuestion);
         pane.focus({preventScroll:true});
       });
       actions.append(toggle);
     }
+    actions.append(...continueControls(sourceQuestion,text));
     entry.append(actions);
     nextChoices(id);
     position();
@@ -256,7 +286,7 @@ form.addEventListener('submit',event=>{
   layoutInput();
   const key=normalise(q);
   const shorten=/^(?:ممكن |لو سمحت )?(?:اختصر(?:ها|ه| لي)?(?: الرد| الاجابه| الكلام| اكثر)?|باختصار|بالاختصار|في سطرين|لخص(?:ه|ها| لي)?|عطني الزبده|لخص الجواب|shorter|briefly|in brief|in short|summari[sz]e(?: it| that| the answer)?|make (?:that|it) shorter)(?: لو سمحت| please)?$/.test(key);
-  if(shorten&&Object.hasOwn(model.short,previous))ask(q,previous,true);
+  if(shorten&&Object.hasOwn(model.short,previous))ask(q,previous,true,previousQuestion||q);
   else ask(q,exact.get(key)||route(q,previous));
   input.focus({preventScroll:true});
 });
@@ -270,7 +300,7 @@ document.addEventListener('click',event=>{
 });
 function newChat(){
   pending?.();
-  previous='';
+  previous='';previousQuestion='';
   if(!shade.hidden)closeSide();
   thread.replaceChildren();
   historyList.replaceChildren();
