@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.2
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.3
 
 Business and systems analysis · Process improvement
 
@@ -116,7 +116,7 @@ Survey and assessment design, presentations, visual identity and documentation o
 
 **Master’s in Hadith and its Sciences** — Omdurman Islamic University · Thesis writing stage
 
-**Bachelor’s degree in Hadith** — Islamic University of Madinah · Awarded in 2019 / 1441 AH
+**Bachelor’s degree in Hadith** — Islamic University of Madinah · Awarded in 2020 / 1441 AH
 
 ## Certificates and training
 
@@ -150,7 +150,7 @@ https://edyoutech.net/verify/EDYOU-2K2N-R3YK
 
 **Personal planning skills** — Association for the Care of Students of Knowledge, Madinah · 1439 AH, 15 hours and 4 advisory sessions
 
-**Presentation and public speaking** — Al-Riyadi Training and Consulting Centre with the Islamic University · 6 hours
+**Presentation and public speaking** — Al-Riyadi Training and Consulting Centre with the Islamic University · 28 April 2017, 6 hours
 
 **Modern secretarial skills** — Waai Training Centre · 1437 AH
 
@@ -201,6 +201,16 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 **Recognition: Third intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1436 AH
 
 **Recognition: Preparation of teacher development programme materials** — Quran Department, Prophet’s Mosque · 1438 AH
+
+**Recognition: Active participation in student activities** — Dar al-Hadith al-Madani · 1433–1434 AH
+
+**Recognition: Excellence in student activities** — Dar al-Hadith al-Madani · 1434–1435 AH
+
+**Recognition: Preparing a lesson on matters of creed** — Dar al-Hadith al-Madani
+
+**Prayer awareness training** — Prayer Awareness Endowment, Madinah · 13 Sha’ban 1439 AH, 4 hours
+
+**Bachelor’s degree certificate in Hadith** — Islamic University of Madinah · 9 January 2020, GPA 3.96/5 (Very good)
 
 ## Contact
 

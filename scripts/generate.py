@@ -159,7 +159,7 @@ class Edition:
     def education(self):
         tr=self.tr
         items=[]
-        featured=[31,18,19,34,20,21,33,32,17]
+        featured=[31,18,19,34,20,21,33,32,39,30,17]
         order=[i for i in featured if i<len(self.k['certs'])]+[i for i in range(len(self.k['certs'])) if i not in featured]
         for i in order:
             c=self.k['certs'][i]
@@ -172,7 +172,7 @@ class Edition:
                 verify_link=''
             missing=tr('لم تتوفر نسخة للنشر بعد','Copy not yet available for publication') if not docs and not verify else ''
             listed=' · '.join(filter(None,[c['issuer'],c['date']]))
-            badge=tr('إكمال محتوى تعليمي','Learning content completion') if c['issuer']=='EDYOU' else {'recognition':tr('شكر وتقدير','Recognition'),'quran':tr('حفظ القرآن الكريم','Quran memorisation')}.get(c.get('category'),tr('تأهيل مهني','Professional training'))
+            badge=tr('إكمال محتوى تعليمي','Learning content completion') if c['issuer']=='EDYOU' else {'recognition':tr('شكر وتقدير','Recognition'),'quran':tr('حفظ القرآن الكريم','Quran memorisation'),'academic':tr('مؤهل أكاديمي','Academic qualification')}.get(c.get('category'),tr('تأهيل مهني','Professional training'))
             items.append(f'<li class="certificate-card" data-record id="cert-{i}"><small class="certificate-badge">{badge}</small>{preview}<h4>{esc(c["title"])}</h4><p>{esc(listed)}</p>{verify_link}<small>{missing}</small></li>')
         certs=''.join(items)
         return ''.join(self.degree(i) for i in range(4))+f'<section id="certificates"><span id="training"></span><h3>{tr("معرض الشهادات","Certificate gallery")}</h3><p class="muted">{tr("النسخ المتاحة وروابط التحقق من الجهات المصدرة. شهادات EDYOU تثبت إكمال المحتوى التعليمي، ولا تعني منح درجة أكاديمية.","Available certificates and issuer verification links. EDYOU certificates record learning content completion, not an academic award.")}</p><ul class="certificate-grid">{certs}</ul></section>'
