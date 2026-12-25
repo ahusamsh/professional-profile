@@ -174,6 +174,8 @@ In the second term of 1446 AH, Muzn recorded 476 nominations, 351 attendances an
 In the first term of 2026, Muzn recorded 439 nominations, 358 attendances and 336 passes.
 Some students may appear in both periods.
 
-The least documented area is post-implementation impact. Records show scale and continuity, but there are no before-and-after measurements of time or cost. For a leadership role, direct team size and delegated financial authority also need clarification.
+The impact of his work is evident in an integrated workflow for nominations, examinations, results review and certification, and in educational systems that have remained in operation and development for more than four years. The exam archive contains more than 35,000 exam records; one term cohort exceeded 2,200 candidates, and 1,548 students completed refresher exams in Jumada al-Akhirah 1448 AH. Operational records also document more than 50,000 teacher attendance entries, 57,000 educational progress records and 6,000 supervisory visits. These are concrete indicators of use, continuity and operational scale. Quantifying time or financial savings specifically would require separate comparative figures.
+
+The CV does not establish a specific professional weakness. Identifying development needs requires a direct assessment of performance, rather than inferring weaknesses from information not included in the CV.
 
 https://ahusam.me/ai/background-en.md
