@@ -11,37 +11,20 @@ if (requested===locale.hreflang) {
   location.replace(target);
 } else {
   doc.documentElement.classList.add('js');
-  const samples=[...doc.querySelectorAll('.sample')];
-  const tabs=[...doc.querySelectorAll('.tabs a')];
   const aliases={top:'main',about:'capabilities',featured:'work',journey:'work',cases:'work',record:'work',assistant:'search-form',
     'role-2':'case-16','role-3':'case-03','role-4':'case-07','role-5':'case-05','role-6':'case-06','role-7':'case-09',
     'role-8':'case-09','role-9':'case-10','role-10':'case-11','role-11':'case-12','other-achievements':'service',
     'other-skills':'capabilities','ai-interview':'external-assistants'};
-  function show(which) {
-    samples.forEach((el,i)=>{
-      el.hidden=which!==i;
-      tabs[i].setAttribute('aria-current',String(which===i));
-    });
-  }
   function reveal() {
     const id=location.hash.slice(1);
     locale.hash=id;
     const node=doc.getElementById(id) || doc.getElementById(aliases[id]||'');
-    if (samples.length) show(Math.max(0,samples.indexOf(node)));
     if (!node) return;
     const group=node.closest('details');
     if (group) group.open=true;
-    if (!samples.includes(node) || matchMedia('(max-width:940px)').matches) node.scrollIntoView({block:'start'});
+    node.scrollIntoView({block:'start'});
   }
   window.addEventListener('hashchange',reveal);
-  tabs.forEach((tab,i)=>tab.addEventListener('click',ev=>{
-    if(ev.ctrlKey||ev.metaKey||ev.shiftKey) return;
-    ev.preventDefault();
-    history.replaceState(null,'',tab.hash);
-    show(i);
-    locale.hash=tab.hash;
-    if (matchMedia('(max-width:940px)').matches) samples[i].scrollIntoView({block:'nearest'});
-  }));
   reveal();
   doc.querySelector('[data-print]')?.addEventListener('click',async()=>{
     await doc.fonts.ready;

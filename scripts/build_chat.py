@@ -53,7 +53,16 @@ def chat_model(k, tr):
     overview = k['name']+'\n'+start+' '+intro+' '+k['continuity']+'\n\n'+association+' '+tr('ومن أعماله فيها '+summary,'His work includes the '+summary[:1].lower()+summary[1:])
     pilots = tr('من المشروعات قيد التطوير والاختبار','Projects in development and testing')+'\n'+entries(
         named('20'),*(j['title']+' — '+j['text'] for j in k['projects'][:2]))
+    outcomes = tr('في حلقات المسجد النبوي، يستطيع فريق الاختبارات تتبّع الترشيح حتى إصدار الشهادة، ويستطيع المشرف مراجعة ملاحظته وردّ المعلّم عليها في سجل واحد.',
+                  'At the Prophet’s Mosque, exam teams can trace a nomination through to certification. Supervisors can review their observation and the teacher’s response in one record.')
     a = {
+        'identity':tr('أنا مساعد السيرة المهنية لعبدالرحمن حسام الدين. أختار الإجابة من معلومات سيرته المنشورة وأراعي سياق السؤال السابق. تعمل المحادثة على جهازك، ولا تتصل بنموذج خارجي.',
+                      'I’m Abdulrahman’s CV assistant. I select answers from his published profile and use your previous question for context. The chat runs on your device without calling an external model.'),
+        'source':tr('مصدر إجاباتي هو السيرة المهنية المنشورة لعبدالرحمن حسام الدين. تستند أرقام العمل إلى ملخّصات السجلات والتقارير التي اعتمدها. تبقى السجلات الأصلية وبيانات الأفراد خاصة.',
+                    'My answers come from Abdulrahman’s published CV. The figures are based on his approved summaries of records and reports. The underlying records and personal data remain private.'),
+        'hello':tr('أهلًا بك. يمكنني الإجابة عن خبرات عبدالرحمن ومشروعاته ومؤهلاته. ما الذي تودّ معرفته؟','Welcome. I can answer questions about Abdulrahman’s experience, projects and education. What would you like to know?'),
+        'thanks':tr('على الرحب والسعة.','You’re welcome.'),
+        'outcomes':outcomes+'\n\n'+figures(36,38,41)+'\n\n'+k['continuity'],
         'about': overview,
         'intro': titles, 'current': history,
         'scope': history, 'career': history+'\n\n'+named('05'), 'since': start+' '+h['summary'],
@@ -65,7 +74,8 @@ def chat_model(k, tr):
         'adoption': case('04',True), 'ongoing': case('01')+' '+case('14')+' '+case('15')+'\n\n'+k['continuity'],
         'continuity': k['continuity'], 'initiatives': pilots,
         'allProjects': tr('أنظمة الاختبارات والتحضير والحصاد التعليمي والزيارات الإشرافية في حلقات المسجد النبوي.','Examinations, teacher attendance, learning progress and supervisory visits at the Prophet’s Mosque.')+' '+k['continuity']+'\n\n'+pilots, 'assistant': case('20',True),
-        'ai': named('20',True)+'\n\n'+k['projects'][0]['title']+' — '+k['projects'][0]['text'],
+        'ai':tr('في مشروع HalaqatAI، يحدّد عبدالرحمن السجلات التي يمكن للمساعد الرجوع إليها، ويختبر دقة الإجابة والتزامها بصلاحيات السائل.',
+                'For HalaqatAI, Abdulrahman defines which records the assistant may use, then tests answer accuracy and access controls.')+' '+detail('20')+'\n\n'+k['projects'][0]['title']+' — '+k['projects'][0]['text']+' '+tr('المشروع قيد التطوير.','The project is in development.'),
         'original': tr('بناء الأنظمة التعليمية الأصلية واختبارات مزن ونظام قارئ المدينة تمّ دون استخدام الذكاء الاصطناعي، وفق إفادته.',
                        'He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI.')+' '+case('20',True),
         'muzn': association+'\n\n'+foundation+'\n\n'+muzn_systems, 'muznSince': association,
@@ -111,7 +121,7 @@ def chat_model(k, tr):
         'evidence':case('01')+' '+figures(36,38)+' '+tr('الأرقام معتمدة من صاحب السيرة. أصول السجلات خاصة.','The figures were supplied by the profile owner. The underlying records are private.'),
         'privacy':tr('المتاح أرقام إجمالية فقط. بيانات الأفراد ومعرّفاتهم وروابط العمل الداخلية خاصة.',
                      'Only aggregate figures are available. Individual records, identifiers and internal links are private.'),
-        'unknown':tr('لا تتوافر في السجل المهني معلومات كافية للإجابة عن هذا السؤال.','The professional record does not contain enough information to answer this question.'),
+        'unknown':tr('أجيب عن سيرة عبدالرحمن حسام الدين فقط. جرّب سؤالًا عن دوره في الحرم أو مزن، أو عن مشروع أو مؤهل بعينه.','I can answer questions about Abdulrahman’s CV. Try asking about his work at the Prophet’s Mosque or Muzn, a specific project or a qualification.'),
         'full':tr('تصفح السيرة الذاتية','View full CV'), **skills
     }
     a["both"] = strengths+"\n\n"+a["weaknesses"]
@@ -122,4 +132,16 @@ def chat_model(k, tr):
         a[key]=j['title']+' · '+tr('قيد التطوير','In development')+'\n'+j['text']
     a['research']+=' '+tr('لا يثبت تطوير الأداة نتائج البحث أو اعتماده.','Tool design does not validate academic findings.')
     a['path']+=' '+tr('لا تتوافر أرقام مؤكدة لرحلات منفّذة أو إيرادات.','No trips or revenues are confirmed.')
-    return dict(lang=lang,answers=a,questions=k['questions'],version=k['version'])
+    # Curated short answers keep the status of each degree and project explicit.
+    brief = {
+        'about':k['lead'], 'numbers':k['lead']+' '+k['continuity'],
+        'scope':titles,
+        'haram':start+' '+case('01'), 'since': start, 'exam':case('01'),
+        'ongoing':k['continuity'], 'outcomes':outcomes, 'volume':figures(35,36),
+        'muzn':association+' '+summary, 'muznExam':case('08'), 'ijazah':case('02'),
+        'skills':a['skills'].split('\n')[0], 'methods':k['approach'],
+        'ai':skills['appliedAI'],
+        'education':'\n'.join(row['title']+' — '+row['status'] for row in k['education']),
+        'leadership':case('05')+' '+case('10'), 'strengths':strengths.split('. ')[0]+'.'
+    }
+    return dict(lang=lang,answers=a,short=brief,questions=k['questions'],version=k['version'])

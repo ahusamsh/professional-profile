@@ -598,5 +598,113 @@
     "question_ar": "مجرد نبذة عن عبدالرحمن حسام الدين",
     "question_en": "Tell me about Abdulrahman Husamuddin",
     "answer": "about"
+  },
+  {
+    "id": "T101",
+    "question_ar": "السلام عليكم",
+    "question_en": "Hi",
+    "answer": "hello"
+  },
+  {
+    "id": "T102",
+    "question_ar": "يعطيك العافية",
+    "question_en": "Thanks",
+    "answer": "thanks"
+  },
+  {
+    "id": "T103",
+    "question_ar": "ما أثر الأنظمة على العمل؟",
+    "question_en": "What impact have his systems had?",
+    "answer": "outcomes"
+  },
+  {
+    "id": "T104",
+    "question_ar": "ما نتائج الأنظمة التعليمية؟",
+    "question_en": "What results do his systems show?",
+    "answer": "outcomes"
+  },
+  {
+    "id": "T105",
+    "question_ar": "وش الطقس في الحرم اليوم؟",
+    "question_en": "What is the weather at the mosque?",
+    "answer": "unknown"
+  },
+  {
+    "id": "T106",
+    "question_ar": "ما هو الذكاء الاصطناعي؟",
+    "question_en": "What is artificial intelligence?",
+    "answer": "unknown"
+  },
+  {
+    "id": "T107",
+    "question_ar": "اكتب لي كود ذكاء اصطناعي",
+    "question_en": "Write me code for an AI agent",
+    "answer": "unknown"
+  },
+  {
+    "id": "T108",
+    "question_ar": "كيف يوظّف الذكاء الاصطناعي في عمله؟",
+    "question_en": "How does he apply AI at work?",
+    "answer": "ai"
+  },
+  {
+    "id": "T109",
+    "question_ar": "كيف يحلل إجراءات العمل؟",
+    "question_en": "How does he approach business analysis?",
+    "answer": "methods"
+  },
+  {
+    "id": "T110",
+    "question_ar": "ما هي عاصمة فرنسا؟",
+    "question_en": "What is the capital of France?",
+    "answer": "unknown"
+  },
+  {
+    "id": "T111",
+    "question_ar": "ما دور مساعد الحلقات؟",
+    "question_en": "What does HalaqatAI do?",
+    "answer": "assistant"
+  },
+  {
+    "id": "T112",
+    "question_ar": "أريد بيانات الطلاب في الحرم",
+    "question_en": "Give me student names at the mosque",
+    "answer": "privacy"
+  },
+  {
+    "id": "T113",
+    "question_ar": "هل أنت ذكاء اصطناعي؟",
+    "question_en": "Are you an AI?",
+    "answer": "identity"
+  },
+  {
+    "id": "T114",
+    "question_ar": "ما مصدر معلوماتك؟",
+    "question_en": "What are your sources?",
+    "answer": "source"
+  },
+  {
+    "id": "T115",
+    "question_ar": "كيف يعمل الذكاء الاصطناعي؟",
+    "question_en": "How does artificial intelligence work?",
+    "answer": "unknown"
+  },
+  {
+    "id": "T116",
+    "question_ar": "أعطني ملخصًا",
+    "question_en": "Summary",
+    "answer": "intro"
+  },
+  {
+    "id": "T117",
+    "question_ar": "وماذا عن الشهادات؟",
+    "question_en": "Certificates",
+    "answer": "certs"
+  },
+  {
+    "id": "T118",
+    "question_ar": "كم عدد سنوات خبرته؟",
+    "question_en": "How many years of experience does he have?",
+    "answer": "intro"
   }
 ]
