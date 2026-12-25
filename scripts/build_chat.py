@@ -169,11 +169,11 @@ def build(lang):
     payload=dict(lang=lang,detail=detail,ui=t,topics=built,welcome=welcome,answers=answers)
     json_data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     page="""<!doctype html><html lang="__LANG__" dir="__DIR__"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141617"><meta name="description" content="__META__">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14243B"><meta name="description" content="__META__">
 <title>__TITLE__</title><link rel="canonical" href="__CANONICAL__">
 <link rel="alternate" hreflang="ar" href="https://ahusam.me/"><link rel="alternate" hreflang="en" href="https://ahusam.me/index-en.html">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="AHUSAM"><meta property="og:title" content="__TITLE__"><meta property="og:description" content="__META__">
-<link rel="stylesheet" href="assets/chat-shell.css?v=18"><link rel="stylesheet" href="assets/identity.css?v=2"><script defer src="assets/chat-shell.js?v=26"></script>
+<link rel="stylesheet" href="assets/chat-shell.css?v=19"><link rel="stylesheet" href="assets/identity.css?v=3"><script defer src="assets/chat-shell.js?v=26"></script>
 <script type="application/ld+json">__PERSON_JSON__</script></head>
 <body class="chat-home"><a class="skip-link" href="#main">__SKIP__</a>
 <div class="site-shell">
