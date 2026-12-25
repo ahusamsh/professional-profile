@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26.4",
+  "version": "2026-12-26.5",
   "url": "https://ahusam.me/",
   "name": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
@@ -1054,9 +1054,21 @@
         "en": "24 December 2026"
       },
       "evidence": [
-        "E41"
+        "E41",
+        "E56"
       ],
-      "verification_url": "https://edyoutech.net/verify/EDYOU-XYQT-WZZ7"
+      "verification_url": "https://edyoutech.net/verify/EDYOU-XYQT-WZZ7",
+      "documents": [
+        {
+          "path": "assets/certificates/edyou-hrm-email.jpg",
+          "pdf": "assets/certificates/edyou-hrm-email.pdf",
+          "label": {
+            "ar": "نسخة الشهادة الواردة بالبريد",
+            "en": "Certificate as sent by email"
+          },
+          "email_copy": true
+        }
+      ]
     },
     {
       "title": {
@@ -1100,9 +1112,21 @@
         "en": "17 October 2026"
       },
       "evidence": [
-        "E12"
+        "E12",
+        "E56"
       ],
-      "verification_url": "https://edyoutech.net/verify/EDYOU-FQHZ-HXLV"
+      "verification_url": "https://edyoutech.net/verify/EDYOU-FQHZ-HXLV",
+      "documents": [
+        {
+          "path": "assets/certificates/edyou-ai-foundations-email.jpg",
+          "pdf": "assets/certificates/edyou-ai-foundations-email.pdf",
+          "label": {
+            "ar": "نسخة الشهادة الواردة بالبريد",
+            "en": "Certificate as sent by email"
+          },
+          "email_copy": true
+        }
+      ]
     },
     {
       "title": {
@@ -1118,9 +1142,21 @@
         "en": "11 November 2026"
       },
       "evidence": [
-        "E12"
+        "E12",
+        "E56"
       ],
-      "verification_url": "https://edyoutech.net/verify/EDYOU-YSXB-VCQR"
+      "verification_url": "https://edyoutech.net/verify/EDYOU-YSXB-VCQR",
+      "documents": [
+        {
+          "path": "assets/certificates/edyou-sustainable-ai-email.jpg",
+          "pdf": "assets/certificates/edyou-sustainable-ai-email.pdf",
+          "label": {
+            "ar": "نسخة الشهادة الواردة بالبريد",
+            "en": "Certificate as sent by email"
+          },
+          "email_copy": true
+        }
+      ]
     },
     {
       "title": {
@@ -1136,9 +1172,21 @@
         "en": "6 October 2026"
       },
       "evidence": [
-        "E12"
+        "E12",
+        "E56"
       ],
-      "verification_url": "https://edyoutech.net/verify/EDYOU-2K2N-R3YK"
+      "verification_url": "https://edyoutech.net/verify/EDYOU-2K2N-R3YK",
+      "documents": [
+        {
+          "path": "assets/certificates/edyou-spi-email.jpg",
+          "pdf": "assets/certificates/edyou-spi-email.pdf",
+          "label": {
+            "ar": "نسخة الشهادة الواردة بالبريد",
+            "en": "Certificate as sent by email"
+          },
+          "email_copy": true
+        }
+      ]
     },
     {
       "title": {
@@ -1325,8 +1373,8 @@
           "path": "assets/certificates/riyadi-presentation-2017.jpg",
           "pdf": "assets/certificates/riyadi-presentation-2017.pdf",
           "label": {
-            "ar": "مهارات العرض والإلقاء (رقم الهوية محجوب)",
-            "en": "Speaking and presentation skills (ID redacted)"
+            "ar": "مهارات العرض والإلقاء",
+            "en": "Presentation and public speaking"
           }
         }
       ]
@@ -1381,8 +1429,8 @@
           "path": "assets/certificates/qiyam-psychological-education-1437.jpg",
           "pdf": "assets/certificates/qiyam-psychological-education-1437.pdf",
           "label": {
-            "ar": "التربية النفسية في الحلقة القرآنية (رقم الهوية محجوب)",
-            "en": "Psychological education in Quran circles (ID number redacted)"
+            "ar": "التربية النفسية في الحلقات القرآنية",
+            "en": "Psychological education in Quran circles"
           }
         }
       ]
@@ -1512,9 +1560,21 @@
         "en": "25 December 2026"
       },
       "evidence": [
-        "E42"
+        "E42",
+        "E56"
       ],
-      "verification_url": "https://edyoutech.net/verify/EDYOU-SJ3W-DEMC"
+      "verification_url": "https://edyoutech.net/verify/EDYOU-SJ3W-DEMC",
+      "documents": [
+        {
+          "path": "assets/certificates/edyou-strategic-planning-email.jpg",
+          "pdf": "assets/certificates/edyou-strategic-planning-email.pdf",
+          "label": {
+            "ar": "نسخة الشهادة الواردة بالبريد",
+            "en": "Certificate as sent by email"
+          },
+          "email_copy": true
+        }
+      ]
     },
     {
       "title": {
@@ -1874,8 +1934,8 @@
           "path": "assets/certificates/degree-equivalency-2022.jpg",
           "pdf": "assets/certificates/degree-equivalency-2022.pdf",
           "label": {
-            "ar": "شهادة المعادلة (رقم المسلسل محجوب)",
-            "en": "Equivalency certificate (serial number redacted)"
+            "ar": "شهادة تقويم ومعادلة بكالوريوس الحديث الشريف",
+            "en": "Hadith bachelor’s degree equivalency certificate"
           }
         }
       ]
@@ -2098,8 +2158,8 @@
           "path": "assets/certificates/prayer-awareness-1439.jpg",
           "pdf": "assets/certificates/prayer-awareness-1439.pdf",
           "label": {
-            "ar": "شهادة حضور (رقم الهوية محجوب)",
-            "en": "Attendance certificate (ID redacted)"
+            "ar": "دورة تعظيم قدر الصلاة",
+            "en": "Prayer awareness training"
           }
         }
       ]
@@ -2126,8 +2186,8 @@
           "path": "assets/certificates/bachelor-hadith-2020.jpg",
           "pdf": "assets/certificates/bachelor-hadith-2020.pdf",
           "label": {
-            "ar": "وثيقة البكالوريوس (الأرقام الشخصية والباركود محجوبة)",
-            "en": "Degree certificate (personal numbers and barcode redacted)"
+            "ar": "وثيقة بكالوريوس الحديث الشريف",
+            "en": "Bachelor’s degree certificate in Hadith"
           }
         }
       ]
@@ -2154,8 +2214,36 @@
           "path": "assets/certificates/university-good-conduct-2020.jpg",
           "pdf": "assets/certificates/university-good-conduct-2020.pdf",
           "label": {
-            "ar": "إفادة حسن السيرة والسلوك (أرقام ملصق التصديق محجوبة)",
-            "en": "Good conduct statement (authentication-sticker numbers redacted)"
+            "ar": "إفادة حسن السيرة والسلوك",
+            "en": "Statement of good behaviour and conduct"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تفوق دراسي: الصف الأول المتوسط (الترتيب الخامس)",
+        "en": "Academic excellence certificate: First intermediate grade (fifth place)"
+      },
+      "issuer": {
+        "ar": "دار الحديث المدنية",
+        "en": "Dar al-Hadith al-Madani"
+      },
+      "date": {
+        "ar": "1429–1430هـ",
+        "en": "1429–1430 AH"
+      },
+      "evidence": [
+        "E55"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/dar-hadith-academic-excellence-1430.jpg",
+          "pdf": "assets/certificates/dar-hadith-academic-excellence-1430.pdf",
+          "label": {
+            "ar": "شهادة تفوق دراسي: الصف الأول المتوسط (الترتيب الخامس)",
+            "en": "Academic excellence certificate: First intermediate grade (fifth place)"
           }
         }
       ]
@@ -3077,8 +3165,38 @@
         "en": "Statement from the Deanship of Admission and Registration dated 27 February 2020, confirming graduation in the first semester of 1441 AH and no recorded misconduct during study."
       },
       "limit": {
-        "ar": "نسخة مصورة من الوثيقة، حُجبت أرقام ملصق التصديق في نسخة العرض.",
-        "en": "Photographic copy with authentication-sticker numbers redacted in the public view."
+        "ar": "نسخة مصورة من الوثيقة الأصلية.",
+        "en": "Photographic copy of the original document."
+      }
+    },
+    {
+      "id": "E55",
+      "title": {
+        "ar": "شهادة تفوق دراسي: الصف الأول المتوسط (الترتيب الخامس)",
+        "en": "Academic excellence certificate: First intermediate grade (fifth place)"
+      },
+      "scope": {
+        "ar": "شهادة تفوق دراسي من دار الحديث المدنية، تثبت الترتيب الخامس في الصف الأول المتوسط.",
+        "en": "Dar al-Hadith al-Madani certificate recording fifth place in the first intermediate grade."
+      },
+      "limit": {
+        "ar": "وردت الجنسية في أصل الشهادة بخلاف الجنسية في الوثائق الرسمية.",
+        "en": "The nationality printed on the original differs from that in official documents."
+      }
+    },
+    {
+      "id": "E56",
+      "title": {
+        "ar": "رسائل شهادات EDYOU الأصلية",
+        "en": "Original EDYOU certificate emails"
+      },
+      "scope": {
+        "ar": "رسائل الجهة المصدرة متضمنة نص الشهادة ورمز التحقق ورابطه.",
+        "en": "Issuer emails containing the certificate text, verification code and link."
+      },
+      "limit": {
+        "ar": "نسخ مرئية من رسائل الشهادات الأصلية، وليست ملفات منفصلة من موقع التحقق.",
+        "en": "Print copies of the original certificate emails, not separate verification portal PDFs."
       }
     }
   ],

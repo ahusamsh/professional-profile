@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.4
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.5
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -392,4 +392,16 @@ Photographic copy provided by the profile owner; no online verification link.
 
 Statement from the Deanship of Admission and Registration dated 27 February 2020, confirming graduation in the first semester of 1441 AH and no recorded misconduct during study.
 
-Photographic copy with authentication-sticker numbers redacted in the public view.
+Photographic copy of the original document.
+
+## E55 · Academic excellence certificate: First intermediate grade (fifth place)
+
+Dar al-Hadith al-Madani certificate recording fifth place in the first intermediate grade.
+
+The nationality printed on the original differs from that in official documents.
+
+## E56 · Original EDYOU certificate emails
+
+Issuer emails containing the certificate text, verification code and link.
+
+Print copies of the original certificate emails, not separate verification portal PDFs.
