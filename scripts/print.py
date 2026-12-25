@@ -40,10 +40,26 @@ def render(browser,lang,card):
     else:
         doc.save(destination,garbage=4,deflate=True,no_new_id=True)
     doc.close()
+def share_preview(browser,lang):
+    # Isolate the offline, script-free print document from the interactive site.
+    page=browser.new_page(java_script_enabled=False,offline=True,viewport={'width':1200,'height':630})
+    page.goto((ROOT/f'card-{lang}.html').as_uri())
+    page.add_style_tag(url=(ROOT/'scripts/card-preview.css').as_uri())
+    page.evaluate('document.fonts.ready')
+    assert page.locator('.verso').bounding_box()['x']<235
+    image=page.screenshot()
+    page.close()
+    destination=ROOT/f'assets/card-{lang}.png'
+    if '--check' in sys.argv:
+        assert destination.read_bytes()==image, (lang,'outdated share preview')
+    else:
+        destination.write_bytes(image)
+
 if __name__=='__main__':
     with sync_playwright() as p:
         browser=chromium(p)
         for lang in ['ar','en']:
             for card in [False,True]:
                 render(browser,lang,card)
+            share_preview(browser,lang)
         browser.close()

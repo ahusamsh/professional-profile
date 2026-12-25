@@ -31,6 +31,7 @@ jobs:
           path: |
             *.pdf
             review/*.png
+            assets/card-*.png
       - name: Assemble the static release
         run: |
           mkdir -p "$RUNNER_TEMP/site"

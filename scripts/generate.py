@@ -75,9 +75,20 @@ class Edition:
         pair={self.lang:route,self.alt:other}
         title=self.name+' | '+title
         description=self.name+' · '+k['focus']+' · '+self.h['short']+' '+self.h['since']+' · '+self.m['short']+' '+self.m['since']
-        css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={revision}-identity3">' for s in ['identity',*styles])
-        files=''.join(f'<script type="module" src="{root}{f}?v={revision}"></script>' for f in scripts)
+        style_revision=revision+('-portrait4' if kind=='card' else '-identity3')
+        script_revision=style_revision if kind=='card' else revision
+        css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={style_revision}">' for s in ['identity',*styles])
+        files=''.join(f'<script type="module" src="{root}{f}?v={script_revision}"></script>' for f in scripts)
         metadata='<meta name="robots" content="noindex,follow">'
+        if kind=='card':
+            image=base+'assets/card-'+self.lang+'.png'
+            label=tr('وجها البطاقة المهنية','Both sides of the business card')
+            metadata+=f'''<link rel="canonical" href="{canonical(route)}">
+<meta property="og:type" content="profile"><meta property="og:title" content="{esc(title)}">
+<meta property="og:url" content="{canonical(route)}"><meta property="og:description" content="{esc(description)}">
+<meta property="og:image" content="{image}"><meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630"><meta property="og:image:alt" content="{label}">
+<meta name="twitter:card" content="summary_large_image">'''
         if index:
             person={'@context':'https://schema.org','@type':'Person','@id':base+'#person','name':self.name,
                     'alternateName':source['name'][self.alt],'url':base,'description':description,
@@ -270,6 +281,7 @@ class Edition:
         icons={
             'save':'M12 4v11m-5-5 5 5 5-5M4 15v5h16v-5',
             'contact':'M15 21v-2a6 6 0 0 0-12 0v2M21 7v6m-3-3h6M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',
+            'qr':'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM21 14v3m-7 4h3m4 0h-1',
             'turn':'M4 9a9 7 0 1 1 0 6M4 4v5h5',
             'share':'M7 9v12h14V9h-3M14 14V2m-4 4 4-4 4 4',
             'phone':'M7 3H4Q2 3 3 8Q6 19 17 21Q21 22 21 19V16L16 14L14 16Q10 14 8 10L10 8Z',
@@ -288,6 +300,7 @@ class Edition:
 <h1>{self.signature(label=self.lang=='ar')}<span lang="en" dir="ltr" aria-hidden="{'true' if self.lang=='ar' else 'false'}">{esc(source['name']['en'])}</span></h1>
 <p class="discipline">{esc(k['focus'])}</p>
 <p class="practice">{esc(k['specialty'])}</p>
+<button type="button" class="present js-only" aria-haspopup="dialog" aria-controls="show-qr">{icon('qr')}{tr('عرض رمز للمسح','Show a QR code')}</button>
 <a class="domain" dir="ltr" href="{base}">{domain}</a>
 </section>'''
         reverse=f'''<section class="face verso" id="reverse">
@@ -314,8 +327,17 @@ class Edition:
 <a href="{pdf}" download>{icon('save')}{tr('بطاقة PDF','PDF card')}</a>
 <button type="button" class="js-only" id="share">{icon('share')}{tr('مشاركة','Share')}</button>
 </div>
-<p id="notice" role="status"></p></main>'''
-        write(slug,self.frame(title,body,'card','','',scripts=['assets/card.js'],styles=['card']))
+<p id="notice" role="status"></p>
+<dialog id="show-qr" aria-labelledby="qr-caption">
+<div class="qr-header"><h2 id="qr-caption">{tr('اختر رمزًا للمسح','Choose a QR code')}</h2>
+<button type="button" id="dismiss">{tr('إغلاق','Close')}</button></div>
+<div class="qr-choices" role="group" aria-labelledby="qr-caption">
+<button type="button">{tr('السيرة','CV')}</button>
+<button type="button" dir="ltr">ChatGPT</button><button type="button" dir="ltr">Claude</button>
+</div>
+<a class="qr-link" aria-live="polite"><img alt=""><span></span></a>
+</dialog></main>'''
+        write(slug,self.frame(title,body,'card',slug,other,scripts=['assets/card.js'],styles=['card']))
     def references(self):
         tr,k=self.tr,self.k
         lines=[f"# AHUSAM | {self.name} | {revision}",'',k['focus'],'',k['lead'],'',k['approach']]

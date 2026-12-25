@@ -10,7 +10,7 @@ body{margin:0;color:#14243B;background:var(--paper)}
 .recto .signature{position:absolute;top:18%;width:88%;max-width:none;left:6%;filter:brightness(0) invert(96%)}
 .recto h1 span{position:absolute;top:37%;width:90%;left:5%;color:#C7DDDA;font:500 4.1cqw/1.35 var(--type)}
 .recto p,.domain{position:absolute;width:88%;left:6%;margin:0}
-.discipline{top:48%;font-size:6.2cqw;font-weight:bold;line-height:1.35}
+.discipline{top:48%;text-wrap:balance;font-size:6.2cqw;font-weight:bold;line-height:1.35}
 .practice{top:61%;font-size:5.2cqw;color:#DCEAE6;line-height:1.55}
 [lang=en] .discipline{font-family:var(--type);font-size:5.45cqw}
 [lang=en] .practice{font-size:4.9cqw}
@@ -35,7 +35,7 @@ body{margin:0;color:#14243B;background:var(--paper)}
 @media print{
   *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
   body{background:white}
-  .card-bar,.tools,#notice{display:none!important}
+  .card-bar,.tools,#notice,.present,#show-qr{display:none!important}
   .business-card{width:53.98mm}
   .face{height:85.5mm;break-inside:avoid}
   .face+.face{break-before:page}
@@ -46,7 +46,22 @@ body{margin:0;color:#14243B;background:var(--paper)}
   .card-bar .mark{font:700 1rem Georgia,serif;letter-spacing:.16em;margin-inline-end:auto}
   .mark span{color:#196965}
   .lang{font-weight:400}
-  main{width:min(92%,420px);margin:auto;padding:2.3rem 0 1rem}
+  main{width:min(92%,420px);margin:auto;padding:1.25rem 0 .4rem}
+  .stage{max-width:clamp(253px,calc((100svh - 292px)*.63),420px);margin:auto}
+  .js .present:not([hidden]){display:inline-flex!important;gap:1.6cqw;align-items:center;justify-content:center;position:absolute;top:71%;left:19%;width:62%;min-height:44px;border-radius:12cqw;font:700 4.15cqw/1.35 var(--type);background:#DCEAE6;color:#14243B}
+  .present svg{width:6cqw;height:6cqw}
+  .js .present:hover{background:white}
+  .present:focus-visible{outline-color:white}
+  #show-qr{background:white;color:var(--ink);width:min(94vw,480px);max-width:96vw;max-height:94svh;padding:1rem;border:0;border-radius:20px;box-shadow:0 1rem 3rem #0e263659}
+  #show-qr::backdrop{background:#0c1b33cf}
+  .qr-header,.qr-choices{display:flex;align-items:center;justify-content:space-between;gap:.3rem}
+  .qr-header h2{font-size:1.07rem}
+  #dismiss{color:var(--accent);min-height:44px;padding:.3rem .5rem}
+  .qr-choices{margin:.5rem auto 0;background:var(--pale);border-radius:1.7rem;padding:4px}
+  .qr-choices button{min-height:44px;flex:1;font-size:clamp(.78rem,3.8vw,1rem);font-weight:bold;border-radius:1.5rem}
+  .qr-choices [aria-pressed=true]{background:var(--ink);color:white}
+  .qr-link{display:flex;flex-direction:column;align-items:center;gap:.1rem;text-align:center;font-size:1.1rem;color:var(--accent);font-weight:bold}
+  .qr-link img{width:min(100%,max(180px,calc(90svh - 210px)));aspect-ratio:1}
   .face{overflow:hidden;border-radius:3.15% / 5%;box-shadow:0 2.4rem 3.2rem -2rem #10203a78,0 .55rem 1.2rem -.55rem #16264548}
   .face+.face{margin-top:2rem}
   .js .stage{perspective:1650px}
@@ -55,7 +70,7 @@ body{margin:0;color:#14243B;background:var(--paper)}
   .js .verso{position:absolute;inset:0;margin:0;transform:rotateY(180deg)}
   .js .turned{transform:rotateY(180deg)}
   [dir=ltr].js .turned{transform:rotateY(-180deg)}
-  .tools{display:flex;justify-content:center;flex-wrap:wrap;gap:.65rem 1.25rem;margin-top:2.5rem}
+  .tools{display:grid;grid-template-columns:1fr 1fr;gap:.55rem .4rem;margin:1.35rem auto .25rem;max-width:400px}
   .tools a,.js .tools button.js-only:not([hidden]){display:inline-flex!important;gap:.45rem;align-items:center;justify-content:center;min-height:46px;padding:.45rem;font-size:.94rem;font-weight:bold}
   .tools #turn{background:#14243B;color:#F7F5EF;border-radius:2rem;padding:.6rem 1.1rem}
   .tools svg{width:19px;height:19px;flex-shrink:0}
@@ -66,7 +81,6 @@ body{margin:0;color:#14243B;background:var(--paper)}
   @media(max-width:660px){
     .card-bar{font-size:.82rem;gap:1rem}
     .card-bar .mark{font-size:.86rem;letter-spacing:.09em}
-    .tools{display:grid;grid-template-columns:1fr 1fr;gap:.55rem .4rem;margin:2rem auto .8rem;max-width:400px}
     .tools a,.js .tools button.js-only:not([hidden]){font-size:.85rem}
     .tools #turn{padding:.5rem}
   }
