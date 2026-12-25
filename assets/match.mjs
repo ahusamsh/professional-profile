@@ -25,7 +25,7 @@ export function route(question, previous='') {
   if (has(/لا يجيد|تنقصه|سلبي|ضعف|عيوب|عيب|قصور|نواقص|يحتاج.{0,8}تطوير|weak|drawback|limitation|shortcoming|areas? (?:of|for) improvement|downside/))
     return has(/قو[ته]|strength/)?'both':'weaknesses';
 
-  if (has(/وفر|توفير|خفض التكلف|الوفور|عائد|saving|saved?|cost reduction|return on investment/)) return 'impact';
+  if (has(/^(?:ما اثر اعماله|what is the impact of his work)$|وفر|توفير|خفض التكلف|الوفور|عائد|saving|saved?|cost reduction|return on investment/)) return 'impact';
   if (has(/كم (?:موظف|شخص)|عدد (?:المر[وي]وسين|افراد فريق|موظفي)|يرفعون له|report(?:s|ing)? (?:directly )?to him|direct reports|team size|how many (?:staff|employees|people)/)) return 'directReports';
   if (has(/مدير (?:قسم|الاختبار|الاجاز|الحلقات)|رييس (?:قسم|القسم)|تعيين الموظفين|منصب اداري|حدود صلاحيات|مدير في (?:مزن|الحرم)|(?:head|director) of|(?:exams?|department|examinations?) (?:director|head|manager)|hiring authority/)) return 'authority';
   if (has(/ميزاني|مدير مالي|budget|finance director|cfo/)) return 'budget';

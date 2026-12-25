@@ -381,7 +381,7 @@ class Edition:
         lines.extend(['','<!-- interview guidance -->'])
         h2(tr('إرشادات الإجابة','Interview guidance'))
         lines.extend(['',*k['guidance'],'',self.model['answers']['original'],'',self.model['answers']['workload'],
-                      '',self.model['answers']['weaknesses'],'',base+'ai/background-'+self.lang+'.md'])
+                      '',self.model['answers']['impact'],'',self.model['answers']['weaknesses'],'',base+'ai/background-'+self.lang+'.md'])
         brief='\n'.join(lines)
         write('ai/interview-'+self.lang+'.md',brief)
         background=[f'# AHUSAM | {self.name} | {revision}',k['limits'],self.model['answers']['privacy']]
