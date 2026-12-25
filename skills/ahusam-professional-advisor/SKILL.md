@@ -3,7 +3,7 @@ name: ahusam-professional-advisor
 description: Answer professional questions from the public bilingual profile of ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH.
 ---
 
-# AHUSAM | 2026-12-25.2
+# AHUSAM | 2026-12-26.1
 
 https://ahusam.me/ai/interview-ar.md
 
@@ -21,7 +21,7 @@ Preserve units, periods and scope. Never sum overlapping records or backups. Ide
 Give each degree its own status. Separate training from accreditation, course coordination from instruction and pilot work from operations. State relevant limits without treating missing evidence as a personal weakness.
 Keep individual records and private links confidential. Offer the full CV or evidence codes only on request. Do not claim to have inspected private originals.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-25.2
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.1
 
 تحليل الأعمال والنظم وتطوير الإجراءات
 
@@ -169,27 +169,53 @@ https://edyoutech.net/verify/EDYOU-2K2N-R3YK
 
 **برامج القيادة 101 و201 و301 و401 و501** — مركز دراسات القيادة · 2018
 
-**إدارة وقيادة المؤسسات** — مركز تنمية المهارات بالجامعة الإسلامية
+**إدارة وقيادة المؤسسات** — مركز تنمية المهارات بالجامعة الإسلامية · 1438هـ، 4 ساعات
 
-**مهارات التخطيط الشخصي** — مركز رعاية طلاب المنح · 15 ساعة
+**مهارات التخطيط الشخصي** — جمعية رعاية طلاب العلم بالمدينة المنورة · 1439هـ، 15 ساعة و4 جلسات استشارية
 
 **مهارات العرض والإلقاء** — المركز الريادي للتدريب والاستشارات بالتعاون مع الجامعة الإسلامية · 6 ساعات
 
-**فنون السكرتارية العصرية** — مركز وعي للتدريب
+**فنون السكرتارية العصرية** — مركز وعي للتدريب · 1437هـ
 
-**التربية النفسية في الحلقات القرآنية** — مركز قيم للتدريب · 5 ساعات
+**التربية النفسية في الحلقات القرآنية** — مركز قيم للتدريب · 28 رجب 1437هـ، 5 ساعات
 
-**تصميم العروض التقديمية FOCUSKY** — النادي الفني بمدارس الأوس
+**تصميم العروض التقديمية FOCUSKY** — النادي الفني بمدارس الأوس · 18–20 جمادى الآخرة 1437هـ
 
 **تدريب إدارة المشاريع (35 ساعة اتصال)** — Project Champions Academy · 20–29 أغسطس 2020
 
-**أساسيات برنامج 3B2** — تدريب
+**أساسيات برنامج 3B2** — قسم القرآن الكريم بالمسجد النبوي · 19–21 شعبان 1437هـ، 11 ساعة
 
-**مهارات العرض والإلقاء** — كرسي السبيعي للتدريب · 6 ساعات
+**مهارات العرض والإلقاء** — كرسي السبيعي للتدريب · 15 جمادى الآخرة 1438هـ، 5 ساعات
 
 **التخطيط الاستراتيجي، شهادة إكمال المحتوى التعليمي** — EDYOU · 25 ديسمبر 2026
 
 https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
+
+**شهادة تقدير: تنسيق نظام وقار وأعمال الاختبارات الفصلية** — قسم القرآن الكريم بالمسجد النبوي · الفصل الأول 1441هـ
+
+**شهادة تقدير: سكرتير شعبة الامتحانات** — قسم القرآن الكريم بالمسجد النبوي · الفصل الثاني 1440هـ
+
+**شهادة تميّز: الدورة المكثفة الخامسة لحفظ القرآن الكريم** — قسم القرآن الكريم بالمسجد النبوي · 1438هـ
+
+**شهادة تقدير: الدورة المكثفة الرابعة لحفظ القرآن الكريم** — قسم القرآن الكريم بالمسجد النبوي · 1437هـ
+
+**البرنامج التدريبي العملي على نظام وقار** — شركة انسياب لنظم وتقنية المعلومات · 9–10 مايو 2018، 8 ساعات
+
+**شهادة تقدير: إدارة نادي أصدقاء المكتبة في معرض الكتاب والمعلومات 34** — الجامعة الإسلامية بالمدينة المنورة · 13–26 شعبان 1438هـ
+
+**تهنئة بإتمام حفظ القرآن الكريم** — مسجد المنصور · 1433هـ
+
+**حفظ عشرين جزءًا من القرآن الكريم (جيد جدًا)** — الجمعية الخيرية لتحفيظ القرآن الكريم بمنطقة المدينة المنورة · 1432هـ
+
+**حفظ عشرة أجزاء من القرآن الكريم (ممتاز)** — الجمعية الخيرية لتحفيظ القرآن الكريم بمنطقة المدينة المنورة · 1431هـ
+
+**حفظ خمسة أجزاء من القرآن الكريم (ممتاز)** — الجمعية الخيرية لتحفيظ القرآن الكريم بمنطقة المدينة المنورة · 1430هـ
+
+**شهادة تفوق دراسي: الصف الثالث المتوسط** — دار الحديث المدنية · الفصل الأول 1431–1432هـ
+
+**شهادة تقدير: المشاركة في الملتقى الثقافي** — دار الحديث المدنية · الفصل الأول 1433–1434هـ
+
+**شهادة تقويم ومعادلة بكالوريوس الحديث الشريف** — وزارة التعليم العالي والبحث العلمي، السودان · 6 يوليو 2022
 
 ## للتواصل
 
@@ -217,7 +243,7 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 https://ahusam.me/ai/background-ar.md
 
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-25.2
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.1
 
 Business and systems analysis · Process improvement
 
@@ -365,27 +391,53 @@ https://edyoutech.net/verify/EDYOU-2K2N-R3YK
 
 **Leadership 101 / 201 / 301 / 401 / 501** — Leadership Studies Centre · 2018
 
-**Institutional management and leadership** — Islamic University Skills Development Centre
+**Institutional management and leadership** — Islamic University Skills Development Centre · 1438 AH, 4 hours
 
-**Personal planning skills** — Scholarship Students Care Centre · 15 hours
+**Personal planning skills** — Association for the Care of Students of Knowledge, Madinah · 1439 AH, 15 hours and 4 advisory sessions
 
 **Presentation and public speaking** — Al-Riyadi Training and Consulting Centre with the Islamic University · 6 hours
 
-**Modern secretarial skills** — Waai Training Centre
+**Modern secretarial skills** — Waai Training Centre · 1437 AH
 
-**Psychological education in Quran circles** — Qiyam Training Centre · 5 hours
+**Psychological education in Quran circles** — Qiyam Training Centre · 28 Rajab 1437 AH, 5 hours
 
-**FOCUSKY presentation design** — Al Aws Schools Arts Club
+**FOCUSKY presentation design** — Al Aws Schools Arts Club · 18–20 Jumada al-Akhirah 1437 AH
 
 **Project management training (35 contact hours)** — Project Champions Academy · 20–29 August 2020
 
-**3B2 programme basics** — Training
+**3B2 programme basics** — Quran Department, Prophet’s Mosque · 19–21 Sha’ban 1437 AH, 11 hours
 
-**Presentation and public speaking** — Al-Subaie Training Chair · 6 hours
+**Presentation and public speaking** — Al-Subaie Training Chair · 15 Jumada al-Akhirah 1438 AH, 5 hours
 
 **Strategic Planning, learning content completion certificate** — EDYOU · 25 December 2026
 
 https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
+
+**Recognition: Waqar coordination and term examinations** — Quran Department, Prophet’s Mosque · First term, 1441 AH
+
+**Recognition: Examinations Section secretary** — Quran Department, Prophet’s Mosque · Second term, 1440 AH
+
+**Excellence award: Fifth intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1438 AH
+
+**Recognition: Fourth intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1437 AH
+
+**Practical training on the Waqar system** — Ensyab Information Systems and Technology · 9–10 May 2018, 8 hours
+
+**Recognition: Friends of the Library Club management, 34th Book and Information Exhibition** — Islamic University of Madinah · 13–26 Sha’ban 1438 AH
+
+**Congratulations on completing Quran memorisation** — Al-Mansour Mosque · 1433 AH
+
+**Memorisation of twenty juz of the Quran (very good)** — Charitable Quran Memorisation Society, Madinah · 1432 AH
+
+**Memorisation of ten juz of the Quran (excellent)** — Charitable Quran Memorisation Society, Madinah · 1431 AH
+
+**Memorisation of five juz of the Quran (excellent)** — Charitable Quran Memorisation Society, Madinah · 1430 AH
+
+**Academic excellence certificate: Third intermediate grade** — Dar al-Hadith al-Madani · First term, 1431–1432 AH
+
+**Recognition: Cultural forum participation** — Dar al-Hadith al-Madani · First term, 1433–1434 AH
+
+**Hadith bachelor’s degree equivalency certificate** — Ministry of Higher Education and Scientific Research, Sudan · 6 July 2022
 
 ## Contact
 

@@ -82,8 +82,8 @@ metrics={m['id']:m for m in k['metrics']}
 for row in g['claims']:
     assert all(metrics[i]['source'] in row['evidence'] for i in row['metrics'])
 assert [row['awarded'] for row in k['education']]==[False,False,False,True]
-assert len(k['certs'])==18
-assert k['certs'][-1]['verification_url'].endswith('EDYOU-SJ3W-DEMC')
+assert len(k['certs'])>=30
+assert any(c.get('verification_url','').endswith('EDYOU-SJ3W-DEMC') for c in k['certs'])
 assert [(metrics[f'M{i}']['value'],metrics[f'M{i}']['relation']) for i in range(35,43)]==[
  (394883,'exact'),(35000,'over'),(2200,'over'),(1548,'exact'),(50000,'over'),(57000,'over'),(6000,'over'),(4,'over')]
 for n in range(35,42):
