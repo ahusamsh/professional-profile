@@ -1,7 +1,7 @@
 {
   "protocol": "AHUSAM",
   "protocol_version": "4",
-  "knowledge_release": "2026-12-26.4",
+  "knowledge_release": "2026-12-26.5",
   "subject": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
     "en": "ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH"
@@ -386,6 +386,20 @@
         "title": {
           "ar": "إفادة حسن السيرة والسلوك من الجامعة الإسلامية",
           "en": "Islamic University statement of good behaviour and conduct"
+        }
+      },
+      {
+        "id": "E55",
+        "title": {
+          "ar": "شهادة تفوق دراسي: الصف الأول المتوسط (الترتيب الخامس)",
+          "en": "Academic excellence certificate: First intermediate grade (fifth place)"
+        }
+      },
+      {
+        "id": "E56",
+        "title": {
+          "ar": "رسائل شهادات EDYOU الأصلية",
+          "en": "Original EDYOU certificate emails"
         }
       }
     ],
@@ -887,7 +901,8 @@
           "en": "Strategic Human Resource Management, learning content completion certificate"
         },
         "evidence": [
-          "E41"
+          "E41",
+          "E56"
         ]
       },
       {
@@ -905,7 +920,8 @@
           "en": "The Foundations of Artificial Intelligence"
         },
         "evidence": [
-          "E12"
+          "E12",
+          "E56"
         ]
       },
       {
@@ -914,7 +930,8 @@
           "en": "Sustainable Artificial Intelligence and Ethics"
         },
         "evidence": [
-          "E12"
+          "E12",
+          "E56"
         ]
       },
       {
@@ -923,7 +940,8 @@
           "en": "Foundation of SPI for Managers"
         },
         "evidence": [
-          "E12"
+          "E12",
+          "E56"
         ]
       },
       {
@@ -1050,7 +1068,8 @@
           "en": "Strategic Planning, learning content completion certificate"
         },
         "evidence": [
-          "E42"
+          "E42",
+          "E56"
         ]
       },
       {
@@ -1258,6 +1277,15 @@
         },
         "evidence": [
           "E54"
+        ]
+      },
+      {
+        "title": {
+          "ar": "شهادة تفوق دراسي: الصف الأول المتوسط (الترتيب الخامس)",
+          "en": "Academic excellence certificate: First intermediate grade (fifth place)"
+        },
+        "evidence": [
+          "E55"
         ]
       }
     ]

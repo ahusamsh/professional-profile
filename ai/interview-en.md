@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.4
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.5
 
 Business and systems analysis · Process improvement
 
@@ -213,6 +213,8 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 **Bachelor’s degree certificate in Hadith** — Islamic University of Madinah · 9 January 2020, GPA 3.96/5 (Very good)
 
 **Statement of good behaviour and conduct** — Islamic University of Madinah · 27 February 2020
+
+**Academic excellence certificate: First intermediate grade (fifth place)** — Dar al-Hadith al-Madani · 1429–1430 AH
 
 ## Contact
 

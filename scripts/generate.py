@@ -159,23 +159,22 @@ class Edition:
     def education(self):
         tr=self.tr
         items=[]
-        featured=[31,18,19,34,20,21,33,32,39,30,40,17]
+        featured=[31,18,19,34,20,21,33,22,15,12,32,39,30,40,17,0,3,2,4,1,14,5,6,7,8,9,10,16,11,13,38,23,24,25,26,27,36,35,29,37,28,41]
         order=[i for i in featured if i<len(self.k['certs'])]+[i for i in range(len(self.k['certs'])) if i not in featured]
         for i in order:
             c=self.k['certs'][i]
             docs=c.get('documents',[])
-            preview=''.join(f'<a class="certificate-scan" href="{esc(d.get("pdf",d["path"]))}" target="_blank" rel="noopener noreferrer"><img src="{esc(d["path"])}" alt="{esc(d["label"])}" loading="lazy"><span>{esc(d["label"])}</span></a>' for d in docs)
             verify=c.get('verification_url')
-            if verify:
-                verify_link=f'<a class="certificate-verify" href="{esc(verify)}" target="_blank" rel="noopener noreferrer">{tr("عرض الشهادة الأصلية والتحقق","View & verify original certificate")}</a>'
-            else:
-                verify_link=''
-            missing=tr('لم تتوفر نسخة للنشر بعد','Copy not yet available for publication') if not docs and not verify else ''
+            verify_link=f'<a class="certificate-verify" href="{esc(verify)}" target="_blank" rel="noopener noreferrer">{tr("التحقق من الشهادة","Verify certificate")}</a>' if verify else ''
             listed=' · '.join(filter(None,[c['issuer'],c['date']]))
-            badge=tr('إكمال محتوى تعليمي','Learning content completion') if c['issuer']=='EDYOU' else {'recognition':tr('شكر وتقدير','Recognition'),'quran':tr('حفظ القرآن الكريم','Quran memorisation'),'academic':tr('مؤهل أكاديمي','Academic qualification')}.get(c.get('category'),tr('تأهيل مهني','Professional training'))
-            items.append(f'<li class="certificate-card" data-record id="cert-{i}"><small class="certificate-badge">{badge}</small>{preview}<h4>{esc(c["title"])}</h4><p>{esc(listed)}</p>{verify_link}<small>{missing}</small></li>')
+            for j,d in enumerate(docs):
+                title=d["label"] if len(docs)>1 else c["title"]
+                preview=f'<a class="certificate-scan" href="{esc(d.get("pdf",d["path"]))}" target="_blank" rel="noopener noreferrer"><img src="{esc(d["path"])}" alt="{esc(title)}" loading="lazy"></a>'
+                note=f'<small>{tr("نسخة الشهادة الواردة بالبريد","Certificate as sent by email")}</small>' if d.get('email_copy') else ''
+                ident=str(i) if j==0 else f'{i}-{j}'
+                items.append(f'<li class="certificate-card" data-record id="cert-{ident}">{preview}<h4>{esc(title)}</h4><p>{esc(listed)}</p>{note}{verify_link}</li>')
         certs=''.join(items)
-        return ''.join(self.degree(i) for i in range(4))+f'<section id="certificates"><span id="training"></span><h3>{tr("معرض الشهادات","Certificate gallery")}</h3><p class="muted">{tr("النسخ المتاحة وروابط التحقق من الجهات المصدرة. شهادات EDYOU تثبت إكمال المحتوى التعليمي، ولا تعني منح درجة أكاديمية.","Available certificates and issuer verification links. EDYOU certificates record learning content completion, not an academic award.")}</p><ul class="certificate-grid">{certs}</ul></section>'
+        return ''.join(self.degree(i) for i in range(4))+f'<section id="certificates"><span id="training"></span><h3>{tr("معرض الشهادات","Certificate gallery")}</h3><ul class="certificate-grid">{certs}</ul></section>'
     def handoff(self):
         tr=self.tr
         ref=base+'ai/interview-'+self.lang+'.md'
