@@ -30,9 +30,9 @@ for(const lang of ['ar','en']){
     data:['394,883',lang==='ar'?'النشطين':'active'],exam:['35,000','2,200','1,548','1448'],
     volume:['394,883','50,000','57,000','6,000'],refresher:['1,548','1448'],numbers:['2015','2024','35,000'],
     leadership:[lang==='ar'?'مجلس الإدارة':'board',k.cases.find(c=>c.id==='05').title[lang]],
-    allProjects:['HalaqatAI',k.projects[0].title[lang],k.projects[1].title[lang]],about:[k.name[lang],k.continuity[lang]],weaknesses:[lang==='ar'?'قياس الأثر':'impact'],
+    allProjects:['HalaqatAI',k.projects[0].title[lang],k.projects[1].title[lang]],about:[k.name[lang],k.continuity[lang]],weaknesses:[lang==='ar'?'تقييمًا مباشرًا':'direct assessment'],
     assistant:[lang==='ar'?'قيد الاختبار':'being tested'],ongoing:[k.continuity[lang]],muzn:[...jobs[1].cases.slice(0,4).map(id=>k.cases.find(c=>c.id===id).text[lang])],
-    impact:[lang==='ar'?'لا توجد':'no documented'],pmp:['35','PMP'],workload:['476','439','351','358','266','336']
+    impact:['35,000','2,200','1,548','50,000','57,000','6,000'],pmp:['35','PMP'],workload:['476','439','351','358','266','336']
   })) for (const fragment of fragments) assert.ok(a[key].includes(fragment),key+' '+fragment);
   for(const [i,row] of k.education.entries()){
     for(const field of ['title','school','status']){
