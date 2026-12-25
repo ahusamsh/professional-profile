@@ -27,7 +27,7 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 خبرة في تحديد متطلبات العمل وتنظيم الإجراءات ومتابعة التشغيل. من شواهدها بناء أنظمة الاختبارات والمتابعة في حلقات المسجد النبوي، وتأسيس قسمَي الاختبارات والإجازات في جمعية مزن.
 
-يبدأ تحليل العمل بتحديد القرار، وصاحب الصلاحية، والبيانات اللازمة له. ومن ذلك تحديد من يرشّح الطالب للاختبار، ومن يعتمد الترشيح، وكيف تُراجع النتيجة قبل إصدار الشهادة.
+يبدأ تحليل العمل بفهم المشكلة والأهداف وتحديد الاحتياجات والأطراف المعنية، ثم دراسة البدائل وتصميم حلول قابلة للتطبيق والمتابعة والقياس.
 
 ## حلقات القرآن الكريم والمتون العلمية بالمسجد النبوي · منذ 2015
 
@@ -73,19 +73,19 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 ## الاختصاصات
 
-**تحليل الأعمال والنظم** — تحليل العلاقة بين إجراءات القبول والترشيح والاختبار، وتحديد مواضع تكرار الإدخال أو انقطاع المتابعة بين الفرق.
+**تحليل الأعمال والنظم** — تشخيص المشكلات المؤسسية، وتحليل تدفق العمل وتكامل الأنظمة وتداخل الأدوار، وتحديد فرص التحسين.
 
-**تحديد المتطلبات** — ترجمة اللائحة إلى شروط قبول وصلاحيات ونقاط مراجعة. في الإجازات يشمل ذلك ربط كل طالب بالمجيز والقراءة والرواية ومرحلة الختمة.
+**تحديد المتطلبات** — تحويل الاحتياجات والسياسات إلى متطلبات وظيفية واضحة، وتحديد قواعد العمل والصلاحيات ومعايير التحقق من ملاءمة الحلول.
 
-**تطوير الإجراءات** — تحديد مسؤولية كل طرف عن الإدخال والمراجعة والاعتماد، وربط الإجراء بما يثبت اكتماله. من أمثلته جمع ملاحظة الموجّه وردّ المعلّم والمراجعة اللاحقة في سجلّ الزيارة.
+**تطوير الإجراءات** — إعادة تصميم مسارات العمل وتبسيطها، وتنظيم المسؤوليات والضوابط وآليات المراجعة والاعتماد لتحقيق الاتساق والجودة.
 
-**التخطيط ودراسة البدائل** — مقارنة جداول الاختبارات في ضوء عدالة الفرص، والعبء على المختبرين، والتكلفة، والوقت المتاح للطلاب للمراجعة.
+**التخطيط ودراسة البدائل** — تحليل البدائل والمفاضلة بينها وفق الأهداف والجدوى والتكلفة والمخاطر والموارد المتاحة.
 
-**تحليل البيانات وإعداد التقارير** — تعريف ما يقيسه كل مؤشر وربطه بالسجل الذي يستند إليه. ففي النقل التعليمي يمكن تحليل الغياب حسب الفترة والرحلة والحافلة.
+**تحليل البيانات وإعداد التقارير** — تنظيم البيانات والتحقق من جودتها، وبناء المؤشرات والتقارير التي تدعم القرار وقياس الأداء.
 
-**متابعة التشغيل والدعم الفني** — متابعة ملاحظات المستخدمين، وفحص اتساق البيانات، وتدريب فرق العمل على الإجراءات ومراجعة ما يحتاج منها إلى تعديل.
+**متابعة التشغيل والدعم الفني** — تنظيم انتقال الحلول إلى التشغيل، ومتابعة أدائها واستقرارها، ومعالجة المشكلات وتأهيل المستخدمين وتطوير الإجراءات.
 
-**توظيف الذكاء الاصطناعي** — تحديد مصادر الإجابة وحدود الاطّلاع واختبار دقة الاسترجاع في مساعد للحلقات قيد التطوير.
+**توظيف الذكاء الاصطناعي** — تحديد فرص توظيف الذكاء الاصطناعي في تطوير الأعمال، وتنظيم المعرفة ومصادرها، وتصميم آليات الوصول إليها وتقييم دقة المخرجات.
 
 إعداد الاستبانات وأدوات التقويم، وتصميم العروض والهويات البصرية، وتوثيق تغييرات الأنظمة. العربية بمستوى ممتاز والإنجليزية بمستوى متوسط.
 
@@ -209,7 +209,7 @@ Business and systems analysis · Process improvement
 
 His work combines requirements analysis, process design and operational support. It includes building examination and supervision systems for the Prophet’s Mosque circles and establishing the Examinations and Ijazah Departments at Muzn.
 
-His analysis starts with the decision, who can make it and what evidence they need. In examinations, this means defining who nominates candidates, who approves each nomination and how results are checked before certification.
+His approach begins with the business problem, objectives, needs and stakeholders, then evaluates alternatives and designs solutions that can be implemented, monitored and measured.
 
 ## Qur’an and Scholarly Text Circles at the Prophet’s Mosque · Since 2015
 
@@ -255,19 +255,19 @@ His work includes defining departmental procedures, comparing examination schedu
 
 ## Expertise
 
-**Business and systems analysis** — Mapping how admissions, nominations and exams interact to identify duplicate entries and gaps in follow-up between teams.
+**Business and systems analysis** — Diagnosing organisational problems, analysing workflows, system integration and overlapping roles, and identifying opportunities for improvement.
 
-**Requirements definition** — Translating rules into eligibility criteria, access rights and review points. For recitation certification, the record links each student to a teacher, reading, transmission and stage of completion.
+**Requirements definition** — Translating business needs and policies into clear functional requirements, business rules, access responsibilities and criteria for validating solutions.
 
-**Process improvement** — Defining who records, reviews and approves each step and what constitutes completion. A visit record, for example, connects the teacher’s response with the supervisor’s review.
+**Process improvement** — Redesigning and simplifying workflows, clarifying responsibilities and controls, and organising review and approval mechanisms for consistency and quality.
 
-**Planning and options analysis** — Comparing exam schedules for fairness, examiner workload, cost and the time students have to prepare.
+**Planning and options analysis** — Evaluating alternatives against objectives, feasibility, cost, risk and available resources.
 
-**Data analysis and reporting** — Defining the unit behind each measure and tracing it to its source. Transport reports distinguish absence by session, journey and bus.
+**Data analysis and reporting** — Organising data, validating its quality, and developing indicators and reports that support decisions and performance measurement.
 
-**Operations and technical support** — Following up on user feedback, checking data consistency, training staff and revising procedures in light of operational experience.
+**Operations and technical support** — Supporting the transition from design to operations, monitoring performance and stability, resolving issues, training users and improving procedures.
 
-**Applied AI** — Defining information sources and access limits, then testing retrieval accuracy in a knowledge assistant under development.
+**Applied AI** — Identifying opportunities to apply AI to business improvement, organising knowledge and its sources, and designing access mechanisms and evaluating output accuracy.
 
 Survey and assessment design, presentations, visual identity and documentation of system changes. Excellent Arabic and intermediate English.
 
