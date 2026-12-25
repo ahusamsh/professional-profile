@@ -40,8 +40,8 @@ def chat_model(k, tr):
     history = start+' '+h['summary']+'\n\n'+association+' '+m['summary']
     foundation = case('16')+' '+case('17')
     muzn_systems = case('08')+' '+case('02')
-    strengths = tr('أبرز نقاط قوته الجمع بين معرفة العمل الميداني وتحليل النظم ومتابعة التشغيل. يظهر ذلك في ربط الترشيح بالنتيجة والشهادة، وفي ربط ملاحظة الموجّه برد المعلّم ومراجعة الرد.',
-                   'His strength is combining first-hand operational knowledge with systems analysis and follow-up. Examples include tracing a nomination through to certification and connecting a supervisor’s observation with the teacher’s response and review.')
+    strengths = tr('أبرز نقاط قوته الجمع بين فهم الاحتياجات المؤسسية والتحليل المنهجي للأنظمة والعمليات. ويترجم ذلك إلى حلول قابلة للتطبيق، مع مراعاة جودة البيانات واستمرارية التشغيل وتطوير الإجراءات.',
+                   'His key strength is combining organisational understanding with systematic analysis of systems and processes. He translates that understanding into practical solutions, with attention to data quality, operational continuity and process improvement.')
     # Format achievements as scoped entries so that noun phrases retain their context.
     def entries(*rows):
         return '\n'.join('• '+entry for entry in rows)
@@ -91,7 +91,7 @@ def chat_model(k, tr):
         'technicalDegree':tr('لا تتضمن المؤهلات الموثّقة درجة في علوم الحاسب أو الهندسة. خبرته التقنية تطبيقية في تحليل النظم وتطويرها ودعم مستخدميها.', 'No computer science or engineering degree is listed. His technical experience includes systems analysis, application development and user support.'),
         'projectSkills':named('03')+'\n'+named('10')+'\n\n'+cert(14),
         'leadership': entries(named('05'),case('06'),named('10'),m['short']+' — '+summary),
-        'strengths':strengths, 'skills':tr('تحليل الأعمال والنظم، وتحديد المتطلبات، وتطوير الإجراءات، وإعداد التقارير، ومتابعة التشغيل والدعم الفني.','Business and systems analysis, requirements definition, process improvement, reporting, operational follow-up and technical support.')+'\n\n'+skills['organisation'],
+        'strengths':strengths, 'skills':tr('تحليل الأعمال والنظم، وتحديد المتطلبات، وتطوير الإجراءات، والتخطيط ودراسة البدائل، وتحليل البيانات وقياس الأداء، ومتابعة التشغيل، وتوظيف الذكاء الاصطناعي في التحول الرقمي.','Business and systems analysis, requirements definition, process improvement, planning and options appraisal, data analysis and performance measurement, operational follow-up, and applied AI for digital transformation.')+'\n\n'+skills['organisation'],
         'weaknesses':tr('لا تتضمن السيرة شواهد محددة تبرر وصف جانب من خبرته بأنه نقطة ضعف. وتحديد جوانب التطوير المهني يتطلب تقييمًا مباشرًا للأداء، لا استنتاجًا من المعلومات غير المذكورة في السيرة.',
             'The CV does not establish a specific professional weakness. Identifying development needs requires a direct assessment of performance, rather than inferring weaknesses from information not included in the CV.'),
         'consulting':k['approach']+'\n\n'+named('19')+'\n'+m['short']+' — '+detail('16'),
