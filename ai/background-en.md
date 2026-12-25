@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.1
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.2
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -351,3 +351,21 @@ Photographic copy provided by the profile owner; no online verification link ava
 The academic record confirms completion of the Bachelor’s degree; the Sudanese equivalency certificate dated 6 July 2022 confirms the 1441 AH award year. Private transcripts are not published.
 
 Photographic copy provided by the profile owner; no online verification link available.
+
+## E48 · Prophet’s Mosque intensive summer programme certificate
+
+Recognition by the Quran and Classical Texts Circles Department for the intensive programme in 1445 AH.
+
+Photographic copy provided by the profile owner; no online verification link.
+
+## E49 · Muzn recognition certificate
+
+Recognition for his contribution to the 1448 AH summer Quran memorisation and review programme, describing his role at that time as technical section lead.
+
+Photographic copy provided by the profile owner; no online verification link.
+
+## E50 · Prophet’s Mosque certificates: third intensive programme and teacher preparation
+
+Recognition for work in the third intensive programme in 1436 AH as data entry staff in the memorisation section, and for preparing teacher development materials in 1438 AH.
+
+Photographic copies of two certificates provided by the profile owner.

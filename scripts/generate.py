@@ -159,7 +159,9 @@ class Edition:
     def education(self):
         tr=self.tr
         items=[]
-        for i in [*range(18,22),17,*range(18-1),*range(22,len(self.k['certs']))]:
+        featured=[31,18,19,34,20,21,33,32,17]
+        order=[i for i in featured if i<len(self.k['certs'])]+[i for i in range(len(self.k['certs'])) if i not in featured]
+        for i in order:
             c=self.k['certs'][i]
             docs=c.get('documents',[])
             preview=''.join(f'<a class="certificate-scan" href="{esc(d.get("pdf",d["path"]))}" target="_blank" rel="noopener noreferrer"><img src="{esc(d["path"])}" alt="{esc(d["label"])}" loading="lazy"><span>{esc(d["label"])}</span></a>' for d in docs)

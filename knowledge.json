@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26.1",
+  "version": "2026-12-26.2",
   "url": "https://ahusam.me/",
   "name": {
     "ar": "عبدالرحمن حسام الدين الشيخ",
@@ -69,7 +69,10 @@
       "evidence": [
         "E04",
         "E29",
-        "E36"
+        "E36",
+        "E44",
+        "E48",
+        "E50"
       ]
     },
     "muzn": {
@@ -107,7 +110,8 @@
       "evidence": [
         "E06",
         "E15",
-        "E36"
+        "E36",
+        "E49"
       ]
     }
   },
@@ -295,7 +299,9 @@
       "evidence": [
         "E04",
         "E14",
-        "E29"
+        "E29",
+        "E46",
+        "E50"
       ],
       "metrics": [],
       "group": "haram"
@@ -1861,6 +1867,118 @@
           }
         }
       ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: الدورة الصيفية المكثفة لعام 1445هـ",
+        "en": "Recognition: Intensive summer programme, 1445 AH"
+      },
+      "issuer": {
+        "ar": "حلقات القرآن الكريم والمتون العلمية بالمسجد النبوي",
+        "en": "Quran and Classical Texts Circles, Prophet’s Mosque"
+      },
+      "date": {
+        "ar": "1445هـ",
+        "en": "1445 AH"
+      },
+      "evidence": [
+        "E48"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/haram-intensive-1445.jpg",
+          "pdf": "assets/certificates/haram-intensive-1445.pdf",
+          "label": {
+            "ar": "شهادة تقدير: الدورة الصيفية المكثفة لعام 1445هـ",
+            "en": "Recognition: Intensive summer programme, 1445 AH"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: الإسهام في إنجاح الدورة الصيفية لحفظ ومراجعة القرآن",
+        "en": "Recognition: Contribution to the summer Quran memorisation and review programme"
+      },
+      "issuer": {
+        "ar": "جمعية مزن للإتقان بالمدينة المنورة",
+        "en": "Muzn Association for Itqan, Madinah"
+      },
+      "date": {
+        "ar": "1448هـ",
+        "en": "1448 AH"
+      },
+      "evidence": [
+        "E49"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/muzn-summer-1448.jpg",
+          "pdf": "assets/certificates/muzn-summer-1448.pdf",
+          "label": {
+            "ar": "شهادة تقدير: الإسهام في إنجاح الدورة الصيفية لحفظ ومراجعة القرآن",
+            "en": "Recognition: Contribution to the summer Quran memorisation and review programme"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: الدورة المكثفة الثالثة لحفظ القرآن الكريم",
+        "en": "Recognition: Third intensive Quran memorisation programme"
+      },
+      "issuer": {
+        "ar": "قسم القرآن الكريم بالمسجد النبوي",
+        "en": "Quran Department, Prophet’s Mosque"
+      },
+      "date": {
+        "ar": "1436هـ",
+        "en": "1436 AH"
+      },
+      "evidence": [
+        "E50"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/haram-intensive-1436.jpg",
+          "pdf": "assets/certificates/haram-intensive-1436.pdf",
+          "label": {
+            "ar": "شهادة تقدير: الدورة المكثفة الثالثة لحفظ القرآن الكريم",
+            "en": "Recognition: Third intensive Quran memorisation programme"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شهادة تقدير: إعداد حقيبة برنامج إعداد المعلمين",
+        "en": "Recognition: Preparation of teacher development programme materials"
+      },
+      "issuer": {
+        "ar": "قسم القرآن الكريم بالمسجد النبوي",
+        "en": "Quran Department, Prophet’s Mosque"
+      },
+      "date": {
+        "ar": "1438هـ",
+        "en": "1438 AH"
+      },
+      "evidence": [
+        "E50"
+      ],
+      "category": "recognition",
+      "documents": [
+        {
+          "path": "assets/certificates/haram-teacher-training-kit-1438.jpg",
+          "pdf": "assets/certificates/haram-teacher-training-kit-1438.pdf",
+          "label": {
+            "ar": "شهادة تقدير: إعداد حقيبة برنامج إعداد المعلمين",
+            "en": "Recognition: Preparation of teacher development programme materials"
+          }
+        }
+      ]
     }
   ],
   "projects": [
@@ -2676,6 +2794,51 @@
       "limit": {
         "ar": "نسخة مصوّرة من الوثيقة التي قدّمها صاحب السيرة، لا رابط تحقق إلكتروني متاح.",
         "en": "Photographic copy provided by the profile owner; no online verification link available."
+      }
+    },
+    {
+      "id": "E48",
+      "title": {
+        "ar": "شهادة الدورة الصيفية المكثفة في المسجد النبوي",
+        "en": "Prophet’s Mosque intensive summer programme certificate"
+      },
+      "scope": {
+        "ar": "شكر وتقدير من إدارة حلقات القرآن الكريم والمتون العلمية بالمسجد النبوي عن أعمال الدورة المكثفة لعام 1445هـ.",
+        "en": "Recognition by the Quran and Classical Texts Circles Department for the intensive programme in 1445 AH."
+      },
+      "limit": {
+        "ar": "نسخة مصوّرة من وثيقة قدّمها صاحب السيرة، دون رابط تحقق إلكتروني.",
+        "en": "Photographic copy provided by the profile owner; no online verification link."
+      }
+    },
+    {
+      "id": "E49",
+      "title": {
+        "ar": "شهادة تقدير من جمعية مزن",
+        "en": "Muzn recognition certificate"
+      },
+      "scope": {
+        "ar": "شهادة تقدير لجهوده وإسهامه في نجاح الدورة الصيفية لحفظ ومراجعة القرآن عام 1448هـ، وتذكر صفته آنذاك مسؤول القسم التقني.",
+        "en": "Recognition for his contribution to the 1448 AH summer Quran memorisation and review programme, describing his role at that time as technical section lead."
+      },
+      "limit": {
+        "ar": "نسخة مصوّرة من وثيقة قدّمها صاحب السيرة، دون رابط تحقق إلكتروني.",
+        "en": "Photographic copy provided by the profile owner; no online verification link."
+      }
+    },
+    {
+      "id": "E50",
+      "title": {
+        "ar": "شهادات المسجد النبوي: الدورة الثالثة وإعداد المعلمين",
+        "en": "Prophet’s Mosque certificates: third intensive programme and teacher preparation"
+      },
+      "scope": {
+        "ar": "شهادة تقدير عن العمل في الدورة المكثفة الثالثة عام 1436هـ بصفة مدخل بيانات بقسم الحفظ، وشهادة تقدير للمشاركة في إعداد حقيبة برنامج إعداد المعلمين لعام 1438هـ.",
+        "en": "Recognition for work in the third intensive programme in 1436 AH as data entry staff in the memorisation section, and for preparing teacher development materials in 1438 AH."
+      },
+      "limit": {
+        "ar": "نسختان مصورتان من شهادات قدّمها صاحب السيرة.",
+        "en": "Photographic copies of two certificates provided by the profile owner."
       }
     }
   ],
