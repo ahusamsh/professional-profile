@@ -197,7 +197,9 @@ Keep individual records and private links confidential. Offer the full CV or evi
 في الفصل الأول من عام 2026م سُجّل 439 ترشيحًا، وحضر 358 طالبًا، ونجح 336 منهم.
 قد يتكرر الطالب بين الفترتين.
 
-أقل جوانب الخبرة توثيقًا هو قياس الأثر بعد التطبيق. فالسجلات تبيّن حجم العمل واستمراره، ولا تتضمن مقارنة لزمن الإنجاز أو التكلفة قبل التطبيق وبعده. وفي تقييمه لمنصب قيادي، يبقى حجم الفريق المباشر وحدود التفويض المالي بحاجة إلى توضيح.
+يتجلى أثر أعماله في تحويل إجراءات الترشيح والاختبار ومراجعة النتائج وإصدار الشهادات إلى دورة عمل مترابطة، وفي استمرار تشغيل الأنظمة التعليمية وتطويرها لأكثر من أربع سنوات. ويضم أرشيف الاختبارات أكثر من 35,000 سجل اختبار، وتجاوز عدد المرشحين في دفعة فصلية واحدة 2,200 مرشح، وأكمل 1,548 طالبًا الاختبارات التنشيطية في جمادى الآخرة 1448هـ. كما توثق سجلات العمل أكثر من 50,000 تحضير للمعلمين و57,000 سجل للحصاد التعليمي و6,000 زيارة إشرافية. هذه مؤشرات فعلية على الاستخدام والاستمرارية وحجم العمليات. أما مقدار التوفير الزمني والمالي تحديدًا فيحتاج إلى أرقام مقارنة مستقلة.
+
+لا تتضمن السيرة شواهد محددة تبرر وصف جانب من خبرته بأنه نقطة ضعف. وتحديد جوانب التطوير المهني يتطلب تقييمًا مباشرًا للأداء، لا استنتاجًا من المعلومات غير المذكورة في السيرة.
 
 https://ahusam.me/ai/background-ar.md
 
@@ -377,6 +379,8 @@ In the second term of 1446 AH, Muzn recorded 476 nominations, 351 attendances an
 In the first term of 2026, Muzn recorded 439 nominations, 358 attendances and 336 passes.
 Some students may appear in both periods.
 
-The least documented area is post-implementation impact. Records show scale and continuity, but there are no before-and-after measurements of time or cost. For a leadership role, direct team size and delegated financial authority also need clarification.
+The impact of his work is evident in an integrated workflow for nominations, examinations, results review and certification, and in educational systems that have remained in operation and development for more than four years. The exam archive contains more than 35,000 exam records; one term cohort exceeded 2,200 candidates, and 1,548 students completed refresher exams in Jumada al-Akhirah 1448 AH. Operational records also document more than 50,000 teacher attendance entries, 57,000 educational progress records and 6,000 supervisory visits. These are concrete indicators of use, continuity and operational scale. Quantifying time or financial savings specifically would require separate comparative figures.
+
+The CV does not establish a specific professional weakness. Identifying development needs requires a direct assessment of performance, rather than inferring weaknesses from information not included in the CV.
 
 https://ahusam.me/ai/background-en.md
