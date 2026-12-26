@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.6
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.7
 
 Business and systems analysis · Process improvement
 
@@ -10,7 +10,19 @@ His approach begins with the business problem, objectives, needs and stakeholder
 
 Technician · Information Technology Section
 
-His experience includes admissions, registration, exam administration and coordination of refresher and distance learning exams. His current responsibilities include systems analysis, requirements definition, process and application development, operational support and troubleshooting.
+Experience spanning admissions, registration, educational affairs and examinations, followed by technical coordination and systems analysis. Current duties include requirements definition, process and application development, operational support and troubleshooting.
+
+Data entry in Quran memorisation (1436 AH), then examinations (1437 AH); administrator, Educational Affairs Unit (1438 AH); examinations section secretary (1440 AH); Waqar system coordinator (1441 AH).
+
+**Data entry, Quran memorisation section** — 1436 AH · Third intensive Quran memorisation programme [E50]
+
+**Data entry, Examinations Section** — 1437 AH · Fourth intensive Quran memorisation programme [E44]
+
+**Administrator, Quran Educational Affairs Unit** — 1438 AH · Certificate of distinction for the fifth intensive programme [E44]
+
+**Secretary, Examinations Section** — Second term, 1440 AH · Term examination operations [E44]
+
+**Waqar system coordinator** — First term, 1441 AH · Term examination operations [E44]
 
 The educational systems have been in use and under continuous development for more than four years. Operations teams now run them. Abdelrahman reviews their requirements and provides technical support.
 
@@ -28,7 +40,7 @@ The teacher attendance register contains more than 50,000 entries. The learning 
 
 The archive contains more than 6,000 supervisory visit records.
 
-**User training and support** — Analysis of staff requirements, user training and technical support for the Waqar system. Contribution to teacher training materials in 1438 AH and refinement of procedures with the staff who use them.
+**User training and support** — Coordination of the Waqar system, analysis of educational affairs staff requirements, user training and technical support. Contribution to teacher training materials in 1438 AH and refinement of procedures with the staff who use them.
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -37,6 +49,10 @@ The figures cover different records and potentially overlapping periods. Each me
 Administrator · Examinations and Ijazah
 
 His work includes defining departmental procedures, comparing examination schedules, developing systems for examiners and recitation teachers, and coordinating training.
+
+The 1448 AH summer programme recognition records his role at that time as Technical Section lead.
+
+**Technical Section lead** — 1448 AH · Contribution to the summer Quran memorisation and revision programme [E49]
 
 **Establishing the Examinations Department** — Establishment of the Examinations Department and its procedures for running exams and reviewing results. Assessment of term exams and continuous assessment against fairness, workload, examiner costs and revision quality.
 
@@ -76,13 +92,13 @@ Survey and assessment design, presentations, visual identity and documentation o
 
 **Al-Wahyain Association** — Advisory work on the organisation, assessment and follow-up of study circles.
 
-**Friends of the Library Club** — Founding the Friends of the Library Club at the Islamic University of Madinah and directing its student initiatives.
+**Friends of the Library Club** — Founding the Friends of the Library Club at the Islamic University of Madinah and directing its student initiatives. The Islamic University recognition for 1438 AH identifies him as Director of the Friends of the Library Club during the 34th Book and Information Fair.
 
 **Book and Information Fair** — Contribution to the 33rd and 34th editions at the Islamic University of Madinah. Support for student programmes with Student Activities and the Skills Development Centre from 1436 to 1438 AH.
 
 **Ramadan programme in Sudan** — Planning a cultural, religious and recreational programme at Abdullah ibn Abi al-Sarh Mosque and leading its delivery team in Ramadan 1439 AH.
 
-**Dar Al Hadith Al Madaniyah** — Student activity coordination and administrative and technical support from 1430 to 1435 AH.
+**Dar Al Hadith Al Madaniyah** — Student activity coordination and administrative and technical support from 1430 to 1435 AH. Certificates document student activity participation in 1433–1435 AH, the cultural forum and preparation of a lesson on matters of creed.
 
 **Distribution and services** — Development of a system to verify delivery of iftar meals at the Prophet’s Mosque and produce distribution reports. Other technical work at the mosque included recording, publishing and streaming lectures.
 
@@ -168,17 +184,17 @@ https://edyoutech.net/verify/EDYOU-2K2N-R3YK
 
 https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
-**Recognition: Waqar coordination and term examinations** — Quran Department, Prophet’s Mosque · First term, 1441 AH
+**Recognition: Waqar system coordinator** — Quran Department, Prophet’s Mosque · First term, 1441 AH
 
 **Recognition: Examinations Section secretary** — Quran Department, Prophet’s Mosque · Second term, 1440 AH
 
-**Excellence award: Fifth intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1438 AH
+**Distinction: Administrator, Quran Educational Affairs Unit** — Quran Department, Prophet’s Mosque · 1438 AH
 
-**Recognition: Fourth intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1437 AH
+**Recognition: Data entry, Examinations Section** — Quran Department, Prophet’s Mosque · 1437 AH
 
 **Practical training on the Waqar system** — Ensyab Information Systems and Technology · 9–10 May 2018, 8 hours
 
-**Recognition: Friends of the Library Club management, 34th Book and Information Exhibition** — Islamic University of Madinah · 13–26 Sha’ban 1438 AH
+**Recognition: Director, Friends of the Library Club** — Islamic University of Madinah · 13–26 Sha’ban 1438 AH
 
 **Congratulations on completing Quran memorisation** — Al-Mansour Mosque · 1433 AH
 
@@ -196,9 +212,9 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 **Recognition: Intensive summer programme, 1445 AH** — Quran and Classical Texts Circles, Prophet’s Mosque · 1445 AH
 
-**Recognition: Contribution to the summer Quran memorisation and review programme** — Muzn Association for Itqan, Madinah · 1448 AH
+**Recognition: Technical Section lead** — Muzn Association for Itqan, Madinah · 1448 AH
 
-**Recognition: Third intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1436 AH
+**Recognition: Data entry, Quran memorisation section** — Quran Department, Prophet’s Mosque · 1436 AH
 
 **Recognition: Preparation of teacher development programme materials** — Quran Department, Prophet’s Mosque · 1438 AH
 
