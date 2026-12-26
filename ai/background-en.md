@@ -1,4 +1,4 @@
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.6
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.7
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -330,7 +330,7 @@ Photographic copy provided by the profile owner; no online verification link ava
 
 ## E44 · Prophet’s Mosque certificates
 
-Documented recognition for the fourth and fifth intensive programmes, term examinations, Waqar coordination, and 3B2 training.
+Prophet’s Mosque certificates document data entry in the Examinations Section (fourth intensive programme, 1437 AH), administrator in Quran Educational Affairs (fifth intensive programme, certificate of distinction, 1438 AH), secretary of the Examinations Section (second term, 1440 AH), Waqar system coordinator (first term, 1441 AH), and 3B2 training.
 
 Photographic copy provided by the profile owner; no online verification link available.
 
@@ -342,7 +342,7 @@ Photographic copy provided by the profile owner; no online verification link ava
 
 ## E46 · Islamic University and training certificates
 
-Certificates for the 34th Book and Information Exhibition, institutional management and leadership, public speaking, personal planning, modern secretarial skills, psychological education, Focusky and Waqar.
+Certificates for the 34th Book and Information Exhibition, institutional management and leadership, public speaking, personal planning, modern secretarial skills, psychological education, Focusky and Waqar. The 34th Book and Information Fair recognition explicitly identifies him as Director of the Friends of the Library Club (1438 AH).
 
 Photographic copy provided by the profile owner; no online verification link available.
 

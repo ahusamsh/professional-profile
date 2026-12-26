@@ -3,7 +3,7 @@ name: ahusam-professional-advisor
 description: Answer professional questions from the public bilingual profile of ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH.
 ---
 
-# AHUSAM | 2026-12-26.6
+# AHUSAM | 2026-12-26.7
 
 https://ahusam.me/ai/interview-ar.md
 
@@ -21,7 +21,7 @@ Preserve units, periods and scope. Never sum overlapping records or backups. Ide
 Give each degree its own status. Separate training from accreditation, course coordination from instruction and pilot work from operations. State relevant limits without treating missing evidence as a personal weakness.
 Keep individual records and private links confidential. Offer the full CV or evidence codes only on request. Do not claim to have inspected private originals.
 
-# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.6
+# AHUSAM | عبدالرحمن حسام الدين الشيخ | 2026-12-26.7
 
 تحليل الأعمال والنظم وتطوير الإجراءات
 
@@ -33,7 +33,19 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 تقني · شعبة تقنية المعلومات
 
-تشمل خبرته القبول والتسجيل، وسكرتارية شعبة امتحانات القرآن الكريم، وتنسيق الاختبارات التنشيطية واختبارات التعليم عن بُعد. وتركّز مسؤولياته الحالية على تحليل النظم، وتحديد المتطلبات، وتطوير الإجراءات والتطبيقات، ومتابعة التشغيل والدعم الفني.
+خبرة في القبول والتسجيل والشؤون التعليمية والاختبارات والتنسيق التقني. وتشمل مسؤولياته الحالية تحليل النظم، وتحديد المتطلبات، وتطوير الإجراءات والتطبيقات، ومتابعة التشغيل والدعم الفني.
+
+مدخل بيانات بقسم الحفظ (1436هـ) ثم شعبة الامتحانات (1437هـ)، إداري بوحدة الشؤون التعليمية (1438هـ)، سكرتير شعبة الامتحانات (1440هـ)، منسق نظام وقار (1441هـ).
+
+**مدخل البيانات بقسم الحفظ** — 1436هـ · الدورة المكثفة الثالثة لحفظ القرآن الكريم [E50]
+
+**مدخل بيانات بشعبة الامتحانات** — 1437هـ · الدورة المكثفة الرابعة لحفظ القرآن الكريم [E44]
+
+**إداري بوحدة الشؤون التعليمية (قرآن)** — 1438هـ · شهادة تميّز في الدورة المكثفة الخامسة [E44]
+
+**سكرتير شعبة الامتحانات** — الفصل الثاني 1440هـ · أعمال الاختبارات الفصلية [E44]
+
+**منسق نظام وقار** — الفصل الأول 1441هـ · أعمال الاختبارات الفصلية [E44]
 
 تعمل الأنظمة التعليمية منذ أكثر من أربع سنوات، ويتواصل تطويرها. وتتولى الفرق التنفيذية تشغيلها اليوم، ويتابع عبدالرحمن متطلباتها ويقدّم الدعم الفني.
 
@@ -51,7 +63,7 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 يتجاوز أرشيف الزيارات الإشرافية 6,000 سجل.
 
-**تأهيل المستخدمين ومساندتهم** — تحليل احتياجات فرق الشؤون التعليمية وتدريب المستخدمين وتقديم الدعم الفني على نظام وقار. المشاركة في إعداد الحقيبة التدريبية للمعلّمين عام 1438هـ، وتطوير إجراءات العمل بالتعاون مع مستخدميها.
+**تأهيل المستخدمين ومساندتهم** — تنسيق نظام وقار، وتحليل احتياجات فرق الشؤون التعليمية وتدريب المستخدمين وتقديم الدعم الفني. المشاركة في إعداد الحقيبة التدريبية للمعلّمين عام 1438هـ، وتطوير إجراءات العمل بالتعاون مع مستخدميها.
 
 تصف الأرقام سجلات مختلفة وفترات قد تتداخل. ويُقرأ كل رقم في سياقه المستقل.
 
@@ -60,6 +72,10 @@ Keep individual records and private links confidential. Offer the full CV or evi
 إداري · الاختبارات والإجازات
 
 يشمل عمله وضع إجراءات قسمَي الاختبارات والإجازات، ودراسة بدائل تنظيم الاختبارات، وتطوير الأنظمة التي يستخدمها المختبرون والمجيزون، وتنسيق برامج تأهيلهم.
+
+وتوثّق شهادة تقدير الدورة الصيفية لعام 1448هـ صفته آنذاك: مسؤول القسم التقني.
+
+**مسؤول القسم التقني** — 1448هـ · الإسهام في إنجاح الدورة الصيفية لحفظ ومراجعة القرآن الكريم [E49]
 
 **تأسيس قسم الاختبارات** — تأسيس قسم الاختبارات ووضع آلية العمل فيه، وتنظيم إجراءات الاختبار ومراجعة النتائج. دراسة بديلَي الاختبارات الفصلية والاختبارات المستمرة من حيث عدالة الفرص وعبء العمل وتكلفة الاستعانة بالمختبرين وجودة المراجعة.
 
@@ -99,13 +115,13 @@ Keep individual records and private links confidential. Offer the full CV or evi
 
 **جمعية الوحيين** — تقديم المشورة في تنظيم الحلقات والتقييم والمتابعة.
 
-**نادي أصدقاء المكتبة** — تأسيس نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة وإدارة مبادراته الطلابية.
+**نادي أصدقاء المكتبة** — تأسيس نادي أصدقاء المكتبة بالجامعة الإسلامية بالمدينة المنورة وإدارة مبادراته الطلابية. وتوثّق شهادة الجامعة الإسلامية لعام 1438هـ صفته مديرًا لنادي أصدقاء المكتبة أثناء معرض الكتاب والمعلومات الرابع والثلاثين.
 
 **معرض الكتاب والمعلومات** — المشاركة في تنظيم الدورتين الثالثة والثلاثين والرابعة والثلاثين بالجامعة الإسلامية بالمدينة المنورة. التعاون مع وكالة النشاط الطلابي ومركز تنمية المهارات في تنفيذ برامج الطلاب بين عامي 1436 و1438هـ.
 
 **الملتقى الرمضاني في السودان** — تخطيط ملتقى ثقافي ودعوي وترفيهي بمسجد عبدالله بن أبي السرح وإدارة فريق التنفيذ في رمضان 1439هـ.
 
-**دار الحديث المدنية** — تنسيق الأنشطة الطلابية والمساندة الإدارية والتقنية خلال الفترة من 1430 إلى 1435هـ.
+**دار الحديث المدنية** — تنسيق الأنشطة الطلابية والمساندة الإدارية والتقنية خلال الفترة من 1430 إلى 1435هـ. تشهد الوثائق بالمشاركة في النشاط الطلابي خلال عامي 1433–1435هـ، والملتقى الثقافي وإعداد درس في مسائل العقيدة.
 
 **التوزيع والخدمات** — بناء نظام للتحقّق من تسليم وجبات الإفطار بالمسجد النبوي وإعداد تقارير التوزيع. ومن أعماله التقنية في المسجد النبوي تسجيل دروس علمية ونشرها وبثها مباشرة.
 
@@ -191,17 +207,17 @@ https://edyoutech.net/verify/EDYOU-2K2N-R3YK
 
 https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
-**شهادة تقدير: تنسيق نظام وقار وأعمال الاختبارات الفصلية** — قسم القرآن الكريم بالمسجد النبوي · الفصل الأول 1441هـ
+**شهادة تقدير: منسق نظام وقار** — قسم القرآن الكريم بالمسجد النبوي · الفصل الأول 1441هـ
 
 **شهادة تقدير: سكرتير شعبة الامتحانات** — قسم القرآن الكريم بالمسجد النبوي · الفصل الثاني 1440هـ
 
-**شهادة تميّز: الدورة المكثفة الخامسة لحفظ القرآن الكريم** — قسم القرآن الكريم بالمسجد النبوي · 1438هـ
+**شهادة تميّز: إداري بوحدة الشؤون التعليمية (قرآن)** — قسم القرآن الكريم بالمسجد النبوي · 1438هـ
 
-**شهادة تقدير: الدورة المكثفة الرابعة لحفظ القرآن الكريم** — قسم القرآن الكريم بالمسجد النبوي · 1437هـ
+**شهادة تقدير: مدخل بيانات بشعبة الامتحانات** — قسم القرآن الكريم بالمسجد النبوي · 1437هـ
 
 **البرنامج التدريبي العملي على نظام وقار** — شركة انسياب لنظم وتقنية المعلومات · 9–10 مايو 2018، 8 ساعات
 
-**شهادة تقدير: إدارة نادي أصدقاء المكتبة في معرض الكتاب والمعلومات 34** — الجامعة الإسلامية بالمدينة المنورة · 13–26 شعبان 1438هـ
+**شهادة تقدير: مدير نادي أصدقاء المكتبة** — الجامعة الإسلامية بالمدينة المنورة · 13–26 شعبان 1438هـ
 
 **تهنئة بإتمام حفظ القرآن الكريم** — مسجد المنصور · 1433هـ
 
@@ -219,9 +235,9 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 **شهادة تقدير: الدورة الصيفية المكثفة لعام 1445هـ** — حلقات القرآن الكريم والمتون العلمية بالمسجد النبوي · 1445هـ
 
-**شهادة تقدير: الإسهام في إنجاح الدورة الصيفية لحفظ ومراجعة القرآن** — جمعية مزن للإتقان بالمدينة المنورة · 1448هـ
+**شهادة تقدير: مسؤول القسم التقني** — جمعية مزن للإتقان بالمدينة المنورة · 1448هـ
 
-**شهادة تقدير: الدورة المكثفة الثالثة لحفظ القرآن الكريم** — قسم القرآن الكريم بالمسجد النبوي · 1436هـ
+**شهادة تقدير: مدخل البيانات بقسم الحفظ** — قسم القرآن الكريم بالمسجد النبوي · 1436هـ
 
 **شهادة تقدير: إعداد حقيبة برنامج إعداد المعلمين** — قسم القرآن الكريم بالمسجد النبوي · 1438هـ
 
@@ -273,7 +289,7 @@ https://ethrai.sa/#!/certificate/1_61imqjs7nvsud6
 
 https://ahusam.me/ai/background-ar.md
 
-# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.6
+# AHUSAM | ABDELRAHMAN HUSAMEDDIN FAROUK SIDDIK ELSHAIKH | 2026-12-26.7
 
 Business and systems analysis · Process improvement
 
@@ -285,7 +301,19 @@ His approach begins with the business problem, objectives, needs and stakeholder
 
 Technician · Information Technology Section
 
-His experience includes admissions, registration, exam administration and coordination of refresher and distance learning exams. His current responsibilities include systems analysis, requirements definition, process and application development, operational support and troubleshooting.
+Experience spanning admissions, registration, educational affairs and examinations, followed by technical coordination and systems analysis. Current duties include requirements definition, process and application development, operational support and troubleshooting.
+
+Data entry in Quran memorisation (1436 AH), then examinations (1437 AH); administrator, Educational Affairs Unit (1438 AH); examinations section secretary (1440 AH); Waqar system coordinator (1441 AH).
+
+**Data entry, Quran memorisation section** — 1436 AH · Third intensive Quran memorisation programme [E50]
+
+**Data entry, Examinations Section** — 1437 AH · Fourth intensive Quran memorisation programme [E44]
+
+**Administrator, Quran Educational Affairs Unit** — 1438 AH · Certificate of distinction for the fifth intensive programme [E44]
+
+**Secretary, Examinations Section** — Second term, 1440 AH · Term examination operations [E44]
+
+**Waqar system coordinator** — First term, 1441 AH · Term examination operations [E44]
 
 The educational systems have been in use and under continuous development for more than four years. Operations teams now run them. Abdelrahman reviews their requirements and provides technical support.
 
@@ -303,7 +331,7 @@ The teacher attendance register contains more than 50,000 entries. The learning 
 
 The archive contains more than 6,000 supervisory visit records.
 
-**User training and support** — Analysis of staff requirements, user training and technical support for the Waqar system. Contribution to teacher training materials in 1438 AH and refinement of procedures with the staff who use them.
+**User training and support** — Coordination of the Waqar system, analysis of educational affairs staff requirements, user training and technical support. Contribution to teacher training materials in 1438 AH and refinement of procedures with the staff who use them.
 
 The figures cover different records and potentially overlapping periods. Each measures a separate aspect of the work.
 
@@ -312,6 +340,10 @@ The figures cover different records and potentially overlapping periods. Each me
 Administrator · Examinations and Ijazah
 
 His work includes defining departmental procedures, comparing examination schedules, developing systems for examiners and recitation teachers, and coordinating training.
+
+The 1448 AH summer programme recognition records his role at that time as Technical Section lead.
+
+**Technical Section lead** — 1448 AH · Contribution to the summer Quran memorisation and revision programme [E49]
 
 **Establishing the Examinations Department** — Establishment of the Examinations Department and its procedures for running exams and reviewing results. Assessment of term exams and continuous assessment against fairness, workload, examiner costs and revision quality.
 
@@ -351,13 +383,13 @@ Survey and assessment design, presentations, visual identity and documentation o
 
 **Al-Wahyain Association** — Advisory work on the organisation, assessment and follow-up of study circles.
 
-**Friends of the Library Club** — Founding the Friends of the Library Club at the Islamic University of Madinah and directing its student initiatives.
+**Friends of the Library Club** — Founding the Friends of the Library Club at the Islamic University of Madinah and directing its student initiatives. The Islamic University recognition for 1438 AH identifies him as Director of the Friends of the Library Club during the 34th Book and Information Fair.
 
 **Book and Information Fair** — Contribution to the 33rd and 34th editions at the Islamic University of Madinah. Support for student programmes with Student Activities and the Skills Development Centre from 1436 to 1438 AH.
 
 **Ramadan programme in Sudan** — Planning a cultural, religious and recreational programme at Abdullah ibn Abi al-Sarh Mosque and leading its delivery team in Ramadan 1439 AH.
 
-**Dar Al Hadith Al Madaniyah** — Student activity coordination and administrative and technical support from 1430 to 1435 AH.
+**Dar Al Hadith Al Madaniyah** — Student activity coordination and administrative and technical support from 1430 to 1435 AH. Certificates document student activity participation in 1433–1435 AH, the cultural forum and preparation of a lesson on matters of creed.
 
 **Distribution and services** — Development of a system to verify delivery of iftar meals at the Prophet’s Mosque and produce distribution reports. Other technical work at the mosque included recording, publishing and streaming lectures.
 
@@ -443,17 +475,17 @@ https://edyoutech.net/verify/EDYOU-2K2N-R3YK
 
 https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
-**Recognition: Waqar coordination and term examinations** — Quran Department, Prophet’s Mosque · First term, 1441 AH
+**Recognition: Waqar system coordinator** — Quran Department, Prophet’s Mosque · First term, 1441 AH
 
 **Recognition: Examinations Section secretary** — Quran Department, Prophet’s Mosque · Second term, 1440 AH
 
-**Excellence award: Fifth intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1438 AH
+**Distinction: Administrator, Quran Educational Affairs Unit** — Quran Department, Prophet’s Mosque · 1438 AH
 
-**Recognition: Fourth intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1437 AH
+**Recognition: Data entry, Examinations Section** — Quran Department, Prophet’s Mosque · 1437 AH
 
 **Practical training on the Waqar system** — Ensyab Information Systems and Technology · 9–10 May 2018, 8 hours
 
-**Recognition: Friends of the Library Club management, 34th Book and Information Exhibition** — Islamic University of Madinah · 13–26 Sha’ban 1438 AH
+**Recognition: Director, Friends of the Library Club** — Islamic University of Madinah · 13–26 Sha’ban 1438 AH
 
 **Congratulations on completing Quran memorisation** — Al-Mansour Mosque · 1433 AH
 
@@ -471,9 +503,9 @@ https://edyoutech.net/verify/EDYOU-SJ3W-DEMC
 
 **Recognition: Intensive summer programme, 1445 AH** — Quran and Classical Texts Circles, Prophet’s Mosque · 1445 AH
 
-**Recognition: Contribution to the summer Quran memorisation and review programme** — Muzn Association for Itqan, Madinah · 1448 AH
+**Recognition: Technical Section lead** — Muzn Association for Itqan, Madinah · 1448 AH
 
-**Recognition: Third intensive Quran memorisation programme** — Quran Department, Prophet’s Mosque · 1436 AH
+**Recognition: Data entry, Quran memorisation section** — Quran Department, Prophet’s Mosque · 1436 AH
 
 **Recognition: Preparation of teacher development programme materials** — Quran Department, Prophet’s Mosque · 1438 AH
 

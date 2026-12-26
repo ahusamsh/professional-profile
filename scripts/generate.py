@@ -145,9 +145,11 @@ class Edition:
             if i==1 and count in [0,2]:
                 works+=f'<h4 class="kicker">{tr("تأسيس القسمين","Department setup") if not count else tr("الأنظمة والتأهيل","Systems and training")}</h4>'
             works+=self.case_page(self.cases[key])
+        role_items=''.join(f'<li><span class="role-date">{esc(r["date"])}</span><span><a href="#cert-{r["certificate_index"]}">{esc(r["title"])}</a><small>{esc(r["task"])}</small></span></li>' for r in j.get('documented_roles',[]))
+        documented=f'<div class="role-history"><h4>{tr("الأدوار المثبتة بالشهادات","Roles documented by certificates")}</h4><ol>{role_items}</ol></div>' if role_items else ''
         scale=f'''<aside class="scale"><p>{esc(self.k['continuity'])}</p><p>{self.metrics['M35']}</p></aside>''' if not i else ''
         return f'''<section class="job" id="role-{i}"><h3>{esc(j['org'])}</h3>
-<p class="byline">{j['role']} · {j['unit']} · {j['since']}</p><p>{esc(j['summary'])}</p>{scale}{works}</section>'''
+<p class="byline">{j['role']} · {j['unit']} · {j['since']}</p><p>{esc(j['summary'])}</p>{documented}{scale}{works}</section>'''
     def degree(self,i,printable=False):
         row=self.k['education'][i]
         school=esc(row['school'])
@@ -158,23 +160,25 @@ class Edition:
         return f'''<div class="degree" id="{'print' if printable else 'degree'}-{i}" {'' if printable else 'data-record'}><div><{el}>{esc(row['title'])}</{el}><p>{school}</p></div><strong>{row['status']}</strong></div>'''
     def education(self):
         tr=self.tr
-        items=[]
-        featured=[31,18,19,34,20,21,33,22,15,12,32,39,30,40,17,0,3,2,4,1,43,42,14,5,6,7,8,9,10,16,11,13,38,23,24,25,26,27,36,35,29,37,28,41]
-        order=[i for i in featured if i<len(self.k['certs'])]+[i for i in range(len(self.k['certs'])) if i not in featured]
-        for i in order:
-            c=self.k['certs'][i]
-            docs=c.get('documents',[])
-            verify=c.get('verification_url')
-            verify_link=f'<a class="certificate-verify" href="{esc(verify)}" target="_blank" rel="noopener noreferrer">{tr("التحقق من الشهادة","Verify certificate")}</a>' if verify else ''
-            listed=' · '.join(filter(None,[c['issuer'],c['date']]))
-            for j,d in enumerate(docs):
-                title=d["label"] if len(docs)>1 else c["title"]
-                preview=f'<a class="certificate-scan" href="{esc(d.get("pdf",d["path"]))}" target="_blank" rel="noopener noreferrer"><img src="{esc(d["path"])}" alt="{esc(title)}" loading="lazy"></a>'
-                note=f'<small>{tr("نسخة الشهادة الواردة بالبريد","Certificate as sent by email")}</small>' if d.get('email_copy') else ''
-                ident=str(i) if j==0 else f'{i}-{j}'
-                items.append(f'<li class="certificate-card" data-record id="cert-{ident}">{preview}<h4>{esc(title)}</h4><p>{esc(listed)}</p>{note}{verify_link}</li>')
-        certs=''.join(items)
-        return ''.join(self.degree(i) for i in range(4))+f'<section id="certificates"><span id="training"></span><h3>{tr("معرض الشهادات","Certificate gallery")}</h3><ul class="certificate-grid">{certs}</ul></section>'
+        groups=[]
+        for group in self.k['certificate_groups']:
+            items=[]
+            for i in group['indices']:
+                c=self.k['certs'][i]
+                docs=c.get('documents',[])
+                verify=c.get('verification_url')
+                verify_link=f'<a class="certificate-verify" href="{esc(verify)}" target="_blank" rel="noopener noreferrer">{tr("التحقق من الشهادة","Verify certificate")}</a>' if verify else ''
+                listed=' · '.join(filter(None,[c['issuer'],c['date']]))
+                for j,d in enumerate(docs):
+                    title=d["label"] if len(docs)>1 else c["title"]
+                    preview=f'<a class="certificate-scan" href="{esc(d.get("pdf",d["path"]))}" target="_blank" rel="noopener noreferrer"><img src="{esc(d["path"])}" alt="{esc(title)}" loading="lazy"></a>'
+                    note=f'<small>{tr("نسخة الشهادة الواردة بالبريد","Certificate as sent by email")}</small>' if d.get('email_copy') else ''
+                    context=f'<p>{esc(c["context"])}</p>' if c.get('context') else ''
+                    ident=str(i) if j==0 else f'{i}-{j}'
+                    items.append(f'<li class="certificate-card" data-record id="cert-{ident}">{preview}<h5>{esc(title)}</h5><p>{esc(listed)}</p>{context}{note}{verify_link}</li>')
+            if items:
+                groups.append(f'<section class="certificate-group"><h4>{esc(group["title"])}</h4><ul class="certificate-grid">{"".join(items)}</ul></section>')
+        return ''.join(self.degree(i) for i in range(4))+f'<section id="certificates"><span id="training"></span><h3>{tr("معرض الشهادات","Certificate gallery")}</h3>{"".join(groups)}</section>'
     def handoff(self):
         tr=self.tr
         ref=base+'ai/interview-'+self.lang+'.md'
@@ -235,7 +239,7 @@ class Edition:
 <h2>{esc(k['focus'])}</h2><p>{overview}</p>
 {head(self.h)}<p>{esc(self.h['summary'])}</p><p class="pr-highlight">{k['continuity']}</p>
 {row('01',a['01']['detail']+' '+facts(36,37,38))}{row('14',facts(39,40))}{row('15',facts(41))}{row('04')}
-<p class="pr-limit">{self.metrics['M35']}</p>
+<p class="pr-limit">{self.metrics['M35']}</p><div class="pr-row"><h4>{tr('المسار المهني الموثق','Documented professional progression')}</h4><p>{esc(self.h['role_summary'])}</p></div>
 <div class="bottom">{self.codes()}{foot(1)}</div></section>
 <section class="sheet"><div class="pr-running"><span>{self.name}</span><span>{tr('المسار المهني والمؤهلات','Experience and education')}</span></div>
 {head(self.m)}
@@ -247,7 +251,7 @@ class Edition:
 {''.join(self.degree(i,True) for i in range(4))}
 <div class="pr-row short-training"><h4>{tr('من التأهيل المهني','Selected professional training')}</h4>
 <p>{' · '.join(esc(k['certs'][i]['title']) for i in [6,14,1,3])}</p></div>
-<div class="bottom">{foot(2)}</div></section></div>'''
+<div class="pr-row"><h4>{tr('أدوار موثقة','Documented roles')}</h4><p>{esc(self.m['role_summary'])} {tr('مدير نادي أصدقاء المكتبة بالجامعة الإسلامية (1438هـ).','Director, Friends of the Library Club, Islamic University (1438 AH).')}</p></div><div class="bottom">{foot(2)}</div></section></div>'''
     def card_page(self):
         k,tr=self.k,self.tr
         pdf=self.card
@@ -330,7 +334,9 @@ class Edition:
             lines.extend(['',f'**{heading}** — {content}'])
         for j in (self.h,self.m):
             h2(j['org']+' · '+j['since'])
-            lines.extend(['',j['role']+' · '+j['unit'],'',j['summary']])
+            lines.extend(['',j['role']+' · '+j['unit'],'',j['summary'],'',j['role_summary']])
+            for r in j.get('documented_roles',[]):
+                pair(r['title'],r['date']+' · '+r['task']+' ['+', '.join(r['evidence'])+']')
             if j==self.h:
                 lines.extend(['',k['continuity'],'',self.metrics['M35']])
             for key in j['cases']:

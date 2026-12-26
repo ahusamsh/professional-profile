@@ -37,7 +37,7 @@ def chat_model(k, tr):
     start = job(h)
     association = job(m)
     titles = start+'\n'+association
-    history = start+' '+h['summary']+'\n\n'+association+' '+m['summary']
+    history = start+' '+h['summary']+' '+h['role_summary']+'\n\n'+association+' '+m['summary']+' '+m['role_summary']
     foundation = case('16')+' '+case('17')
     muzn_systems = case('08')+' '+case('02')
     strengths = tr('أبرز نقاط قوته الجمع بين فهم الاحتياجات المؤسسية والتحليل المنهجي للأنظمة والعمليات. ويترجم ذلك إلى حلول قابلة للتطبيق، مع مراعاة جودة البيانات واستمرارية التشغيل وتطوير الإجراءات.',
@@ -66,7 +66,7 @@ def chat_model(k, tr):
         'about': overview,
         'intro': titles, 'current': history,
         'scope': history, 'career': history+'\n\n'+named('05'), 'since': start+' '+h['summary'],
-        'numbers': work, 'haram': mosque_work,
+        'numbers': work, 'haram': mosque_work+'\n\n'+h['role_summary'],
         'data': figures(35), 'volume': figures(35,36)+'\n\n'+figures(39,40,41)+' '+k['limits'],
         'exam': case('01',True)+'\n\n'+figures(36,37,38), 'cohorts': figures(37,38),
         'term': figures(37), 'refresher': figures(38), 'attendance': case('14')+' '+figures(39),
@@ -78,15 +78,15 @@ def chat_model(k, tr):
                 'For HalaqatAI, Abdelrahman defines which records the assistant may use, then tests answer accuracy and access controls.')+' '+detail('20')+'\n\n'+k['projects'][0]['title']+' — '+k['projects'][0]['text']+' '+tr('المشروع قيد التطوير.','The project is in development.'),
         'original': tr('بناء الأنظمة التعليمية الأصلية واختبارات مزن ونظام قارئ المدينة تمّ دون استخدام الذكاء الاصطناعي، وفق إفادته.',
                        'He reports that the original educational systems, Muzn examinations and Qari Al Madinah systems were developed without AI.')+' '+case('20',True),
-        'muzn': association+'\n\n'+foundation+'\n\n'+muzn_systems, 'muznSince': association,
+        'muzn': association+' '+m['role_summary']+'\n\n'+foundation+'\n\n'+muzn_systems, 'muznSince': association,
         'department': tr('في جمعية مزن للإتقان','At Muzn')+'\n'+foundation, 'muznExam': case('16')+'\n\n'+case('08'), 'ijazah': case('17')+'\n\n'+case('02',True),
         'decision': detail('16'), 'training': case('07',True),
         'workload': exam_periods(),
         'qari': named('03',True), 'finals': tr('تحدّد خطة المسابقة خمسة فروع. لا يتوافر عدد نهائي موثّق للمشاركين أو الفائزين.',
                                              'The competition plan lists five categories. Final participant and winner counts are unavailable.'),
         'other': case('18',True)+'\n\n'+case('13')+' '+case('12'), 'transport':case('18',True),
-        'inventory':case('13'), 'meals':case('12'), 'board':named('05',True), 'club':case('06')+' '+case('09'),
-        'authority':titles+'\n\n'+tr('تأسيس قسمَي الاختبارات والإجازات وتنظيم إجراءاتهما ضمن أعماله في مزن. لا توثّق السيرة تعيينه مديرًا لأيٍّ من القسمين أو تفويضه بالتوظيف.', 'His work at Muzn includes establishing both departments and their procedures. The record does not establish a department head appointment or hiring authority.'),
+        'inventory':case('13'), 'meals':case('12'), 'board':named('05',True), 'club':case('06',True)+' '+case('09'),
+        'authority':titles+' '+m['role_summary']+'\n\n'+tr('تأسيس قسمَي الاختبارات والإجازات وتنظيم إجراءاتهما ضمن أعماله في مزن. لا توثّق السيرة تعيينه مديرًا لأيٍّ من القسمين أو تفويضه بالتوظيف.', 'His work at Muzn includes establishing both departments and their procedures. The record does not establish a department head appointment or hiring authority.'),
         'directReports':tr('لا يتوافر عدد موثّق للموظفين الذين يرفعون إليه مباشرة. ومن شواهد قيادته لفرق العمل إدارة فريق تنفيذ الملتقى الرمضاني في السودان عام 1439هـ.', 'His direct report count is undocumented. One example of team leadership is his work leading the Ramadan forum team in Sudan in 1439 AH.'),
         'technicalDegree':tr('لا تتضمن المؤهلات الموثّقة درجة في علوم الحاسب أو الهندسة. خبرته التقنية تطبيقية في تحليل النظم وتطويرها ودعم مستخدميها.', 'No computer science or engineering degree is listed. His technical experience includes systems analysis, application development and user support.'),
         'projectSkills':named('03')+'\n'+named('10')+'\n\n'+cert(14),
@@ -114,7 +114,7 @@ def chat_model(k, tr):
         'education':studies(0,1,2,3),'masters':studies(0,1,2),'mba':studies(0,1),'aiDegree':studies(0),
         'digitalDegree':studies(1),'hadith':studies(2),'bachelor':studies(3),
         'graduated':tr('لم تُمنح له درجة ماجستير بعد.','No master’s degree has yet been awarded.')+'\n\n'+studies(0,1,2),
-        'certs':'\n'.join(cert(i) for i in [18,19,22,24,6,5,14,17,0,1,2,3,4]), 'edyouHR':cert(0), 'edyouPlanning':cert(17),
+        'certs':'\n'.join(cert(i) for i in [18,19,20,32,23,43,42,17,14,6]), 'edyouHR':cert(0), 'edyouPlanning':cert(17),
         'pmp':cert(14)+'\n'+tr('التدريب موثّق، ولا تتوافر شهادة PMP في السجل.','The training is documented. PMP certification is unverified.'),
         'languages':k['languages'], 'contact':public['email']+'\n'+public['phone'],
         'personal':' · '.join(personal(x) for x in ['location','nationality','birth','marital_status']),
