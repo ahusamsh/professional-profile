@@ -9,7 +9,7 @@ import os
 root=Path(__file__).resolve().parents[1]
 version=os.environ.get('GITHUB_SHA','local')[:12]
 origin='https://ahusam.me/'
-files=['index.html','index-en.html','details.html','details-en.html','g/index.html','c/index.html',
+files=['index.html','index-en.html','details.html','details-en.html','certificates.html','certificates-en.html','g/index.html','c/index.html',
        'connect.txt','llms.txt','llms-full.txt','knowledge.json','robots.txt','sitemap.xml','app.js',
        'skills/ahusam-professional-advisor/SKILL.md']
 for lang in ['ar','en']:

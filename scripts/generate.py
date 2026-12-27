@@ -76,9 +76,9 @@ class Edition:
         pair={self.lang:route,self.alt:other}
         title=self.name+' | '+title
         description=self.name+' · '+k['focus']+' · '+self.h['short']+' '+self.h['since']+' · '+self.m['short']+' '+self.m['since']
-        suffix={'card':'-portrait5','home':'-chat4'}.get(kind,'-identity4')
+        suffix={'card':'-portrait5','home':'-chat4','certificates':'-certgallery1'}.get(kind,'-identity4')
         style_revision=revision+suffix
-        script_revision=style_revision if kind in ('card','home') else revision
+        script_revision=style_revision if kind in ('card','home') else revision+('-certnav1' if kind=='details' else '')
         css=''.join(f'<link rel="stylesheet" href="{root}assets/{s}.css?v={style_revision}">' for s in ['identity',*styles])
         files=''.join(f'<script type="module" src="{root}{f}?v={script_revision}"></script>' for f in scripts)
         metadata='<meta name="robots" content="noindex,follow">'
@@ -158,8 +158,9 @@ class Edition:
             school=school.replace(academy,f'<bdi lang="en">{academy}</bdi>')
         el='h4' if printable else 'h3'
         return f'''<div class="degree" id="{'print' if printable else 'degree'}-{i}" {'' if printable else 'data-record'}><div><{el}>{esc(row['title'])}</{el}><p>{school}</p></div><strong>{row['status']}</strong></div>'''
-    def education(self):
+    def certificate_gallery(self,standalone=False):
         tr=self.tr
+        title_tag,group_tag,item_tag=("h1","h2","h3") if standalone else ("h3","h4","h5")
         groups=[]
         for group in self.k['certificate_groups']:
             items=[]
@@ -175,10 +176,23 @@ class Edition:
                     note=f'<small>{tr("نسخة الشهادة الواردة بالبريد","Certificate as sent by email")}</small>' if d.get('email_copy') else ''
                     context=f'<p>{esc(c["context"])}</p>' if c.get('context') else ''
                     ident=str(i) if j==0 else f'{i}-{j}'
-                    items.append(f'<li class="certificate-card" data-record id="cert-{ident}">{preview}<h5>{esc(title)}</h5><p>{esc(listed)}</p>{context}{note}{verify_link}</li>')
+                    items.append(f'<li class="certificate-card" data-record id="cert-{ident}">{preview}<{item_tag}>{esc(title)}</{item_tag}><p>{esc(listed)}</p>{context}{note}{verify_link}</li>')
             if items:
-                groups.append(f'<section class="certificate-group"><h4>{esc(group["title"])}</h4><ul class="certificate-grid">{"".join(items)}</ul></section>')
-        return ''.join(self.degree(i) for i in range(4))+f'<section id="certificates"><span id="training"></span><h3>{tr("معرض الشهادات","Certificate gallery")}</h3>{"".join(groups)}</section>'
+                groups.append(f'<section class="certificate-group"><{group_tag}>{esc(group["title"])}</{group_tag}><ul class="certificate-grid">{"".join(items)}</ul></section>')
+        return f'<section id="certificates"><span id="training"></span><{title_tag}>{tr("معرض الشهادات","Certificate gallery")}</{title_tag}>{"".join(groups)}</section>'
+    def education(self):
+        return ''.join(self.degree(i) for i in range(4))+self.certificate_gallery()
+    def certificate_page(self):
+        tr=self.tr
+        route=page_stub('certificates',self.lang)
+        other=page_stub('certificates',self.alt)
+        title=tr('معرض الشهادات','Certificate gallery')
+        body=f'''<a class="skip" href="#main">{tr('انتقل إلى المحتوى','Skip to content')}</a>
+<header class="wrap mast"><a class="mark" href="{self.home}" aria-label="{self.name}" dir="ltr">AHUSAM<span>.</span></a>
+<nav aria-label="{tr('الرئيسية','Main navigation')}">{link(self.home,tr('اسأل عن السيرة','Ask a question'))}{link(self.full,self.browse)}
+<a class="lang" lang="{self.alt}" hreflang="{self.alt}" href="{other}">{tr('English','العربية')}</a></nav></header>
+<main class="wrap certificate-page" id="main">{self.certificate_gallery(True)}</main>'''+self.footer()
+        write(route,self.frame(title,body,'certificates',route,other,styles=['site']))
     def handoff(self):
         tr=self.tr
         ref=base+'ai/interview-'+self.lang+'.md'
@@ -429,6 +443,7 @@ context={}
 for lang,edition in editions.items():
     edition.home_page()
     edition.full_page()
+    edition.certificate_page()
     edition.card_page()
     context[lang]=edition.references()
 editions['ar'].gateway()

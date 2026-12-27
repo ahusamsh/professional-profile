@@ -218,7 +218,7 @@ def run(browser,origin,out,axe=None):
                 expect(page.locator('#turn')).to_have_attribute('aria-pressed','true')
             elif kind=='details':
                 page.fill('#question','EDYOU')
-                assert page.locator('#matches a').count()==5
+                expect(page.locator('#matches a')).to_have_count(6)
                 page.locator('#matches a').first.click()
                 assert page.locator('#cert-0').is_visible()
                 page.fill('#question','xyzxyz')
@@ -232,6 +232,26 @@ def run(browser,origin,out,axe=None):
                 page.click('#verify')
                 expect(page.locator('#status')).to_contain_text('✓')
                 assert page.locator('#status').inner_text().count('✓')==7
+    # One click from either homepage must open the actual gallery, not the CV.
+    for lang,suffix in [('ar',''),('en','-en')]:
+        for width in (390,1440):
+            page.set_viewport_size(dict(width=width,height=840))
+            page.goto(origin+'/index'+suffix+'.html')
+            page.locator('.certificate-nav').click()
+            page.wait_for_url('**/certificates'+suffix+'.html')
+            expect(page.locator('#certificates > h1')).to_be_visible()
+            assert page.locator('#certificates > h1').count()==1
+            assert page.locator('.certificate-card').count()>0
+            assert page.locator('.certificate-card').count()==page.locator('.certificate-scan img').count()
+            assert page.locator('#certificates > h1').evaluate('e=>e.getBoundingClientRect().top < innerHeight')
+            scan_accessibility(page,axe,errors)
+        no_js=browser.new_context(java_script_enabled=False,viewport=dict(width=390,height=840))
+        gallery=no_js.new_page()
+        gallery.goto(origin+'/index'+suffix+'.html')
+        gallery.locator('.certificate-nav').click()
+        gallery.wait_for_url('**/certificates'+suffix+'.html')
+        expect(gallery.locator('#certificates > h1')).to_be_visible()
+        no_js.close()
     for direction in ('','-en'):
         page.goto(origin+'/details'+direction+'.html#role-0')
         assert page.locator('.scale').evaluate('e=>getComputedStyle(e).position')=='static'
