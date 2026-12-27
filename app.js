@@ -35,7 +35,7 @@ if (requested===locale.hreflang) {
   if(lookup){
     const input=doc.getElementById('question');
     const rows=[...doc.querySelectorAll('[data-record]')].map(el=>({
-      text:normalise(el.textContent),title:el.querySelector('h3,h4').textContent,id:el.id
+      text:normalise(el.textContent),title:el.querySelector('h3,h4,h5').textContent,id:el.id
     }));
     const search=()=>{
       const words=normalise(input.value).split(' ').filter(Boolean);
