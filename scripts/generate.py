@@ -218,7 +218,7 @@ class Edition:
         heading=(f'<h1>{self.signature()}</h1>' if self.lang=='ar' else self.signature(label=False)+f'<h1>{esc(self.name)}</h1>')
         intro=f'''<div class="full-heading">{heading}
 <p class="byline">{esc(k['focus'])}</p><p>{esc(k['approach'])}</p>
-<div class="actions">{link(self.pdf,tr('نسخة PDF','PDF CV'),'primary')}<button class="text-link js-only" type="button" data-print>{tr('طباعة السيرة','Print CV')}</button>{link(self.home+'#ask',tr('محادثة السيرة','Ask a question'),'text-link')}</div></div>'''
+<div class="actions">{link(self.pdf,tr('نسخة PDF','PDF CV'),'primary')}{link('cv-ats-'+self.lang+'.pdf',tr('نسخة ATS للوظائف','ATS-friendly PDF'),'text-link')}<button class="text-link js-only" type="button" data-print>{tr('طباعة السيرة','Print CV')}</button>{link(self.home+'#ask',tr('محادثة السيرة','Ask a question'),'text-link')}</div></div>'''
         personal=' · '.join(self.contact[field+'_'+self.lang] for field in ['location','nationality','birth','marital_status'])
         body=self.header(True)+f'''<main id="main" tabindex="-1"><div class="wrap record"><aside><nav class="directory" aria-label="{tr('فهرس السيرة','Contents')}">{side}</nav>{lookup}</aside>
 <div class="chapters">{intro}{section(0,skills)}{section(1,job)}{section(2,self.education())}{section(3,service)}{section(4,projects)}
