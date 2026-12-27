@@ -67,7 +67,7 @@ def home_view(page, data):
 <nav class="topics" aria-labelledby="topics-title"><h2 id="topics-title">{tr('استكشف السيرة','Explore the CV')}</h2>{menu}</nav>
 <nav id="history" aria-labelledby="history-title" hidden><h2 id="history-title">{tr('في هذه المحادثة','In this chat')}</h2><ol></ol></nav>
 </div>
-<div class="resources">{action(page.pdf,tr('السيرة بصيغة PDF','Two-page PDF'),'pdf')}
+<div class="resources">{action(page.pdf,tr('السيرة بصيغة PDF','Two-page PDF'),'pdf')}{action('cv-ats-'+page.lang+'.pdf',tr('نسخة ATS للوظائف','ATS-friendly PDF'),'pdf')}
 {action('card-'+page.lang+'.html',tr('البطاقة المهنية','Business card'),'card')}
 <h2>{tr('اسأل عبر','Ask via')}</h2><div class="providers">{alternatives}</div></div>
 </aside>
@@ -95,7 +95,7 @@ def home_view(page, data):
 <p id="privacy">{tr('الإجابات من السيرة المنشورة. تبقى أسئلتك على جهازك.','Answers are based on the published CV. Your questions stay on this device.')}</p>
 </div>
 <noscript><div class="fallback"><p>{esc(k['lead'])}</p>{fallback}
-{action(page.pdf,tr('السيرة بصيغة PDF','Two-page CV'),'pdf')}{action('card-'+page.lang+'.html',tr('البطاقة المهنية','Business card'),'card')}</div></noscript>
+{action(page.pdf,tr('السيرة بصيغة PDF','Two-page CV'),'pdf')}{action('cv-ats-'+page.lang+'.pdf',tr('نسخة ATS للوظائف','ATS-friendly PDF'),'pdf')}{action('card-'+page.lang+'.html',tr('البطاقة المهنية','Business card'),'card')}</div></noscript>
 </div>
 <div id="status" class="sr-only" role="status"></div>
 <dialog id="suggestions" aria-labelledby="suggestion-title"><div class="dialog-top"><h2 id="suggestion-title">{suggestions}</h2>
