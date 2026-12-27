@@ -1,4 +1,4 @@
-"""Generate single-column ATS CVs using the established visual identity. Export the DOCX files with LibreOffice tagged PDF. Requires python-docx, PyMuPDF, and Noto Sans Arabic and Arial-compatible fonts."""
+"""Generate branded single-column ATS CVs. Export DOCX using LibreOffice tagged PDF."""
 from pathlib import Path
 from ats_content import data
 ROOT=Path(__file__).resolve().parents[1]
@@ -37,7 +37,7 @@ def add(doc,txt,lang,size=11,bold=False,color=TEXT,after=3,before=0,leading=None
     fmt(p,lang,after,before,leading or (17.2 if lang=='ar' else 14.1))
     if emphasize:
         # Keep all factual text and punctuation in their original logical sequence.
-        for part in re.split(r'(\b\d{1,3}(?:,\d{3})+\b)',txt):
+        for part in re.split(r'((?<!\d)\d{1,3}(?:,\d{3})+(?!\d))',txt):
             if part:
                 num=bool(re.fullmatch(r'\d{1,3}(?:,\d{3})+',part))
                 font(p.add_run(part),lang,size,bold or num,DKTEAL if num else color)
@@ -59,17 +59,30 @@ def panel_edges(p,fill):
         bs.append(b)
     pp.append(bs)
 def head_panel(doc,d,lang):
-    p=add(doc,d['name'],lang,26 if lang=='ar' else 16.5,True,WHITE,0,0,44 if lang=='ar' else 33)
-    shade(p,NAVY);padding(p,11);panel_edges(p,NAVY)
-    p=add(doc,d['tag'],lang,12 if lang=='ar' else 10.3,True,SOFT,0,0,24 if lang=='ar' else 20)
-    shade(p,NAVY);padding(p,11);panel_edges(p,NAVY)
+    # The signature is the established brand asset, not a substitute for the
+    # actual first-page text name; the logo remains a single decorative image.
+    p=doc.add_paragraph()
+    f=p.paragraph_format;f.space_before=Pt(0);f.space_after=Pt(0)
+    f.line_spacing=1.0;f.keep_with_next=True
+    p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+    p.add_run().add_picture(str(ROOT/'assets'/'identity-signature.png'),width=Mm(120 if lang=='ar' else 108))
+    # A neutral ivory panel complements the original navy calligraphy.
+    shade(p,IVORY);padding(p,11);panel_edges(p,IVORY)
     if lang=='ar':
-        p=add(doc,d['city'],lang,10.2,False,WHITE,0,0,18);shade(p,NAVY);padding(p,11);panel_edges(p,NAVY)
-        p=add(doc,'+966 55 986 0271 | me@ahusam.me | ahusam.me','en',10,False,WHITE,0,0,21);p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
+        p=add(doc,d['name']+' | '+d['city'],lang,10.4,True,WHITE,0,0,20)
+        shade(p,NAVY);padding(p,11);panel_edges(p,NAVY)
+        p=add(doc,d['tag'],lang,12,True,SOFT,0,0,23)
+        shade(p,NAVY);padding(p,11);panel_edges(p,NAVY)
+        p=add(doc,'+966 55 986 0271 | me@ahusam.me | ahusam.me','en',10,False,WHITE,0,0,20)
+        p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
     else:
-        p=add(doc,d['city']+' | +966 55 986 0271 | me@ahusam.me | ahusam.me',lang,10,False,WHITE,0,0,24)
+        p=add(doc,d['name'],lang,16.5,True,WHITE,0,0,29)
+        shade(p,NAVY);padding(p,11);panel_edges(p,NAVY)
+        p=add(doc,d['tag'],lang,10.3,True,SOFT,0,0,19)
+        shade(p,NAVY);padding(p,11);panel_edges(p,NAVY)
+        p=add(doc,d['city']+' | +966 55 986 0271 | me@ahusam.me | ahusam.me',lang,10,False,WHITE,0,0,21)
     shade(p,NAVY);padding(p,11);panel_edges(p,NAVY)
-    p.paragraph_format.space_after=Pt(12)
+    p.paragraph_format.space_after=Pt(10)
 def heading(doc,txt,lang):
     p=add(doc,txt,lang,13.7 if lang=='ar' else 13.0,True,NAVY,5,9,22 if lang=='ar' else 19,style='Heading 1')
     shade(p,IVORY);padding(p,7)
@@ -94,8 +107,8 @@ def create(lang,d):
         p=add(doc,d[k+'_role'],lang,10.75 if lang=='ar' else 10.4,True,DKTEAL,5,0,17 if lang=='ar' else 14)
         p.paragraph_format.keep_with_next=True
         bullets(doc,d[k+'_bullets'],lang)
-    doc.add_page_break()
     p=add(doc,d['name'],lang,15 if lang=='ar' else 13.5,True,WHITE,4,0,27 if lang=='ar' else 23)
+    p.paragraph_format.page_break_before=True
     shade(p,NAVY);padding(p,8);panel_edges(p,NAVY)
     for n,k in [(3,'project_bullets'),(4,'education'),(5,'certs')]:
         heading(doc,labels[n],lang);bullets(doc,d[k],lang)
